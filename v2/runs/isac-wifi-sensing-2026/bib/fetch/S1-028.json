@@ -1,0 +1,116 @@
+{
+ "study_id": "S1-028",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.36227/techrxiv.172565532.22590212/v1?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:05Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.36227/techrxiv.172565532.22590212/v1",
+  "title": "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling"
+ },
+ "extracted": {
+  "authors": [
+   "Fodor, Sebastian",
+   "Fodor, Gábor",
+   "Telek, Miklós"
+  ],
+  "title": "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling",
+  "year": "2024",
+  "venue": "IEEE Transactions on Communications",
+  "volume": "73",
+  "issue": "7",
+  "pages": "5328-5343",
+  "doi": "10.1109/tcomm.2024.3519520",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4405517440",
+   "doi": "https://doi.org/10.1109/tcomm.2024.3519520",
+   "title": "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling",
+   "display_name": "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "73",
+    "issue": "7",
+    "first_page": "5328",
+    "last_page": "5343"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Sebastian Fodor"
+     },
+     "raw_author_name": "Sebastian Fodor"
+    },
+    {
+     "author": {
+      "display_name": "Gábor Fodor"
+     },
+     "raw_author_name": "Gábor Fodor"
+    },
+    {
+     "author": {
+      "display_name": "Miklós Telek"
+     },
+     "raw_author_name": "Miklós Telek"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Communications",
+     "id": "https://openalex.org/S196647941"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4405517440",
+    "doi": "https://doi.org/10.1109/tcomm.2024.3519520"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4405517440",
+  "doi": "https://doi.org/10.1109/tcomm.2024.3519520",
+  "title": "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling",
+  "display_name": "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "73",
+   "issue": "7",
+   "first_page": "5328",
+   "last_page": "5343"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Sebastian Fodor"
+    },
+    "raw_author_name": "Sebastian Fodor"
+   },
+   {
+    "author": {
+     "display_name": "Gábor Fodor"
+    },
+    "raw_author_name": "Gábor Fodor"
+   },
+   {
+    "author": {
+     "display_name": "Miklós Telek"
+    },
+    "raw_author_name": "Miklós Telek"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Communications",
+    "id": "https://openalex.org/S196647941"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4405517440",
+   "doi": "https://doi.org/10.1109/tcomm.2024.3519520"
+  }
+ }
+}

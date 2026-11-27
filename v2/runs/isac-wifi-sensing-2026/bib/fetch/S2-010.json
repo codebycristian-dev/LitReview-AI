@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-010",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2022.3223525?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:09Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.1109/jiot.2022.3223525",
+  "title": "RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device"
+ },
+ "extracted": {
+  "authors": [
+   "Wei, Bo",
+   "Song, Hang",
+   "Katto, Jiro",
+   "Kikkawa, Takamaro"
+  ],
+  "title": "RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device",
+  "year": "2022",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "10",
+  "issue": "7",
+  "pages": "6249-6258",
+  "doi": "10.1109/jiot.2022.3223525",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4312858583",
+   "doi": "https://doi.org/10.1109/jiot.2022.3223525",
+   "title": "RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device",
+   "display_name": "RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device",
+   "publication_year": 2022,
+   "type": "article",
+   "biblio": {
+    "volume": "10",
+    "issue": "7",
+    "first_page": "6249",
+    "last_page": "6258"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Bo Wei"
+     },
+     "raw_author_name": "Bo Wei"
+    },
+    {
+     "author": {
+      "display_name": "Hang Song"
+     },
+     "raw_author_name": "Hang Song"
+    },
+    {
+     "author": {
+      "display_name": "Jiro Katto"
+     },
+     "raw_author_name": "Jiro Katto"
+    },
+    {
+     "author": {
+      "display_name": "Takamaro Kikkawa"
+     },
+     "raw_author_name": "Takamaro Kikkawa"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4312858583",
+    "doi": "https://doi.org/10.1109/jiot.2022.3223525"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4312858583",
+  "doi": "https://doi.org/10.1109/jiot.2022.3223525",
+  "title": "RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device",
+  "display_name": "RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device",
+  "publication_year": 2022,
+  "type": "article",
+  "biblio": {
+   "volume": "10",
+   "issue": "7",
+   "first_page": "6249",
+   "last_page": "6258"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Bo Wei"
+    },
+    "raw_author_name": "Bo Wei"
+   },
+   {
+    "author": {
+     "display_name": "Hang Song"
+    },
+    "raw_author_name": "Hang Song"
+   },
+   {
+    "author": {
+     "display_name": "Jiro Katto"
+    },
+    "raw_author_name": "Jiro Katto"
+   },
+   {
+    "author": {
+     "display_name": "Takamaro Kikkawa"
+    },
+    "raw_author_name": "Takamaro Kikkawa"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4312858583",
+   "doi": "https://doi.org/10.1109/jiot.2022.3223525"
+  }
+ }
+}

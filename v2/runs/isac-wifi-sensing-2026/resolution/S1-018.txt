@@ -1,0 +1,11 @@
+resolution attempt record for S1-018 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2024 identifier=10.1109/jsac.2024.3460061
+record title: Quantum-Enhanced DRL Optimization for DoA Estimation and Task Offloading in ISAC Systems
+route 1: Crossref works/10.1109/jsac.2024.3460061 -> ok
+route 2: OpenAlex works/doi:10.1109/jsac.2024.3460061 -> abstract present
+resolved metadata: year=2025 venue=IEEE Journal on Selected Areas in Communications doi=10.1109/jsac.2024.3460061 type=journal-article
+abstract (retrieved):
+This work proposes a quantum-aided deep reinforcement learning (DRL) framework designed to enhance the accuracy of direction-of-arrival (DoA) estimation and the efficiency of computational task offloading in integrated sensing and communication systems. Traditional DRL approaches face challenges in handling high-dimensional state spaces and ensuring convergence to optimal policies within complex operational environments. The proposed quantum-aided DRL framework that operates in a military surveillance system exploits quantum computing’s parallel processing capabilities to encode operational states and actions into quantum states, significantly reducing the dimensionality of the decision space. For the very first time in literature, we propose a quantum-enhanced actor-critic method, utilizing quantum circuits for policy representation and optimization. Through comprehensive simulations, we demonstrate that our framework improves DoA estimation accuracy by 91.66% and 82.61% over existing DRL algorithms with faster convergence rate, and effectively manages the trade-off between sensing and communication and by optimizing task offloading decisions under stringent ultra-reliable low-latency communication requirements. Comparative analysis also reveals that our approach reduces the overall task offloading latency by 43.09% and 32.35% compared to the DRL-based deep deterministic policy gradient and proximal policy optimization algorithms, respectively.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

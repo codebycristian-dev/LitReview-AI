@@ -1,0 +1,11 @@
+resolution attempt record for S2-006 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2025 identifier=10.48550/arxiv.2506.16957
+record title: Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point
+route 1: Crossref works/10.48550/arxiv.2506.16957 -> failed (HTTPError: HTTP Error 404: Not Found)
+route 2: OpenAlex works/doi:10.48550/arxiv.2506.16957 -> abstract present
+resolved metadata: year=2025 venue=arXiv (Cornell University) doi=10.48550/arxiv.2506.16957 type=not reported
+abstract (retrieved):
+Wi-Fi sensing has emerged as a powerful technology, leveraging channel state information (CSI) extracted from wireless data packets to enable diverse applications, ranging from human presence detection to gesture recognition and health monitoring. However, CSI extraction from commercial Wi-Fi access point lacks and out of date. This paper introduces ZTECSITool,a toolkit designed to capture high-resolution CSI measurements from commercial Wi-Fi 6 (802.11ax) access points, supporting bandwidths up to 160 MHz and 512 subcarriers. ZTECSITool bridges a critical gap in Wi-Fi sensing research, facilitating the development of next-generation sensing systems. The toolkit includes customized firmware and open-source software tools for configuring, collecting, and parsing CSI data, offering researchers a robust platform for advanced sensing applications. We detail the command protocols for CSI extraction, including band selection,STA filtering, and report configuration, and provide insights into the data structure of the reported CSI. Additionally, we present a Python-based graphical interface for real-time CSI visualization and analysis
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: unchecked (Crossref metadata unavailable: HTTPError: HTTP Error 404: Not Found; Crossref bibliographic title search found no accepted match (best title match 0.48 below 0.90 (Wi-Fi LBS: Information Delivery Services Using Wi-Fi Access Point Location)))

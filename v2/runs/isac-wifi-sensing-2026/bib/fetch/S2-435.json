@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-435",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2024.3419181?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:32Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/jiot.2024.3419181",
+  "title": "CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting"
+ },
+ "extracted": {
+  "authors": [
+   "Guo, Yufan",
+   "Fei, Rong",
+   "Li, Junhuai",
+   "Wan, Yuxin",
+   "Yang, Chenyu",
+   "Zhao, Zhongqi",
+   "Khan, Majid Habib",
+   "Li, Mingyue"
+  ],
+  "title": "CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting",
+  "year": "2024",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "11",
+  "issue": "19",
+  "pages": "31699-31714",
+  "doi": "10.1109/jiot.2024.3419181",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4400033275",
+   "doi": "https://doi.org/10.1109/jiot.2024.3419181",
+   "title": "CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting",
+   "display_name": "CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "11",
+    "issue": "19",
+    "first_page": "31699",
+    "last_page": "31714"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yufan Guo"
+     },
+     "raw_author_name": "Yufan Guo"
+    },
+    {
+     "author": {
+      "display_name": "Rong Fei"
+     },
+     "raw_author_name": "Rong Fei"
+    },
+    {
+     "author": {
+      "display_name": "Junhuai Li"
+     },
+     "raw_author_name": "Junhuai Li"
+    },
+    {
+     "author": {
+      "display_name": "Yuxin Wan"
+     },
+     "raw_author_name": "Yuxin Wan"
+    },
+    {
+     "author": {
+      "display_name": "Chenyu Yang"
+     },
+     "raw_author_name": "Chenyu Yang"
+    },
+    {
+     "author": {
+      "display_name": "Zhongqi Zhao"
+     },
+     "raw_author_name": "Zhongqi Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Majid Habib Khan"
+     },
+     "raw_author_name": "Majid Habib Khan"
+    },
+    {
+     "author": {
+      "display_name": "Mingyue Li"
+     },
+     "raw_author_name": "Mingyue Li"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4400033275",
+    "doi": "https://doi.org/10.1109/jiot.2024.3419181"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4400033275",
+  "doi": "https://doi.org/10.1109/jiot.2024.3419181",
+  "title": "CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting",
+  "display_name": "CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "11",
+   "issue": "19",
+   "first_page": "31699",
+   "last_page": "31714"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yufan Guo"
+    },
+    "raw_author_name": "Yufan Guo"
+   },
+   {
+    "author": {
+     "display_name": "Rong Fei"
+    },
+    "raw_author_name": "Rong Fei"
+   },
+   {
+    "author": {
+     "display_name": "Junhuai Li"
+    },
+    "raw_author_name": "Junhuai Li"
+   },
+   {
+    "author": {
+     "display_name": "Yuxin Wan"
+    },
+    "raw_author_name": "Yuxin Wan"
+   },
+   {
+    "author": {
+     "display_name": "Chenyu Yang"
+    },
+    "raw_author_name": "Chenyu Yang"
+   },
+   {
+    "author": {
+     "display_name": "Zhongqi Zhao"
+    },
+    "raw_author_name": "Zhongqi Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Majid Habib Khan"
+    },
+    "raw_author_name": "Majid Habib Khan"
+   },
+   {
+    "author": {
+     "display_name": "Mingyue Li"
+    },
+    "raw_author_name": "Mingyue Li"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4400033275",
+   "doi": "https://doi.org/10.1109/jiot.2024.3419181"
+  }
+ }
+}

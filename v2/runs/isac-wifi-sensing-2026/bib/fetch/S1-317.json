@@ -1,0 +1,142 @@
+{
+ "study_id": "S1-317",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2610.12934?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:06Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2610.12934",
+  "title": "Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors"
+ },
+ "extracted": {
+  "authors": [
+   "Fang, Kaiyuan",
+   "Ye, Chengzhi",
+   "Zhang, Ruoyu",
+   "Wei, Shichao",
+   "Wu, Wen"
+  ],
+  "title": "Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2610.12934",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7221504409",
+   "doi": "https://doi.org/10.48550/arxiv.2610.12934",
+   "title": "Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors",
+   "display_name": "Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kaiyuan Fang"
+     },
+     "raw_author_name": "Fang, Kaiyuan"
+    },
+    {
+     "author": {
+      "display_name": "Chengzhi Ye"
+     },
+     "raw_author_name": "Ye, Chengzhi"
+    },
+    {
+     "author": {
+      "display_name": "Ruoyu Zhang"
+     },
+     "raw_author_name": "Zhang, Ruoyu"
+    },
+    {
+     "author": {
+      "display_name": "Shichao Wei"
+     },
+     "raw_author_name": "Wei, Shichao"
+    },
+    {
+     "author": {
+      "display_name": "Wen Wu"
+     },
+     "raw_author_name": "Wu, Wen"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7221504409",
+    "doi": "https://doi.org/10.48550/arxiv.2610.12934"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7221504409",
+  "doi": "https://doi.org/10.48550/arxiv.2610.12934",
+  "title": "Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors",
+  "display_name": "Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Kaiyuan Fang"
+    },
+    "raw_author_name": "Fang, Kaiyuan"
+   },
+   {
+    "author": {
+     "display_name": "Chengzhi Ye"
+    },
+    "raw_author_name": "Ye, Chengzhi"
+   },
+   {
+    "author": {
+     "display_name": "Ruoyu Zhang"
+    },
+    "raw_author_name": "Zhang, Ruoyu"
+   },
+   {
+    "author": {
+     "display_name": "Shichao Wei"
+    },
+    "raw_author_name": "Wei, Shichao"
+   },
+   {
+    "author": {
+     "display_name": "Wen Wu"
+    },
+    "raw_author_name": "Wu, Wen"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7221504409",
+   "doi": "https://doi.org/10.48550/arxiv.2610.12934"
+  }
+ }
+}

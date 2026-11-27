@@ -1,0 +1,90 @@
+{
+ "study_id": "S1-001",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1049/icp.2025.1026?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:22:59Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1049/icp.2025.1026",
+  "title": "ISAC-based UAV direction-of-arrival estimation"
+ },
+ "extracted": {
+  "authors": [
+   "Luo, Jingrong"
+  ],
+  "title": "ISAC-based UAV direction-of-arrival estimation",
+  "year": "2025",
+  "venue": "IET conference proceedings.",
+  "volume": "2025",
+  "issue": "2",
+  "pages": "142-150",
+  "doi": "10.1049/icp.2025.1026",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4409295271",
+   "doi": "https://doi.org/10.1049/icp.2025.1026",
+   "title": "ISAC-based UAV direction-of-arrival estimation",
+   "display_name": "ISAC-based UAV direction-of-arrival estimation",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": "2025",
+    "issue": "2",
+    "first_page": "142",
+    "last_page": "150"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jingrong Luo"
+     },
+     "raw_author_name": "Jingrong Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IET conference proceedings.",
+     "id": "https://openalex.org/S4404663355"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4409295271",
+    "doi": "https://doi.org/10.1049/icp.2025.1026"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4409295271",
+  "doi": "https://doi.org/10.1049/icp.2025.1026",
+  "title": "ISAC-based UAV direction-of-arrival estimation",
+  "display_name": "ISAC-based UAV direction-of-arrival estimation",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": "2025",
+   "issue": "2",
+   "first_page": "142",
+   "last_page": "150"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jingrong Luo"
+    },
+    "raw_author_name": "Jingrong Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IET conference proceedings.",
+    "id": "https://openalex.org/S4404663355"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4409295271",
+   "doi": "https://doi.org/10.1049/icp.2025.1026"
+  }
+ }
+}

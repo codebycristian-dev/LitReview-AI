@@ -1,0 +1,103 @@
+{
+ "study_id": "S1-314",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/ecis69634.2026.11604486?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:06Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/ecis69634.2026.11604486",
+  "title": "Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning"
+ },
+ "extracted": {
+  "authors": [
+   "Hu, Yinzhe",
+   "Hu, Enwen"
+  ],
+  "title": "Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning",
+  "year": "2026",
+  "venue": "IEEE International Conference on Electronics, Communications and Intelligent Science (ECIS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/ecis69634.2026.11604486",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7169810338",
+   "doi": "https://doi.org/10.1109/ecis69634.2026.11604486",
+   "title": "Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning",
+   "display_name": "Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yinzhe Hu"
+     },
+     "raw_author_name": "Yinzhe Hu"
+    },
+    {
+     "author": {
+      "display_name": "Enwen Hu"
+     },
+     "raw_author_name": "Enwen Hu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Electronics, Communications and Intelligent Science (ECIS)",
+     "id": "https://openalex.org/S7407096222"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7169810338",
+    "doi": "https://doi.org/10.1109/ecis69634.2026.11604486"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7169810338",
+  "doi": "https://doi.org/10.1109/ecis69634.2026.11604486",
+  "title": "Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning",
+  "display_name": "Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yinzhe Hu"
+    },
+    "raw_author_name": "Yinzhe Hu"
+   },
+   {
+    "author": {
+     "display_name": "Enwen Hu"
+    },
+    "raw_author_name": "Enwen Hu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Electronics, Communications and Intelligent Science (ECIS)",
+    "id": "https://openalex.org/S7407096222"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7169810338",
+   "doi": "https://doi.org/10.1109/ecis69634.2026.11604486"
+  }
+ }
+}

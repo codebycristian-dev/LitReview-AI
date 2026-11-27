@@ -1,0 +1,155 @@
+{
+ "study_id": "S1-344",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1007/s11235-025-01354-3?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:07Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1007/s11235-025-01354-3",
+  "title": "An unbiased DOA estimation algorithm in the phased array radar Regime"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Kai",
+   "Jin, Zhiyuan",
+   "Yu, Zichuan",
+   "Zhong, Feiyang",
+   "Ma, Shangyun",
+   "Xu, Qiuyu"
+  ],
+  "title": "An unbiased DOA estimation algorithm in the phased array radar Regime",
+  "year": "2025",
+  "venue": "Telecommunication Systems",
+  "volume": "88",
+  "issue": "4",
+  "pages": "",
+  "doi": "10.1007/s11235-025-01354-3",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4414417455",
+   "doi": "https://doi.org/10.1007/s11235-025-01354-3",
+   "title": "An unbiased DOA estimation algorithm in the phased array radar Regime",
+   "display_name": "An unbiased DOA estimation algorithm in the phased array radar Regime",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "88",
+    "issue": "4",
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kai Wang"
+     },
+     "raw_author_name": "Kai Wang"
+    },
+    {
+     "author": {
+      "display_name": "Zhiyuan Jin"
+     },
+     "raw_author_name": "Zhiyuan Jin"
+    },
+    {
+     "author": {
+      "display_name": "Zichuan Yu"
+     },
+     "raw_author_name": "Zichuan Yu"
+    },
+    {
+     "author": {
+      "display_name": "Feiyang Zhong"
+     },
+     "raw_author_name": "Feiyang Zhong"
+    },
+    {
+     "author": {
+      "display_name": "Shangyun Ma"
+     },
+     "raw_author_name": "Shangyun Ma"
+    },
+    {
+     "author": {
+      "display_name": "Qiuyu Xu"
+     },
+     "raw_author_name": "Qiuyu Xu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Telecommunication Systems",
+     "id": "https://openalex.org/S145894672"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4414417455",
+    "doi": "https://doi.org/10.1007/s11235-025-01354-3"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4414417455",
+  "doi": "https://doi.org/10.1007/s11235-025-01354-3",
+  "title": "An unbiased DOA estimation algorithm in the phased array radar Regime",
+  "display_name": "An unbiased DOA estimation algorithm in the phased array radar Regime",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "88",
+   "issue": "4",
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Kai Wang"
+    },
+    "raw_author_name": "Kai Wang"
+   },
+   {
+    "author": {
+     "display_name": "Zhiyuan Jin"
+    },
+    "raw_author_name": "Zhiyuan Jin"
+   },
+   {
+    "author": {
+     "display_name": "Zichuan Yu"
+    },
+    "raw_author_name": "Zichuan Yu"
+   },
+   {
+    "author": {
+     "display_name": "Feiyang Zhong"
+    },
+    "raw_author_name": "Feiyang Zhong"
+   },
+   {
+    "author": {
+     "display_name": "Shangyun Ma"
+    },
+    "raw_author_name": "Shangyun Ma"
+   },
+   {
+    "author": {
+     "display_name": "Qiuyu Xu"
+    },
+    "raw_author_name": "Qiuyu Xu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Telecommunication Systems",
+    "id": "https://openalex.org/S145894672"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4414417455",
+   "doi": "https://doi.org/10.1007/s11235-025-01354-3"
+  }
+ }
+}

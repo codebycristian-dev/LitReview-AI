@@ -1,0 +1,454 @@
+                                                                                                             TYPE Opinion
+                                                                                                             PUBLISHED 24 October 2022
+                                                                                                             DOI 10.3389/fpubh.2022.992645
+
+
+
+
+                                           It is mandatory to review
+OPEN ACCESS                                environmental radiofrequency
+                                           electromagnetic ﬁeld
+EDITED BY
+Dariusz Leszczynski,
+University of Helsinki, Finland
+
+REVIEWED BY
+Mats-Olof Mattsson,
+                                           measurement protocols and
+SciProof International, Sweden
+Henry Lai,
+University of Washington,
+                                           exposure regulations: An
+United States
+
+*CORRESPONDENCE
+                                           opinion article
+Ceferino Maestú
+ceferino.maestu@ctb.upm.es
+
+SPECIALTY SECTION
+                                           Isabel López1,2 , Marco Rivera2 , Nazario Félix2,3 and
+This article was submitted to              Ceferino Maestú1,2,4*
+Radiation and Health,
+a section of the journal                   1
+                                            Departamento de Fotónica y Bioingeniería (TFB), Escuela Técnica Superior de Ingenieros de
+Frontiers in Public Health                 Telecomunicación, Universidad Politécnica de Madrid, Madrid, Spain, 2 Laboratorio de
+                                           Bioelectromagnetismo, Centro de Tecnología Biomédica, Universidad Politécnica de Madrid,
+RECEIVED 12 July 2022
+                                           Madrid, Spain, 3 Departamento de Arquitectura y Tecnología de Sistemas Informáticos (DATSI),
+ACCEPTED 12 October 2022
+                                           Escuela Técnica Superior de Ingenieros Informáticos, Universidad Politécnica de Madrid, Madrid,
+PUBLISHED 24 October 2022
+                                           Spain, 4 CIBER–BBN Centro de Investigación Biomédica en Red, Madrid, Spain
+CITATION
+López I, Rivera M, Félix N and
+Maestú C (2022) It is mandatory to         KEYWORDS
+review environmental radiofrequency
+electromagnetic ﬁeld measurement           non-thermal effects, radiofrequency measurements, frequency, exposimeter, power
+protocols and exposure regulations:        density
+An opinion article.
+Front. Public Health 10:992645.
+doi: 10.3389/fpubh.2022.992645
+                                           Introduction
+COPYRIGHT
+© 2022 López, Rivera, Félix and
+Maestú. This is an open-access article          In recent years, there has been a considerable increase in the use of
+distributed under the terms of the         telecommunication technologies. This has led to an increase in the number of users and,
+Creative Commons Attribution License
+(CC BY). The use, distribution or          consequently, in the number of operational terminals. Mobile networks are continuously
+reproduction in other forums is            improving, which is why, from 2004 to the present, three consecutive generations
+permitted, provided the original
+                                           of mobile networks have been developed (3G, 4G, and 5G) with the consequent
+author(s) and the copyright owner(s)
+are credited and that the original         improvement in their characteristics, such as higher transmission speed and bandwidths
+publication in this journal is cited, in   for the transmission of signals. According to the International Telecommunication
+accordance with accepted academic
+practice. No use, distribution or          Union (ITU) World Telecommunication/ICT Indicators Database in 2004 there, were
+reproduction is permitted which does       1.76 billion mobile phone subscriptions in the world, in 2020 this figure increased to 8.27
+not comply with these terms.
+                                           billion (1). By 2023, there are expected to be 13.1 billion mobile terminals, almost 10% of
+                                           which will be 5G technology (2).
+                                                As technology grows, so does the concern of the public, who feels that they
+                                           are not adequately informed about the possible effects of long-term exposure
+                                           to radiofrequency electromagnetic waves (3). There are different sources of
+                                           radiofrequency electromagnetic field radiation like base stations that allow
+                                           communication between wireless devices. These base stations are located outdoors
+                                           on the rooftops of buildings, and indoors like routers, laptops, and mobile
+                                           phones, using wireless communication technologies such as Bluetooth or WiFi.
+
+
+
+
+Frontiers in Public Health                                       01                                                            frontiersin.org
+López et al.                                                                                                     10.3389/fpubh.2022.992645
+
+
+
+
+    Several scientific studies evaluate the possible effects of           the evolution of pathologies in the population, as well as
+prolonged exposure to microwaves at the epidemiological level             any changes that may occur in the radiation levels of the
+(4–11) and in vitro or in vivo models (12–19). However, the use           emitting sources.
+of different methodologies in radiation measurement processes                 The characterization of environmental EMFs in a specific
+and different configurations of exposure equipment, such as               population is mostly performed with exposimeter systems such
+frequency, radiation power density, and exposure time; do not             as: EME Spy-−120, 121, 140 (SATIMO, Courtaboeuf, France),
+allow adequate comparison of results, which makes it difficult to         ESM 140 (Maschek Electronik, Bad Wörishfen, Germany) or
+draw conclusions.                                                         ExpoM—RF (Fields at Work GmbH, Zürich, Switzerland)
+    The International Commission of Non-Ionizing Radiation                (41–43). These devices only measure up to 20 spectrum
+Protection (ICNIRP), which is a nongovernmental organization,             bands, and they do not record the whole frequency spectrum.
+but recognized by the World Health Organization (WHO),                    Furthermore, their bandwidth is determined by the entire
+develops international guidelines on exposure limits to EMFs              frequency band to be measured (41, 44). This does not
+in the range of 0–300 GHz (20). Although most countries                   allow the correct detection of multiple sources that occupy
+such as Spain, Germany, France or Finland adopt the                       the same communications band, which generally results in
+limits proposed by the ICNIRP, the existing regulations in                a poor estimation of the EMF strength. According to the
+other are different, with limits more restrictive in countries            recommendations of ICNIRP (20) and ITU (45–47), the effect
+such as Denmark, Bulgaria, Italy, Switzerland, China or                   of multiple sources operating at different frequencies should
+Russia (21–23).                                                           be considered independently, so it is recommended to use
+                                                                          systems that allow differentiation of emitting sources using
+                                                                          resolution bandwidths determined by the channel width. They
+Old standards and measurement                                             also recommend the use of max-hold trace (45) to store the
+                                                                          peak value of the measurements made in environmental EMFs,
+methodologies are not adapted to                                          because the RF signals have an irregular or random behavior.
+the new communications standards                                          Therefore, the use of extrapolation factors in broadband is
+and technologies                                                          not enough to compensate the overestimation of the power
+                                                                          density of these signals. According to the ITU guidelines
+    There are regulatory organizations in different countries that        for measuring RF-EMF intensity, the average of the signals
+establish the regulations regarding exposure to EMFs and also             over 6-min periods should be used to assess compliance
+offer measurement protocols that attempt to homogenize the                of the source(s) (47). However, since the signals behave
+sampling process. Some examples are the ICNIRP (20), the ITU              randomly, so, the information of the maximum, minimum,
+(24), the Institute of Electrical and Electronics Engineers (IEEE)        and average over 6-min periods using wide bandwidths is
+(25), the Federal Communication Commission (FCC) (26), or                 not sufficient to characterize the EMF strength for different
+the European Committee for Electrotechnical Standardization               sources. For all of the above reasons, the use of systems such
+(CENELEC) (27).                                                           as spectrum analyzers (45) or new exposimeter systems (43)
+    Most studies related to environmental EMFs in specific                that integrate functionalities of the previous ones that allow
+populations can be divided into two groups. On the one                    discrimination between multiple sources operating at different
+hand, epidemiological studies assess health parameters such               frequencies, can characterize the behavior of EMFs, obtaining
+as the presence of headaches, dizziness, sleep problems or                maximum power density per unit of time. These systems would
+others pathologies as a cause of continuous exposure to                   allow the three-dimensional representation of the main RF-
+wireless devices (4–10, 28–35). This first group does not                 EMF characterization parameters: frequency, power density
+usually perform real-time, in situ measurements, and their                and time.
+exposure data is based on the use of different wireless devices,
+making simple estimates concerning time (28, 31), distance
+to antennas (29), or mathematical prediction models (36).
+                                                                          Underestimation of non-thermal
+Secondly, studies that measure in real-time use different                 effects in the development of
+protocols and measurement systems (4, 6, 7, 30, 34). On                   measurement methodologies
+the other hand, publications characterizing EMFs aim to
+observe that the RF-EMF exposures to which the general                        Today, the population is chronically exposed to RF-EMFs,
+population is exposed are within the legal limits of each                 characterized by low intensity, variety, and complexity of signals
+area (37–40). The main drawback of both kinds of studies                  and long-term exposure durations. ICNIRP sets exposure limits
+is that there is no consensus on the methodology used and,                according to the specific absorption rate (SAR) and power
+therefore, the results are not comparable or conclusive. Studies          density (20). SAR is defined as the rate of energy absorption
+of this type require continuous monitoring over time of                   per defined unit of volume or mass. Many researchers consider
+
+
+
+
+Frontiers in Public Health                                           02                                                       frontiersin.org
+López et al.                                                                                                     10.3389/fpubh.2022.992645
+
+
+
+
+the choice of the SAR criterion as the only parameter for                 mechanisms of action of these RF-EMFs in relation to
+assessing effects on biological systems as insufficient, as it            biological systems.
+only takes into account the thermal effects resulting from
+exposure (48–50). The ICNIRP guidelines state that a one
+Celsius degree increase in body temperature is the acceptable             Conclusions
+limit to avoid adverse health effects (20). Although a reduction
+factor of 50 is applied to the SAR value capable of increasing                In conclusion, two main ideas arise: the review of the
+the temperature by 1◦ C, no account is taken of other effects             environmental EMFs measurement protocols and the need for
+not related to temperature increase. These effects, have been
+                                                                          a comprehensive assessment of all the effects of EMFs not only
+reported in numerous in vitro and in vivo studies to occur at             thermal effects.
+lower intensities than those required to cause thermal effects                Measurement protocols must identify the specific
+by low and high frequency EMFs, such as alterations in gene
+                                                                          frequencies of each of the currently established major
+expression (51, 52), oxidation processes (12, 14, 19, 53–56),             frequency bands, the temporal behavior of the signal and the
+the flow of calcium ions (57–59), proteins (60) or cell viability         power density. Measurement systems must not only determine
+(13, 17).                                                                 averaged field strengths but must be able to measure the
+    The first studies to evaluate non-thermal effects were carried        peak amplitude over time and, consequently, the cumulative
+out by research groups in the USSR and USA in the 1960s (61–              radiation. This would make the characterization of EMFs much
+63) and by researchers such as Blackman, Adey, and Bawin
+                                                                          more realistic.
+later (64–66). An important aspect pointed out by the authors
+                                                                              In addition, parameters such as frequency and
+is the modulation parameter that could be responsible for the
+                                                                          modulation could be important when considering
+occurrence of the main effects found in biological systems in
+                                                                          potential biological effects. Choosing intensity as the only
+vitro and in vivo as it has a bioactive characteristic and can
+                                                                          determining parameter for the occurrence of effects is a
+interfere with some normal and non-linear biological processes.
+                                                                          reductionist conception. The consideration of all EMFs
+In 1986 the NCRP in its RF exposure guidelines document
+                                                                          parameters in the assessment of biological response should
+included a risk assessment with an exception for modulated RF–
+                                                                          be mandatory.
+EMFs (67). However, all other standards, such as those issued
+by the ICNIRP and the IEEE, ignore the NCRP and revert to
+considering only the conditions of analysis of thermal effects.           Author contributions
+The existence of non-thermal effects is reported in those studies
+using RF-EMF with the same intensity and frequency but with                   IL and MR: drafting the manuscript. MR and
+different modulation that find different results with the same            NF:     revising   the   manuscript.    CM:   manuscript
+experimental setup (68–70). Therefore, existing regulations do            direction and supervision. IL, MR, NF, and CM:
+not considered a chronic exposure to a pulsed or modulated                opinions included in the manuscript. All authors
+signal, such as mobile phone signals.                                     contributed     to   the  article   and   approved   the
+    Frequency, defined as the inverse of the wavelength, is               submitted version.
+an indispensable parameter in the biological response of the
+cellular body. Research subsequent to that carried out between
+                                                                          Conﬂict of interest
+the 1960s and the 1980s (71–74) allowed us to discuss the
+existence of frequency and power density windows in which
+                                                                              The authors declare that the research was conducted in the
+there were biological effects that disappeared with different
+                                                                          absence of any commercial or financial relationships that could
+values of the same parameter, even lower than those proposed
+                                                                          be construed as a potential conflict of interest.
+by the standards (16, 19, 55, 68, 69).
+    The studies assessing the possible effects of RF-EMFs
+in vitro should consider all important parameters in the                  Publisher’s note
+exposure: intensity, frequency, modulation and time of
+exposure. The possible existence of bioactive windows in                      All claims expressed in this article are solely those of the
+frequency, intensity or modulation, as well as the non-linear             authors and do not necessarily represent those of their affiliated
+response of biological systems that could produce differences             organizations, or those of the publisher, the editors and the
+in cellular behavior should be considered in the development              reviewers. Any product that may be evaluated in this article, or
+of measurement methodologies and the establishment of                     claim that may be made by its manufacturer, is not guaranteed
+exposure limits and could serve as a precedent to establish               or endorsed by the publisher.
+
+
+
+
+Frontiers in Public Health                                           03                                                       frontiersin.org
+López et al.                                                                                                                                  10.3389/fpubh.2022.992645
+
+
+
+
+References
+  1. ITU. Mobile Cellular Subscriptions Data. World Bank Gr (2019). Available                 19. Megha K, Deshmukh PS, Banerjee BD, Tripathi AK, Ahmed R, Abegaonkar
+online at: https://data.worldbank.org/indicator/IT.CEL.SETS (accessed May 9,                MP. Low intensity microwave radiation induced oxidative stress, inflammatory
+2022).                                                                                      response and DNA damage in rat brain. Neurotoxicology. (2015) 51:158–
+                                                                                            65. doi: 10.1016/j.neuro.2015.10.009
+  2. Cisco. Cisco Annual Internet Report (2018–2023). Cisco (2020). p. 1–41.
+Available online at: http://grs.cisco.com/grsx/cust/grsCustomerSurvey.html?                   20. International Commission on Non-Ionizing Radiation Protection
+SurveyCode=4153&ad_id=US-BN-SEC-M-CISCOASECURITYRPT-ENT&                                    (ICNIRP)1. Guidelines for limiting exposure to electromagnetic fields (100 kHz to
+KeyCode=000112137                                                                           300 GHz). Health Phys. (2020) 118:483–524. doi: 10.1097/HP.0000000000001210
+  3. European Commission. Eurobarometer 73.3: National and European Identity,                 21. GSM Association (GSMA). Base Station Planning Permission in Europe 2013.
+and Electromagnetic Fields and Health, March-April 2010. Ann Arbor, MI:                     (2013). Available online at: www.gsma.com (accessed May 9, 2022).
+Inter-university Consortium for Political and Social Research (2010). p. 1–100.
+                                                                                              22. Politechnika Wrocławska, Institute of Electrical and Electronics Engineers.
+doi: 10.3886/ICPSR30161.v2
+                                                                                            2016 International Symposium on Electromagnetic Compatibility—EMC EUROPE :
+  4. López I, Félix N, Rivera M, Alonso A, Maestú C. What is the radiation                  Proceedings : Wroclaw, Poland, September 5–9, 2016. IEEE Int Symp Electromagn
+before 5G?: a correlation study between measurements in situ and in real                    Compat—EMC Eur (2016)
+time and epidemiological indicators in Vallecas, Madrid. Environ Res. (2021)
+                                                                                              23. Grigoriev Y. Electromagnetic fields and the public: EMF standards
+194:110734. doi: 10.1016/j.envres.2021.110734
+                                                                                            and estimation of risk. IOP Conf Ser Earth Environ Sci. (2010)
+  5. Santini R, Santini P, Danze JM, Le Ruz P, Seigne M. Survey on the health of            10:012003. doi: 10.1088/1755-1315/10/1/012003
+residents living near mobile phone base stations: impact of distance and gender.
+                                                                                               24. International Telecommunication Union (ITU-T Rec). K.83 (06/2020)
+Pathol Biol. (2002) 50:621. doi: 10.1016/S0369-8114(02)00367-X
+                                                                                            Monitoring of Electromagnetic Field Levels (2022). Available online at: https://www.
+   6. Navarro EA, Segura J, Portolés M, Gómez-Perretta C. The microwave                     itu.int/rec/T-REC-K.83/en (accessed May 12, 2022).
+syndrome: a preliminary study in Spain. Electromagn Biol Med. (2003) 22:161–
+                                                                                              25. Institute of Electrical and Electronics Engineers (IEEE). IEEE C95.1-2019.
+9. doi: 10.1081/JBC-120024625
+                                                                                            IEEE Standard for Safety Levels with Respect to Human Exposure to Electric,
+  7. Oberfeld G, Navarro E, Portoles M, Maestu C, Gomez-Perretta C. The                     Magnetic, and Electromagnetic Fields, 0 Hz−300 GHz (2019). Available online at:
+Microwave Syndrome: Further Aspects of a Spanish Study. EBEA Congr Kos-Greece               https://standards.ieee.org/ieee/C95.1/4940/ (accessed May 12, 2022).
+(2004). p. 1–9.
+                                                                                              26. Federal Communication Commision (FCC). RF Exposure Procedures and
+   8. Singh K, Nagaraj A, Yousuf A, Ganta S, Pareek S, Vishnani P. Effect                   Equipment Authorization Policies for Mobile and Portable Devices. (2019). p. 1–
+of electromagnetic radiations from mobile phone base stations on general                    34. Available online at: https://www.fcc.gov/document/fcc-maintains-current-rf-
+health and salivary function. J Int Soc Prev Community Dent. (2016) 6:54–                   exposure-safety-standards (accessed May 12, 2022).
+9. doi: 10.4103/2231-0762.175413
+                                                                                              27. European Committee for Electrotechnical Standardization (CENELEC).
+  9. Hardell L, Carlberg M. Mobile phones, cordless phones and rates of                     EN 50413:2019. Basic Standard on Measurement and Calculation Procedures for
+brain tumors in different age groups in the Swedish national inpatient register             Human Exposure to Electric, Magnetic and Electromagnetic Fields (0 Hz–300 GHz).
+and the Swedish cancer register during 1998–2015. PLoS ONE. (2017) 12:1–                    Brussels: European Committee for Electrotechnical Standardization (2019).
+13. doi: 10.1371/journal.pone.0185461
+                                                                                              28. Balikci K, Cem Ozcan I, Turgut-Balik D, Balik HH. A survey study on some
+  10. Carlberg M, Hardell L. Evaluation of mobile phone and cordless phone                  neurological symptoms and sensations experienced by long term users of mobile
+use and glioma risk using the Bradford Hill viewpoints from 1965 on                         phones. Pathol Biol. (2005) 53:30–4. doi: 10.1016/j.patbio.2003.12.002
+association or causation. Biomed Res Int. (2017) 2017:17. doi: 10.1155/2017/92
+                                                                                               29. Chia SE, Chia HP, Tan JS. Prevalence of headache among handheld cellular
+18486
+                                                                                            telephone users in Singapore: a community study. Environ Health Perspect. (2000)
+  11. Bodewein L, Dechent D, Graefrath D, Kraus T, Krause T, Driessen                       108:1059–62. doi: 10.1289/ehp.001081059
+S. Systematic review of the physiological and health-related effects of
+                                                                                              30. Berg-Beckhoff G, Blettner M, Kowall B, Breckenkamp J, Schlehofer B,
+radiofrequency electromagnetic field exposure from wireless communication
+                                                                                            Schmiedel S, et al. Mobile phone base stations and adverse health effects: phase
+devices on children and adolescents in experimental and epidemiological
+                                                                                            2 of a cross-sectional study with measured radio frequency electromagnetic fields.
+human studies. PLoS ONE. (2022) 17:e0268641. doi: 10.1371/journal.pone.02
+                                                                                            Occup Environ Med. (2009) 66:124–30. doi: 10.1136/oem.2008.039834
+68641
+                                                                                              31. Heinrich S, Thomas S, Heumann C, Von Kries R, Radon K. Association
+  12. Dasdag S, Akdag MZ, Ulukaya E, Uzunlar AK, Ocak AR. Effect of mobile
+                                                                                            between exposure to radiofrequency electromagnetic fields assessed by
+phone exposure on apoptotic glial cells and status of oxidative stress in rat brain.
+                                                                                            dosimetry and acute symptoms in children and adolescents: a population
+Electromagn Biol Med. (2009) 28:342–54. doi: 10.3109/15368370903206556
+                                                                                            based cross-sectional study. Environ Heal A Glob Access Sci Source. (2010)
+  13. García Minguillán-López O, Jiménez Valbuena A, Maestú Unturbe C.                      9:75. doi: 10.1186/1476-069X-9-75
+Significant cellular viability dependence on time exposition at ELF-EMF and
+RF-EMF in vitro studies. Int J Environ Res Public Health. (2019) 16:2085.                     32. Carlberg M, Hardell L. Pooled analysis of Swedish case-control studies
+doi: 10.3390/ijerph16122085                                                                 during 1997–2003 and 2007–2009 on meningioma risk associated with the use
+                                                                                            of mobile and cordless phones. Oncol Rep. (2015) 33:3093–8. doi: 10.3892/or.201
+  14. Alkis ME, Bilgin HM, Akpolat V, Dasdag S, Yegin K, Yavas MC,                          5.3930
+et al. Effect of 900-, 1800-, and 2100-MHz radiofrequency radiation on
+DNA and oxidative stress in brain. Electromagn Biol Med. (2019) 38:32–                        33. Abdel-Rassoul G, El-Fateh OA, Salem MA, Michael A, Farahat
+47. doi: 10.1080/15368378.2019.1567526                                                      F, El-Batanouny M, et al. Neurobehavioral effects among inhabitants
+                                                                                            around mobile phone base stations. Neurotoxicology. (2007) 28:434–
+  15. Park J, Kwon JH, Kim N, Song K. Effects of 1950 MHz radiofrequency                    40. doi: 10.1016/j.neuro.2006.07.012
+electromagnetic fields on Aβ processing in human neuroblastoma and mouse
+hippocampal neuronal cells. J Radiat Res. (2018) 59:18–26. doi: 10.1093/jrr/rrx045             34. Hutter HP, Moshammer H, Wallner P, Kundi M. Subjective
+                                                                                            symptoms, sleeping problems, and cognitive performance in subjects
+  16. Gulati S, Kosik P, Durdik M, Skorvaga M, Jakl L, Markova E, et al.                    living near mobile phone base stations. Occup Environ Med. (2006)
+Effects of different mobile phone UMTS signals on DNA, apoptosis                            63:307–13. doi: 10.1136/oem.2005.020784
+and oxidative stress in human lymphocytes. Environ Pollut. (2020)
+267:115632. doi: 10.1016/j.envpol.2020.115632                                                 35. Mortazavi SMJ, Ahmadi J, Shariati M. Prevalence of subjective poor health
+                                                                                            symptoms associated with exposure to electromagnetic fields among university
+  17. Eghlidospour M, Ghanbari A, Mortazavi SMJ, Azari H. Effects of                        students. Bioelectromagnetics. (2007) 28:326–30. doi: 10.1002/bem.20305
+radiofrequency exposure emitted from a GSM mobile phone on proliferation,
+differentiation, and apoptosis of neural stem cells. Anat Cell Biol. (2017) 50:115–            36. Frei P, Mohler E, Braun-Fahrländer C, Fröhlich J, Neubauer G, Röösli
+23. doi: 10.5115/acb.2017.50.2.115                                                          M. Cohort study on the effects of everyday life radio frequency electromagnetic
+                                                                                            field exposure on non-specific symptoms and tinnitus. Environ Int. (2012) 38:29–
+  18. Falcioni L, Bua L, Tibaldi E, Lauriola M, De Angelis L, Gnudi F, et al.               36. doi: 10.1016/j.envint.2011.08.002
+Report of final results regarding brain and heart tumors in Sprague-Dawley rats
+exposed from prenatal life until natural death to mobile phone radiofrequency field           37. Massardier-Pilonchery A, Nerrière E, Croidieu S, Ndagijimana F, Gaudaire
+representative of a 18 GHz GSM base station environmental emission. Environ Res.            F, Martinsons C, et al. Assessment of personal occupational exposure to
+(2018) 165:496–503. doi: 10.1016/j.envres.2018.01.037                                       radiofrequency electromagnetic fields in libraries and media libraries, using
+
+
+
+
+Frontiers in Public Health                                                             04                                                                      frontiersin.org
+López et al.                                                                                                                                   10.3389/fpubh.2022.992645
+
+
+
+
+calibrated on-body exposimeters. Int J Environ Res Public Health. (2019) 16:2087.               55. Durdik M, Kosik P, Markova E, Somsedikova A, Gajdosechova B, Nikitina E,
+doi: 10.3390/ijerph16122087                                                                  et al. Microwaves from mobile phone induce reactive oxygen species but not DNA
+                                                                                             damage, preleukemic fusion genes and apoptosis in hematopoietic stem/progenitor
+  38. Iyare RN, Volskiy V, Vandenbosch GAE. Study of the electromagnetic
+                                                                                             cells. Sci Rep. (2019) 9:16182. doi: 10.1038/s41598-019-52389-x
+exposure from mobile phones in a city like environment: the case study of
+Leuven, Belgium. Environ Res. (2019) 175:402–13. doi: 10.1016/j.envres.2019.                   56. Furtado-Filho OV, Borba JB, Maraschin T, Souza LM, Henriques JAP,
+05.029                                                                                       Moreira JCF, et al. Effects of chronic exposure to 950 MHz ultra-high-frequency
+                                                                                             electromagnetic radiation on reactive oxygen species metabolism in the right
+  39. Velghe M, Joseph W, Debouvere S, Aminzadeh R, Martens L, Thielens
+                                                                                             and left cerebral cortex of young rats of different ages. Int J Radiat Biol. (2015)
+A. Characterization of spatial and temporal variability of RF-EMF exposure
+                                                                                             91:891–7. doi: 10.3109/09553002.2015.1083629
+levels in urban environments in Flanders, Belgium. Environ Res. (2019) 175:351–
+66. doi: 10.1016/j.envres.2019.05.027                                                          57. Pall ML. Scientific evidence contradicts findings and assumptions of
+                                                                                             Canadian safety panel 6: microwaves act through voltage-gated calcium channel
+  40. Chiaramello E, Bonato M, Fiocchi S, Tognola G, Parazzini M, Ravazzani
+                                                                                             activation to induce biological impacts at non-thermal levels, supporting a
+P, et al. Radio frequency electromagnetic fields exposure assessment in indoor
+                                                                                             paradigm shift for microwave/lower freque. Rev Environ Health. (2015) 30:99–
+environments: a review. Int J Environ Res Public Health. (2019) 16:955.
+                                                                                             116. doi: 10.1515/reveh-2015-0001
+doi: 10.3390/ijerph16060955
+                                                                                               58. Pall ML. Electromagnetic fields act via activation of voltage-gated calcium
+  41. Bhatt CR, Redmayne M, Abramson MJ, Benke G. Instruments
+                                                                                             channels to produce beneficial or adverse effects. J Cell Mol Med. (2013) 17:958–
+to assess and measure personal and environmental radiofrequency-
+                                                                                             65. doi: 10.1111/jcmm.12088
+electromagnetic field exposures. Australas Phys Eng Sci Med. (2016)
+39:29–42. doi: 10.1007/s13246-015-0412-z                                                       59. Kim JH, Sohn UD, Kim HG, Kim HR. Exposure to 835 MHz RF-EMF
+                                                                                             decreases the expression of calcium channels, inhibits apoptosis, but induces
+  42. Bolte JFB. Lessons learnt on biases and uncertainties in personal exposure
+                                                                                             autophagy in the mouse hippocampus. Korean J Physiol Pharmacol. (2018) 22:277–
+measurement surveys of radiofrequency electromagnetic fields with exposimeters.
+                                                                                             89. doi: 10.4196/kjpp.2018.22.3.277
+Environ Int. (2016) 94:724–35. doi: 10.1016/j.envint.2016.06.023
+                                                                                               60. Leszczynski D. Effects of radiofrequency-modulated electromagnetic fields
+  43. Rivera González MX, Félix González N, López I, Ochoa Zambrano JS,
+                                                                                             on proteome. In: Leszczynsk, D, editors. Radiation Proteomics. Advances in
+Miranda Martínez A, Maestú Unturbe C. Compact exposimeter device for
+                                                                                             Experimental Medicine and Biology, Vol. 990. Dordrecht: Springer (2013). p. 101–6.
+the characterization and recording of electromagnetic fields from 78 MHz
+                                                                                             doi: 10.1007/978-94-007-5896-4_6
+to 6 GHz with several narrow bands (300 kHz). Sensors. (2021) 21:7395.
+doi: 10.3390/s21217395                                                                         61. Presman AS, IuI L, Levitina MA. [Biological effect of magnetic fields]. Usp
+                                                                                             Sovrem Biol. (1961) 51:84–103.
+  44. Bhatt CR, Henderson S, Brzozek C, Benke G. Instruments to measure
+environmental and personal radiofrequency-electromagnetic field exposures: an                 62. Presman A. Problems of the Mechanism of the Biological Effect of Microwaves.
+update. Phys Eng Sci Med. (2022) 45:687–704. doi: 10.1007/s13246-022-01146-y                 Uspekhi sovremennoy biologii (1963). p. 161–79.
+  45. International Telecommunication Union (ITU-T Rec). K.100 (06/2021)                      63. Frey AH. Brain stem evoked responses associated with low-intensity pulsed
+Measurement of Radiofrequency Electromagnetic Fields to Determine Compliance                 UHF energy. J Appl Physiol. (1967) 23:984–8. doi: 10.1152/jappl.1967.23.6.984
+with Human Exposure Limits When a Base Station is put Into Service
+                                                                                                64. Blackman CF, Benane SG, Elder JA, House DE, Lampe JA, Faulk JM.
+Recommendation. (2021). p. 38. Available online at: https://www.itu.int/rec/T-
+                                                                                             Induction of calcium-ion efflux from brain tissue by radiofrequency radiation:
+REC-K.100/en (accessed May 12, 2022).
+                                                                                             effect of sample number and modulation frequency on the power-density window.
+  46. International Telecommunication Union (ITU-T Rec). K.61 (01/2018):                     Bioelectromagnetics. (1980) 1:35–43. doi: 10.1002/bem.2250010104
+Guidance to Measurement and Numerical Prediction of Electromagnetic Fields for
+                                                                                               65. Joines WT, Blackman CF, Hollis MA. Broadening of the RF power-density
+Compliance with Human Exposure Limits for Telecommunication Installations.
+                                                                                             window for calcium-ion efflux from brain tissue. IEEE Trans Biomed Eng. (1981)
+(2018). Available online at: https://www.itu.int/rec/T-REC-K.61-200309-S/en
+                                                                                             28:568–73. doi: 10.1109/TBME.1981.324829
+(accessed May 12, 2022).
+                                                                                               66. Adey WR, Bawin SM, Lawrence AF. Effects of weak amplitude-
+  47. Union International Telecommunication (ITU-T Rec). K.52 (06/2021)
+                                                                                             modulated microwave fields on calcium efflux from awake cat cerebral cortex.
+Guidance on Complying with Limits for Human Exposure to Electromagnetic Fields.
+                                                                                             Bioelectromagnetics. (1982) 3:295–307. doi: 10.1002/bem.2250030302
+(2014). p. 52. Available online at: https://www.itu.int/rec/T-REC-K.52/en (accessed
+May 12, 2022).                                                                                 67. NCRP; National Council on Radiation Protection and Measurements.
+                                                                                             Biological Effects and Exposure Criteria for Radiofrequency Electromagnetic Fields.
+  48. Blackman C. Cell phone radiation: evidence from ELF and RF studies
+                                                                                             NCRP Report 86, Recommendations of the National Council on Radiation
+supporting more inclusive risk identification and assessment. Pathophysiology.
+                                                                                             Protection and Measurements (1986). p. 400.
+(2009) 16:205–16. doi: 10.1016/j.pathophys.2009.02.001
+                                                                                               68. Romeo S, Sannino A, Zeni O, Angrisani L, Massa R, Scarfi MR. Effects of
+  49. Nyberg NR, McCredden JE, Weller SG, Hardell L. The European union
+                                                                                             radiofrequency exposure and co-exposure on human lymphocytes: the influence
+prioritizes economics over health in the rollout of radiofrequency technologies. Rev
+                                                                                             of signal modulation and bandwidth. IEEE J Electromagn RF Microwaves Med Biol.
+Environ Health. (2022). doi: 10.1515/reveh-2022-0106. [Epub ahead of print].
+                                                                                             (2020) 4:17–23. doi: 10.1109/JERM.2019.2918023
+  50. Belpomme D, Hardell L, Belyaev I, Burgio E, Carpenter DO. Thermal and
+                                                                                               69. Gapeyev AB, Lukyanova NA. Pulse-modulated extremely high-
+non-thermal health effects of low intensity non-ionizing radiation: an international
+                                                                                             frequency electromagnetic radiation protects cellular DNA from the
+perspective. Environ Pollut. (2018) 242:643–58. doi: 10.1016/j.envpol.2018.
+                                                                                             damaging effects of physical and chemical factors in vitro. Biophysics. (2015)
+07.019
+                                                                                             60:732–8. doi: 10.1134/S0006350915050061
+   51. Martin C, Percevault F, Ryder K, Sani E, Le Cun JC, Zhadobov M, et al. Effects
+                                                                                               70. Juutilainen J, Höytö A, Kumlin T, Naarala J. Review of possible modulation-
+of radiofrequency radiation on gene expression: a study of gene expressions of
+                                                                                             dependent biological effects of radiofrequency fields. Bioelectromagnetics. (2011)
+human keratinocytes from different origins. Bioelectromagnetics. (2020) 41:552–
+                                                                                             32:511–34. doi: 10.1002/bem.20652
+7. doi: 10.1002/bem.22287
+                                                                                               71. Hamer J. Effects of low level, low frequency electric fields on human reaction
+  52. Chen G, Lu D, Chiang H, Leszczynski D, Xu Z. Using model
+                                                                                             time. Commun Behav Biol. (1968) 2:217–22.
+organism Saccharomyces cerevisiae to evaluate the effects of ELF-MF and RF-
+EMF exposure on global gene expression. Bioelectromagnetics. (2012) 33:550–                    72. Gavalas RJ, Walter DO, Hamer J, Adey WR. Effect of low-level, low-frequency
+60. doi: 10.1002/bem.21724                                                                   electric fields on EEG and behavior in Macaca nemestrina. Brain Res. (1970)
+                                                                                             18:491–501. doi: 10.1016/0006-8993(70)90132-0
+  53. Kesari KK, Kumar S, Behari J. 900-MHz microwave radiation
+promotes oxidation in rat brain. Electromagn Biol Med. (2011)                                  73. Gavalas-Medici R, Day-Magdaleno SR. Extremely low frequency, weak
+30:219–34. doi: 10.3109/15368378.2011.587930                                                 electric fields affect schedule—controlled behavior of monkeys. Nature. (1976)
+                                                                                             261:256–9. doi: 10.1038/261256a0
+  54. Kazemi E, Mortazavi SMJ, Ali-Ghanbari A, Sharifzadeh S, Ranjbaran R,
+Mostafavi-Pour Z, et al. Effect of 900 MHz electromagnetic radiation on the                    74. Blackman CF, Kinney LS, House DE, Joines WT. Multiple power-
+induction of ROS in human peripheral blood mononuclear cells. J Biomed Phys                  density windows and their possible origin. Bioelectromagnetics. (1989) 10:115–
+Eng. (2015) 5:105–14.                                                                        28. doi: 10.1002/bem.2250100202
+
+
+
+
+Frontiers in Public Health                                                              05                                                                      frontiersin.org
+

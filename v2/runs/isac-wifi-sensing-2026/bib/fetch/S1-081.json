@@ -1,0 +1,358 @@
+{
+ "study_id": "S1-081",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Near-Field+Channel+Parameter+Estimation+and+Localization+for+mmWave+MIMO-OFDM+ISAC&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:00Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "",
+  "title": "Near-Field Channel Parameter Estimation and Localization for mmWave MIMO-OFDM ISAC"
+ },
+ "extracted": {
+  "authors": [
+   "Jiang, Lanxiang",
+   "Guan, Jingyi",
+   "Du, Jianhe",
+   "Jiang, Wei",
+   "Cheng, Yuan"
+  ],
+  "title": "Near-Field Channel Parameter Estimation and Localization for mmWave Massive MIMO-OFDM ISAC Systems via Tensor Analysis",
+  "year": "2025",
+  "venue": "Sensors",
+  "volume": "25",
+  "issue": "16",
+  "pages": "5050",
+  "doi": "10.3390/s25165050",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.82",
+  "raw": {
+   "DOI": "10.3390/s25165050",
+   "title": [
+    "Near-Field Channel Parameter Estimation and Localization for mmWave Massive MIMO-OFDM ISAC Systems via Tensor Analysis"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Lanxiang",
+     "family": "Jiang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0005-5020-0750",
+     "authenticated-orcid": false,
+     "given": "Jingyi",
+     "family": "Guan",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7538-8818",
+     "authenticated-orcid": false,
+     "given": "Jianhe",
+     "family": "Du",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Wei",
+     "family": "Jiang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yuan",
+     "family": "Cheng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      14
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      14
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "25",
+   "issue": "16",
+   "page": "5050",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Near-Field Channel Parameter Estimation and Localization for mmWave MIMO-OFDM ISAC",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/s25165050",
+   "title": [
+    "Near-Field Channel Parameter Estimation and Localization for mmWave Massive MIMO-OFDM ISAC Systems via Tensor Analysis"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Lanxiang",
+     "family": "Jiang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0005-5020-0750",
+     "authenticated-orcid": false,
+     "given": "Jingyi",
+     "family": "Guan",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7538-8818",
+     "authenticated-orcid": false,
+     "given": "Jianhe",
+     "family": "Du",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Wei",
+     "family": "Jiang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yuan",
+     "family": "Cheng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering, Communication University of China, Beijing 100024, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      14
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      14
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "25",
+   "issue": "16",
+   "page": "5050",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.821,
+  "candidates": [
+   {
+    "DOI": "10.3390/s25165050",
+    "title": [
+     "Near-Field Channel Parameter Estimation and Localization for mmWave Massive MIMO-OFDM ISAC Systems via Tensor Analysis"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       14
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.55092/aic20260006",
+    "title": [
+     "Channel parameter estimation and localization based on structured sparse bayesian CP decomposition in mmWave massive MIMO-OFDM systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       19
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/lwc.2025.3641697",
+    "title": [
+     "Sensing-Aided Uplink Channel Estimation With Downlink Cooperation for mmWave MIMO-OFDM ISAC Systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1007/s11432-025-4650-4",
+    "title": [
+     "Joint localization and channel estimation for terahertz near-field ISAC UM-MIMO systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       18
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/tcomm.2025.3578813",
+    "title": [
+     "Bayesian Learning Aided Parameter Estimation and Joint Beamformer Design in mmWave MIMO-OFDM ISAC Systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       11
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

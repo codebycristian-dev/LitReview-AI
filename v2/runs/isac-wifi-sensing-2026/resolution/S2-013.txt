@@ -1,0 +1,11 @@
+resolution attempt record for S2-013 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/dcoss-iot65416.2025.00083
+record title: Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data
+route 1: Crossref works/10.1109/dcoss-iot65416.2025.00083 -> ok
+route 2: OpenAlex works/doi:10.1109/dcoss-iot65416.2025.00083 -> abstract present
+resolved metadata: year=2025 venue=2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT) doi=10.1109/dcoss-iot65416.2025.00083 type=proceedings-article
+abstract (retrieved):
+Wi-Fi sensing is an emerging technology that uses channel state information (CSI) from ambient Wi-Fi signals to monitor human activity without the need for dedicated sensors. Wi-Fi sensing does not only represent a pivotal technology in intelligent Internet of Things (IoT) systems, but it can also provide valuable insights in forensic investigations. However, the high dimensionality of CSI data presents major challenges for storage, transmission, and processing in resource-constrained IoT environments. In this paper, we investigate the impact of lossy compression on the accuracy of Wi-Fi sensing, evaluating both traditional techniques and a deep learning-based approach. Our results reveal that simple, interpretable techniques based on principal component analysis can significantly reduce the CSI data volume while preserving classification performance, making them highly suitable for lightweight IoT forensic scenarios. On the other hand, deep learning models exhibit higher potential in complex applications like activity recognition (achieving compression ratios up to$16000: 1$with minimal impact on sensing performance) but require careful tuning and greater computational resources. By considering two different sensing applications, this work demonstrates the feasibility of integrating lossy compression schemes into Wi-Fi sensing pipelines to make intelligent IoT systems more efficient and improve the storage requirements in forensic applications.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

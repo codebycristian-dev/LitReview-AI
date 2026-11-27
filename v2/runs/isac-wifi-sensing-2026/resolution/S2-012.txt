@@ -1,0 +1,11 @@
+resolution attempt record for S2-012 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2023 identifier=10.1109/jiot.2023.3275545
+record title: A Robust CSI-Based Wi-Fi Passive Sensing Method Using Attention Mechanism Deep Learning
+route 1: Crossref works/10.1109/jiot.2023.3275545 -> ok
+route 2: OpenAlex works/doi:10.1109/jiot.2023.3275545 -> abstract present
+resolved metadata: year=2023 venue=IEEE Internet of Things Journal doi=10.1109/jiot.2023.3275545 type=journal-article
+abstract (retrieved):
+Wi-Fi-based passive sensing is considered as one of the promising sensing techniques in advanced wireless communication systems due to its wide applications and low deployment cost. However, existing methods are faced with the challenges of low sensing accuracy, high computational complexity, and weak model robustness. To solve these problems, we first propose a robust channel state information (CSI)-based Wi-Fi passive sensing method using attention mechanism deep learning (DL). The proposed method is called as convolutional neural network (CNN)-ABLSTM, a combination of CNNs and attention-based bi-directional long short-term memory (LSTM). Specifically, CSI-based Wi-Fi passive sensing is devised to achieve the high precision of human activity recognition (HAR) due to the fine-grained characteristics of CSI. Second, CNN is adopted to solve the problems of computational redundancy and high algorithm complexity which are often occurred by machine learning (ML) algorithms. Third, we introduce an attention mechanism to deal with the weak robustness of CNN models. Finally, simulation results are provided to confirm the proposed method in three aspects, high recognition performance, computational complexity, and robustness. Compared with CNN, LSTM, and other networks, the proposed CNN-ABLSTM method improves the recognition accuracy by up to 4%, and significantly reduces the calculation rate. Moreover, it still retains 97% accuracy under the different scenes, reflecting a certain robustness.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

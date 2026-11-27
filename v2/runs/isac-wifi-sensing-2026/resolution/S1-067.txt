@@ -1,0 +1,9 @@
+resolution attempt record for S1-067 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=arXiv year=2026 identifier=2607.16822
+record title: A Compact Reconfigurable Antenna for Single-RF-Chain Passive Multi-Target DOA Estimation
+route 1: arXiv API id_list=2607.16822 -> ok
+resolved metadata: year=2026 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+This work proposes a compact and hardware-efficient frequency- and radiation-pattern-reconfigurable antenna (FPRA) for passive multi-target direction-of-arrival (DOA) estimation using a single receive RF chain. The antenna consists of a sectorized circular patch loaded with 16 PIN diodes. By switching the diode states, the current-concentration boundary on the patch is shifted, enabling reconfiguration of both the operating frequency and radiation pattern. With a single receive RF chain, the proposed antenna achieves beam scanning from -40 degrees to 40 degrees and provides multiple operating frequencies across the S- and C-bands. Based on these reconfigurable observation states, radiation-pattern switching is used to emulate the spatial sampling of a conventional antenna array, while multi-frequency observations introduce phase diversity to reduce the correlation among echoes from multiple passive targets illuminated by the same transmitter. Experimental results demonstrate that the combined virtual spatial sampling and frequency diversity enable passive multi-target DOA estimation without a conventional antenna array or multiple receive RF chains. The proposed FPRA offers a compact and hardware-efficient sensing solution for future integrated sensing and communication (ISAC) systems.
+decision: disposition=fulltext_excluded clause=not_question access_status=ABSTRACT_ONLY
+decision basis: abstract reports ISAC waveform/antenna/beam design or direction finding with no DoA-angle estimation content addressed

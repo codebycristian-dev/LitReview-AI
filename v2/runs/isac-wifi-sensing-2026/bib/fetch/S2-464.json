@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-464",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1016/j.procs.2021.12.211?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:34Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.1016/j.procs.2021.12.211",
+  "title": "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach"
+ },
+ "extracted": {
+  "authors": [
+   "Zhuravchak, Andrii",
+   "Kapshii, Oleg",
+   "Pournaras, Evangelos"
+  ],
+  "title": "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach",
+  "year": "2022",
+  "venue": "Procedia Computer Science",
+  "volume": "198",
+  "issue": "",
+  "pages": "59-66",
+  "doi": "10.1016/j.procs.2021.12.211",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4210679107",
+   "doi": "https://doi.org/10.1016/j.procs.2021.12.211",
+   "title": "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach",
+   "display_name": "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach",
+   "publication_year": 2022,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": "198",
+    "issue": null,
+    "first_page": "59",
+    "last_page": "66"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Andrii Zhuravchak"
+     },
+     "raw_author_name": "Andrii Zhuravchak"
+    },
+    {
+     "author": {
+      "display_name": "Oleg Kapshii"
+     },
+     "raw_author_name": "Oleg Kapshii"
+    },
+    {
+     "author": {
+      "display_name": "Evangelos Pournaras"
+     },
+     "raw_author_name": "Evangelos Pournaras"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Procedia Computer Science",
+     "id": "https://openalex.org/S120348307"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4210679107",
+    "doi": "https://doi.org/10.1016/j.procs.2021.12.211"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4210679107",
+  "doi": "https://doi.org/10.1016/j.procs.2021.12.211",
+  "title": "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach",
+  "display_name": "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach",
+  "publication_year": 2022,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": "198",
+   "issue": null,
+   "first_page": "59",
+   "last_page": "66"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Andrii Zhuravchak"
+    },
+    "raw_author_name": "Andrii Zhuravchak"
+   },
+   {
+    "author": {
+     "display_name": "Oleg Kapshii"
+    },
+    "raw_author_name": "Oleg Kapshii"
+   },
+   {
+    "author": {
+     "display_name": "Evangelos Pournaras"
+    },
+    "raw_author_name": "Evangelos Pournaras"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Procedia Computer Science",
+    "id": "https://openalex.org/S120348307"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4210679107",
+   "doi": "https://doi.org/10.1016/j.procs.2021.12.211"
+  }
+ }
+}

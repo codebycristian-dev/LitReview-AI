@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-037",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.23919/wons68803.2026.11501829?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:16Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.23919/wons68803.2026.11501829",
+  "title": "Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Tonini, Elena",
+   "Cigno, Renato Lo"
+  ],
+  "title": "Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing",
+  "year": "2026",
+  "venue": "Annual Conference on Wireless On-demand Network Systems and Services (WONS)",
+  "volume": "",
+  "issue": "",
+  "pages": "97-104",
+  "doi": "10.23919/wons68803.2026.11501829",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7160637596",
+   "doi": "https://doi.org/10.23919/wons68803.2026.11501829",
+   "title": "Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing",
+   "display_name": "Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "97",
+    "last_page": "104"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Elena Tonini"
+     },
+     "raw_author_name": "Elena Tonini"
+    },
+    {
+     "author": {
+      "display_name": "Renato Lo Cigno"
+     },
+     "raw_author_name": "Renato Lo Cigno"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Annual Conference on Wireless On-demand Network Systems and Services (WONS)",
+     "id": "https://openalex.org/S7407089127"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7160637596",
+    "doi": "https://doi.org/10.23919/wons68803.2026.11501829"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7160637596",
+  "doi": "https://doi.org/10.23919/wons68803.2026.11501829",
+  "title": "Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing",
+  "display_name": "Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "97",
+   "last_page": "104"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Elena Tonini"
+    },
+    "raw_author_name": "Elena Tonini"
+   },
+   {
+    "author": {
+     "display_name": "Renato Lo Cigno"
+    },
+    "raw_author_name": "Renato Lo Cigno"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Annual Conference on Wireless On-demand Network Systems and Services (WONS)",
+    "id": "https://openalex.org/S7407089127"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7160637596",
+   "doi": "https://doi.org/10.23919/wons68803.2026.11501829"
+  }
+ }
+}

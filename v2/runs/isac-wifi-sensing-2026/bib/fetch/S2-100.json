@@ -1,0 +1,359 @@
+{
+ "study_id": "S2-100",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Optimal+Preprocessing+of+WiFi+CSI+for+Sensing+Applications&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:08Z",
+ "records_tsv": {
+  "year": "",
+  "identifier": "",
+  "title": "Optimal Preprocessing of WiFi CSI for Sensing Applications"
+ },
+ "extracted": {
+  "authors": [
+   "Ratnam, Vishnu V.",
+   "Chen, Hao",
+   "Chang, Hao-Hsuan",
+   "Sehgal, Abhishek",
+   "Zhang, Jianzhong"
+  ],
+  "title": "Optimal Preprocessing of WiFi CSI for Sensing Applications",
+  "year": "2024",
+  "venue": "IEEE Transactions on Wireless Communications",
+  "volume": "23",
+  "issue": "9",
+  "pages": "10820-10833",
+  "doi": "10.1109/twc.2024.3376332",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1109/twc.2024.3376332",
+   "title": [
+    "Optimal Preprocessing of WiFi CSI for Sensing Applications"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6599-0549",
+     "authenticated-orcid": false,
+     "given": "Vishnu V.",
+     "family": "Ratnam",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0814-9144",
+     "authenticated-orcid": false,
+     "given": "Hao",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6910-054X",
+     "authenticated-orcid": false,
+     "given": "Hao-Hsuan",
+     "family": "Chang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7128-6438",
+     "authenticated-orcid": false,
+     "given": "Abhishek",
+     "family": "Sehgal",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jianzhong",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Transactions on Wireless Communications"
+   ],
+   "event": null,
+   "volume": "23",
+   "issue": "9",
+   "page": "10820-10833",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Optimal Preprocessing of WiFi CSI for Sensing Applications",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/twc.2024.3376332",
+   "title": [
+    "Optimal Preprocessing of WiFi CSI for Sensing Applications"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6599-0549",
+     "authenticated-orcid": false,
+     "given": "Vishnu V.",
+     "family": "Ratnam",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0814-9144",
+     "authenticated-orcid": false,
+     "given": "Hao",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6910-054X",
+     "authenticated-orcid": false,
+     "given": "Hao-Hsuan",
+     "family": "Chang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7128-6438",
+     "authenticated-orcid": false,
+     "given": "Abhishek",
+     "family": "Sehgal",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jianzhong",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Transactions on Wireless Communications"
+   ],
+   "event": null,
+   "volume": "23",
+   "issue": "9",
+   "page": "10820-10833",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1109/twc.2024.3376332",
+    "title": [
+     "Optimal Preprocessing of WiFi CSI for Sensing Applications"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/siu71813.2026.11636472",
+    "title": [
+     "Evaluating the Impact of CSI Preprocessing on WiFi-Based Human Activity Recognition"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       7
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.3837/tiis.2026.03.008",
+    "title": [
+     "CSI-Chain: A Complete End-to-End Framework for WiFi CSI Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       31
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.2139/ssrn.6130626",
+    "title": [
+     "WiFi as Infrastructure: Valuation Impact of CSI Sensing on Smart Buildings and REIT Portfolios"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.2139/ssrn.7597583",
+    "title": [
+     "Evaluating Unseen Activity-Combination Recognition for Two-User WiFi CSI Sensing on WiMANS"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "posted-content"
+   }
+  ]
+ }
+}

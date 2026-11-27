@@ -1,0 +1,120 @@
+{
+ "study_id": "S2-472",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/s24196413?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:35Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.3390/s24196413",
+  "title": "WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey"
+ },
+ "extracted": {
+  "authors": [
+   "Mosharaf, Manal",
+   "Kwak, Jae B.",
+   "Choi, Wooyeol"
+  ],
+  "title": "WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey",
+  "year": "2024",
+  "venue": "Sensors",
+  "volume": "24",
+  "issue": "19",
+  "pages": "6413-6413",
+  "doi": "10.3390/s24196413",
+  "arxiv_id": "",
+  "record_type": "review",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4403103379",
+   "doi": "https://doi.org/10.3390/s24196413",
+   "title": "WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey",
+   "display_name": "WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey",
+   "publication_year": 2024,
+   "type": "review",
+   "biblio": {
+    "volume": "24",
+    "issue": "19",
+    "first_page": "6413",
+    "last_page": "6413"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Manal Mosharaf"
+     },
+     "raw_author_name": "Manal Mosharaf"
+    },
+    {
+     "author": {
+      "display_name": "Jae B. Kwak"
+     },
+     "raw_author_name": "Jae B. Kwak"
+    },
+    {
+     "author": {
+      "display_name": "Wooyeol Choi"
+     },
+     "raw_author_name": "Wooyeol Choi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Sensors",
+     "id": "https://openalex.org/S101949793"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4403103379",
+    "doi": "https://doi.org/10.3390/s24196413",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/39409454",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11479185"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4403103379",
+  "doi": "https://doi.org/10.3390/s24196413",
+  "title": "WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey",
+  "display_name": "WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey",
+  "publication_year": 2024,
+  "type": "review",
+  "biblio": {
+   "volume": "24",
+   "issue": "19",
+   "first_page": "6413",
+   "last_page": "6413"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Manal Mosharaf"
+    },
+    "raw_author_name": "Manal Mosharaf"
+   },
+   {
+    "author": {
+     "display_name": "Jae B. Kwak"
+    },
+    "raw_author_name": "Jae B. Kwak"
+   },
+   {
+    "author": {
+     "display_name": "Wooyeol Choi"
+    },
+    "raw_author_name": "Wooyeol Choi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Sensors",
+    "id": "https://openalex.org/S101949793"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4403103379",
+   "doi": "https://doi.org/10.3390/s24196413",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39409454",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11479185"
+  }
+ }
+}

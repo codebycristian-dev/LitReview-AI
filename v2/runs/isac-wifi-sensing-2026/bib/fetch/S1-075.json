@@ -1,0 +1,318 @@
+{
+ "study_id": "S1-075",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Deep+Learning-Enabled+Angle+Estimation+in+Bistatic+ISAC+Systems&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:23:59Z",
+ "records_tsv": {
+  "year": "",
+  "identifier": "",
+  "title": "Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Naoumi, Salmane",
+   "Bazzi, Ahmad",
+   "Bomfin, Roberto",
+   "Chafii, Marwa"
+  ],
+  "title": "Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems",
+  "year": "2023",
+  "venue": "2023 IEEE Globecom Workshops (GC Wkshps)",
+  "volume": "",
+  "issue": "",
+  "pages": "854-859",
+  "doi": "10.1109/gcwkshps58843.2023.10464930",
+  "arxiv_id": "",
+  "record_type": "proceedings-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1109/gcwkshps58843.2023.10464930",
+   "title": [
+    "Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Salmane",
+     "family": "Naoumi",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "NYU Tandon, School of Engineering,NYU WIRELESS,New York,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ahmad",
+     "family": "Bazzi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "New York University (NYU),Engineering Division,Abu Dhabi,UAE"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Roberto",
+     "family": "Bomfin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "New York University (NYU),Engineering Division,Abu Dhabi,UAE"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marwa",
+     "family": "Chafii",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "NYU Tandon, School of Engineering,NYU WIRELESS,New York,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      12,
+      4
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      12,
+      4
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "2023 IEEE Globecom Workshops (GC Wkshps)"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "854-859",
+   "type": "proceedings-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/gcwkshps58843.2023.10464930",
+   "title": [
+    "Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Salmane",
+     "family": "Naoumi",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "NYU Tandon, School of Engineering,NYU WIRELESS,New York,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ahmad",
+     "family": "Bazzi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "New York University (NYU),Engineering Division,Abu Dhabi,UAE"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Roberto",
+     "family": "Bomfin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "New York University (NYU),Engineering Division,Abu Dhabi,UAE"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marwa",
+     "family": "Chafii",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "NYU Tandon, School of Engineering,NYU WIRELESS,New York,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      12,
+      4
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      12,
+      4
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "2023 IEEE Globecom Workshops (GC Wkshps)"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "854-859",
+   "type": "proceedings-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1109/gcwkshps58843.2023.10464930",
+    "title": [
+     "Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       12,
+       4
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.36227/techrxiv.172565532.22590212/v1",
+    "title": [
+     "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       6
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/spcom71105.2026.11622944",
+    "title": [
+     "Learning-Based Delay, Doppler, and Angle Estimation Using Quantized DDAE for OFDM Bistatic ISAC"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       7
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/tcomm.2024.3519520",
+    "title": [
+     "On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       7
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/mecom61498.2024.10881329",
+    "title": [
+     "Reinforcement Learning for Enhancing Sensing Estimation in Bistatic ISAC Systems with UAV Swarms"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       17
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

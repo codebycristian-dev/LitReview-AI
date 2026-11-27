@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-056",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2406.01331",
+ "fetched_at": "2026-11-18T16:23:22Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "2406.01331",
+  "title": "Performance Trade-off of Integrated Sensing and Communications for Multi-User Backscatter Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Tian, Yuanming",
+   "Wang, Dan",
+   "Huang, Chuan",
+   "Zhang, Wei"
+  ],
+  "title": "Performance Trade-off of Integrated Sensing and Communications for Multi-User Backscatter Systems",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2406.01331",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2406.01331v1</id>\n    <title>Performance Trade-off of Integrated Sensing and Communications for Multi-User Backscatter Systems</title>\n    <updated>2024-06-03T13:57:01Z</updated>\n    <link href=\"https://arxiv.org/abs/2406.01331v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2406.01331v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper studies the performance trade-off in a multi-user backscatter communication (BackCom) system for integrated sensing and communications (ISAC), where the multi-antenna ISAC transmitter sends excitation signals to power multiple single-antenna passive backscatter devices (BD), and the multi-antenna ISAC receiver performs joint sensing (localization) and communication tasks based on the backscattered signals from all BDs. Specifically, the localization performance is measured by the Cramér-Rao bound (CRB) on the transmission delay and direction of arrival (DoA) of the backscattered signals, whose closed-form expression is obtained by deriving the corresponding Fisher information matrix (FIM), and the communication performance is characterized by the sum transmission rate of all BDs. Then, to characterize the trade-off between the localization and communication performances, the CRB minimization problem with the communication rate constraint is formulated, and is shown to be non-convex in general. By exploiting the hidden convexity, we propose an approach that combines fractional programming (FP) and Schur complement techniques to transform the original problem into an equivalent convex form. Finally, numerical results reveal the trade-off between the CRB and sum transmission rate achieved by our proposed method.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-06-03T13:57:01Z</published>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Yuanming Tian</name>\n    </author>\n    <author>\n      <name>Dan Wang</name>\n    </author>\n    <author>\n      <name>Chuan Huang</name>\n    </author>\n    <author>\n      <name>Wei Zhang</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2406.01331v1</id>\n    <title>Performance Trade-off of Integrated Sensing and Communications for Multi-User Backscatter Systems</title>\n    <updated>2024-06-03T13:57:01Z</updated>\n    <link href=\"https://arxiv.org/abs/2406.01331v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2406.01331v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper studies the performance trade-off in a multi-user backscatter communication (BackCom) system for integrated sensing and communications (ISAC), where the multi-antenna ISAC transmitter sends excitation signals to power multiple single-antenna passive backscatter devices (BD), and the multi-antenna ISAC receiver performs joint sensing (localization) and communication tasks based on the backscattered signals from all BDs. Specifically, the localization performance is measured by the Cramér-Rao bound (CRB) on the transmission delay and direction of arrival (DoA) of the backscattered signals, whose closed-form expression is obtained by deriving the corresponding Fisher information matrix (FIM), and the communication performance is characterized by the sum transmission rate of all BDs. Then, to characterize the trade-off between the localization and communication performances, the CRB minimization problem with the communication rate constraint is formulated, and is shown to be non-convex in general. By exploiting the hidden convexity, we propose an approach that combines fractional programming (FP) and Schur complement techniques to transform the original problem into an equivalent convex form. Finally, numerical results reveal the trade-off between the CRB and sum transmission rate achieved by our proposed method.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-06-03T13:57:01Z</published>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Yuanming Tian</name>\n    </author>\n    <author>\n      <name>Dan Wang</name>\n    </author>\n    <author>\n      <name>Chuan Huang</name>\n    </author>\n    <author>\n      <name>Wei Zhang</name>\n    </author>\n  </entry>"
+ }
+}

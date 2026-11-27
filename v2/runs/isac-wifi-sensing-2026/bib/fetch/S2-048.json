@@ -1,0 +1,33 @@
+{
+ "study_id": "S2-048",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2608.08381",
+ "fetched_at": "2026-11-18T16:24:26Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "2608.08381",
+  "title": "DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Hasanzadeh, Navid",
+   "Valaee, Shahrokh"
+  ],
+  "title": "DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing",
+  "year": "2026",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2608.08381",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2608.08381v2</id>\n    <title>DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing</title>\n    <updated>2026-09-19T19:39:37Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.08381v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2608.08381v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Motivated by the IEEE 802.11bf effort to standardize advanced WLAN sensing, interest in Wi-Fi Channel State Information (CSI) for passive, device-free, and privacy-preserving activity and gesture recognition has grown rapidly. Recent studies have shown that Doppler velocity projections extracted from CSI, which directly reflect human-motion velocity, enable more robust human activity recognition (HAR) and stronger generalization across users and unseen conditions. Nevertheless, reliable generalization under real-world variability remains a major challenge that hinders the adoption of Wi-Fi sensing. To address this challenge, we build on Doppler Radiance Fields (DoRF), adapting the concept of neural radiance fields (NeRF) from computer vision to Wi-Fi sensing. DoRF treats the extracted Doppler velocity projections as sparse virtual-camera views of human motion. From these views it recovers a regularized latent 3-D motion descriptor whose projections along learned effective Doppler directions explain the CSI observations. The recovered motion is then re-projected onto an equiangular grid of directions on the unit sphere, yielding a spherical representation of the underlying activity. Because DoRF produces a signal defined on the sphere, this paper introduces DoRF++, a spherical representation-learning model that applies quadrature-aware spherical Transformers directly to the spherical field for activity classification. Experiments on our collected hand-gesture dataset show that DoRF++ noticeably outperforms state-of-the-art Wi-Fi-based HAR methods in cross-user generalization accuracy, especially for difficult gestures when only a single multi-antenna receiver access point (AP) is available.</summary>\n    <category term=\"cs.CV\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-08-09T00:23:55Z</published>\n    <arxiv:primary_category term=\"cs.CV\"/>\n    <author>\n      <name>Navid Hasanzadeh</name>\n    </author>\n    <author>\n      <name>Shahrokh Valaee</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2608.08381v2</id>\n    <title>DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing</title>\n    <updated>2026-09-19T19:39:37Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.08381v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2608.08381v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Motivated by the IEEE 802.11bf effort to standardize advanced WLAN sensing, interest in Wi-Fi Channel State Information (CSI) for passive, device-free, and privacy-preserving activity and gesture recognition has grown rapidly. Recent studies have shown that Doppler velocity projections extracted from CSI, which directly reflect human-motion velocity, enable more robust human activity recognition (HAR) and stronger generalization across users and unseen conditions. Nevertheless, reliable generalization under real-world variability remains a major challenge that hinders the adoption of Wi-Fi sensing. To address this challenge, we build on Doppler Radiance Fields (DoRF), adapting the concept of neural radiance fields (NeRF) from computer vision to Wi-Fi sensing. DoRF treats the extracted Doppler velocity projections as sparse virtual-camera views of human motion. From these views it recovers a regularized latent 3-D motion descriptor whose projections along learned effective Doppler directions explain the CSI observations. The recovered motion is then re-projected onto an equiangular grid of directions on the unit sphere, yielding a spherical representation of the underlying activity. Because DoRF produces a signal defined on the sphere, this paper introduces DoRF++, a spherical representation-learning model that applies quadrature-aware spherical Transformers directly to the spherical field for activity classification. Experiments on our collected hand-gesture dataset show that DoRF++ noticeably outperforms state-of-the-art Wi-Fi-based HAR methods in cross-user generalization accuracy, especially for difficult gestures when only a single multi-antenna receiver access point (AP) is available.</summary>\n    <category term=\"cs.CV\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-08-09T00:23:55Z</published>\n    <arxiv:primary_category term=\"cs.CV\"/>\n    <author>\n      <name>Navid Hasanzadeh</name>\n    </author>\n    <author>\n      <name>Shahrokh Valaee</name>\n    </author>\n  </entry>"
+ }
+}

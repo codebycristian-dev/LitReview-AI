@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-736",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icdcs63083.2025.00021?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:59Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/icdcs63083.2025.00021",
+  "title": "BEyes: Unseen Eyes Snooping Pattern Lock via BFI"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Hao",
+   "Wang, Penghao",
+   "Hong, Feng",
+   "Guo, Zhongwen",
+   "Liu, Chao"
+  ],
+  "title": "BEyes: Unseen Eyes Snooping Pattern Lock via BFI",
+  "year": "2025",
+  "venue": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+  "volume": "",
+  "issue": "",
+  "pages": "122-132",
+  "doi": "10.1109/icdcs63083.2025.00021",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4414898554",
+   "doi": "https://doi.org/10.1109/icdcs63083.2025.00021",
+   "title": "BEyes: Unseen Eyes Snooping Pattern Lock via BFI",
+   "display_name": "BEyes: Unseen Eyes Snooping Pattern Lock via BFI",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "122",
+    "last_page": "132"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Hao Chen"
+     },
+     "raw_author_name": "Hao Chen"
+    },
+    {
+     "author": {
+      "display_name": "Penghao Wang"
+     },
+     "raw_author_name": "Penghao Wang"
+    },
+    {
+     "author": {
+      "display_name": "Feng Hong"
+     },
+     "raw_author_name": "Feng Hong"
+    },
+    {
+     "author": {
+      "display_name": "Zhongwen Guo"
+     },
+     "raw_author_name": "Zhongwen Guo"
+    },
+    {
+     "author": {
+      "display_name": "Chao Liu"
+     },
+     "raw_author_name": "Chao Liu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+     "id": "https://openalex.org/S4363608224"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4414898554",
+    "doi": "https://doi.org/10.1109/icdcs63083.2025.00021"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4414898554",
+  "doi": "https://doi.org/10.1109/icdcs63083.2025.00021",
+  "title": "BEyes: Unseen Eyes Snooping Pattern Lock via BFI",
+  "display_name": "BEyes: Unseen Eyes Snooping Pattern Lock via BFI",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "122",
+   "last_page": "132"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Hao Chen"
+    },
+    "raw_author_name": "Hao Chen"
+   },
+   {
+    "author": {
+     "display_name": "Penghao Wang"
+    },
+    "raw_author_name": "Penghao Wang"
+   },
+   {
+    "author": {
+     "display_name": "Feng Hong"
+    },
+    "raw_author_name": "Feng Hong"
+   },
+   {
+    "author": {
+     "display_name": "Zhongwen Guo"
+    },
+    "raw_author_name": "Zhongwen Guo"
+   },
+   {
+    "author": {
+     "display_name": "Chao Liu"
+    },
+    "raw_author_name": "Chao Liu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+    "id": "https://openalex.org/S4363608224"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4414898554",
+   "doi": "https://doi.org/10.1109/icdcs63083.2025.00021"
+  }
+ }
+}

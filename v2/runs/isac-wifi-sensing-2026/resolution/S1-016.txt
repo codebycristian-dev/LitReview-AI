@@ -1,0 +1,11 @@
+resolution attempt record for S1-016 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2026 identifier=10.1109/tmc.2025.3637536
+record title: Sparse Bayesian Learning-Based Grating Lobe Suppression for DoA Estimation in Mobile ISAC Networks
+route 1: Crossref works/10.1109/tmc.2025.3637536 -> ok
+route 2: OpenAlex works/doi:10.1109/tmc.2025.3637536 -> abstract present
+resolved metadata: year=2026 venue=IEEE Transactions on Mobile Computing doi=10.1109/tmc.2025.3637536 type=journal-article
+abstract (retrieved):
+Integrated sensing and communication (ISAC) utilizes existing communication devices for sensing and is emerging as a key technology in wireless networks, particularly for mobile applications such as vehicular networks. Most systems rely on path parameters, such as direction of arrival (DoA), for accurate sensing. However, commercial communication devices often adopt wider antenna spacings to enhance communication performance, which can lead to grating lobes and reduce DoA accuracy in mobile environments. To address this issue, we investigate the variation of grating lobes across OFDM subcarrier frequencies and propose a differential frequency array (DFA) model to suppress grating lobes through subcarrier cooperation. Furthermore, we develop an off-grid DoA estimation algorithm based on sparse Bayesian learning, tailored to the DFA structure. Simulation results show that the proposed method effectively suppresses grating lobes and significantly improves DoA estimation accuracy. Prototype experiments based on 5G picocells further confirm its feasibility in practical mobile ISAC scenarios.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

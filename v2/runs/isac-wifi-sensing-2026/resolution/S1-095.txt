@@ -1,0 +1,9 @@
+resolution attempt record for S1-095 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Springer Nature year=2024 identifier=none on record
+record title: Intelligent integrated sensing and communication: a survey
+route 1: Crossref bibliographic title search -> failed (best title match 0.66 below 0.90 (A Survey on Integrated Sensing and Communication: Signal Processing Perspective))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: survey of intelligent ISAC identified at title level; no abstract retrievable, per-record angle content unverified
+unresolved_impact: potentially_consequential

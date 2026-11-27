@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-718",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3680207.3765263?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:56Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1145/3680207.3765263",
+  "title": "μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Li, Xin",
+   "He, Yinghui",
+   "Luo, Jun"
+  ],
+  "title": "μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing",
+  "year": "2025",
+  "venue": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "volume": "",
+  "issue": "",
+  "pages": "1045-1059",
+  "doi": "10.1145/3680207.3765263",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4416479533",
+   "doi": "https://doi.org/10.1145/3680207.3765263",
+   "title": "μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing",
+   "display_name": "μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1045",
+    "last_page": "1059"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Xin Li"
+     },
+     "raw_author_name": "Xin Li"
+    },
+    {
+     "author": {
+      "display_name": "Yinghui He"
+     },
+     "raw_author_name": "Yinghui He"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+     "id": "https://openalex.org/S4363608994"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4416479533",
+    "doi": "https://doi.org/10.1145/3680207.3765263"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4416479533",
+  "doi": "https://doi.org/10.1145/3680207.3765263",
+  "title": "μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing",
+  "display_name": "μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1045",
+   "last_page": "1059"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Xin Li"
+    },
+    "raw_author_name": "Xin Li"
+   },
+   {
+    "author": {
+     "display_name": "Yinghui He"
+    },
+    "raw_author_name": "Yinghui He"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+    "id": "https://openalex.org/S4363608994"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4416479533",
+   "doi": "https://doi.org/10.1145/3680207.3765263"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-468",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/fi16040127?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:35Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.3390/fi16040127",
+  "title": "Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device"
+ },
+ "extracted": {
+  "authors": [
+   "Wei, Zhongcheng",
+   "Dong, Yanhu"
+  ],
+  "title": "Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device",
+  "year": "2024",
+  "venue": "Future Internet",
+  "volume": "16",
+  "issue": "4",
+  "pages": "127-127",
+  "doi": "10.3390/fi16040127",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4394577894",
+   "doi": "https://doi.org/10.3390/fi16040127",
+   "title": "Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device",
+   "display_name": "Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "16",
+    "issue": "4",
+    "first_page": "127",
+    "last_page": "127"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zhongcheng Wei"
+     },
+     "raw_author_name": "Zhongcheng Wei"
+    },
+    {
+     "author": {
+      "display_name": "Yanhu Dong"
+     },
+     "raw_author_name": "Yanhu Dong"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Future Internet",
+     "id": "https://openalex.org/S34838331"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4394577894",
+    "doi": "https://doi.org/10.3390/fi16040127"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4394577894",
+  "doi": "https://doi.org/10.3390/fi16040127",
+  "title": "Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device",
+  "display_name": "Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "16",
+   "issue": "4",
+   "first_page": "127",
+   "last_page": "127"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zhongcheng Wei"
+    },
+    "raw_author_name": "Zhongcheng Wei"
+   },
+   {
+    "author": {
+     "display_name": "Yanhu Dong"
+    },
+    "raw_author_name": "Yanhu Dong"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Future Internet",
+    "id": "https://openalex.org/S34838331"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4394577894",
+   "doi": "https://doi.org/10.3390/fi16040127"
+  }
+ }
+}

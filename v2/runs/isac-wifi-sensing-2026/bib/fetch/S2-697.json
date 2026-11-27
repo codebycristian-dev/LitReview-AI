@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-697",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3708323?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:53Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1145/3708323",
+  "title": "A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions"
+ },
+ "extracted": {
+  "authors": [
+   "Wei, Zhongcheng",
+   "Chen, Wei",
+   "Ning, Shuli",
+   "Lin, Weidong",
+   "Li, Nan",
+   "Lian, Bin",
+   "Sun, Xiang",
+   "Zhao, Jijun"
+  ],
+  "title": "A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions",
+  "year": "2024",
+  "venue": "ACM Transactions on Sensor Networks",
+  "volume": "21",
+  "issue": "1",
+  "pages": "1-32",
+  "doi": "10.1145/3708323",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4405330958",
+   "doi": "https://doi.org/10.1145/3708323",
+   "title": "A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions",
+   "display_name": "A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "21",
+    "issue": "1",
+    "first_page": "1",
+    "last_page": "32"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zhongcheng Wei"
+     },
+     "raw_author_name": "Zhongcheng Wei"
+    },
+    {
+     "author": {
+      "display_name": "Wei Chen"
+     },
+     "raw_author_name": "Wei Chen"
+    },
+    {
+     "author": {
+      "display_name": "Shuli Ning"
+     },
+     "raw_author_name": "Shuli Ning"
+    },
+    {
+     "author": {
+      "display_name": "Weidong Lin"
+     },
+     "raw_author_name": "Weidong Lin"
+    },
+    {
+     "author": {
+      "display_name": "Nan Li"
+     },
+     "raw_author_name": "Nan Li"
+    },
+    {
+     "author": {
+      "display_name": "Bin Lian"
+     },
+     "raw_author_name": "Bin Lian"
+    },
+    {
+     "author": {
+      "display_name": "Xiang Sun"
+     },
+     "raw_author_name": "Xiang Sun"
+    },
+    {
+     "author": {
+      "display_name": "Jijun Zhao"
+     },
+     "raw_author_name": "Jijun Zhao"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM Transactions on Sensor Networks",
+     "id": "https://openalex.org/S170502224"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4405330958",
+    "doi": "https://doi.org/10.1145/3708323"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4405330958",
+  "doi": "https://doi.org/10.1145/3708323",
+  "title": "A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions",
+  "display_name": "A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "21",
+   "issue": "1",
+   "first_page": "1",
+   "last_page": "32"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zhongcheng Wei"
+    },
+    "raw_author_name": "Zhongcheng Wei"
+   },
+   {
+    "author": {
+     "display_name": "Wei Chen"
+    },
+    "raw_author_name": "Wei Chen"
+   },
+   {
+    "author": {
+     "display_name": "Shuli Ning"
+    },
+    "raw_author_name": "Shuli Ning"
+   },
+   {
+    "author": {
+     "display_name": "Weidong Lin"
+    },
+    "raw_author_name": "Weidong Lin"
+   },
+   {
+    "author": {
+     "display_name": "Nan Li"
+    },
+    "raw_author_name": "Nan Li"
+   },
+   {
+    "author": {
+     "display_name": "Bin Lian"
+    },
+    "raw_author_name": "Bin Lian"
+   },
+   {
+    "author": {
+     "display_name": "Xiang Sun"
+    },
+    "raw_author_name": "Xiang Sun"
+   },
+   {
+    "author": {
+     "display_name": "Jijun Zhao"
+    },
+    "raw_author_name": "Jijun Zhao"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM Transactions on Sensor Networks",
+    "id": "https://openalex.org/S170502224"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4405330958",
+   "doi": "https://doi.org/10.1145/3708323"
+  }
+ }
+}

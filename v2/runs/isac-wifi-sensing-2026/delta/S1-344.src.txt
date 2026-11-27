@@ -1,0 +1,6 @@
+source fetch record for S1-344 (from records.tsv: source=OpenAlex year=2025 identifier=10.1007/s11235-025-01354-3)
+record title: An unbiased DOA estimation algorithm in the phased array radar Regime
+OpenAlex works/doi:10.1007/s11235-025-01354-3 -> ok (attempt 1)
+Crossref works/10.1007/s11235-025-01354-3 -> ok (attempt 1)
+abstract (retrieved):
+NOT RETRIEVED (no route returned an abstract)

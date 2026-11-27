@@ -1,0 +1,392 @@
+{
+ "study_id": "S2-060",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Neural+Approaches+to+Wi-Fi+CSI-Based+Human+Activity+Recognition&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:02Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "",
+  "title": "Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "He, Zhengran",
+   "Yin, Yue",
+   "Bouazizi, Mondher",
+   "Ohtsuki, Tomoaki",
+   "Niyato, Dusit",
+   "Gui, Guan"
+  ],
+  "title": "Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition: Architectures and Generalization",
+  "year": "2026",
+  "venue": "IEEE Transactions on Cognitive Communications and Networking",
+  "volume": "12",
+  "issue": "",
+  "pages": "7186-7200",
+  "doi": "10.1109/tccn.2026.3683215",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.78",
+  "raw": {
+   "DOI": "10.1109/tccn.2026.3683215",
+   "title": [
+    "Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition: Architectures and Generalization"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-4657-7457",
+     "authenticated-orcid": false,
+     "given": "Zhengran",
+     "family": "He",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Science for Open and Environmental Systems, Keio University, Kanagawa, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0005-5685-0367",
+     "authenticated-orcid": false,
+     "given": "Yue",
+     "family": "Yin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Information and Computer Science, Keio University, Yokohama, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7055-9318",
+     "authenticated-orcid": false,
+     "given": "Mondher",
+     "family": "Bouazizi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Information and Computer Science, Keio University, Yokohama, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3961-1426",
+     "authenticated-orcid": false,
+     "given": "Tomoaki",
+     "family": "Ohtsuki",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Information and Computer Science, Keio University, Yokohama, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7442-7416",
+     "authenticated-orcid": false,
+     "given": "Dusit",
+     "family": "Niyato",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computing and Data Science, Nanyang Technological University, Jurong West, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3888-2881",
+     "authenticated-orcid": false,
+     "given": "Guan",
+     "family": "Gui",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Transactions on Cognitive Communications and Networking"
+   ],
+   "event": null,
+   "volume": "12",
+   "issue": null,
+   "page": "7186-7200",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/tccn.2026.3683215",
+   "title": [
+    "Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition: Architectures and Generalization"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-4657-7457",
+     "authenticated-orcid": false,
+     "given": "Zhengran",
+     "family": "He",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Science for Open and Environmental Systems, Keio University, Kanagawa, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0005-5685-0367",
+     "authenticated-orcid": false,
+     "given": "Yue",
+     "family": "Yin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Information and Computer Science, Keio University, Yokohama, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7055-9318",
+     "authenticated-orcid": false,
+     "given": "Mondher",
+     "family": "Bouazizi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Information and Computer Science, Keio University, Yokohama, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3961-1426",
+     "authenticated-orcid": false,
+     "given": "Tomoaki",
+     "family": "Ohtsuki",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Information and Computer Science, Keio University, Yokohama, Japan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7442-7416",
+     "authenticated-orcid": false,
+     "given": "Dusit",
+     "family": "Niyato",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computing and Data Science, Nanyang Technological University, Jurong West, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3888-2881",
+     "authenticated-orcid": false,
+     "given": "Guan",
+     "family": "Gui",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Transactions on Cognitive Communications and Networking"
+   ],
+   "event": null,
+   "volume": "12",
+   "issue": null,
+   "page": "7186-7200",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.783,
+  "candidates": [
+   {
+    "DOI": "10.2139/ssrn.7293407",
+    "title": [
+     "ARCHER: Analytic Recursive Class-Incremental Hierarchical Expert Recognition for Wi-Fi CSI-Based Human Activity Recognition"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.64558/bllp/198089vqcvah",
+    "title": [
+     "WI-FI-BASED HUMAN ACTIVITY RECOGNITION USING CSI AND MACHINE LEARNING TECHNIQUES"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/j.procs.2021.12.211",
+    "title": [
+     "Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/tccn.2026.3683215",
+    "title": [
+     "Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition: Architectures and Generalization"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/tpami.2026.3740360/mm1",
+    "title": [
+     "MORIC: CSI Delay-Doppler Decomposition for Robust Wi-Fi-based Human Activity Recognition_supp1-3740360.pdf"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "component"
+   }
+  ]
+ }
+}

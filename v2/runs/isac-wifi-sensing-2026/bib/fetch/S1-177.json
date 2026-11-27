@@ -1,0 +1,116 @@
+{
+ "study_id": "S1-177",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2607.20200?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:04Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2607.20200",
+  "title": "Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Po‐Chih",
+   "Lee, Ming-Chun",
+   "Huang, Yu-Chih"
+  ],
+  "title": "Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2607.20200",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7170194491",
+   "doi": "https://doi.org/10.48550/arxiv.2607.20200",
+   "title": "Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective",
+   "display_name": "Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Po‐Chih Chen"
+     },
+     "raw_author_name": "Chen, Po-Chih"
+    },
+    {
+     "author": {
+      "display_name": "Ming-Chun Lee"
+     },
+     "raw_author_name": "Lee, Ming-Chun"
+    },
+    {
+     "author": {
+      "display_name": "Yu-Chih Huang"
+     },
+     "raw_author_name": "Huang, Yu-Chih"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7170194491",
+    "doi": "https://doi.org/10.48550/arxiv.2607.20200"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7170194491",
+  "doi": "https://doi.org/10.48550/arxiv.2607.20200",
+  "title": "Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective",
+  "display_name": "Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Po‐Chih Chen"
+    },
+    "raw_author_name": "Chen, Po-Chih"
+   },
+   {
+    "author": {
+     "display_name": "Ming-Chun Lee"
+    },
+    "raw_author_name": "Lee, Ming-Chun"
+   },
+   {
+    "author": {
+     "display_name": "Yu-Chih Huang"
+    },
+    "raw_author_name": "Huang, Yu-Chih"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7170194491",
+   "doi": "https://doi.org/10.48550/arxiv.2607.20200"
+  }
+ }
+}

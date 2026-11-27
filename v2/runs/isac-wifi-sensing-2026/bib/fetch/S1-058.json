@@ -1,0 +1,37 @@
+{
+ "study_id": "S1-058",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2307.02242",
+ "fetched_at": "2026-11-18T16:23:29Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "2307.02242",
+  "title": "Multi-IRS-Enabled Integrated Sensing and Communications"
+ },
+ "extracted": {
+  "authors": [
+   "Fang, Yuan",
+   "Zhang, Siyao",
+   "Li, Xinmin",
+   "Yu, Xianghao",
+   "Xu, Jie",
+   "Cui, Shuguang"
+  ],
+  "title": "Multi-IRS-Enabled Integrated Sensing and Communications",
+  "year": "2023",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2307.02242",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2307.02242v2</id>\n    <title>Multi-IRS-Enabled Integrated Sensing and Communications</title>\n    <updated>2023-12-18T03:14:03Z</updated>\n    <link href=\"https://arxiv.org/abs/2307.02242v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2307.02242v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper studies a multi-intelligent-reflecting-surface-(IRS)-enabled integrated sensing and communications (ISAC) system, in which multiple IRSs are installed to help the base station (BS) provide ISAC services at separate line-of-sight (LoS) blocked areas. We focus on the scenario with semi-passive uniform linear array (ULA) IRSs for sensing, in which each IRS is integrated with dedicated sensors for processing echo signals, and each IRS simultaneously serves one sensing target and multiple communication users (CUs) in its coverage area. In particular, we suppose that the BS sends combined information and dedicated sensing signals for ISAC. Two cases with point and extended targets are considered, in which each IRS aims to estimate the direction-of-arrival (DoA) of the corresponding target and the complete target response matrix, respectively. Under this setup, we first derive the closed-form Cram{é}r-Rao bounds (CRBs) for parameters estimation under the two target models. For the point target case, the CRB for DoA estimation is shown to be inversely proportional to the cubic of the number of sensors at each IRS, while for the extended target case, the CRB for target response matrix estimation is proportional to the number of IRS sensors. Next, we consider two different types of CU receivers that can and cannot cancel the interference from dedicated sensing signals prior to information decoding. To achieve fair and optimized sensing performance, we minimize the maximum CRB at all IRSs for the two target cases, via jointly optimizing the transmit beamformers at the BS and the reflective beamformers at the multiple IRSs, subject to the minimum signal-to-interference-plus-noise ratio (SINR) constraints at individual CUs, the maximum transmit power constraint at the BS, and the unit-modulus constraints at the multiple IRSs.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-07-05T12:35:14Z</published>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Yuan Fang</name>\n    </author>\n    <author>\n      <name>Siyao Zhang</name>\n    </author>\n    <author>\n      <name>Xinmin Li</name>\n    </author>\n    <author>\n      <name>Xianghao Yu</name>\n    </author>\n    <author>\n      <name>Jie Xu</name>\n    </author>\n    <author>\n      <name>Shuguang Cui</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2307.02242v2</id>\n    <title>Multi-IRS-Enabled Integrated Sensing and Communications</title>\n    <updated>2023-12-18T03:14:03Z</updated>\n    <link href=\"https://arxiv.org/abs/2307.02242v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2307.02242v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper studies a multi-intelligent-reflecting-surface-(IRS)-enabled integrated sensing and communications (ISAC) system, in which multiple IRSs are installed to help the base station (BS) provide ISAC services at separate line-of-sight (LoS) blocked areas. We focus on the scenario with semi-passive uniform linear array (ULA) IRSs for sensing, in which each IRS is integrated with dedicated sensors for processing echo signals, and each IRS simultaneously serves one sensing target and multiple communication users (CUs) in its coverage area. In particular, we suppose that the BS sends combined information and dedicated sensing signals for ISAC. Two cases with point and extended targets are considered, in which each IRS aims to estimate the direction-of-arrival (DoA) of the corresponding target and the complete target response matrix, respectively. Under this setup, we first derive the closed-form Cram{é}r-Rao bounds (CRBs) for parameters estimation under the two target models. For the point target case, the CRB for DoA estimation is shown to be inversely proportional to the cubic of the number of sensors at each IRS, while for the extended target case, the CRB for target response matrix estimation is proportional to the number of IRS sensors. Next, we consider two different types of CU receivers that can and cannot cancel the interference from dedicated sensing signals prior to information decoding. To achieve fair and optimized sensing performance, we minimize the maximum CRB at all IRSs for the two target cases, via jointly optimizing the transmit beamformers at the BS and the reflective beamformers at the multiple IRSs, subject to the minimum signal-to-interference-plus-noise ratio (SINR) constraints at individual CUs, the maximum transmit power constraint at the BS, and the unit-modulus constraints at the multiple IRSs.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-07-05T12:35:14Z</published>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Yuan Fang</name>\n    </author>\n    <author>\n      <name>Siyao Zhang</name>\n    </author>\n    <author>\n      <name>Xinmin Li</name>\n    </author>\n    <author>\n      <name>Xianghao Yu</name>\n    </author>\n    <author>\n      <name>Jie Xu</name>\n    </author>\n    <author>\n      <name>Shuguang Cui</name>\n    </author>\n  </entry>"
+ }
+}

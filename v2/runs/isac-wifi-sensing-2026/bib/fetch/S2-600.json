@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-600",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jsen.2022.3144454?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:43Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.1109/jsen.2022.3144454",
+  "title": "A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Liu, Zhixin",
+   "Yuan, Ruihe",
+   "Yuan, Yazhou",
+   "Yang, Yi",
+   "Guan, Xinping"
+  ],
+  "title": "A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information",
+  "year": "2022",
+  "venue": "IEEE Sensors Journal",
+  "volume": "22",
+  "issue": "6",
+  "pages": "6062-6071",
+  "doi": "10.1109/jsen.2022.3144454",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4205847781",
+   "doi": "https://doi.org/10.1109/jsen.2022.3144454",
+   "title": "A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information",
+   "display_name": "A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information",
+   "publication_year": 2022,
+   "type": "article",
+   "biblio": {
+    "volume": "22",
+    "issue": "6",
+    "first_page": "6062",
+    "last_page": "6071"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zhixin Liu"
+     },
+     "raw_author_name": "Zhixin Liu"
+    },
+    {
+     "author": {
+      "display_name": "Ruihe Yuan"
+     },
+     "raw_author_name": "Ruihe Yuan"
+    },
+    {
+     "author": {
+      "display_name": "Yazhou Yuan"
+     },
+     "raw_author_name": "Yazhou Yuan"
+    },
+    {
+     "author": {
+      "display_name": "Yi Yang"
+     },
+     "raw_author_name": "Yi Yang"
+    },
+    {
+     "author": {
+      "display_name": "Xinping Guan"
+     },
+     "raw_author_name": "Xinping Guan"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Sensors Journal",
+     "id": "https://openalex.org/S189694085"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4205847781",
+    "doi": "https://doi.org/10.1109/jsen.2022.3144454"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4205847781",
+  "doi": "https://doi.org/10.1109/jsen.2022.3144454",
+  "title": "A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information",
+  "display_name": "A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information",
+  "publication_year": 2022,
+  "type": "article",
+  "biblio": {
+   "volume": "22",
+   "issue": "6",
+   "first_page": "6062",
+   "last_page": "6071"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zhixin Liu"
+    },
+    "raw_author_name": "Zhixin Liu"
+   },
+   {
+    "author": {
+     "display_name": "Ruihe Yuan"
+    },
+    "raw_author_name": "Ruihe Yuan"
+   },
+   {
+    "author": {
+     "display_name": "Yazhou Yuan"
+    },
+    "raw_author_name": "Yazhou Yuan"
+   },
+   {
+    "author": {
+     "display_name": "Yi Yang"
+    },
+    "raw_author_name": "Yi Yang"
+   },
+   {
+    "author": {
+     "display_name": "Xinping Guan"
+    },
+    "raw_author_name": "Xinping Guan"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Sensors Journal",
+    "id": "https://openalex.org/S189694085"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4205847781",
+   "doi": "https://doi.org/10.1109/jsen.2022.3144454"
+  }
+ }
+}

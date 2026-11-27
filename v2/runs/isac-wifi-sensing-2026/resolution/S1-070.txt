@@ -1,0 +1,12 @@
+resolution attempt record for S1-070 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=IEEE Xplore year=2025 identifier=none on record
+record title: Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for ISAC
+route 1: Crossref bibliographic title search -> failed (best title match 0.80 below 0.90 (Sparse Orthogonal Matching Pursuit-based Parameter Estimation for Integrated Sensing and C))
+route 2: Crossref bibliographic search record for 10.36227/techrxiv.174059918.89257052/v1 -> abstract present
+title-search identification accepted: 10.36227/techrxiv.174059918.89257052/v1
+resolved metadata: year=2025 venue=not reported doi=10.36227/techrxiv.174059918.89257052/v1 type=not reported
+abstract (retrieved):
+Accurate parameter estimation such as angle of arrival (AoA) is essential to enhance the performance of integrated sensing and communication (ISAC) in mmWave multiple-input multiple-output (MIMO) systems. This work presents a sensingaided communication channel estimation mechanism, where the sensing channel shares the same AoA with the uplink communication channel. First, we propose a novel orthogonal matching pursuit (OMP)-based method for coarsely estimating the AoA in a sensing channel, offering improved accuracy compared to conventional methods that rely on rotational invariance techniques. Next, we refine the coarse estimates obtained in the first step by modifying the Space-Alternating Generalized Expectation-Maximization algorithm for fine parameter estimation. Through simulations and mathematical analysis, we demonstrate that scenarios with shared AOA achieve a better Cramér-Rao lower bound (CRLB) than those without sharing. This finding highlights the potential of leveraging joint sensing and communication channels to enhance parameter estimation accuracy, particularly in channel or location estimation applications.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

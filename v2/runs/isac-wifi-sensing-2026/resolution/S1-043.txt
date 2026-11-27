@@ -1,0 +1,10 @@
+resolution attempt record for S1-043 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2026 identifier=10.3390/info17040313
+record title: Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed
+route 1: Crossref works/10.3390/info17040313 -> ok
+resolved metadata: year=2026 venue=Information doi=10.3390/info17040313 type=journal-article
+abstract (retrieved):
+Advanced mobile communication standards of the fifth and subsequent generations widely use beamforming technology. While many publications on this topic rely on simulation tools, some work has been dedicated to experimental testing using software-defined radio (SDR) platforms. These platforms are often expensive and require significant expertise to configure. This paper proposes a novel cost-effective method for combining a pair of dual-channel Universal Software Radio Peripheral (USRP) B210 boards into a four-element antenna array direction of arrival estimation testbed using Metronom synchronization devices. The hardware and developed software implementation is detailed, including the antenna layout and software modules, based on USRP Hardware Driver, that provide the frequency and time synchronization necessary for amplitude-phase processing. Experimental validation of the testbed using the MUltiple SIgnal Classification (MUSIC) algorithm demonstrates high stability of angle of arrival estimates, with a standard deviation not exceeding 0.4°. The algorithm achieved a resolution of 16.1° for two sources, which surpasses the half-power beamwidth of 25.6°. The theoretical significance of this work lies in the scientific validation of combining SDR devices with the precise synchronization required for beamforming. Its practical value is in enabling the experimental testing of beamforming without the need for costly multichannel SDR hardware.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: stage 1 re-decided on the fetched abstract; DoA/AoA estimation reported for a communication system or ISAC network
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

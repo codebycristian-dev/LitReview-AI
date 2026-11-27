@@ -1,0 +1,11 @@
+resolution attempt record for S1-022 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2026 identifier=10.1109/vtc2026-spring68026.2026.11756750
+record title: Feedback-Free Jamming Cognition for ISAC
+route 1: Crossref works/10.1109/vtc2026-spring68026.2026.11756750 -> ok
+route 2: OpenAlex works/doi:10.1109/vtc2026-spring68026.2026.11756750 -> abstract present
+resolved metadata: year=2026 venue=2026 IEEE 103rd Vehicular Technology Conference (VTC2026-Spring) doi=10.1109/vtc2026-spring68026.2026.11756750 type=proceedings-article
+abstract (retrieved):
+Anti-jamming design is essential for integrated sensing and communication (ISAC) systems, since malicious jamming can simultaneously degrade the sensing performance at the base station (BS) and the communication performance at the users. A key prerequisite for effective mitigation is jamming cognition, i.e., acquiring the jammer's essential parameters, including its activity, direction, and power. However, since these parameters are observed at spatially separated receivers, existing approaches typically require users to estimate their local jamming powers and feed back to the BS in real time. This process incurs substantial latency and signaling overhead, particularly under rapidly power-adaptive jamming attack. To address this issue, this paper proposes a feedback-free jamming cognition strategy tailored to ISAC. We first develop generalized likelihood ratio test (GLRT)-based detectors for the BS and users to identify jamming activity. Then, we propose a low-complexity two-dimensional direction-of-arrival (DOA) estimation method, which further enables geometric jammer localization. Finally, leveraging the estimated jammer location and a distance-based power scaling law, the BS infers the per-user jamming powers from its own estimates, thereby evaluating the user-side jamming impact without real-time feedback. Simulation results validate the accuracy and effectiveness of the proposed strategy.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

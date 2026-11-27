@@ -1,0 +1,676 @@
+                                             Multi-Modal Conditioned High-Resolution Transformer for
+                                                   Urban Electromagnetic Field Map Prediction
+
+                                             Do-Eon Kim1 , Dongryul Park2 , Seungyoung Ahn2 , Namwoo Kang2 , Seong-heum Kim3 , and
+                                                                                 Seongsin Kim3
+                                                                     1
+                                                                        Soongsil University, Seoul 06978, Republic of Korea
+                                             2
+                                                 Cho Chun Shik Graduate School of Mobility, Korea Advanced Institute of Science and Technology,
+                                                                               Daejeon 34051, Republic of Korea
+                                                 3
+                                                   Department of Intelligent Semiconductors, Soongsil University, Seoul 06978, Republic of Korea
+
+
+
+                                                   Abstract. Predicting electromagnetic field (EMF) strength in urban environments is essen-
+
+
+
+
+arXiv:2606.27671v1 [cs.CV] 26 Jun 2026
+                                                   tial for cellular network planning but computationally expensive with physics-based simu-
+                                                   lators. We propose a multi-conditioned dense prediction framework that generates 500×500
+                                                   EMF maps from building layout images and antenna configurations. Our architecture uses a
+                                                   High-Resolution Transformer (HRFormer) backbone with two complementary conditioning
+                                                   mechanisms: Feature-wise Linear Modulation (FiLM) injects scalar antenna parameters into
+                                                   all backbone stages, while cross-attention fuses 1-D radiation pattern tokens with spatial
+                                                   features at the deepest stage. We further introduce transmitter-relative spatial channels en-
+                                                   coding distance, proximity, and bearing from the antenna, enabling coordinate-consistent
+                                                   test-time augmentation (TTA) that reduces test MAE by 6.3%. To address the prediction
+                                                   difficulty imbalance across EMF maps, we design a composite loss combining masked L1,
+                                                   multi-scale structural similarity (MS-SSIM), and a focal L1 term that upweights high-signal
+                                                   pixels, outperforming individual loss components in all metrics. Our best model achieves a
+                                                   test MAE of 0.0461, a 25.2% improvement over a plain UNet baseline and 31.8% over an
+                                                   HRFormer-only baseline.
+
+                                                   Keywords: EMF prediction · multi-modal conditioning · dense prediction · radio propaga-
+                                                   tion
+
+
+                                         1       Introduction
+                                         The deployment and optimization of cellular networks requires accurate estimation of electro-
+                                         magnetic field (EMF) strength across urban areas. Traditional approaches rely on physics-based
+                                         ray-tracing simulators [1] that, while accurate, are computationally prohibitive for large-scale net-
+                                         work planning involving thousands of candidate antenna sites. This motivates the development of
+                                         fast, learned surrogates for EMF map prediction.
+                                             Recent deep learning approaches have shown promise for radio map prediction. CNN-based
+                                         methods [11, 18] treat the task as image-to-image translation from building layouts to signal
+                                         strength maps. However, these methods typically concatenate all inputs as image channels, limiting
+                                         their ability to exploit the distinct nature of different input modalities: the spatial building layout,
+                                         scalar antenna parameters (position, height, power, tilt, azimuth), and angular radiation patterns.
+                                             We propose a multi-conditioned dense prediction framework that processes each modality
+                                         through a dedicated pathway. Our key insight is that antenna parameters and radiation pat-
+                                         terns should condition the visual feature extraction rather than merely augmenting the input.
+                                         Specifically, we employ two conditioning mechanisms atop a high-resolution transformer backbone:
+
+                                          1. FiLM conditioning [17] applies learned affine transforms derived from scalar antenna pa-
+                                             rameters at every backbone stage, modulating feature responses based on transmission power,
+                                             antenna height, and beam direction.
+                                          2. Cross-attention [22] enables the deepest backbone features to attend to tokenized radiation
+                                             patterns, allowing the model to learn antenna-specific propagation characteristics.
+
+                                            Additionally, we introduce transmitter spatial channels that encode the geometric relationship
+                                         between each pixel and the antenna position, providing explicit distance and bearing information.
+2        D.-E. Kim et al.
+
+These channels enable a coordinate-consistent test-time augmentation (TTA) strategy where spa-
+tial channels are recomputed for each augmentation transform rather than naively flipped, yielding
+a 6.3% MAE reduction.
+    We validate our approach through controlled ablation studies on a dataset of 768 simulated
+urban EMF maps. Our best model achieves a test MAE of 0.0461, a 25.2% improvement over a
+plain UNet baseline and 31.8% over an HRFormer-only baseline.
+    Our contributions are as follows:
+
+    – A multi-modal conditioning architecture integrating FiLM, cross-attention, and transmitter
+      spatial channels for EMF map prediction.
+    – A composite loss combining masked L1, MS-SSIM [23], and a focal L1 term [12] that upweights
+      high-signal regions, addressing prediction difficulty imbalance across EMF maps.
+    – Coordinate-consistent TTA that properly recomputes spatial channels under geometric trans-
+      forms, achieving 6.3% MAE reduction.
+    – Controlled experiments that quantify the contribution of each component and reveal that
+      conditioning mechanism design matters more than backbone scale alone.
+
+
+2      Related Work
+
+Conventional EMF evaluation. International standards for base station EMF compliance rely
+on calculation-based methods using free-space path loss (FSPL) models [3, 4]. While simple, these
+methods are limited to line-of-sight (LoS) conditions and worst-case scenarios, making them in-
+applicable in complex urban environments. Simulation-based alternatives solve Maxwell’s equa-
+tions [9, 14] for higher accuracy, but require detailed 3-D models and prohibitive computation
+time. Measurement-based approaches [6] provide reliable evaluations in actual environments; how-
+ever, 5G densification and MIMO beam configurations drastically increase the required number of
+measurement points, making this approach increasingly impractical.
+AI-based radio map prediction. Early AI approaches predict path loss from vehicle-based
+measurements and satellite images [2, 21], but limited spatial coverage restricts generalization.
+To overcome this, CNN-based methods [8, 10, 11, 26] take building layouts and antenna locations
+as spatial inputs and predict path loss maps over entire regions. Recent work extends this to
+transformer [13] and Mamba architectures [5]. However, most approaches assume isotropic trans-
+mitters [24] and concatenate all inputs as image channels, failing to account for directional antenna
+characteristics.
+EMF prediction with directional antennas. Park et al . [16] propose a physics-informed input
+encoding for directional base station EMF prediction using a UNet. Kim et al . [7] evaluate various
+ViT architectures on the same dataset. However, both rely on standard architectures without task-
+specific conditioning: antenna parameters are concatenated as input channels rather than used to
+modulate intermediate features. Our work introduces structured multi-modal conditioning—FiLM
+for scalar antenna parameters and cross-attention for radiation patterns—that explicitly encodes
+antenna characteristics into the feature extraction process, yielding substantial accuracy gains over
+the concatenation-based approach.
+Multi-modal conditioning in vision. FiLM [17] conditions visual features via learned affine
+transforms. Cross-attention [22] provides a richer pathway by allowing spatial features to attend to
+external tokens. We combine both to condition on structurally different modalities: scalar parame-
+ters via FiLM and angular radiation patterns via cross-attention, atop an HRFormer [25] backbone
+that maintains multi-resolution features throughout [20].
+
+
+3      Method
+
+Fig. 1 overviews our framework. A 7-channel input feeds the HRFormer backbone, producing multi-
+scale features at four resolutions. FiLM modulates all stages using scalar antenna parameters;
+cross-attention at the deepest stage fuses spatial features with radiation pattern tokens. A UNet
+decoder upsamples conditioned features to produce the EMF map.
+                                                                                                                                                            Multi-Conditioned HRFormer for EMF Prediction                                                                                                                                                            3
+
+                                                                                                                                                                                                                                                                                                                                              (B * 1 * 6)
+      HRFormer                                                  (B*7*500*500)
+                                                                                                                                                                                                                                                                                        Numeric
+                                                                                                                                                                                                                                                                                        encoding
+
+                                                                                                                                  FiLM                                                                                                                                                                                                  𝐹𝑛𝑢𝑚 : (𝐵 ∗ 𝐷𝑖𝑚)
+            Stage1                                                                                                                                                                                                 𝛾: 𝐵 ∗ 𝐶1 ∗ 1 ∗ 1
+                                                                                                                                       𝐹𝑖𝑚𝑔1 : (𝐵 ∗ 𝐶1 ∗ 𝐻1 ∗ 𝑊1 )                                                                                                            𝐹𝑛𝑢𝑚1 : (𝐵 ∗ 2𝐶1 )                                              Linear layer   Stage1
+                                                                                                                                                                                                                   𝛽: 𝐵 ∗ 𝐶1 ∗ 1 ∗ 1
+
+                                                                                                                                                                      𝐹𝑜𝑢𝑡1 : 𝐹𝑖𝑚𝑔1 ∗ 𝛾 + 𝛽
+
+           Stage2                                                                                                                                                                                                  𝛾: 𝐵 ∗ 𝐶2 ∗ 1 ∗ 1
+                                                                                                                                       𝐹𝑖𝑚𝑔2 : (𝐵 ∗ 𝐶2 ∗ 𝐻2 ∗ 𝑊2 )                                                                                                            𝐹𝑛𝑢𝑚2 : (𝐵 ∗ 2𝐶2 )                                                             Stage2
+                                                                                                                                                                                                                   𝛽: 𝐵 ∗ 𝐶2 ∗ 1 ∗ 1
+
+                                                                                                                                                                      𝐹𝑜𝑢𝑡2 : 𝐹𝑖𝑚𝑔2 ∗ 𝛾 + 𝛽
+
+           Stage3                                                                                                                      𝐹𝑖𝑚𝑔3 : (𝐵 ∗ 𝐶3 ∗ 𝐻3 ∗ 𝑊3 )                                                 𝛾: 𝐵 ∗ 𝐶3 ∗ 1 ∗ 1                                          𝐹𝑛𝑢𝑚3 : (𝐵 ∗ 2𝐶3 )                                                             Stage3
+                                                                                                                                                                                                                   𝛽: 𝐵 ∗ 𝐶3 ∗ 1 ∗ 1
+
+                                                                                                                                                                      𝐹𝑜𝑢𝑡3 : 𝐹𝑖𝑚𝑔3 ∗ 𝛾 + 𝛽                                                                                    𝐹𝑛𝑢𝑚4 : (𝐵 ∗ 2𝐶4 )                                                             Stage4
+
+           Stage4                                                                                                                      𝐹𝑖𝑚𝑔4 : (𝐵 ∗ 𝐶4 ∗ 𝐻4 ∗ 𝑊4 )
+                                                                                                                                                                                                                                                                                                                                   Pattern encoding
+                                                                                                                                          𝐹𝑜𝑢𝑡4 : 𝐹𝑖𝑚𝑔4 ∗ 𝛾 + 𝛽
+Decoder                                                                                                                                                                                                             Cross-Attention
+
+
+                𝐹𝑜𝑢𝑡 1 , 𝐹𝑜𝑢𝑡 2 , 𝐹𝑜𝑢𝑡 3 , 𝐹𝑓𝑖𝑛𝑎𝑙
+                                                                                                                                                                          ⇒ 𝐾: 𝐵 ∗ 90 ∗ 𝐶4                                                                                                                                                                   + P.E
+                                                                                                  𝐹𝑓𝑖𝑛𝑎𝑙 :                                                    Q:                                                                                                 𝐹𝑝𝑎𝑡 : 𝐵 ∗ 𝐶4 ∗ 90
+          𝐹𝑓𝑖𝑛𝑎𝑙 부 터 upsampling 후 이전 단계와concat                                                                                                                                                                                                                                                                                                               + Circular
+                                                                                                  (𝐵 ∗ 𝐶4 ∗ 𝐻4 ∗ 𝑊4 )                                  (𝐵, 𝐻4 ∗ 𝑊4 , 𝐶4 )                                                                                      => 𝐹𝑝𝑎𝑡 : 𝐵 ∗ 90 ∗ 𝐶4                                                                         padding
+               Conv layer로 500x500으로 복원
+                                                                                                                                                                                                  ⇒ V: 𝐵 ∗ 90 ∗ 𝐶4
+
+
+
+
+Fig. 1: Overview of the proposed framework. (a) A 7-channel input (building layout + Tx spatial channels)
+is processed by the HRFormer backbone. (b) FiLM injects scalar antenna parameters (γ, β) at all four
+stages. (c) Cross-attention at Stage 4 fuses spatial features with 90 pattern tokens from 360◦ radiation
+patterns. (d) UNet decoder with skip connections produces the 500×500 EMF map.
+
+
+
+3.1       Problem Formulation
+
+Given a 2-D building layout B ∈ RH×W , antenna parameters a=[x, y, z, δ, p, ϕ] ∈ R6 (position,
+height, downtilt, power, azimuth), and radiation patterns rh , rv ∈ R360 , we predict a dense EMF
+map ŷ ∈ RH×W by learning fθ : (B, a, rh , rv ) 7→ ŷ.
+
+
+3.2       Input Representation
+
+The network input X0 ∈ RH×W ×7 concatenates the building layout with transmitter-relative
+spatial channels. The first two channels encode building geometry (exterior walls and interior
+regions), the third encodes a beam coverage polygon constructed from the antenna position and
+azimuth angle, indicating the approximate main-lobe coverage sector. The remaining four encode
+the relationship between pixel (u, v) and transmitter (ut , vt ). Let ∆u = u−ut , ∆v = v−vt :
+
+                                 D &= \tfrac {\sqrt {\Delta u^2 + \Delta v^2}}{d_{\max }}, & G &= \exp \!\bigl ({-}\tfrac {\Delta u^2 + \Delta v^2}{2\sigma ^2}\bigr ), \label {eq:dist} \\ S &= \sin \!\bigl (\mathrm {atan2}(\Delta v, \Delta u)\bigr ), & C &= \cos \!\bigl (\mathrm {atan2}(\Delta v, \Delta u)\bigr ), \label {eq:sin}
+                                                                                                                                                                                                                                                                                                                                                                 (2)
+                √
+where dmax = H 2 normalizes distance to [0, 1] and σ=30 controls the Gaussian proximity width.
+These channels provide explicit spatial priors about signal attenuation, antenna proximity, and
+propagation direction. Fig. 2 visualizes all seven channels for a representative sample.
+
+
+3.3       Backbone
+
+We use HRFormer [25], which maintains four parallel branches at progressively lower resolutions.
+For 500×500 input, the branches produce features at resolutions H/4 through H/32 with dimen-
+sions (C1 , . . . , C4 ). We evaluate Small (32–256) and Base (78–624) channel variants.
+4         D.-E. Kim et al.
+
+     Building        Building                 Beam                                           Distance                                             Gaussian                                               Bearing              Bearing   Ground
+    (blue ch.)     (green ch.)               polygon                                          D(u, v)                                              G(u, v)                                                sin                  cos       truth
+
+
+
+
+             Building layout + beam                                                                                                                                                   Transmitter spatial channels
+
+Fig. 2: Input channel visualization. The first three channels encode building geometry and beam coverage;
+the remaining four encode transmitter-relative spatial priors (distance, proximity, and directional bearing).
+
+
+
+3.4     FiLM Conditioning
+
+To condition feature extraction on antenna parameters, we apply Feature-wise Linear Modulation
+(FiLM) [17] at each backbone stage. A two-layer MLP gs maps the antenna parameter vector
+a ∈ R6 to per-channel scale and shift parameters:
+
+                                                   (\boldsymbol {\gamma }_s, \boldsymbol {\beta }_s) = g_s(\mathbf {a}), \quad \tilde {F}_s = \boldsymbol {\gamma }_s \odot F_s + \boldsymbol {\beta }_s, \label {eq:film}                       (3)
+
+where Fs ∈ RNs ×Cs is the feature map at stage s and ⊙ denotes channel-wise multiplication. FiLM
+is applied at all four stages (s ∈ {1, 2, 3, 4}), allowing the network to adapt feature responses from
+early texture-level to late semantic-level representations based on transmission parameters.
+
+
+3.5     Radiation Pattern Cross-Attention
+
+Radiation patterns encode antenna-specific directional gain characteristics that cannot be ade-
+quately captured by scalar conditioning alone. We first tokenize the 360◦ pattern into M = 90
+tokens using a 1-D CNN encoder Ep that groups every 4 degrees:
+
+                                                                                          T = E_p(\mathbf {r}) \in \mathbb {R}^{M \times d_p},                                                                                                   (4)
+
+where r = [rh ; rv ] ∈ R720 concatenates both patterns and dp = C4 matches the deepest stage
+channel dimension.
+   At stage 4, spatial features serve as queries and pattern tokens as keys/values in a standard
+transformer decoder:
+
+                      Q = XW_Q, \; K = TW_K, \; V = TW_V, \; X' = X + \mathrm {softmax}\!\left (\frac {QK^\top }{\sqrt {d_k}}\right )V, \label {eq:crossattn}                                                                                    (5)
+
+where X ∈ RN4 ×C4 with N4 = 256 spatial tokens at 16 × 16 resolution. We use 8 attention heads
+and 2 transformer decoder layers.
+
+
+3.6     Decoder
+
+A UNet-style decoder [19] progressively upsamples the conditioned features using skip connections
+from the backbone. Five decoder stages progressively recover the full spatial resolution: three
+stages fuse upsampled features with backbone skip connections from stages 3, 2, and 1, while two
+additional stages upsample without skip connections to reach the target resolution. The final 1×1
+convolution with ReLU activation produces the predicted EMF map ŷ ∈ R500×500 (center-cropped
+from the padded backbone output).
+
+
+3.7     Loss Function
+
+We use a composite loss combining three complementary objectives:
+
+                                                    \mathcal {L} = \mathcal {L}_{\ell _1} + \lambda _{\text {ms}} \mathcal {L}_{\text {MS-SSIM}} + \lambda _f \mathcal {L}_{\text {Focal-}\ell _1}, \label {eq:loss}                             (6)
+                                                                                                                   Multi-Conditioned HRFormer for EMF Prediction                                                                    5
+
+with λms = 2.0 and λf = 0.25.
+   The masked L1 loss operates only on outdoor pixels Ω (excluding building interiors):
+
+                                                                              \mathcal {L}_{\ell _1} = \frac {1}{|\Omega |} \sum _{u \in \Omega } |\hat {y}_u - y_u|.                                                              (7)
+
+
+    The MS-SSIM loss [23] captures perceptual structural similarity at multiple scales. Inspired by
+the focal weighting idea of [12], our Focal L1 loss reweights pixel errors to emphasize high-signal
+regions where prediction accuracy is most critical:
+
+                     \mathcal {L}_{\text {Focal-}\ell _1} = \frac {1}{|\Omega |} \sum _{u \in \Omega } w_u \cdot |\hat {y}_u - y_u|, \quad w_u = \gamma \!\cdot \! \bigl (y_u / y_{\max }\bigr )^q + 1,                            (8)
+
+
+where q=0.5 controls the focusing strength, γ=2.0 scales the dynamic range of the weights, and
+ymax normalizes targets to [0, 1]. The additive constant ensures a minimum weight of 1 for all
+pixels.
+
+
+3.8   Coordinate-Consistent Test-Time Augmentation
+
+Standard flip-based TTA naively transforms all input channels identically. However, our transmitter
+spatial channels (Sec. 3.2) encode absolute geometric relationships that must be recomputed—not
+simply flipped—under spatial transforms.
+    For each augmentation t ∈ T = {Id, H-flip, V-flip, HV-flip}, we: (1) transform the building
+layout B (t) = t(B), (2) transform the antenna coordinates a(t) (flipping x → W −x or y → H−y
+and adjusting azimuth), (3) recompute spatial channels D(t) , G(t) , S (t) , C (t) from the transformed
+coordinates. The final prediction averages over inverse-transformed outputs:
+
+                                                                       \hat {\mathbf {y}}_{\text {TTA}} = \frac {1}{|\mathcal {T}|} \sum _{t \in \mathcal {T}} t^{-1}\!\left (\hat {\mathbf {y}}^{(t)}\right ). \label {eq:tta}    (9)
+
+
+
+4     Experiments
+
+4.1   Dataset and Setup
+
+We use a dataset of 768 simulated EMF maps at 3.5 GHz (5G NR n78 band) generated by a
+commercial radio propagation simulator. Each sample consists of a 500 × 500 pixel urban area
+(∼1 m/pixel) containing a building layout image, antenna configuration parameters, radiation pat-
+tern files, and the corresponding ground-truth EMF strength map. The dataset covers 256 distinct
+building layouts with 3 antenna configurations each (varying azimuth, downtilt, and power).
+     We split the 768 samples randomly (seed=42) into 614 training, 76 validation, and 78 test
+samples. Note that the same building layout may appear in multiple splits with different antenna
+configurations; this reflects realistic deployment where the same area is served by different base
+stations. Training data is augmented with horizontal, vertical, and combined flips (4×), yielding
+2,456 effective training samples. Augmented samples have their antenna coordinates and azimuth
+angles transformed consistently.
+     All models are trained for 200 epochs with AdamW [15] optimizer, linear warmup (5 epochs)
+followed by cosine annealing, batch size of 4 (or 8 where noted), and gradient clipping at 1.0.
+Mixed precision training (FP16) is used where numerically stable. EMF maps are normalized to
+[0, 1] (mapping simulator output to grayscale intensity). The primary evaluation metric is Mean
+Absolute Error (MAE) computed only on outdoor pixels (excluding building interiors). We ad-
+ditionally report RMSE, SSIM, and Hotspot IoU (intersection-over-union of the top-5% signal
+strength regions).
+6      D.-E. Kim et al.
+
+Table 1: Test set results on 78 samples. All metrics computed on outdoor pixels only. Backbone: S =
+HRFormer-Small, B = HRFormer-Base. Best in each column is bold.
+
+           Method           Conditioning      Backbone MAE↓ RMSE↓ SSIM↑ IoU↑ ms
+           Plain UNet   None                    UNet    0.0616 0.0877 0.9175 0.326 7.6
+           HRFormer+Reg None                     S      0.0676 0.1038 0.8907 0.300 15.4
+           Ours (L1 only)   FiLM+CA              S     0.0606 0.0920 0.9069 0.412 —
+           Ours             FiLM(1-3)+CA(4)      S     0.0546 0.0748 0.9388 0.423 —
+           Ours             FiLM(all)+CA(4)      S     0.0533 0.0722 0.9425 0.406 —
+           Ours             FiLM(all)+CA(4)      B     0.0492 0.0665 0.9490 0.413 19.8
+           Ours (best)      FiLM(all)+CA(4)      B     0.0461 0.0670 0.9480 0.406 19.8
+           Ours + TTA       FiLM(all)+CA(4)      B     0.0461     —       —      —   79.2
+
+
+
+4.2   Baseline Models
+
+We compare against two baselines representing standard approaches:
+Plain UNet. A standard 4-level UNet encoder-decoder [19] with no conditioning mechanisms.
+Antenna parameters and radiation patterns are converted to spatial maps via MLPs and concate-
+nated with the building layout (6 channels total, 35.0M parameters). This follows the architecture
+of prior CNN-based EMF prediction work [16].
+HRFormer + Regressor. An HRFormer-Small backbone with a simple progressive-upsampling
+regressor [7]. The same 6-channel input concatenation strategy is used. Only the finest-resolution
+branch output is passed to the regressor (8.4M parameters). Neither FiLM conditioning nor cross-
+attention is applied.
+    Both baselines use L1 loss and identical data splits for fair comparison.
+
+
+4.3   Main Results
+
+Tab. 1 presents the test set evaluation across all key model variants. Our best single-model result
+achieves a test MAE of 0.0461, representing a 25.2% reduction from the UNet baseline and 31.8%
+from the HRFormer baseline. SSIM improves from 0.918/0.891 to 0.949, indicating better structural
+fidelity in the predicted EMF maps.
+Hotspot localization. Beyond pixel-level accuracy, the Hotspot IoU metric reveals how well
+each model localizes high-signal regions—a critical requirement for network coverage planning.
+Baselines without conditioning (UNet: 0.326, HRFormer+Reg: 0.300) lag substantially behind all
+conditioned variants (0.406–0.423), demonstrating that FiLM and cross-attention help the model
+capture antenna-specific propagation hotspots.
+Inference speed. On an RTX 5090 GPU, our full model runs at 19.8 ms per sample—roughly
+50 predictions per second. Even with 4-fold TTA (∼80 ms), inference remains orders of magnitude
+faster than physics-based simulation. The UNet baseline is faster (7.6 ms) but at significantly lower
+accuracy.
+
+
+4.4   Qualitative Results
+
+Fig. 3 provides a side-by-side comparison of predictions from three models across four diverse test
+samples. The plain UNet produces blurred predictions with substantial errors around building
+boundaries. The HRFormer baseline (without conditioning) captures spatial structure but fails to
+adapt to antenna-specific propagation patterns. Our conditioned model generates the sharpest pre-
+dictions with errors concentrated only at building edges where diffraction effects are most complex.
+
+
+4.5   Ablation Studies
+
+We conduct four rounds of ablation experiments, each building on the best configuration from the
+previous round.
+                                               Multi-Conditioned HRFormer for EMF Prediction           7
+
+      Ground Truth               Plain UNet                HRFormer+Reg                Ours
+
+
+
+
+                                          0.0888                   0.0865                     0.0464
+
+
+
+
+                                          0.0933                   0.0798                     0.0632
+
+
+
+
+                                          0.0736                   0.0693                     0.0361
+
+
+
+
+                                          0.1378                   0.1292                     0.0358
+
+
+         0.0             0.2             0.4                0.6           0.8           1.0
+                                       Normalized Field Strength
+
+Fig. 3: Prediction comparison across four test samples (rows) with different antenna azimuths. Columns:
+ground truth, plain UNet, HRFormer baseline (no conditioning), and our model. Per-sample MAE shown
+in corners.
+
+
+
+
+Round 1: Loss function (Tab. 2). Starting from the full conditioning architecture (FiLM + cross-
+attention, HRFormer-Small), we compare loss formulations. The combined loss (L1 + MS-SSIM +
+Focal L1) consistently outperforms individual components, with constant weighting preferred over
+cosine scheduling.
+Round 2: Conditioning architecture (Tab. 3). Using the best loss, we vary FiLM and cross-
+attention stage assignments. Extending FiLM to all four stages yields the best result, while adding
+cross-attention to stage 3 provides marginal improvement at the cost of numerical instability re-
+quiring FP32 training.
+Round 3: Backbone capacity (Tab. 4). Scaling from HRFormer-Small to HRFormer-Base yields
+a substantial improvement (0.0588 → 0.0559). Applying masked loss causes training divergence due
+to numerical instability in the MS-SSIM computation on sparse masked regions, while reducing
+batch size from 8 to 4 slightly degrades performance.
+Round 4: Learning rate tuning (Tab. 5). Fine-tuning the learning rate and weight decay
+for the larger HRFormer-Base backbone yields the overall best configuration: lrhead = 3 × 10−4 ,
+lrbackbone = 1×10−5 , weight decay 0.02.
+8        D.-E. Kim et al.
+
+    Table 2: Round 1 — Loss ablation. All use HRFormer-Small with FiLM(1-3)+CA(4), batch size 4.
+
+                            Loss function                          Val MAE↓
+                            L1 only                                  0.062
+                            L1 + Focal L1 (cosine schedule)          0.060
+                            L1 + MS-SSIM (λ=2.0, constant)           0.059
+                            L1 + MS-SSIM + Focal (constant)         0.0575
+                            L1 + MS-SSIM → Focal (cosine)            0.060
+
+            Table 3: Round 2 — Architecture ablation. Best loss from Round 1, batch size 8.
+
+                                Conditioning                    Val MAE↓
+                                FiLM only (no CA, no spatial)     0.065
+                                FiLM(1,2,3) + CA(4)               0.061
+                                FiLM(1,2,3) + CA(3,4)             0.060
+                                FiLM(1,2,3,4) + CA(4)            0.0588
+                                FiLM(1,2,3,4) + CA(3,4)           0.059
+
+
+
+4.6    Test-Time Augmentation Analysis
+Tab. 6 shows the effect of coordinate-consistent TTA. Recomputing spatial channels from trans-
+formed antenna coordinates (rather than naively flipping them) is critical: our coordinate-consistent
+approach yields a 6.3% MAE reduction for the HRFormer-Base model. Naive flipping, which ap-
+plies geometric transforms to precomputed spatial channels without recomputing them from the
+transformed antenna position, produces inconsistent distance and bearing information that can
+degrade rather than improve predictions.
+
+4.7    Where Does Conditioning Help?
+To understand whether our conditioning modules capture physically meaningful patterns, we vi-
+sualize their internal representations and analyze where prediction errors are reduced.
+FiLM conditioning effect. Fig. 4 visualizes FiLM modulation at each backbone stage. Early
+stages show near-uniform γ/β while deeper stages develop selective channel amplification, indicat-
+ing progressive specialization from texture to propagation semantics. The difference maps reveal
+that FiLM amplifies features in the main-lobe direction and suppresses shadow regions, consistent
+with directional antenna radiation physics.
+    Quantitatively, we partition outdoor pixels by distance from the transmitter. Near the antenna
+(<150 px), our model reduces MAE by 52.4% (0.103→0.049), compared to 44.1% in far regions.
+This indicates that the transmitter spatial channels and FiLM conditioning provide the strongest
+benefit where geometric relationships between the antenna and surrounding buildings matter most.
+In hotspot regions (top-5% signal strength), improvement is 24.9% (0.068→0.051), while non-
+hotspot regions improve by 47.3%—suggesting the model substantially reduces background noise
+while maintaining hotspot fidelity.
+    Fig. 5 shows spatial attention patterns from the cross-attention module across samples with
+different antenna azimuths. The spatial maps (bottom) indicate which image regions draw most
+from the radiation pattern tokens, revealing that the model learns to attend to propagation-relevant
+areas rather than uniformly distributing attention.
+
+4.8    Model Complexity
+Tab. 7 summarizes model sizes and inference times. Our full model (59.3M parameters) is larger
+than the baselines but provides substantially better accuracy. The conditioning modules (FiLM +
+cross-attention) add minimal overhead: comparing the HRFormer+Reg baseline (8.4M, 15.4 ms)
+with our full model (59.3M, 19.8 ms), the increased inference time is primarily due to the larger
+HRFormer-Base backbone rather than the conditioning modules themselves.
+                                                Multi-Conditioned HRFormer for EMF Prediction    9
+
+     Table 4: Round 3 — Backbone and training ablation. Based on best Round 2 configuration.
+
+                     Variant                      Val MAE↓ Val RMSE Val SSIM
+                     HRFormer-Small, bs=8    0.0588             —          —
+                     HRFormer-Base, bs=4 0.0559               0.0728     0.9409
+                     + masked loss        0.44 (failed)         —          —
+                     Small, bs=4             0.0568           0.0767     0.9330
+
+                   Table 5: Round 4 — Learning rate tuning on HRFormer-Base.
+
+                                lrhead   lrbb     Weight decay Val MAE↓
+                               1×10 −4
+                                      1×10  −5
+                                                      0.05      0.0559
+                               3×10−4 1×10−5          0.05      0.0572
+                               3×10−4 1×10−5          0.02      0.0548
+                               2×10−4 5×10−6          0.05      0.0550
+
+
+
+5   Discussion
+Why multi-modal conditioning matters. The progression from baselines through our ablation
+rounds reveals that simply increasing model capacity is insufficient—the way different modalities
+are integrated is crucial. The UNet baseline (35.0M parameters) achieves 0.0616 MAE and 0.326
+Hotspot IoU, while our conditioned model (59.3M) reaches 0.0461 MAE and 0.406 IoU. The spatial
+error analysis (Sec. 4.7) provides direct evidence: our model improves most near the transmitter
+(52.4% MAE reduction) where spatial channels provide explicit geometric priors.
+Physics-informed input design. The transmitter spatial channels encode fundamental physics
+priors: signal attenuation increases with distance, and propagation is directionally anisotropic.
+Making these priors explicit frees the network to learn complex effects (diffraction, scattering,
+multi-path) rather than re-discovering basic geometric relationships from data alone.
+Limitations. Our dataset contains 768 samples from a single city topology at 3.5 GHz, and we
+use simulated rather than measured ground truth. The random split allows the same building
+layout to appear in training and testing (with different antenna configurations), so the reported
+metrics reflect within-topology generalization rather than cross-topology transfer. Generalization
+to different urban morphologies, frequency bands, and real-world measurements remains to be
+validated. The current approach handles 2-D propagation maps and does not model 3-D effects such
+as vertical signal variation across building floors. Future work should incorporate larger and more
+diverse datasets, including real-world measurements, and extend the approach to 3-D prediction.
+10             D.-E. Kim et al.
+
+
+Table 6: TTA results on the test set (78 samples). Coordinate-consistent TTA recomputes spatial channels
+for each augmentation.
+
+                                              Model                        Baseline MAE +TTA MAE Improvement
+                                              HRFormer-Base                     0.04919             0.04609                 −6.3%
+                                              Best config                       0.04996             0.04698                 −6.0%
+                                              HRFormer-Small                    0.05063             0.04881                 −3.6%
+
+
+                           Stage 1 (78 ch)                         Stage 2 (156 ch)                     Stage 3 (312 ch)                               Stage 4 (624 ch)
+           2                                  (scale)      2                                    2                                         2
+           1                                  (shift)      1                                    1                                         1
+     /     0                                               0                                    0                                         0
+           1                                               1                                    1                                         1
+           2                                               2                                    2                                         2
+                 0           20        40     60               0      50         100      150       0     100         200       300           0          200      400         600
+                                Before FiLM                            After FiLM                              sample 0                                     sample 1
+
+
+                 Stage 1
+
+
+
+                                Before FiLM                            After FiLM                              sample 0                                     sample 1
+
+
+                 Stage 4
+
+
+
+Fig. 4: FiLM conditioning analysis. Top: γ/β distributions per stage showing increasing selectivity at
+deeper stages. Bottom: before/after FiLM activation maps and per-sample difference—FiLM amplifies
+main-lobe features and suppresses shadow regions.
+
+
+                                             az=5°                              az=94°                        az=120°                                  az=217°
+
+
+                           GT + Tx
+                           position
+
+
+
+                     0.0125
+                                                            0.0125
+                                                        Azimuth                          Azimuth                        Azimuth                                  Azimuth
+                     0.0100                                                                  0.010                          0.0100
+                                                            0.0100
+     Pattern angle
+                                                                                             0.008                            0.0075
+                     0.0075                                 0.0075                           0.006
+       attention
+                     0.0050                                 0.0050                                                            0.0050
+                                                                                             0.004
+                     0.0025                                 0.0025                           0.002                            0.0025
+                     0.0000                                 0.0000                           0.000                            0.0000
+                                  0     90    180       270 360 0          90    180     270 360 0       90     180     270       360 0           90      180    270    360
+
+
+
+                            Spatial
+                           attention
+
+
+
+Fig. 5: Cross-attention analysis across four antenna azimuths. Top: GT with transmitter (star). Middle:
+attention weight per pattern angle (dashed = azimuth). Bottom: spatial attention overlaid on GT.
+                                      Multi-Conditioned HRFormer for EMF Prediction       11
+
+
+
+
+Table 7: Model complexity comparison. Inference measured on RTX 5090 with batch size 1.
+
+                 Model             Parameters Inference (ms) Test MAE
+                 Plain UNet          35.0M         7.6       0.0616
+                 HRFormer+Reg        8.4M         15.4       0.0676
+                 Ours (HRF-Base)     59.3M        19.8       0.0461
+12      D.-E. Kim et al.
+
+6    Conclusion
+We presented a multi-conditioned dense prediction framework for urban EMF map prediction
+that integrates building layouts, antenna parameters, and radiation patterns through dedicated
+conditioning pathways. FiLM modulation injects scalar parameters at every backbone stage, cross-
+attention fuses angular radiation patterns with spatial features, and transmitter spatial channels
+provide explicit geometric priors. A composite loss combining masked L1, MS-SSIM, and focal L1
+addresses the prediction difficulty imbalance across EMF maps. Through controlled experiments,
+we demonstrate that each component contributes meaningful improvements, and that conditioning
+mechanism design matters more than backbone scale alone, culminating in a 25–32% MAE reduc-
+tion over standard baselines. Coordinate-consistent TTA provides an additional 6% improvement
+by properly handling spatial channel recomputation under geometric transforms.
+
+
+References
+ 1. 3GPP: 3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz. 3GPP Technical
+    Report (2020)
+ 2. Cheng, H., Ma, S., Lee, H.: CNN-based mmwave path loss modeling for fixed wireless access in suburban
+    scenarios. IEEE Antennas and Wireless Propagation Letters 19(10) (2020)
+ 3. ITU-T: Mitigation techniques to limit human exposure to EMFs in the vicinity of radiocommunication
+    stations (2020)
+ 4. ITU-T: Measurement of radio frequency electromagnetic fields to determine compliance with human
+    exposure limits when a base station is put into service (2021)
+ 5. Jia, H., et al.: Radiomamba: Breaking the accuracy-efficiency trade-off in radio map construction via
+    a hybrid mamba-unet. IEEE Transactions on Network Science and Engineering (2025)
+ 6. Kapetanakis, T.N., et al.: Assessment of radiofrequency exposure in the vicinity of school environments
+    in crete island, south greece. Applied Sciences 12(9) (2022)
+ 7. Kim, D., et al.: Estimation of electromagnetic field strength: Experiments using vision transformers.
+    IEEE Access 13 (2025)
+ 8. Krijestorac, E., et al.: Agile radio map prediction using deep learning. In: ICASSP (2023)
+ 9. Lala, A., et al.: Modeling of radio base stations with the numerical FDTD method, for the electromag-
+    netic field evaluation. In: EIDWT (2018)
+10. Lee, J.H., Molisch, A.F.: A scalable and generalizable pathloss map prediction. IEEE Transactions on
+    Wireless Communications 23(11) (2024)
+11. Levie, R., Yapar, Ç., Kutyniok, G., Caire, G.: Radiounet: Fast radio map estimation with convolutional
+    neural networks. IEEE Transactions on Wireless Communications (2021)
+12. Lin, T.Y., Goyal, P., Girshick, R., He, K., Dollár, P.: Focal loss for dense object detection. In: ICCV
+    (2017)
+13. Liu, K., et al.: Paying deformable attention to sparse spatial observations for deep radio map estimation.
+    IEEE Transactions on Cognitive Communications and Networking (2025)
+14. Lodato, F., et al.: Ray tracing tools assessment for the evaluation of EMF levels generated by 5G NR
+    systems: An overview. In: IEEE International Symposium on Measurements Networking (MN) (2024)
+15. Loshchilov, I., Hutter, F.: Decoupled weight decay regularization. In: ICLR (2019)
+16. Park, D., et al.: 5G base station electromagnetic field strength estimation method in complex hotspot
+    area using deep learning. In: IEEE EMC+SIPI (2024)
+17. Perez, E., Strub, F., de Vries, H., Dumoulin, V., Courville, A.: Film: Visual reasoning with a general
+    conditioning layer. In: AAAI (2018)
+18. Ratnam, V.V., Chen, H., Pawar, S., Zhang, B., Zhang, C.J., Kim, Y.J., Lee, S., Cho, M., Yoon, S.R.:
+    Fadenet: Deep learning-based mm-wave large-scale channel fading prediction and its applications. IEEE
+    Access (2020)
+19. Ronneberger, O., Fischer, P., Brox, T.: U-net: Convolutional networks for biomedical image segmen-
+    tation. In: MICCAI (2015)
+20. Sun, K., Xiao, B., Liu, D., Wang, J.: Deep high-resolution representation learning for visual recognition.
+    TPAMI (2019)
+21. Thrane, J., Zibar, D., Christiansen, H.L.: Model-aided deep learning method for path loss prediction
+    in mobile communication systems at 2.6 GHz. IEEE Access 8 (2020)
+22. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, Ł., Polosukhin,
+    I.: Attention is all you need. In: NeurIPS (2017)
+23. Wang, Z., Simoncelli, E.P., Bovik, A.C.: Multiscale structural similarity for image quality assessment.
+    In: Asilomar Conference on Signals, Systems and Computers (2003)
+                                               Multi-Conditioned HRFormer for EMF Prediction            13
+
+24. Yapar, Ç., Levie, R., Kutyniok, G., Caire, G.: Dataset of pathloss and ToA radio maps with localization
+    application. arXiv preprint arXiv:2212.11777 (2022)
+25. Yuan, Y., Fu, R., Huang, L., Lin, W., Zhang, C., Chen, X., Wang, J.: Hrformer: High-resolution vision
+    transformer for dense prediction. In: NeurIPS (2021)
+26. Zhang, X., et al.: Cellular network radio propagation modeling with deep convolutional neural networks.
+    In: ACM SIGKDD (2020)
+

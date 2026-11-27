@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-696",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/sp54263.2024.00025?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:53Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/sp54263.2024.00025",
+  "title": "MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption"
+ },
+ "extracted": {
+  "authors": [
+   "Luo, Jun",
+   "Cao, Hangcheng",
+   "Jiang, Hongbo",
+   "Yang, Yanbing",
+   "Chen, Zhe"
+  ],
+  "title": "MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption",
+  "year": "2024",
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "volume": "",
+  "issue": "",
+  "pages": "2812-2830",
+  "doi": "10.1109/sp54263.2024.00025",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4402263879",
+   "doi": "https://doi.org/10.1109/sp54263.2024.00025",
+   "title": "MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption",
+   "display_name": "MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "2812",
+    "last_page": "2830"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    },
+    {
+     "author": {
+      "display_name": "Hangcheng Cao"
+     },
+     "raw_author_name": "Hangcheng Cao"
+    },
+    {
+     "author": {
+      "display_name": "Hongbo Jiang"
+     },
+     "raw_author_name": "Hongbo Jiang"
+    },
+    {
+     "author": {
+      "display_name": "Yanbing Yang"
+     },
+     "raw_author_name": "Yanbing Yang"
+    },
+    {
+     "author": {
+      "display_name": "Zhe Chen"
+     },
+     "raw_author_name": "Zhe Chen"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Symposium on Security and Privacy (S&P)",
+     "id": "https://openalex.org/S4210233669"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4402263879",
+    "doi": "https://doi.org/10.1109/sp54263.2024.00025"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4402263879",
+  "doi": "https://doi.org/10.1109/sp54263.2024.00025",
+  "title": "MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption",
+  "display_name": "MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "2812",
+   "last_page": "2830"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   },
+   {
+    "author": {
+     "display_name": "Hangcheng Cao"
+    },
+    "raw_author_name": "Hangcheng Cao"
+   },
+   {
+    "author": {
+     "display_name": "Hongbo Jiang"
+    },
+    "raw_author_name": "Hongbo Jiang"
+   },
+   {
+    "author": {
+     "display_name": "Yanbing Yang"
+    },
+    "raw_author_name": "Yanbing Yang"
+   },
+   {
+    "author": {
+     "display_name": "Zhe Chen"
+    },
+    "raw_author_name": "Zhe Chen"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Symposium on Security and Privacy (S&P)",
+    "id": "https://openalex.org/S4210233669"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4402263879",
+   "doi": "https://doi.org/10.1109/sp54263.2024.00025"
+  }
+ }
+}

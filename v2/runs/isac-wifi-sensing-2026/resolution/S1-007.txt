@@ -1,0 +1,11 @@
+resolution attempt record for S1-007 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2026 identifier=10.1109/csrswtc71154.2026.11669568
+record title: RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation
+route 1: Crossref works/10.1109/csrswtc71154.2026.11669568 -> ok
+route 2: OpenAlex works/doi:10.1109/csrswtc71154.2026.11669568 -> abstract present
+resolved metadata: year=2026 venue=2026 Cross Strait Radio Science and Wireless Technology Conference (CSRSWTC) doi=10.1109/csrswtc71154.2026.11669568 type=proceedings-article
+abstract (retrieved):
+As 6G evolves, Integrated Sensing and Communication (ISAC) has become a core paradigm, where high-precision Direction-of-Arrival (DOA) estimation underpins spatial multiplexing, localization, and beam tracking. However, strong direct-path interference causes severe feature space distortion and "power masking", making weak target echoes hard to extract. Conventional subspace-based and array optimization methods assume comparable signal powers, failing to eliminate interference leakage at high Interference-to-Noise Ratios (INR). To address this issue, this paper adopts Reconfigurable Intelligent Surface (RIS) technology and proposes a task-driven spatial coding scheme for robust DOA estimation. Built upon matrix lifting and semidefinite relaxation (SDR), the developed framework jointly optimizes RIS phase responses to form deep nulls toward interference, realizing physical-layer interference mitigation at the RF front end. Simulations show that the proposed method resolves target masking and significantly reduces DOA estimation RMSE under 40 dB INR, which verifies its strong robustness in complex electromagnetic environments.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

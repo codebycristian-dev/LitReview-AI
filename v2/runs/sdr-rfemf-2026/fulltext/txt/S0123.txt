@@ -1,0 +1,745 @@
+                                                                                                                        TYPE Original Research
+                                                                                                                        PUBLISHED 21 October 2025
+                                                                                                                        DOI 10.3389/fcomp.2025.1698914
+
+
+
+
+                                                    Adaptive graph-theoretic
+OPEN ACCESS                                         localization of radiation sources
+                                                    via real-time density-aware
+EDITED BY
+Zhou Zhou,
+Changsha University, China
+
+REVIEWED BY
+Pengbin Guo,
+                                                    clustering for IoT
+Chinese Academy of Sciences (CAS), China
+Zhongsheng Wang,
+Xi’an Technological University, China               Wei Chen, ZiSen Qi, Lei Jiang, QingWei Meng and Hua Xu*
+*CORRESPONDENCE
+                                                    Information and Navigation School, Air Force Engineering University, Xi’an, China
+Hua Xu
+  xu.hua@139.com
+
+RECEIVED 04 September 2025
+ACCEPTED 03 October 2025
+                                                    The increasing complexity of Internet of Things and modern battleﬁeld
+PUBLISHED 21 October 2025                           electromagnetic environments poses signiﬁcant challenges to radiation source
+CITATION                                            localization, especially under electronic countermeasures, cross-density
+Chen W, Qi Z, Jiang L, Meng Q and Xu H              distributions, and iterative data updates. Existing methods based on ﬁxed-
+(2025) Adaptive graph-theoretic localization
+                                                    parameter clustering or single geometric discrimination often fail to handle
+of radiation sources via real-time
+density-aware clustering for IoT.                   localization divergence caused by dynamic density variations. To overcome this
+Front. Comput. Sci. 7:1698914.                      limitation, this paper proposes an adaptive graph-theoretic localization method
+doi: 10.3389/fcomp.2025.1698914
+                                                    via real-time density-aware clustering, integrating dynamic density clustering,
+COPYRIGHT                                           probabilistic model veriﬁcation, and graph clique analysis. This approach enables
+© 2025 Chen, Qi, Jiang, Meng and Xu. This is
+an open-access article distributed under the
+                                                    real-time discrimination of potential noise during data density ﬂuctuations and
+terms of the Creative Commons Attribution           reconstructs trusted subsets for radiation source localization. During the
+License (CC BY). The use, distribution or           dynamic clustering stage, an adaptive Density-Based Spatial Clustering of
+reproduction in other forums is permitted,
+provided the original author(s) and the
+                                                    Applications with Noise (DBSCAN) algorithm is employed to rapidly separate
+copyright owner(s) are credited and that the        preliminary the potential noise from target clusters. Subsequently, Gaussian
+original publication in this journal is cited, in   Mixture Model (GMM) is utilized for the secondary partitioning of ambiguous
+accordance with accepted academic practice.
+No use, distribution or reproduction is
+                                                    clusters, enhancing the accuracy of target identiﬁcation. In the clique analysis
+permitted which does not comply with these          phase, a probabilistic adjacency matrix is constructed based on the outputs
+terms.                                              of GMM. Through the application of maximum clique algorithms, consistent
+                                                    targets are effectively extracted from the adjacency matrix, enabling precise
+                                                    localization. Experimental results show that the proposed method improves
+                                                    localization accuracy by at least 70% in dynamic updating scenarios compared
+                                                    to conventional techniques, demonstrating strong practical applicability and
+                                                    scalability for real-world deployments.
+
+                                                    KEYWORDS
+
+                                                    radiation source localization, clustering, maximum clique, adaptation strategy, Internet
+                                                    of Things
+
+
+
+                                                    1 Introduction
+                                                        With the rapid advancement of information technology, radiation source localization
+                                                    has emerged as a key technology in modern communication, navigation, and
+                                                    public safety systems. Its applications span across military electronic warfare and
+                                                    diverse civilian sectors (Feng et al., 2024; Sun et al., 2023). In civilian contexts,
+                                                    stringent requirements are imposed on radiation source localization for eﬃcient
+                                                    radio spectrum resource management, collaborative positioning of Unmanned Aerial
+                                                    Vehicle (UAV) swarms, and emergency signal tracking in urban environments (Chen
+                                                    et al., 2025b; Feng et al., 2024). For instance, in smart cities, the proliferation
+                                                    of densely deployed Internet of Things (IoT) devices demands precise spectrum
+
+
+
+Frontiers in Computer Science                                             01                                                              frontiersin.org
+Chen et al.                                                                                                            10.3389/fcomp.2025.1698914
+
+
+
+
+monitoring to minimize signal interference; emergency rescue                  sources via real-time density-aware clustering, integrating
+operations rely on the swift localization of distress signals                 dynamic density clustering, probabilistic model veriﬁcation, and
+from casualties; and the burgeoning low-altitude economy                      maximum clique algorithms. The proposed method enables an
+necessitates real-time perception and analysis of surrounding radio           instantaneous response to measurement data variations during
+frequency signals for UAV path planning and obstacle avoidance.               density ﬂuctuations, simultaneously reconstructing real-time
+However, in complex electromagnetic environments, the lack                    potential noise and identifying trusted data subsets. This capability
+of prior information fundamentally hinders the deterministic                  eﬀectively mitigates overlapping interference in dense multi-target
+discrimination between correct and incorrect measurements. This               scenarios, thereby achieving high-precision, real-time localization
+limitation also precludes the accurate quantiﬁcation of radiation             of radiation sources. In the dynamic clustering layer, an adaptive
+source cardinality and spatial coordinates. In addition, the                  Density-Based Spatial Clustering of Applications with Noise
+inclusion of incorrect measurements in localization algorithms                (DBSCAN) algorithm is implemented, which incorporates k-
+exacerbates spatiotemporal overlapping interference among target              Nearest-Neighbor (k-NN) statistics and quantile-based adjustment
+signals. Under these operational constraints, instead of attempting           mechanisms. This design dynamically optimizes the neighborhood
+an explicit binary classiﬁcation of the measurement validity,                 radius and minimum sample size according to local signal
+a more resilient approach is to select trusted subsets from                   density distributions, thereby achieving eﬃcient preliminary
+raw measurements based on statistical regularity and internal                 segregation of noise from target clusters with high computational
+consistency for subsequent processing. As such, the development               eﬃciency. At the probabilistic veriﬁcation layer, Gaussian Mixture
+of reliable measurement subset selection mechanisms under                     Model (GMM) are employed for secondary partitioning of initial
+zero/weak prior knowledge conditions has become a critical                    clustering results. A dual-validation mechanism, which integrates
+technological bottleneck (Wang et al., 2024; Chen et al., 2025a; Lu           the Bayesian Information Criterion (BIC) for model selection
+et al., 2022).                                                                and silhouette coeﬃcients for cluster compactness evaluation, is
+     In order to address the issue of corrupted radiation source              introduced to precisely distinguish overlapping signal sources and
+localization estimates, it is essential to distinguish between correct        select trustworthy measurement subsets. To rigorously analyze
+and incorrect measurements arising from density variations. Upon              intra-cluster measurement consistency under conditions of
+achieving such a diﬀerentiation, invalid measurements can be                  absent prior information, a GMM-driven probabilistic framework
+excluded from the updating process, thereby enabling the recovery             is developed to construct dynamic adjacency matrices. This
+of accurate localization estimates. These existing methods primarily          formulation transforms the problem of identifying reliable
+employ geometric triangulation techniques or ﬁxed-parameter                   measurements into a maximum clique problem, where high-
+clustering algorithms, such as K-means and Density-Based Spatial              dimensional adjacency matrices are decomposed into optimized
+Clustering of Applications with Noise (DBSCAN). Although                      submatrix blocks via spectral graph partitioning to facilitate
+these methods demonstrate satisfactory performance in scenarios               trusted subset selection. Experimental results demonstrate
+with predeﬁned target numbers or low-noise environments,                      that the proposed algorithm exhibits signiﬁcant advantages
+their eﬀectiveness is signiﬁcantly compromised when applied                   over conventional methods in noise suppression, overlapping
+to dynamic open environments characterized by operational                     target separation, and real-time processing capabilities. This
+complexity (Tin et al., 2024; Zhou et al., 2022a). Firstly, ﬁxed-             breakthrough establishes a robust framework for fast radiation
+parameter clustering algorithms encounter fundamental challenges              source localization in complex electromagnetic environments. The
+in adapting to spatiotemporal variations in radiation source                  main contributions of our work can be summarized as follows:
+density. For instance, signiﬁcant disparities in signal distribution
+between urban cores and suburban areas are frequently observed,                 • This paper proposes a novel methodology capable of real-time
+where preset neighborhood radii are found to induce missed                        adaptation to measurement data density ﬂuctuations, thereby
+detections in sparse regions and false clustering in dense zones.                 reconstructing the potential noise components and trusted
+Secondly, conventional methods exhibit inherent limitations in                    subsets to provide accurate input for reliable radiation source
+separating overlapping targets eﬀectively. When multiple radiation                localization without a priori information.
+sources (e.g., RF signals from adjacent base stations or densely                • The paper proposes an adaptive clustering method that
+deployed sensor nodes) are spatially proximate, they are prone                    integrates k-nearest neighbor statistics and adaptive quantile
+to being erroneously aggregated into singular clusters by the                     thresholding. This enables online parameter adaptation
+algorithm, inducing signiﬁcant deviations of localization results                 through localized density characterization, eﬀectively
+from ground truth values increasingly. Lastly, in complex scenarios               addressing the limitations of conventional methods in
+with dynamically updating data, certain measurements identiﬁed                    handling complex environments.
+as potential noise at time t-1 may become valid positioning                     • By transforming pairwise consistency maximization into
+data at time t as measurements accumulate. This necessitates                      maximum clique problems, the paper enhances the radiation
+algorithmic capabilities for real-time reconstruction of trusted                  source localization accuracy. This approach leverages graph
+data and potential noise. However, existing methods exhibit                       theory to improve the reliability and scalability of radiation
+signiﬁcant limitations in handling such dynamic data density                      source localization systems.
+variations (Zhou et al., 2022b; Liu et al., 2025; Zhang et al., 2023).
+     To address the aforementioned challenges, this paper proposes                The remaining of the paper is organized as follows. Section 2
+an adaptive graph-theoretic localization method for radiation                 gives a review of the existing literature. Section 3 presents the
+
+
+
+
+Frontiers in Computer Science                                            02                                                          frontiersin.org
+Chen et al.                                                                                                              10.3389/fcomp.2025.1698914
+
+
+
+
+mathematical formulation of the problem. Section 4 presents a                     Clustering techniques have evolved signiﬁcantly, driven by
+complete overview of the method. The experimental results are                 demands for eﬃciency and adaptability in high-dimensional
+shown in Section 5. Lastly, Section 6 concludes this paper.                   and noisy datasets. Cai (2016) addressed the maximum weight
+                                                                              clique problem (MWCP) in massive graphs by interleaving clique
+                                                                              construction and graph reduction, achieving optimal solutions in
+2 Related work                                                                sub-second timescales. CLIPPER+ was introduced in Fathian and
+                                                                              Summers (2024), which reformulated maximum clique estimation
+    In the ﬁeld of radiation source localization, numerous studies            via semideﬁnite relaxation and graph pruning, enabling outlier-
+have focused primarily on enhancing conventional algorithms such              robust point cloud alignment with over 99% outlier rejection.
+as Angle of Arrival (AOA), Direction of Arrival (DOA), and Time               Density-based methods, the FDP-DBSCAN method (Wang et al.,
+Diﬀerence of Arrival (TDOA) to improve localization accuracy.                 2018) automated cluster center selection by iteratively applying
+However, due to noise interference and environmental distortions,             density peak clustering and DBSCAN, resolving initialization
+raw measurements inevitably contain noise or “outliers” (Pang                 dependencies inherent in traditional K-means.
+et al., 2025; Feng et al., 2025; Zhou et al., 2018). However, existing            Comparative studies have underscored the strengths of speciﬁc
+methods lack robust mechanisms for selecting trusted subsets from             clustering paradigms. Omari et al. (2025) evaluated nine algorithms
+raw datasets under conditions where prior information is absent.              for image compression, identifying K-means, divisive clustering,
+    Recent advancements in radiation source localization                      and CLIQUE as optimal for balancing compression ratios and
+have addressed challenges posed by complex electromagnetic                    structural similarity. In customer segmentation, Ling and Weiling
+environments, non-Gaussian noise, and GPS-denied scenarios.                   (2025) demonstrated K-means++’s superiority over Gaussian
+Traditional methods, such as Time Diﬀerence of Arrival (TDOA)                 mixture models (GMM) and DBSCAN, achieving higher silhouette
+and Received Signal Strength (RSS), have been enhanced to                     scores (0.62) in RFM-based e-marketing analytics. Meanwhile,
+improve robustness. A Gaussian Mixture Model (GMM)-based                      the graph-theoretic formulation was used to transform pairwise
+RSS localization algorithm was designed using semideﬁnite                     consistency maximization into maximum clique problems to
+relaxation (GMM-SDP) to handle non-Gaussian noise, achieving                  improve multi-robot SLAM accuracy (Cai, 2016; Mangelson
+superior performance in wireless sensor networks (Wang et al.,                et al., 2018). These advancements emphasize the importance
+2018). Yuan proposed K-means clustering with grid density                     of algorithm hybridization—e.g., combining density peaks with
+peak clustering (DPC) for initial localization of nearby targets,             spectral clustering or integrating geometric constraints with deep
+eﬀectively mitigating angular estimation errors caused by                     learning (Kassir et al., 2024) to handle heterogeneous data
+sensor inaccuracies (Yuan et al., 2025). Passive bistatic radar (PBR)         structures and improve scalability.
+systems have also gained traction, as demonstrated in Ummenhofer                  The reviewed studies illustrate a symbiotic relationship
+et al. (2019), who utilized direction-of-arrival (DOA) estimation             between radiation source localization and clustering algorithms.
+and single-frequency network (SFN) conﬁgurations to achieve 3D                Although current research eﬀorts have been predominantly focused
+target localization in air traﬃc control scenarios.                           on front-end radiation source measurement techniques, critical
+    The integration of machine learning and multi-agent systems               back-end data processing modules have been systematically
+has further propelled the ﬁeld. Chen et al. (2025b) developed a               overlooked. They do not focus on internal set consistency as
+distributed deep reinforcement learning framework (MURPPO)                    we do. This work proposes a novel approach that constructs
+for multi-UAV collaborative localization, which improved                      dynamic adjacency matrices and a multi-criteria optimization
+convergence speed and accuracy by 38.5% compared to traditional               framework to diﬀerentiate potential noise from raw measurement
+methods. In GPS-denied environments, Mascarich et al. (2018)                  datasets in real-time while selecting trusted subsets. This oﬀers a
+combined visual-inertial odometry with radiation sensors on aerial            paradigm-shift solution for reliable radiation source localization in
+robots, enabling autonomous source localization and mapping                   electromagnetically complex environments.
+under limited dwell time constraints. For urban environments,
+the PYRL method was proposed in Feng et al. (2024), which
+converts electromagnetic ﬁeld strength data into grayscale maps               3 Problem formulation
+and employs YOLO networks for real-time localization, achieving
+an average error of 4.8 meters. Multi-station fusion techniques                   This paper aims to select the optimal localization subsets
+(He et al., 2025; Zhang et al., 2017), such as He et al. (2025)               given all the available information provided by diﬀerent
+spectrum energy-based approach, reduced localization errors by                platforms, either incrementally
+                                                                                                             or in batch. We assume that
+                                                                                                              
+25% through normalized power calculations and propagation                     Dt = {x1 , x2 , . . . , xn } , xi ∈ Rd denotes number of the raw
+attenuation modeling. Zhou and Abawajy (2025) and Zhou et                     measurements is n at time t. The dataset Dt can be decomposed
+al. (2021) combined an improved clustering algorithm with                     into the union of multiple clusters, formally, there exist N disjoint
+                                                                                                                             
+reinforcement learning to achieve dynamic adaptive optimization               clusters C1 , C2 , . . . , CN , such that: Dt = Ni=1 Ci , where Ci denote
+of parameters, providing an important reference for the method                the cluster of measurement points associated with the i − th
+of real-time adjustment of clustering parameters in scenarios                 radiation source. Each radiation source corresponds to a distinct
+lacking prior information. These innovations highlight a shift                cluster Ci exhibiting high intra-cluster similarity, while maintaining
+toward hybrid methodologies that combine physical propagation                 inter-cluster statistical independence. This characteristic aligns
+models with data-driven algorithms to address multipath eﬀects                with the empirical observation that distinct radiation sources follow
+and non-line-of-sight challenges.                                             heterogeneous spatial-temporal distributions. In more complex
+
+
+
+Frontiers in Computer Science                                            03                                                              frontiersin.org
+Chen et al.                                                                                                                    10.3389/fcomp.2025.1698914
+
+
+
+
+   FIGURE 1
+   An illustration of the largest consistent subset maximization method for fast radiation sources localization. (a) These are a large amount of radiation
+   source position information detected without prior information, which are then subjected to initial clustering. The gray points denote potential noise
+   at the current moment, implying that they might be identiﬁed as new radiation sources in the subsequent dynamic update process. (b) For each initial
+   cluster, an internal adjacency matrix is constructed, whose advantage lies in converting a huge high dimension into multiple matrix blocks. (c) The
+   optimization problem is transformed into a maximum clique problem to obtain a trustworthy internally consistent subset, thereby enabling the
+   rejection of erroneous measurements.
+
+
+
+
+scenarios characterized by a non-stationary number of radiation                    measurement data as a combinatorial optimization problem,
+sources, spatially overlapping clusters Ci ∩ Cj = ∅, CN (∃i = j), and            whose objective is to identify maximal consistent subsets in
+dynamic changes in data density, the selection of a reliable trusted               the current stage. The proposed method adopts a three-stage
+subset D∗t from the raw measurements Dt becomes imperative. The                    architecture, namely “adaptive clustering, probabilistic veriﬁcation,
+trusted subset D∗t can be formulated as                                            and graph-theoretic optimization,” integrating the following key
+                                                                                 technical components.
+               
+      D∗t =             S∗i                                             (1)
+                  i=1
+                                                                                  4.1 Dynamic parameter-adaptive DBSCAN
+       S∗i = arg max λ1 · Consistency (Ci ) ⊕ λ2 · Noise (Ci )
+                   Ci ⊆D
+                                                                                   algorithm
+where λ1 and λ2 denotes the weighting coeﬃcient, Noise (Ci )
+represents outliers within the i − th cluster, and Consistency (Ci )                   In the absence of prior information, direct discrimination
+corresponds to the internal consistency function of cluster i, the                 between inliers and outliers within measurement data is inherently
+operator ⊕ indicates that, under the current state, each initial                   intractable. Therefore, instead of performing explicit inlier-outlier
+cluster consists of a consistent subset and potential noise. It should             classiﬁcation, this study ﬁrst partitions the measurement dataset
+be noted that the term “potential noise” herein refers to certain                  into multiple subsets with intrinsic intra-cluster consistency using
+measurement information that is temporarily regarded as noise at                   the proposed DBSCAN algorithm. The method adopts a self-
+the current moment during the dynamic update process, but may                      adaptive parameter strategy that integrates k-nearest-neighbor
+be re-identiﬁed as new radiation sources in subsequent data updates                statistics and adaptive quantile thresholding, allowing online
+due to data accumulation, as shown in Figure 1.                                    parameter adaptation through localized density characterization.
+     Existing methods do a good job of handling outlier                            This approach eﬀectively addresses the limitation of traditional
+measurements in the constant radiation source localization,                        approaches in adapting to instantaneous data density variations
+but not in the Consistency (Ci ) since no prior estimate of                        in complex environments, which leads to the absence of
+initial situation information in general. This paper aims to select                prior information.
+corresponding trustworthy measurement subsets for each radiation                       For each data point in the measurement set D, we compute
+source from the raw dataset containing potential noise. The next                   the Euclidean distance (eps, minPts) to its k − th nearest neighbor
+section describes our method for doing so.                                         (k − NN), iteratively constructing the k distance sequence
+                                                                                   Dk = dk,1 , dk,2 , . . . , dk,n | dk,i = xk − xi 2 , where k is adaptively
+                                                                                   determined based on the dataset cardinality to ensure coverage
+4 Methodology                                                                      of local density characteristics. Then, we apply the Interquartile
+                                                                                   Range (IQR) method to eliminate outliers in Dk , deﬁning the
+   This section ﬁrst establishes an adaptive clustering framework,                 valid range χ = [Q1 − γ · IQR, Q3 + γ · IQR], where Q1 and
+and subsequently formulates the selection of radiation source                      Q3 represent the ﬁrst and third quartiles of Dk and γ denotes
+
+
+
+Frontiers in Computer Science                                                 04                                                               frontiersin.org
+Chen et al.                                                                                                           10.3389/fcomp.2025.1698914
+
+
+
+
+the outlier detection coeﬃcient. This process yields the ﬁltered           mathematical formulation is formulated as
+valid distance sequence Dk = dk,i ∈ Dk | d ∈ χ . Now, the key
+parameter neighborhood radius eps of the DBSCAN algorithm                                        BIC = −2 ln L + k ln N                          (2)
+is adaptively determined in real-time by selecting the α − th
+                                                                          where L denotes the model likelihood, k represents the number of
+quantile of the dataset Dk , eps = Percentile Dk , α , where α is
+dynamically adjusted according to the local density distribution.          model parameters, and N is the sample size. Only segmentation
+This strategy enables dynamic adaptation to local density                  results with statistically signiﬁcant BIC reduction are retained,
+characteristics, thereby circumventing misclassiﬁcation artifacts          speciﬁcally executing the partition when the post-segmentation
+induced by ﬁxed parameterization in both sparse and dense regions.         BIC value decreases beyond the proportional threshold β, formally
+The DBSCAN algorithm’s other critical parameter, the minimum               expressed as BICpost < BICpre (1 − β), where β = 0.15 denotes
+neighborhood size minPts, is conﬁgured as a scaling function               the empirically optimized signiﬁcance level.
+                                                                              The BIC constrains model complexity to prevent overﬁtting
+minPts = γ · log10 Dk , where γ is a density-aware coeﬃcient
+derived from the dataset cardinality Dk . The parameter minPts             induced by excessive component counts. The component count K
+meets concurrent suppression of small-scale noise and adaptive             is dynamically adjusted in real-time based on cluster scale, ensuring
+accommodation of density variations across heterogeneous data              statistical validity of partitioned sub-clusters while accommodating
+scales through its cardinality- sensitive formulation.                     varying density distributions. The current computed candidate
+    Building upon this framework, we achieve preliminary dataset           cluster set C = C1 , C2 , . . . , Cn has considerably mitigated
+classiﬁcation through adaptive tuning of DBSCAN’s critical                 the impact of noisy measurements on localization. However,
+parameters (eps, minPts). From the measurement data containing             the consistency of measurements within individual clusters
+potential noise at the current time, we obtain initial clusters            remains undetermined, indicating that erroneous measurements
+represented by three colors (red, green, and blue), as shown               may still persist within clusters. Now, we attempt to extract the
+in Figure 1a. This generates high-ﬁdelity initial clusters, which          highconﬁdence target core regions, also called trusted subset S∗i ,
+are critical for subsequent GMM validation and maximal clique              from each candidate cluster Ci to calculate the radiation source
+analysis, serving as the core foundation for the system to achieve         positions, where the measurements exhibit high consistency across
+high-precision localization.                                               both spatial and temporal dimensions. However, it should be noted
+                                                                           that computing intracluster measurement consistency may require
+                                                                           evaluating all possible combinations of measurements, which has
+                                                                           been proven to exhibit exponential computational complexity. By
+                                                                           formulating the problem as the maximum clique problem in graph
+4.2 Misclustering problem                                                  theory, we can eﬀectively leverage existing theoretical frameworks
+                                                                           to achieve eﬃcient solutions or approximate estimations.
+     Following the previous section, we obtain an initial candidate        In practical applications, it has been observed that pairwise
+cluster set C = {C1 , C2 , . . . , Cm }. Then the system conducts          consistency checks demonstrate suﬃcient constraint strength to
+subsequent analysis on clustering errors characterized by excessive        eﬀectively ﬁlter out inconsistent measurements in datasets with
+inter-cluster proximity or abnormal intra-cluster variance, thereby        full-degree-of-freedom observations.
+addressing the misclustering issues induced by dense target
+overlap and noise corruption. A probabilistic segmentation
+framework integrating GMM with the Bayesian Information                    4.3 Selecting trust subsets via maximum
+Criterion (BIC) is developed to reﬁne the partitioning of anomalous        clique
+clusters through model-order optimization. The misclustering
+identiﬁcation criteria are mainly based on inter-cluster distance              The maximum clique problem seeks to identify the largest fully-
+and intra-cluster variance. A cluster is ﬂagged for segmentation           connected subgraph where all nodes are pairwise adjacent, which
+if the minimum centroid distance to neighboring clusters                   essentially aims to ﬁnd the largest subset in a dataset satisfying strict
+falls below an adaptive threshold dmin , or if its covariance              consistency constraints. In radiation source localization scenarios,
+matrix trace exceeds the variance threshold σmax , triggering              we model measurement data within candidate cluster C as a
+GMM-based probabilistic decomposition. Based on the two                    graph structure where nodes represent measurement points and
+aforementioned criteria, we iteratively traverse all clusters to           edges denote spatial consistency relationships between point pairs.
+select those satisfying threshold dmin or σmax , obtaining cluster         By constructing a probabilistic adjacency matrix and solving the
+set C .                                                                    maximum clique, this approach eﬀectively identiﬁes the target’s
+     Then, we construct GMM to probabilistically partition each            core distribution regions while eliminating peripheral noise points
+selected cluster. To prevent overﬁtting and underﬁtting, the               and low-conﬁdence measurements.
+number of mixture
+                     components
+                                  Kis dynamically conﬁgured as            In graph theory, a clique is deﬁned as a subset of vertices
+K = min Kmax , max 2, Ncluster δ        during each algorithmic            in an undirected graph where every pair of distinct vertices is
+invocation, where Ncluster denotes the intra-cluster point                 connected by an edge. A graph may contain multiple cliques, with a
+cardinality, Kmax speciﬁes the maximum allowable component                 maximal clique being one that cannot be extended by incorporating
+count, and δ represents the size-adaptive scaling factor, thereby          additional adjacent vertices—that is, no superset of vertices in
+achieving self-adaptive parameter optimization. We further                 the graph forms a larger clique. The foundational consideration
+calculate the BIC values before and after segmentation. The                in clique analysis lies in the rigorous deﬁnition of pairwise
+
+
+
+Frontiers in Computer Science                                         05                                                              frontiersin.org
+Chen et al.                                                                                                                    10.3389/fcomp.2025.1698914
+
+
+
+
+adjacency relationships between vertices. This paper employs                   its corresponding undirected graph Gk = {Vk , Ek } and extract the
+GMM probabilistic framework to adaptively assess pairwise spatial              maximum clique S
+consistency between measurement points.                                                                     
+    For the measurement data in each candidate cluster                                      S = arg max                Hij , s.t. |S| ≥ mmin              (6)
+                                                                                                     S⊆D
+Ck , it is assumed that their error distributions follow                                                   xi ,xj ∈S
+a    multimodal Gaussian
+                                     mixture model. For cluster
+                                       
+Ck = x1k , x2k , . . . , xnk | xik ∈ R2 , we assume that it follows a          where mmin denotes the threshold of the minimum clique
+                                                                               cardinality.
+mixture distribution composed of K Gaussian components, and
+                                                                                    Now, the meanings of the nodes and edges in the undirected
+the model is then trained to capture the mixture characteristics of
+                                                                               graph Gk have changed. The measurement data within a cluster
+the noise and target distributions.
+                                                                               become the nodes of the undirected graph, and whether an edge
+                                                                               exists between two measurement nodes depends on whether the
+                          
+                           K                     
+                p x | Cj =   πjk N x | μjk , σjk2                  (3)         corresponding element in the adjacency matrix H is greater than
+                                k=1                                            the threshold. Considering the fully connected property of the
+                                                                               clique model, the nodes in a clique represent that all measurements
+    Where K denotes the number of Gaussian components, πjk                     satisfy pairwise internal consistency. Since the proposed algorithm
+represents the mixture weights, μjk and σjk2 correspond to the mean            has achieved a relatively high accuracy in clustering radiation
+and variance of the component, respectively.                                   sources, our objective is to ﬁnd the corresponding maximum clique
+                                                      
+    Based on the GMM posterior probability p x ∈ Ck , we                       S∗k in each undirected graph.
+compute the consistency weight associated with their pairwise                                     
+distance, for any two points xik and xjk within cluster Ck , the                      S∗ = arg max λ1 · Consistency(S) ⊕ λ2 · Noise(S)                    (7)
+                                                                                               S⊆D
+adjacency condition is formally deﬁned as H(i, j),:
+                                                                               where the maximum clique S∗k represents the trusted subset with the
+                                      
+                                    1, p dij > τ (ρ)                           largest cardinality in the graph. As shown in Figure 1c, the purple
+                   H(i, j) =                                       (4)         points represent the trust subset selected by the proposed algorithm
+                                    0, otherwise
+                                                                               at the current moment, which comply with the full connectivity
+                                                                               of the clique. The existence of edges between nodes indicates that
+where τ (ρ) denotes the dynamic threshold function and ρ
+                                                                               consistency is satisﬁed between them. Now, we have extracted
+represents the local density. The elements of the adjacency matrix                                              ∗ with high internal consistency
+                                                                               a trust subset D∗ =          i=1 Si
+H are binary-valued, where an entry of 1 denotes the existence of
+                                                                               from the raw data containing potential noise, thus improving the
+an edge between the corresponding vertices, and 0 indicates the
+                                                                               accuracy of localization in the absence of prior information.
+absence of a connecting edge.
+                                                                                   Note that for dynamically updated radiation source
+    The threshold adaptively increases with higher densities to
+                                                                               localization, the trustworthy subsets selected by the proposed
+mitigate over-connection, while relaxing constraints under sparser
+                                                                               algorithm cannot guarantee the identiﬁcation of all correct
+densities to prevent missed detection. In this paper, the dynamic
+                                                                               measurements. This is because, due to the lack of prior information
+threshold function is formulated as
+                                                                               in the measurement data, the measurement points regarded
+                                                                               as potential noise at the current moment may be incorporated
+                    τ (ρ) = τ0 (1 + log(1 + ρ))                    (5)         into the clique in the next moment as a result of supplementary
+                                                                               new measurement data. However, it can be conﬁrmed that the
+where τ0 serves as the fundamental threshold parameter. When                   trust subsets selected by the proposed algorithm at the current
+the number of adjacency edges falls below a predeﬁned lower                    moment have eﬀectively excluded potential noise, enabling the fast
+bound, a Euclidean distance-based fallback mechanism is activated              localization of radiation sources under the condition of zero/weak
+to enforce edge creation, thereby guaranteeing graph connectivity.             prior information.
+By iteratively processing all measurement data within the
+cluster Ck through the described operations, we obtain an
+adjacency matrix H of dimension n × n, where n represents                      5 Experiment evaluation
+the cardinality of measurement points in the cluster. Inherent
+to the undirected graph representation, the adjacency matrix H                     This section aims to evaluate the accuracy of the proposed
+constitutes a symmetric matrix with zero-valued main diagonal                  algorithm through simulation analyzes. The proposed method is
+entries, satisfying the fundamental properties H(i, j) = H(j, i), ∀i =        implemented in python language. We collected real radiation
+j, and H(i, i) = 0 by deﬁnition, as shown in Figure 1b.                        source localization datasets and conducted comparative
+     The adjacency matrix and the undirected graph representations             performance assessments against K-means clustering, DBSCAN,
+are mutually convertible, where a zero-valued element in the matrix            and GMM methods (Tin et al., 2024). During experimental
+indicates the absence of the corresponding edge in the graph.                  validation, we observed that the number of radiation source
+As a preliminary step, we introduce fundamental graph-theoretic                signiﬁcantly inﬂuences measurement precision. Speciﬁcally, higher
+concepts: an undirected graph G is formally deﬁned as G = {V, E},              amounts of radiation sources may introduce additional outlier
+where V denotes the vertex set and E ⊆ {{i, j} | i, j ∈ V, i = j}             measurements, thereby substantially degrading the localization
+represents the edge set. For each candidate cluster Ck , we construct          accuracy. Consequently, our data preprocessing workﬂow
+
+
+
+Frontiers in Computer Science                                             06                                                                   frontiersin.org
+Chen et al.                                                                                                           10.3389/fcomp.2025.1698914
+
+
+
+
+   FIGURE 2
+   Simulation results of radiation source distribution.
+
+
+
+
+incorporates comparative analysis across varying target source               of [200, 4,800] m × [200, 4, 800]m. Conventional noise (Gaussian
+populations to quantify these eﬀects. The experiments are mainly             noise with σ = 20) accounts for 15% of the total number of points
+designed from three scenarios: high-noise scenarios, densely                 and is uniformly distributed throughout the area. Boundary noise
+overlapping scenarios, and Cross-Density Scenarios scenarios. It             (Gaussian noise with σ = 60) accounts for 10% of the total number
+should be noted that the algorithm proposed in this paper aims               of points and is intensively distributed in the boundary noise area.
+to solve the problem that density changes during the dynamic                 Ten interference clusters are distributed in the boundary noise area
+incremental update of measurement data lead to the failure of                to simulate false targets, as shown in Figure 2.
+traditional algorithms, rather than merely clustering static data. It             The proposed algorithm, K-means clustering, DBSCAN, and
+places more emphasis on the robustness of the algorithm to density           GMM methods are run for distribution to extract cluster sets,
+and noise.                                                                   and the False Positive Count (FPC) of the quantization algorithm
+                                                                             mistakenly judging boundary noise as real targets is quantiﬁed.
+                                                                                                        
+                                                                                               FPC =        I Ck is false target              (8)
+5.1 Boundary noise robustness assessment                                                              n=1
+
+                                                                             where Ck is the target cluster output by the algorithm, and I denotes
+     In complex electromagnetic environments, radiation source
+                                                                             the indicator function.Then, each cluster is sequentially traversed to
+distributions often exhibit signiﬁcant spatial heterogeneity. The
+                                                                             check whether it simultaneously satisﬁes the following two criteria,
+real targets typically reside in core regions with measurement data
+                                                                             and if both are satisﬁed, it is counted into the FPC. Criteria 1:
+conforming to Gaussian distributions, while global background
+                                                                             The centroid of the cluster is located in the boundary noise area;
+noise (conventional noise points) follows a uniform distribution.
+                                                                             Criteria 2: The proportion of boundary noise within the cluster is
+However, boundary interference zones contain high-intensity
+                                                                             greater than 70%,
+aggregated noise formed by boundary noise points and interference
+clusters. These adverse factors cause substantial performance                                     xi ∈ Ck | xi ∈ ∂
+degradation in boundary regions for conventional methods. Thus,                                                        ≥ 0.7                    (9)
+                                                                                                            Ck
+we ﬁrst evaluate the proposed algorithm’s robustness against
+boundary noise.                                                                  Where ∂       is the boundary noise region. During the
+     The simulation scenario includes an area of [0, 5, 000]m ×              experimental analysis, we comprehensively analyze the
+[0, 5, 000]m, where the width of the boundary noise band is 100              performance of diﬀerent algorithms using the Monte Carlo idea,
+m. Forty real targets are uniformly distributed in the core area             repeating the experiments 20 times with diﬀerent random seeds.
+
+
+
+Frontiers in Computer Science                                           07                                                           frontiersin.org
+Chen et al.                                                                                                                  10.3389/fcomp.2025.1698914
+
+
+
+
+   FIGURE 3
+   The simulation results of Scenario 1. (a) Simulation results of the FPC trend. (b) Schematic diagram of FPC error bars.
+
+
+
+
+    Figures 3a, b show the trend of variation and the average                     localization error is
+results of the FPC, respectively. The reason for the poor result
+                                                                                                               1 
+                                                                                                                 N
+                                                                                                                               
+of the DBSCAN method lies in the excessive clustering of                                              Eavg =       min xi − tj                    (10)
+ﬁxed parameters in the dense boundary area. The experimental                                                   N    j
+                                                                                                                   i=1
+results demonstrate that the proposed algorithm exhibits higher
+robustness to boundary noise compared with other methods.                         where xi denotes the measurement data derived from the
+This is because the adaptive DBSCAN method proposed in this                       algorithm, tj represents the location of the true radiation source,
+paper automatically increases eps in the sparse boundary region                   and N is the detection count.
+to prevent small noise from forming clusters. Meanwhile, the                           The experimental scenario includes ﬁve groups of radiation
+clique model eliminates low-conﬁdence clusters and only retains                   sources, where the number of radiation sources in each group can
+highly consistent clusters. The experimental result of FPC < 1                    be dynamically adjusted for experimental analysis. Figure 4 shows
+indicates that the proposed algorithm achieves a “FPC approaching                 the Monte Carlo experiment with 50 simulations per run. The
+zero” in the strong interference boundary region, which can meet                  dashed line represents the average error of the method in one
+complex scenarios.                                                                Monte Carlo experiment, and the length of the vertical error bar
+                                                                                  indicates the standard deviation of the localization error of each
+                                                                                  method in each run. The maximum spacing constraint within a
+                                                                                  group is <2.0 km, and the oﬀset range of radiation sources within
+5.2 Dense overlapping scenarios                                                   a group is [–1.0, 1.0] km. To ensure the universality of the data,
+assessment                                                                        each radiation source generates 40 Gaussian points distributed with
+                                                                                  rotational perturbation, and 20% uniformly distributed random
+    In the previous section, we validated the robustness of                       noise points are added. As mentioned above, the increase in the
+the proposed method against boundary noise. In this section,                      number of radiation sources in dense scenarios deteriorates the
+we verify its eﬀectiveness in overlapping scenarios. In dense                     positioning error of the algorithm. In the experiment, the number
+overlapping scenes, the spatial positions of multiple radiation                   of radiation sources in each group gradually increased from 3 to
+sources may exhibit high proximity (partial or complete                           10, which means that the total number of measurements in the
+overlap), compounded by adverse factors such as high noise,                       measurement area increased from 600 to 2,000.
+dynamic data distributions, and heterogeneous interference.                            In dense scenarios, the proposed algorithm simultaneously
+These conditions cause traditional methods to be prone to                         considers geometric distances and radiation source attribution
+misclustering, target adhesion, and noise misclassiﬁcation                        relationships, signiﬁcantly improving the accuracy of point-to-
+in such scenarios. Therefore, in this section, we establish                       point associations. This ensures that each real radiation source
+simulation scenarios to simulate extreme environments where                       retains only one high-quality cluster, avoiding repeated detections.
+multiple radiation source positions exhibit high proximity and                    In Figure 4, the error curve of the proposed method is consistently
+signals mutually interfere, to systematically test the proposed                   at the bottom, while the error ﬂuctuation ranges of other algorithms
+method’s robustness, accuracy, and adaptability under complex                     are signiﬁcantly larger. During simulation, traditional methods
+electromagnetic conditions. The average positioning error                         exhibit error spikes (misidentiﬁcation in dense regions). And as the
+(Euclidean distance) is mainly used to verify the accuracy of the                 number of radiation sources per group increases, the localization
+proposed algorithm. The mathematical expression of the average                    error of the method gradually increases, yet the proposed method
+
+
+
+Frontiers in Computer Science                                                08                                                           frontiersin.org
+Chen et al.                                                                                                                  10.3389/fcomp.2025.1698914
+
+
+
+
+   FIGURE 4
+   Experiment on localization error in dense scenarios. (a) Number of radiation sources per group is 3. (b) Number of radiation sources per group is 10.
+
+
+
+
+always maintains a signiﬁcant advantage. The traditional DBSCAN                  5.3 Cross-density scenarios assessment
+method uses a ﬁxed parameter eps, making it impossible to adapt
+to regions with diﬀerent densities. As a result, a large number                      Sections 5.1 and 5.2 analyze the anti-noise capacity of
+of boundary points in dense scenarios are misclassiﬁed as noise,                 the method under low-density conditions and the localization
+leading to the worst localization performance.                                   accuracy in high-density environments. In this section, we further
+
+
+
+Frontiers in Computer Science                                               09                                                               frontiersin.org
+Chen et al.                                                                                                                   10.3389/fcomp.2025.1698914
+
+
+
+
+   FIGURE 5
+   Experiment on localization error in cross-density scenarios. The gray points may be initially regarded as noise, and as the measurement information
+   gradually increases, they are detected as new radiation sources. (a) Simulation results of the spare region. (b) Simulation results of the transition
+   region 1. (c) Simulation results of the transition region 2. (d) Simulation results of the dense region.
+
+
+
+
+analyze the consistency of the proposed algorithm in cross-density               shows the localization results of diﬀerent algorithms in the sparse,
+scenarios, that is, evaluate the eﬀectiveness of the algorithm when              transition, and dense regions, respectively, for an arbitrary single
+the data volume dynamically changes by simulating diﬀerent                       trial. In the simulation experiments in this section, we extend
+conditions of data distribution (sparse-transition-dense). Figure 5              the experimental scenario to [0, 10] km. The generation of
+
+
+
+Frontiers in Computer Science                                               10                                                                frontiersin.org
+Chen et al.                                                                                                         10.3389/fcomp.2025.1698914
+
+
+
+
+   FIGURE 6
+   Simulation results of radiation source localization errors.
+
+
+
+
+measurement data includes three phases. Phase 1 is referred to              Figure 5d. The accumulation of a large volume of measurement
+as the sparse region, where the density of measurement data is              data reduces inter-cluster distances, which may readily lead to
+assumed to be 5 /km2 . Phase 2 is the transition region, with a data        incorrect associations between distinct clusters—despite the fact
+density of 20 /km2 and 30 /km2 . Finally, Phase 3 is assumed to             that they do not actually belong to the same cluster. The
+be the dense region, where the density of measurement data is 50            proposed method leverages the dynamic threshold of the GMM
+/km2 . The procedure begins with initial sparse-phase measurement           adjacency matrix to eﬀectively mitigate the issue of erroneous
+data and gradually increases the number of measurement points to            association between adjacent clusters in cross-density scenarios. It
+elevate the density. This thus veriﬁes that the proposed method can         prevents the incorrect merging of diﬀerent clusters while improving
+dynamically handle potential noise at diﬀerent moments, ensuring            localization accuracy.
+the consistency of the trust subset. Based on the Monte Carlo                   Figure 5 visually illustrates the variation of localization
+method, multiple simulation analyzes were conducted.                        accuracy among diﬀerent algorithms during the iterative update
+    As shown in Figure 5a, the measurement data of radiation                process of the measurement data. A quantitative analysis of
+sources are approximately 600 in the initial stage, which are               this phenomenon is now presented. Figure 6 displays the
+relatively sparse, and the proportion of noise points is high               polylines of localization error and the average errors of diﬀerent
+(30%). Traditional methods are disturbed by noise, leading to               algorithms statistically obtained from 50 Monte Carlo experiments.
+large deviations in the positioning results. It should be noted             The simulation results indicate that the localization error of
+that the measurement data are relatively sparse under the current           the proposed algorithm is 0.2, and its localization accuracy
+state, with some correct measurement data being temporarily                 is improved by approximately 70% compared to the other
+classiﬁed as potential noise. To allow the simulation to gradually          three methods. As is clearly observed in the ﬁgure, the
+enter Stage 2 (transition region), we adopt an incremental                  error curve of the proposed algorithm appears smoother,
+update approach to increase the density of measurement data,                which conﬁrms its superior robustness against noise and
+as shown in Figures 5b, c. In this phase, the measurement                   density variations.
+count exceeds 2,000, yet the data distribution exhibits non-
+uniformity with mixed-density regions in the scenario. Traditional
+K-means/GMM methods fail to accommodate both density                        6 Conclusions
+variations and inhomogeneity, thereby amplifying localization
+deviations. It can be observed that with the dynamic update of                  For the challenges of high noise, target overlap, and dynamic
+measurement data, the measurement points previously regarded                density variations present in radiation source measurement
+as potential noise are re-selected into the trust subset at the             data within complex environments, this paper proposes a
+current moment, which veriﬁes the adaptability of the proposed              novel radiation source localization framework that integrates
+algorithm to dynamic scenarios. In the dense region of Stage 3,             adaptive clustering, probabilistic validation, and graph-theoretic
+the number of measurement points exceeded 5,000, as shown in                optimization. This paper establishes a framework incorporating
+
+
+
+Frontiers in Computer Science                                          11                                                         frontiersin.org
+Chen et al.                                                                                                                                           10.3389/fcomp.2025.1698914
+
+
+
+
+adaptive clustering, probabilistic validation, and graph-based                                    Funding
+optimization to address the challenges associated with processing
+incrementally updated datasets. The proposed approach                                                 The author(s) declare that no ﬁnancial support was received for
+resolves the limitations of conventional methods in adapting                                      the research and/or publication of this article.
+to instantaneous density variations by dynamically partitioning
+the data into intrinsically consistent subsets. Furthermore, it
+employs a graph-based formulation, translating the maximization                                   Conﬂict of interest
+of pairwise consistency into a maximum clique problem,
+thereby enhancing localization accuracy. Experimental results                                         The authors declare that the research was conducted in the
+demonstrate that the proposed framework signiﬁcantly improves                                     absence of any commercial or ﬁnancial relationships that could be
+localization performance in complex scenarios. Speciﬁcally, it                                    construed as a potential conﬂict of interest.
+achieves an average positioning error of 0.15 km in cross-density
+scenarios, signiﬁcantly outperforming traditional algorithms.
+This research provides a engineering feasible solution for                                        Generative AI statement
+radiation source localization in complex environments, and its
+modular architecture lays the groundwork for future multisource                                       The author(s) declare that no Gen AI was used in the creation
+fusion applications.                                                                              of this manuscript.
+                                                                                                      Any alternative text (alt text) provided alongside ﬁgures in
+                                                                                                  this article has been generated by Frontiers with the support of
+                                                                                                  artiﬁcial intelligence and reasonable eﬀorts have been made to
+Data availability statement                                                                       ensure accuracy, including review by the authors wherever possible.
+                                                                                                  If you identify any issues, please contact us.
+   The raw data supporting the conclusions of this article will be
+made available by the authors, without undue reservation.
+                                                                                                  Publisher’s note
+Author contributions                                                                                  All claims expressed in this article are solely those of the
+                                                                                                  authors and do not necessarily represent those of their aﬃliated
+    WC: Writing – original draft. ZQ: Writing –                                                   organizations, or those of the publisher, the editors and the
+review & editing. LJ: Writing – review & editing. QM:                                             reviewers. Any product that may be evaluated in this article, or
+Writing – review & editing. HX: Writing – review                                                  claim that may be made by its manufacturer, is not guaranteed or
+& editing.                                                                                        endorsed by the publisher.
+
+
+
+
+References
+   Cai, S. (2016). “Fast solving maximum weight clique problem in massive graphs,” in                Ling, L. S., and Weiling, C. T. (2025). Enhancing segmentation: a
+International Joint Conference on Artiﬁcial Intelligence.                                         comparative study of clustering methods. IEEE Access 13, 47418–47439.
+                                                                                                  doi: 10.1109/ACCESS.2025.3550339
+   Chen, J., Chen, A., Wang, J., and Liu, Y. (2025a). Research on a radioactive source
+localization algorithm based on UAV aerial survey data. Radiat. Meas. 184, 107437.                   Liu, X., Wu, W., and Xie, M. (2025). Adaptive weighted noise constraint-based low-
+doi: 10.1016/j.radmeas.2025.107437                                                                rank representation learning for robust multi-view subspace clustering. Appl. Intell.
+                                                                                                  55:816. doi: 10.1007/s10489-025-06502-5
+   Chen, J., Zhang, Z., Fan, D., Hou, C., Zhang, Y., Hou, T., et al. (2025b).
+Distributed decision making for electromagnetic radiation source localization using                  Lu, J., Wu, Q., and Wu, C. (2022). “A new density clustering method based on
+multi-agent deep reinforcement learning. Drones 9, 216. doi: 10.3390/drones                       dynamic local density,” in 2022 IEEE International Conference on Networking, Sensing
+9030216                                                                                           and Control (ICNSC), 1–6. doi: 10.1109/ICNSC55942.2022.10004074
+   Fathian, K., and Summers, T. (2024). Clipper+: a fast maximal clique                              Mangelson, J. G., Dominic, D., Eustice, R. M., and Vasudevan, R. (2018). “Pairwise
+algorithm for robust global registration. IEEE Robot. Autom. Lett. 9, 3562–3569.                  consistent measurement set maximization for robust multi-robot map merging,” in
+doi: 10.1109/LRA.2024.3368233                                                                     2018 IEEE International Conference on Robotics and Automation (ICRA), 2916–2923.
+                                                                                                  doi: 10.1109/ICRA.2018.8460217
+   Feng, M., Luo, Y., Shao, W., Jin, J., Liu, Y., Lu, H., et al. (2024). “Pyrl:
+a radiation source localization method in urban environments,” in 2024 14th                          Mascarich, F., Wilson, T., Papachristos, C., and Alexis, K. (2018). “Radiation
+International Symposium on Antennas, Propagation and EM Theory (ISAPE), 1–4.                      source localization in gps-denied environments using aerial robots,” in
+doi: 10.1109/ISAPE62431.2024.10841005                                                             2018 IEEE International Conference on Robotics and Automation (ICRA).
+                                                                                                  doi: 10.1109/ICRA.2018.8460760
+   Feng, R., Wu, W., Qian, L., Chang, Y., Yousaf, M. Z., Khan, B., et al. (2025). A hybrid
+tdoa and aoa visible light indoor localization method using irs. Electronics 14:2158.                Omari, M., Kaddi, M., Salameh, K., and Alnoman, A. (2025). Advancing image
+doi: 10.3390/electronics14112158                                                                  compression through clustering techniques: a comprehensive analysis. Technologies
+                                                                                                  13:123. doi: 10.3390/technologies13030123
+   He, G., Hao, Y., and Xie, Y. (2025). The multi-station fusion-based radiation
+source localization method based on spectrum energy. Sensors 25:1339.                                Pang, D., Wang, G., and Ho, K. C. (2025). Hybrid aoa-tdoa localization
+doi: 10.3390/s25051339                                                                            of a moving source by single receiver. IEEE Trans. Commun. 73, 4088–4104.
+                                                                                                  doi: 10.1109/TCOMM.2024.3511932
+   Kassir, H. A., Kantartzis, N. V., Lazaridis, P. I., Sarigiannidis, P., Goudos, S. K.,
+Christodoulou, C. G., et al. (2024). Improving doa estimation via an optimal deep                    Sun, C., Zhou, J., Jang, K.-S., and Kim, Y. (2023). Intelligent mesh cluster
+residual neural network classiﬁer on uniform linear arrays. IEEE Open J. Antennas                 algorithm for device-free localization in wireless sensor networks. Electronics 12:3426.
+Propag. 5, 460–473. doi: 10.1109/OJAP.2024.3362061                                                doi: 10.3390/electronics12163426
+
+
+
+
+Frontiers in Computer Science                                                                12                                                                          frontiersin.org
+Chen et al.                                                                                                                                         10.3389/fcomp.2025.1698914
+
+
+
+
+   Tin, T. T., Hao, Y. J., Yeou, Y. C., Mooi, L. S., Yew, G. T., Olugbade, T. O., et al.           Zhang, Y., Xing, S., Zhu, Y., Yan, F., and Shen, L. (2017). Rss-based localization in
+(2024). Natural disaster clustering using k-means, dbscan, som, gmm, and mean shift:            wsns using gaussian mixture model via semideﬁnite relaxation. IEEE Commun. Lett.
+an analysis of fema disaster statistics. Int. J. Adv. Comput. Sci. Applic. 15, 667–681.         21, 1329–1332. doi: 10.1109/LCOMM.2017.2666157
+doi: 10.14569/IJACSA.2024.0150968
+                                                                                                   Zhou, Z., and Abawajy, J. (2025). Reinforcement learning-based edge server
+   Ummenhofer, M., Kohler, M., Schell, J., and Ohagan, D. W. (2019). “Direction                 placement in the intelligent internet of vehicles environment. IEEE Trans. Intell.
+of arrival estimation techniques for passive radar based 3D target localization,”               Transport. Syst. 2025, 1–11. doi: 10.1109/TITS.2025.3557259
+in 2019 IEEE Radar Conference (RadarConf19). doi: 10.1109/RADAR.2019.
+                                                                                                   Zhou, Z., Abawajy, J., Chowdhury, M., Hu, Z., Li, K., Cheng, H., et al.
+8835841
+                                                                                                (2018). Minimizing sla violation and power consumption in cloud data centers
+   Wang, Y., Han, L., Zhang, X., Sun, G.-C., Zhang, Z., Xing, M., et al. (2024).                using adaptive energy-aware algorithms. Future Gener. Comput. Syst. 86, 836–850.
+A passive signal focusing algorithm based on synthetic aperture technique for                   doi: 10.1016/j.future.2017.07.048
+multiple radiation source localization. IEEE Trans. Geosci. Rem. Sens. 62, 1–16.
+doi: 10.1109/TGRS.2024.3370390                                                                     Zhou, Z., Shojafar, M., Abawajy, J., Yin, H., and Lu, H. (2022a). ECMS: an edge
+                                                                                                intelligent energy eﬃcient model in mobile edge computing. IEEE Trans. Green
+   Wang, Z., Huang, M., Du, H., and Qin, H. (2018). “A clustering algorithm based on            Commun. Netw. 6, 238–247. doi: 10.1109/TGCN.2021.3121961
+fdp and dbscan,” in 2018 14th International Conference on Computational Intelligence
+                                                                                                   Zhou, Z., Shojafar, M., Alazab, M., Abawajy, J., and Li, F. (2021). AFED-EF:
+and Security, 8563058. doi: 10.1109/CIS2018.2018.00039
+                                                                                                an energy-eﬃcient VM allocation algorithm for IoT applications in a cloud data
+   Yuan, Z., Wang, X., Chen, F., and Ma, X. (2025). Improved k-means                            center. IEEE Trans. Green Commun. Netw. 5, 658–669. doi: 10.1109/TGCN.2021.
+algorithm for nearby target localization. IEEE Access 13, 14872–14880.                          3067309
+doi: 10.1109/ACCESS.2024.3479091
+                                                                                                   Zhou, Z., Shojafar, M., Alazab, M., and Li, F. (2022b). IECL: an intelligent energy
+   Zhang, L., Zhang, M., Xu, J., and Xu, Y. (2023). Cluster-based jrpca algorithm for           consumption model for cloud manufacturing. IEEE Trans. Ind. Inform. 18, 8967–8976.
+wi-ﬁ ﬁngerprint localization. Electronics 12:153. doi: 10.3390/electronics12010153              doi: 10.1109/TII.2022.3165085
+
+
+
+
+Frontiers in Computer Science                                                              13                                                                          frontiersin.org
+

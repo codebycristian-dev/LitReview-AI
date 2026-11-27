@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-650",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/wd67713.2025.11302741?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:48Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/wd67713.2025.11302741",
+  "title": "Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Fernandes, Alison M.",
+   "Monego, Hermes Irineu Del",
+   "Chang, Bruno S.",
+   "Munaretto, Anelise",
+   "Fontes, Hélder",
+   "Campos, Rui"
+  ],
+  "title": "Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition",
+  "year": "2025",
+  "venue": "IFIP Wireless Days",
+  "volume": "",
+  "issue": "",
+  "pages": "1-5",
+  "doi": "10.1109/wd67713.2025.11302741",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7117306468",
+   "doi": "https://doi.org/10.1109/wd67713.2025.11302741",
+   "title": "Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition",
+   "display_name": "Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "5"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Alison M. Fernandes"
+     },
+     "raw_author_name": "Alison M. Fernandes"
+    },
+    {
+     "author": {
+      "display_name": "Hermes Irineu Del Monego"
+     },
+     "raw_author_name": "Hermes I. Del Monego"
+    },
+    {
+     "author": {
+      "display_name": "Bruno S. Chang"
+     },
+     "raw_author_name": "Bruno S. Chang"
+    },
+    {
+     "author": {
+      "display_name": "Anelise Munaretto"
+     },
+     "raw_author_name": "Anelise Munaretto"
+    },
+    {
+     "author": {
+      "display_name": "Hélder Fontes"
+     },
+     "raw_author_name": "Hélder Fontes"
+    },
+    {
+     "author": {
+      "display_name": "Rui Campos"
+     },
+     "raw_author_name": "Rui Campos"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IFIP Wireless Days",
+     "id": "https://openalex.org/S4306422902"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7117306468",
+    "doi": "https://doi.org/10.1109/wd67713.2025.11302741"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7117306468",
+  "doi": "https://doi.org/10.1109/wd67713.2025.11302741",
+  "title": "Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition",
+  "display_name": "Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "5"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Alison M. Fernandes"
+    },
+    "raw_author_name": "Alison M. Fernandes"
+   },
+   {
+    "author": {
+     "display_name": "Hermes Irineu Del Monego"
+    },
+    "raw_author_name": "Hermes I. Del Monego"
+   },
+   {
+    "author": {
+     "display_name": "Bruno S. Chang"
+    },
+    "raw_author_name": "Bruno S. Chang"
+   },
+   {
+    "author": {
+     "display_name": "Anelise Munaretto"
+    },
+    "raw_author_name": "Anelise Munaretto"
+   },
+   {
+    "author": {
+     "display_name": "Hélder Fontes"
+    },
+    "raw_author_name": "Hélder Fontes"
+   },
+   {
+    "author": {
+     "display_name": "Rui Campos"
+    },
+    "raw_author_name": "Rui Campos"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IFIP Wireless Days",
+    "id": "https://openalex.org/S4306422902"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7117306468",
+   "doi": "https://doi.org/10.1109/wd67713.2025.11302741"
+  }
+ }
+}

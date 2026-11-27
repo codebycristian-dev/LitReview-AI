@@ -1,0 +1,609 @@
+                                                                                                                                     ORIGINAL RESEARCH
+                                                                                                                                  published: 07 January 2022
+                                                                                                                            doi: 10.3389/fpubh.2021.777759
+
+
+
+
+                                              A Monte Carlo Analysis of Actual
+                                              Maximum Exposure From a 5G
+                                              Millimeter-Wave Base Station
+                                              Antenna for EMF Compliance
+                                              Assessments
+                                              Bo Xu*, David Anguiano Sanjurjo, Davide Colombi and Christer Törnevik
+
+                                              Ericsson Research, Ericsson AB, Stockholm, Sweden
+
+
+                                              International radio frequency (RF) electromagnetic field (EMF) exposure assessment
+                                              standards and regulatory bodies have developed methods and specified requirements
+                                              to assess the actual maximum RF EMF exposure from radio base stations enabling
+                                              massive multiple-input multiple-output (MIMO) and beamforming. Such techniques are
+                                              based on the applications of power reduction factors (PRFs), which lead to more realistic,
+                         Edited by:
+                                              albeit conservative, exposure assessments. In this study, the actual maximum EMF
+                               Kun Li,        exposure and the corresponding PRFs are computed for a millimeter-wave radio base
+             Kagawa University, Japan
+                                              station array antenna. The computed incident power densities based on near-field and
+                         Reviewed by:
+                                              far-field approaches are derived using a Monte Carlo analysis. The results show that the
+                       Kensuke Sasaki,
+  National Institute of Information and       actual maximum exposure is well below the theoretical maximum, and the PRFs similar
+  Communications Technology, Japan            to those applicable for massive MIMO radio base stations operating below 6 GHz are
+                          Tongning Wu,
+   China Academy of Information and
+                                              also applicable for millimeter-wave frequencies. Despite the very low power levels that
+  Communications Technology, China            currently characterize millimeter-wave radio base stations, using the far-field approach
+                   *Correspondence:           can also guarantee the conservativeness of the PRFs used to assess the actual maximum
+                               Bo Xu
+                                              exposure close to the antenna.
+                  bo.xu@ericsson.com
+                                              Keywords: 5G, base station antenna, beamforming, EMF exposure, incident power density, millimeter wave
+                    Specialty section:
+          This article was submitted to
+                  Radiation and Health,       INTRODUCTION
+                a section of the journal
+              Frontiers in Public Health      To meet the increasing demands on mobile traffic data, the fifth-generation cellular communication
+       Received: 15 September 2021            technology (5G) exploits the frequency spectrum above 24 GHz, which provides much wider
+       Accepted: 17 November 2021             and contiguous bands compared with the crowded and fragmented spectrum below 6 GHz. This
+         Published: 07 January 2022           frequency spectrum is also called millimeter-waves (mmW) or the frequency range 2 (FR2) in 5G
+                             Citation:        (1). Before radio base stations (RBSs) are placed on the market, manufacturers normally need to
+Xu B, Anguiano Sanjurjo D, Colombi D          conduct electromagnetic field (EMF) exposure assessments to determine the so-called compliance
+ and Törnevik C (2022) A Monte Carlo
+                                              boundaries or exclusion zones. Outside the compliance boundary, the EMF exposure from an
+Analysis of Actual Maximum Exposure
+     From a 5G Millimeter-Wave Base
+                                              RBS is below the relevant EMF exposure limits, for example, those provided in the international
+ Station Antenna for EMF Compliance           EMF exposure guidelines. The most widely adopted EMF exposure guidelines are provided by the
+                        Assessments.          International Commission on Non-Ionizing Radiation Protection (ICNIRP) (2, 3). As the previous
+       Front. Public Health 9:777759.         generations of mobile communication technologies, 5G equipment, including mmW RBSs, must
+    doi: 10.3389/fpubh.2021.777759            comply with the same EMF exposure guidelines.
+
+
+Frontiers in Public Health | www.frontiersin.org                                  1                                  January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                             Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+    EMF exposure assessments for RBSs are normally carried                 This article presents a case study of the actual maximum
+out using the far-field antenna radiation patterns (4). This            exposure for a typical mmW RBS antenna configuration. The
+approach, referred to as the far-field approach in the rest of          Monte Carlo method is applied to the time-averaged exposure
+the article, is accurate when the resulting compliance boundary         using a predefined user equipment (UE) distribution and a
+is located sufficiently far from the RBS antenna. When the              beamforming codebook. The actual maximum exposure and the
+transmitted power of an RBS is very low, the EMF exposure               PRF in the radiating near-field region are derived through full-
+levels might be greatly overestimated by the far-field approach         wave simulations. The results are also compared with the actual
+(5). In such scenarios, estimation formulas based on cylindrical        maximum exposure computed using the far-field approach.
+models (6), full-wave simulation methods, and field strength
+measurements (7) are usually used (4) to get more accurate
+compliance boundaries.                                                  METHODS
+    For RBSs enabling multi-input multi-output (MIMO),
+massive MIMO, and beamforming, the antenna radiation                    Array Antenna Model and Beam Patterns
+pattern changes dynamically according to the real-time channel          In this study, an 8 × 24 patch array is considered as the mmW
+conditions. When determining the compliance boundary                    RBS antenna using the model built in Ref (33), as shown in
+using maximum configured power and the envelope of all                  Figure 1. The array antenna operates at 28 GHz. A predefined
+possible radiation patterns, the results are very conservative.         codebook based on progressive phase shift is created to enable
+This is because such an approach assumes that all the                   the spatial coverage of 30 degrees in elevation and 120 degrees
+power is constantly transmitted in all directions without               in azimuth. As the UE distribution considered below is set at
+considering the effects of time-averaging. The EMF exposure             θ = 93◦ and spread over the azimuthal plane [see Equation
+determined based on these unrealistic assumptions is referred           (5)], only the beams pointing at the plane of θ = 93◦ contribute
+to as the theoretical maximum exposure. Therefore, the                  to the Monte Carlo analysis. The used beam patterns, in EIRP,
+International Electrotechnical Commission (IEC) (4) has                 are shown in Figure 2. As an example, the azimuthal cut of the
+developed methodologies that allow for more accurate exposure           far-field pattern for the beam closest to the broadside direction
+assessments based on the actual maximum exposure. This                  is shown in Figure 2A, and the far-field patterns for the beams
+approach is described in an IEC technical report (8), and it            pointing at the cut of θ = 93◦ are shown in Figure 2B. For
+will be part of the new edition of the international standard           simplicity, only one polarization is used, and the fields generated
+IEC 62232 (9), which is currently under revision. The actual            by the orthogonal polarization is conservatively summed up by
+maximum exposure considers the effects of dynamical radiation           adding 3 dB to the peak EIRP. The combined peak EIRP level
+pattern changes on the time-averaged EMF levels and can be              is 58.4 dBm. A time division duplex (TDD) downlink duty cycle
+determined by applying a power reduction factor (PRF) to the            of 75% is used. The peak total EIRP is thus (58.4 + 10log10 0.75)
+theoretical maximum transmitted power. In literature, the PRF           dBm. The field strength distributions on different planes and the
+is normally determined by statistically conservative models, for        radiation pattern for each beam are computed using the full-wave
+instance, based on the 95th percentile time-averaged exposure           simulation software Altair Feko with the multilevel fast multipole
+derived from the cumulative distribution function (CDF) (10–            method (MLFMM) solver. The electric field and magnetic field
+14). Results from recent measurement campaigns (15–17) also
+show that the EMF exposure from real massive MIMO RBS sites
+is well below the actual maximum exposure derived from the
+statistical models.
+    Unlike massive MIMO RBSs operating below 6 GHz, which
+are characterized by high-peak equivalent isotropically radiated
+power (EIRP) and support wide coverage in ranges of a few
+kilometers, mmW RBSs usually aim at providing smaller cell
+coverage in a radius of a few hundred meters but with higher
+capacity. Therefore, the peak EIRP levels of mmW RBSs are
+usually lower, resulting in a smaller compliance boundary with
+a typical front compliance distance of a few meters or less. When
+applied very close to the antenna, the estimation of exposure
+levels using the far-field approach may be very conservative.
+In addition, it is not clear whether the PRFs derived from
+the far-field radiation patterns obtained in some other studies
+(10–14) are still applicable when compliance boundaries are
+in the radiating near-field region. Several works, for example,
+Refs (18–31), addressing the EMF compliance and assessments
+for lower-power mmW devices can be found in literature, but
+                                                                         FIGURE 1 | Feko model of the 8 × 24 patch antenna array. The red markers
+only a few (32) address the actual maximum exposure from                 indicate the convention of the used spherical coordinate system.
+mmW RBSs.
+
+
+Frontiers in Public Health | www.frontiersin.org                    2                                        January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                                     Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+
+  FIGURE 2 | (A) The azimuthal cut of the radiation pattern for the beam pointing at θ0 = 93◦ and φ = −1◦ , which is the closest beam to the broadside direction in the
+  used codebook. (B) The azimuthal cut of simulated beam patterns at θ0 = 93◦ , which are those used in the Monte Carlo analysis. The beam patterns with different
+  colors from the left to the right correspond to beam indices l denoted from 1 to 34.
+
+
+
+
+are sampled with a 5 mm interval on a 2 m × 2 m area in the yz-                         mentioned power density limits and requirements on spatial
+planes at different distances. The far-field radiation pattern for                      averaging and time averaging are summarized in Table 1.
+each beam is sampled with 0.5 degrees over the sphere.                                     The spatially averaged power density is expressed as
+
+                                                                                                                 1
+                                                                                                                      Z
+                                                                                                                              Re E × H ∗ · n̂ dA,
+                                                                                                                                       
+                                                                                                           S=                                                           (1)
+                                                                                                                 A        A
+EMF Exposure Metrics
+The EMF exposure metric used in this study is incident power                            where A is the averaging area in m2 ; E and H are the root-
+density. For short, it is referred to as power density in the                           mean-square (rms) electric and magnetic fields in V/m and A/m,
+following. The power density limits are intended as spatial                             respectively; ∗ denotes the conjugate; and n̂ is the unit vector
+average and time average values according to the ICNIRP                                 normal to A. This expression is in line with the definition in
+1998 guidelines (2) and the ICNIRP 2020 guidelines (3). The                             Refs (35, 36). In this article, the spatially averaged power density
+implications on EMF assessments of RBSs between the ICNIRP                              is computed in planes parallel to the antenna surface and for
+1998 and ICNIRP 2020 guidelines are addressed in a separate                             different distance d (see Figure 1). This is referred to as the
+article (34). Hereafter, only the differences relevant to the                           near-field approach in the following.
+investigated mmW RBS are presented.                                                        When applying this expression on devices operating close to
+    For the ICNIRP 1998 guidelines, the power density is averaged                       the human body, such as 5G mobile phones using mmW bands,
+over any 20 cm2 of exposed area and over 68f −1.05 min where f                          the assessment plane and the average areas parallel to the outer
+is the frequency in GHz (about 2 min and 3 s at 28 GHz.), while                         surface of the device are mostly relevant. For distances up to a few
+for the ICNIRP 2020 guidelines, the power density at 28 GHz is                          meters of interest in this study, the orientation of the averaging
+averaged over a 4 cm2 square and over 6 min. For the ICNIRP                             area may be arbitrary considering the real usage scenarios. Thus,
+1998 limits, the power density is averaged over square-shaped                           for mmW RBSs, the magnitude of the Poynting vector may also
+areas in this article. The applicable general public limit values are                   be a reasonable quantity for EMF assessments
+10 W/m2 and 55f −0.177 W/m2 (about 30.5 W/m2 at 28 GHz) for
+the ICNIRP 1998 and ICNIRP 2020 guidelines, respectively.                                                         1
+                                                                                                                      Z
+                                                                                                                               Re E × H ∗ dA.
+                                                                                                                                        
+    When assessing compliance with the ICNIRP 2020 guidelines                                               S=                                                          (2)
+                                                                                                                  A       A
+and for the power levels used in this article (lower than 1 W), the
+local exposure is the limiting factor determining the compliance                        The results using Equation (1) are presented in the main
+boundary. Compliance with the whole-body exposure limits is                             body of the article, whereas the comparison between Equations
+implicitly met using the whole-body exclusion criteria1 . The                           (1) and (2) for actual maximum power density is given
+                                                                                        in the Supplementary Material. The differences in actual
+                                                                                        maximum power density are found to be small (<5%, see
+1 For
+                                                                                        Supplementary Figure 1).
+     RBSs with transmitted power less than 1 W, the whole-body–specific
+absorption rate (SAR) is below the whole-body SAR limit for general public (0.08
+                                                                                           In the far-field region, the power density is well characterized
+W/kg) by conservatively assuming that all power is absorbed by the body with a          by the spherical model (also called the far-field formula) (4).
+mass of 12.5 kg for a 4-year-old child, as described in Ref (4).                        In a spherical coordinate system, the power density can be
+
+
+Frontiers in Public Health | www.frontiersin.org                                    3                                               January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                                  Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+TABLE 1 | Incident power density limits for the general public at 28 GHz and assumed number of active UEs during the averaging time.
+
+                           Incident power density               Averaging                 Averaging                       Assumed number of active UEs during EMF
+                          limits for local exposure               area                      time                           averaging time for Monte Carlo analysis
+
+ICNIRP 1998                        10 W/m2                        20 cm2                 2 min and 3 s                                 N = 33, 66, 100
+                                             2
+ICNIRP 2020                       30.5 W/m                         4 cm2                     6 min                                    N = 100, 200, 300
+
+
+
+
+  FIGURE 3 | Service probabilities of the selected beams.
+
+
+
+
+expressed as                                                                          Service Probability
+                                                                                      For a statistical approach, the service probability of each beam
+                                PG (θ , φ)   EIRP (θ , φ)                             depends on the distribution of active UE in space. In this study,
+                 S (r, θ , φ) =            =              ,                 (3)
+                                 4πr   2        4πr2                                  the spatial UE distribution defined in Refs (10) and (14) is reused,
+                                                                                      which is a cosine-shaped function:
+where P is the transmitted power in watts, G is the radiation
+                                                                                                          δ (θ − θ0 ) cos 3φ
+                                                                                                       3
+gain in linear scale, r is the radius in meters, θ is the polar                                                            2 ,  −60◦ ≤ φ ≤ 60◦
+                                                                                           w (θ , φ) = 4                                               (5)
+angle in degrees, and φ is the azimuthal angle in degrees. In the                                               0,               otherwise
+far-field region, the fields are uniform over the averaging area,
+                                                                                      where θ0 = 93◦ for the used beams. Such a distribution can be
+and Equation (3) can also be considered to provide the spatially
+                                                                                      found in Figure 3 of (10) and Figure 4 of (14). It implies   that more
+averaged results.
+                                                                                      UEs are located close to the boresight direction ( θ w (θ , 0◦ )dθ =
+                                                                                                                                          R
+   In the ICNIRP 2020 guidelines, in addition to the time-                            3
+averaged power density, the so-called brief exposure limits are                       4R) and fewer UEs are located close to the angular edge of the cell
+defined for local exposure and apply to any pulse, group of pulses,                   ( θ w (θ , ±60◦ )dθ = 0). This distribution conservatively assumes
+or subgroup of pulses in a train, as well as from the summation of                    that the UEs are only distributed in the azimuthal direction, and
+exposures (including non-pulsed EMFs), occur within 6 min. The                        no beam scanning in elevation is therefore applied during the
+brief exposure limits corresponding to incident power density                         Monte Carlo analysis. Consequently, the derived PRFs and actual
+limits are given in terms of incident energy density. Between >6                      maximum exposure are more conservative than those derived
+and 300 GHz, the incident energy density limits in kJ/m2 for the                      with beam-steering in elevation, as pointed in Ref (10).
+general public are expressed as                                                           Similar to those in Refs (10) and (14), the angular service
+                                                                                      establishment range for each beam is defined as
+            U(t) = 55f −0.177 × 0.36 0.05 + 0.95 (t/360)0.5
+                                                           
+                                                                            (4)
+                                                                                                                          
+                                                                                            θ̂l , φ̂l = (θ , φ) EIRP θ , φ, l > EIRP (θ , φ, m) , l 6= m ,
+
+where f is the frequency in GHz and t is time in seconds. U is to be                      l, m = 1, 2, · · · , c,                                                    (6)
+averaged over 4 cm2 square at 28 GHz as for power density. When
+                                                                                      where l and m are the beam indices, and the total number of
+t = 360 s, Equation (4) gives the same value as if integrating the
+                                                                                      beams is denoted by c.
+power density limits (see Table 1 for the ICNIRP 2020 guidelines)
+                                                                                         The service probability of the lth beam is thus defined as
+over 6 min.
+                                                                                      (10, 14).
+    In this study, the actual maximum exposure levels and
+                                                                                                           Z Z
+PRFs are derived using Equations (1) and (3) with the                                                  
+                                                                                                   p l =         w (θ , φ) sin θ dθ dφ.         (7)
+following conditions.                                                                                               θ̂l    φ̂l
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                  4                                              January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                               Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+
+  FIGURE 4 | Workflow of antenna simulation and Monte Carlo analysis.
+
+
+
+
+Using the far-field beam patterns shown in Figure 2B and the                Ref (14). The energy transmitted to each UE is assumed equal,
+UE distribution [Equation (5)], the service probabilities for the           and the traffic load is assumed to be 100% (full buffer). It is
+selected beams are shown in Figure 3. In Figure 3, the beam                 well understood that a smaller N will result in larger PRF and
+index from 1 to 34 corresponds to the beam pointing        from            actual maximum exposure. In this study, N = 33, 66, 100 and
+−60 degrees to + 60 degrees. Note that the p l values for                   N = 100, 200, 300 are assumed for the ICNIRP 1998 (averaged
+the beam indices 17 and 18 closest to the broadside direction               over 2 min and 3 s) and ICNIRP 2020 (averaged over 6 min)
+(see Figure 3) are slightly lower than the adjacent beams. This             limits, respectively. According to the network counter data from
+is because the beams are denser in the broadside direction for              real operating networks (15–17), these chosen N values are very
+the used codebook (see Figure 2) and the beams closest to the               conservative. See Table 1 for the summary of used limits and
+broadside direction usually have narrower beamwidth.                        assumptions. The detailed description of Monte Carla analysis
+                                                                            to address the implications of the incident energy density limits
+Monte Carlo Analysis                                                        can be found in the Supplementary Material. For each sample
+The time-averaged EIRP and power density can be computed                    used for the Monte Carlo analysis, the time-averaged EIRP can
+through the Monte Carlo method using Equation (7). Assuming                 be written as
+that N active UEs are scheduled during the EMF averaging time,
+the number of UEs served by the lth beam, Nl , during the EMF                                                c
+averaging time is determined by the multinomial distribution,                                                X Nl
+                                                                                          EIRPav (θ , φ) =             EIRPl (θ , φ),              (9)
+                                                                                                                   N
+                                                                                                           l=1
+  Pr {Nl |N} ∼Multinom N, p(l) ,             l = 1, 2, . . . , c (8)
+                   Pc
+where N =              l=1 Nl . This is aligned with what is used in        where EIRPl (θ , φ) is the EIRP of the lth beam in direction (θ , φ).
+
+
+Frontiers in Public Health | www.frontiersin.org                        5                                      January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                           Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+
+  FIGURE 5 | CDFs of peak time-averaged EIRP normalized to the maximum EIRP using different N samples. (A) CDF considered for ICNIRP 1998 limits. (B) CDF
+  considered for ICNIRP 2020 limits. The dashed lines indicate the corresponding 95th percentile.
+
+
+
+
+  FIGURE 6 | Examples of CDFs of peak time-averaged, spatially averaged power density for different N at d = 500 mm. (A) Peak 20 cm2 averaged power density
+  considered for ICNIRP 1998 guidelines. (B) Peak 4 cm2 averaged power density considered for ICNIRP 2020 guidelines. The dashed lines indicate the corresponding
+  95th percentile.
+
+
+
+
+  For each sample, the peak time-averaged, spatially averaged                        where EIRPav,0.95 (θ , φ) is the 95th percentile in the CDF
+power density in different planes x = d can be written as                            of EIRPav (θ , φ) in each direction and EIRPevlp (θ , φ) =
+                                                                                     maxl=1,2,...,c EIRPl (θ , φ) is the envelope of traffic beam patterns in
+                                c
+                                 X Nl                                               terms of EIRP. In the following, the PRF for the far-field approach
+                    Sav d = max       Sl d, y, z ,                        (10)       is referred to as the maximum PRFFF (θ , φ) value over the scan
+                             y,z   N
+                                        l=1                                          range, PRFFF,m , which is chosen to determine the compliance
+                                                                                    distance in the following.
+where Sl d, y, z is the spatially averaged power density on the                          In the near-field approach, the PRF at each distance        d is
+plane of x = d for the lth beam.                                                     calculated using the 95th percentile of the CDF of Sav d .
+   For a given N, the Monte
+                              Carlo analysis is carried out using                                                                       
+EIRPav (θ , φ) and Sav d from 1000 samples. Different samples                                                              Sav,0.95 d
+are generated with different combinations of Nl l = 1, 2, . . . , c .                                   PRFNF (d) =                                         (12)
+                                                                                                                         max Sl d, y, z
+For a given N, The CDF of EIRPav is calculated using the results                                                          l,y,z
+of Equation (9) for all samples. The CDFs for the near-field                                                                                   
+approach are computed for different d and N with Equation                            where Sav,0.95 d is the 95th percentile in the CDF of Sav d .
+(10). The workflow of the Monte Carlo analysis can be found in
+Figure 4. The PRF for the far-field approach is calculated using                     Calculation of Compliance Distance in
+the 95th percentile of the CDF of EIRPav                                             Front of RBS Antenna
+                                                                                     For communication purposes, simplified compliance boundaries,
+                                   EIRPav,0.95 (θ , φ)                               for example, the box-shaped compliance boundary (4), are
+                   PRFFF (θ , φ) =                                        (11)
+                                    EIRPevlp (θ , φ)                                 usually used instead of iso-surface compliance boundaries. In this
+
+
+Frontiers in Public Health | www.frontiersin.org                                 6                                         January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                 Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+study, the compliance distance in front of the RBS is of interest.
+For the near-field approach, the compliance distance CDNF,x for
+the actual maximum exposure in front of RBS antenna can be
+calculated by
+                                             
+               CDNF,x = min d, for Sav,0.95 d ≤ Slim            (13)
+
+where Slim is the power density limit.
+   In general, the spherical model (or the far-field formula)
+determining the compliance boundary for actual maximum
+exposure can be written as
+                             s
+                                 EIRPevlp (θ , φ) × PRFFF,m
+               r (θ , φ) =                                  .   (14)
+                                           4πSlim
+
+The front distance of the box-shaped compliance boundary can
+be expressed as                                                             FIGURE 7 | PRFs vs. distance obtained from the near-field approach.
+
+
+                         CDFF,x = max rx (θ , φ),               (15)
+                                        θ ,φ
+                                                                           power densities computed using the near-field approach are
+where rx (θ , φ) is r (θ , φ) projected to the x-axis.                     always smaller than or equal to those computed using the far-
+                                                                           field approach.
+RESULTS                                                                        In the upper part of Figure 9, the ratios of theoretical
+                                                                           maximum power density obtained using the far-field and the
+The CDFs of EIRPav [Equation (9)] in the maximum                           near-field approaches are shown. The lower part shows the
+EIRP direction and an example of CDFs for peak time-                       ratios between PRFs obtained using the near-field and far-field
+averaged incident power density [Equation (10)] with                       approaches. On one hand, the PRFs at closer distances are higher
+different N are shown in Figures 5, 6, respectively. In                    than those derived from the far-field approach, in line with
+Figure 5, the peak time-averaged EIRP is normalized to                     Figure 7. On the other hand, the power density levels computed
+the maximum peak EIRP value of all used beams. It is                       using the far-field formula [Equation (3)] are significantly higher
+clear that a smaller N results in larger 95th percentile                   than the true power density levels computed using the near-field
+of time-averaged EIRP and incident power density. This                     approach [Equation (1)]. Therefore, the far-field approach still
+is well aligned with the findings of other works. As a                     provides a conservative estimate of the actual maximum exposure
+conservative approach, N = 33 and N = 100 are selected                     levels. Table 2 compares the general public front compliance
+in the following for ICNIRP 1998 and ICNIRP 2020                           distance by using the results shown in Figure 8. The compliance
+guidelines, respectively.                                                  distance results are rounded up to the nearest decimeter.
+    Figure 7 shows the PRFs for 4 cm2 averaged and 20 cm2                      Figure 10 presents the Monte Carlo analysis results
+averaged power density obtained from the near-field approach.              concerning the incident energy density limits. The blue
+As can be seen from the figure, the PRF values decrease with d.            curve is the incident energy density limits at 28 GHz. The
+Good converges to the PRF obtained from the far-field approach             position giving the actual maximum power density at x = 0.4 m
+can be observed above 0.5 m, and above 1 m, the difference in              is chosen to illustrate the incident energy density computed
+PRFs obtained from the near-field and the far-field approaches             through the Monte Carlo analysis. The assumptions at the basis
+is negligible.                                                             of such analysis are provided in the Supplementary Material.
+    In Figure 8, the power density levels in front of the                  To illustrate the potential implications of the brief exposure
+array obtained using different approaches are compared at                  limits on actual maximum exposure, the incident energy density
+distances below 1.5 m. The power density levels computed                   results from the Monte Carlo analysis are also normalized in the
+using the far-field formula [Equation (3)] are determined                  figure, such that the 95th percentile of incident energy density at
+for different PRF values, including PRF = 1, that is, the                  t = 360 s is equal to the limit value at t = 360 s (the red curve).
+theoretical maximum exposure condition, PRF = 0.32, that                   The red curve is below the respective limit for intervals shorter
+is, the PRF value recommended in Ref (10) for sub-6 GHz                    than 360 s. This indicates that, according to the implemented
+massive MIMO RBSs, and PRF = 0.15 (for ICNIRP 1998                         model, the derived PRF based on the time-averaged power
+limits) or PRF = 0.12 (for ICNIRP 2020 limits), that is, the               density ensures compliance also with the incident energy density
+PRF values obtained from the far-field approach shown in                   limits on brief exposure. In addition, an example of Monte Carlo
+Figure 5. The actual maximum power densities averaged over                samples for normalized incident energy density is shown (the
+4 and 20 cm2 , that is, Sav,0.95 d , obtained from the near-field          green curve). Similar figures can be drawn for other positions
+approach are also shown in Figure 8. The actual maximum                    in space.
+
+
+Frontiers in Public Health | www.frontiersin.org                       7                                         January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                                Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+
+  FIGURE 8 | The blue curves indicate the power density levels obtained for the theoretical maximum exposure, i.e., PRF = 1, using the far-field approach. The orange
+  curves indicate the power density levels by applying PRF = 0.32 using the far-field approach. In (A), the pink curve indicates the power density levels by applying PRF
+  = 0.15 derived from the far-field approach considered for the ICNIRP 1998 limits; the black solid line with the triangular markers is the actual maximum exposure
+  obtained from the near-field approach averaged over 20 cm2 ; the black dashed line indicates the ICNIRP 1998 general public power density limit. PRF = 0.15 derived
+  from the far-field approach and the actual maximum exposure derived from the near-field approach are based on N = 33 in the Monte Carlo analysis. In (B), the pink
+  curve indicates the power density levels by applying PRF = 0.12 derived from the far-field approach considered for the ICNIRP 2020 local exposure limits; the black
+  solid line with the circular markers is the actual maximum exposure obtained from the near-field approach averaged over 4 cm2 ; the black dashed line indicates the
+  ICNIRP 2020 local power density limit for the general public. PRF = 0.12 derived from the far-field approach and the actual maximum exposure derived from the
+  near-field approach are based on N = 100 in the Monte Carlo analysis.
+
+
+
+
+DISCUSSION                                                                              a PRF of 0.32 for mmW RBSs will still lead to conservative
+                                                                                        results for the compliance boundary calculated from far-field
+The PRF values are derived for the specific array antenna                               antenna patterns.
+configuration used in this study. Usually, the PRF is reversely                            The results in Figure 8 and Table 2 are obtained assuming
+proportional to the number of antenna elements because                                  N = 30 and N = 100 under the full-buffer condition. It should
+antenna arrays with more elements have narrower beamwidth                               be emphasized again that these are very conservative assumptions
+and a greater number of available beams in a codebook.                                  when compared to real operating network measurements
+This implies that, if larger antenna arrays are used in a                               (15–17).
+mmW RBS, the PRFs derived from the array antenna used                                      The EMF exposure limits for occupational exposure are
+in this study may be applied to larger arrays with extra                                five times higher than those for general public, resulting in
+margin in actual maximum exposure. For RBSs enabling                                    smaller compliance boundaries. As indicated in Figure 8, at
+massive MIMO with 64 elements and operating below 6 GHz,                                closer distances, the actual maximum exposure computed
+a PRF of 0.32 is commonly used to determine the actual                                  using the far-field approach is still larger than that computed
+maximum exposure (8, 10). As indicated by Figure 8, applying                            using the near-field approach, suggesting that the mentioned
+
+
+Frontiers in Public Health | www.frontiersin.org                                    8                                            January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                                  Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+
+                                                                                          FIGURE 10 | The blue curve is the incident energy density limits at 28 GHz.
+  FIGURE 9 | The blue bars are the ratios of theoretical maximum power density            The red curve is the 95th percentile of normalized incident energy density at
+  obtained using the far-field approach [Equation (3)] to the near-field approach         the position where the peak time-averaged power density occurs at x =
+  [Equation (1)]. The red bars are the ratios of PRF obtained using the near-field        400 mm. The green curve is one example of samples at the same position.
+  approach [PRFNF (d) in Equation (12)] to the far-field approach [PRFFF,m                The curves for the 95th percentile and the sample are normalized such that the
+  calculated from Equation (11)].                                                         95th percentile of incident energy density at 360 s is equal to the limit value at
+                                                                                          360 s.
+
+
+TABLE 2 | Front compliance distances obtained using different approaches and
+for general public exposure limits (results are rounded up to the nearest
+                                                                                            Below 6 GHz, measurement campaigns have confirmed
+decimeter).
+                                                                                         that the actual maximum approach established using statistical
+                                                   ICNIRP 1998       ICNIRP 2020         models is conservative. Experimental studies conducted within
+                                                                                         5G mmW live networks are also needed to validate the PRF levels
+Far-field approach (PRF = 1)                            2.0 m            1.1 m           derived in this study.
+Far-field approach (PRF = 0.32)                         1.1 m            0.6 m
+Far-field approach (PRF = 0.15 or 0.12)                 0.8 m            0.4 m
+Near-field approach, actual maximum exposure            0.8 m            0.4 m           CONCLUSIONS
+                                                                                         In this article, a case study has been presented assessing
+far-field approach can also be applied to occupational                                   the actual maximum exposure and PRFs for a mmW RBS
+exposure assessments.                                                                    characterized by lower EIRP levels compared to massive MIMO
+    The PRF derived in this study based on the near-field                                RBSs operating below 6 GHz. The results suggest that applying
+approach are applicable to mmW RBS transmitting at power                                 the PRF derived from a far-field approach to the far-field
+levels <1 W, for which the whole-body exclusion criteria apply.                          formula provides conservative power density levels even when
+As Figure 8 shows that the far-field approach is sufficiently                            the evaluation distance is close to the RBS antenna. The used
+accurate for distances larger than 0.5 m, for mmW RBSs                                   workflow can be applied to other mmW RBSs and for other
+operating above 1 W, the PRF that was derived based on the                               antenna configurations.
+far-field approach may still be applicable.
+    Although the TDD downlink duty cycle was considered in the
+peak total EIRP calculation in this study, the derived PRF values                        DATA AVAILABILITY STATEMENT
+do not include the effects of the TDD downlink duty cycle. If
+                                                                                         The original contributions presented in the study are included
+EIRP or power density values are provided for the maximum
+                                                                                         in the article/Supplementary Materials, further inquiries can be
+configured power level, the TDD downlink duty cycle should be
+                                                                                         directed to the corresponding author.
+considered in the calculation.
+    In this work, the actual maximum exposure is assessed using
+the ICNIRP incident power density limits. In the ICNIRP 2020                             AUTHOR CONTRIBUTIONS
+guidelines, a new exposure metric, absorbed power density, is
+introduced for local exposure above 6 GHz. The absorbed power                            BX conceived the method, wrote the code script for the Monte
+density is directly related to the incident power density by the                         Carlo analysis, analyzed the results, and wrote the manuscript.
+reflection coefficient of the exposed object. Therefore, the same                        DA and BX created the simulation model and script. BX, DC, and
+PRFs as derived in this study are deemed to be applicable.                               CT conceived the project. All authors reviewed the work.
+
+
+Frontiers in Public Health | www.frontiersin.org                                     9                                            January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                                   Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+ACKNOWLEDGMENTS                                                                            SUPPLEMENTARY MATERIAL
+The author thanks the colleagues at the Ericsson EMF                                       The Supplementary Material for this article can be found
+Research Laboratory for useful discussion, suggestions, and                                online at: https://www.frontiersin.org/articles/10.3389/fpubh.
+comments.                                                                                  2021.777759/full#supplementary-material
+
+
+
+REFERENCES                                                                                     antennas for electromagnetic field compliance assessment. IEEE Trans
+                                                                                               Electromagn Compat. (2021) 63:1680–89. doi: 10.1109/TEMC.2021.3090107
+ 1. Dahlman E, Parkvall S, Sköld J. 5G NR: The Next Generation Wireless Access             15. Colombi D, Joshi P, Pereira R, Thomas D, Shleifman D, Tootoonchi
+    Technology. Elsevier Science. (2020).                                                      B, et al. Assessment of actual maximum RF EMF exposure from
+ 2. International Commission on Non-Ionizing Radiation Protection.                             radio base stations with massive MIMO antennas. Progress in
+    Guidelines for Limiting Exposure to Time-Varying Electric, Magnetic, and                   electromagnetics research symposium. Rome: IEEE (2019). p. 570–77.
+    electromagnetic fields (up to 300 GHz). Health Physics. (1998) 74:494–521.                 doi: 10.1109/PIERS-Spring46901.2019.9017343
+ 3. International Commission on Non-Ionizing Radiation Protection.                         16. Werner R, Knipe P, Iskra S. A comparison between measured and computed
+    Guidelines for limiting exposure to electromagnetic fields (100 kHz to                     assessments of the RF exposure compliance boundary of an in-situ radio
+    300 GHz). Health physics. (2020) 118:483–524. doi: 10.1097/HP.00000000000                  base station massive MIMO antenna. IEEE Access. (2019) 7:170682–89.
+    01210                                                                                      doi: 10.1109/ACCESS.2019.2955715
+ 4. Int. Electrotechnical Commission. IEC 62232 Ed. 2.0 - Determination of RF              17. Colombi D, Joshi P, Xu B, Ghasemifard F, Narasaraju V, Törnevik C. Analysis
+    field strength, power density and SAR in the vicinity of radiocommunication                of the actual power and EMF exposure from base stations in a commercial 5G
+    base stations for the purpose of evaluating human exposure (2017). Available               network. Appl Sci. (2020) 10:5280. doi: 10.3390/app10155280
+    online at: https://webstore.iec.ch/publication/28673                                   18. Xu B, Zhao K, Thors B, Colombi D, Lundberg O, Ying Z, et al. Power
+ 5. Xu B, Colombi D, Törnevik C. EMF Exposure Assessment of Massive                            density measurements at 15 GHz for RF EMF compliance assessments
+    MIMO Radio Base Stations Based on Traffic Beam Pattern Envelopes.                          of 5G user equipment. IEEE Trans Antennas Propag. (2017) 65:6584–95.
+    14th European Conference on Antennas and Propagation (EuCAP).                              doi: 10.1109/TAP.2017.2712792
+    Copenhagen: IEEE (2020). p. 1–5. doi: 10.23919/EuCAP48036.2020.91                      19. Pfeifer S, Carrasco E, Crespo-Valero P, Neufeld E, Kuhn S, Samaras T,
+    35518                                                                                      et al. Total field reconstruction in the near field using pseudo-vector E-
+ 6. Cicchetti R, Faraone A. Estimation of the peak power density in                            field measurements. IEEE Trans Electromagn Compat. (2019) 61:476–86.
+    the vicinity of cellular and radio base station antennas. IEEE Trans                       doi: 10.1109/TEMC.2018.2837897
+    Electromagn Compat. (2004) 46:275–90. doi: 10.1109/TEMC.2004.8                         20. Sasaki K, Li K, Chakarothai J, Iyama T, Onishi T, Watanabe S. Error analysis
+    26885                                                                                      of a near-field reconstruction technique based on plane wave spectrum
+ 7. Thors B, Nord L, Colombi D, Törnevik C. Product Compliance Assessments                     expansion for power density assessment above 6 GHz. IEEE Access. (2019)
+    of Low Power Radio Base Stations with Respect to Whole-Body                                7:11591–8. doi: 10.1109/ACCESS.2019.2891939
+    Radiofrequency Exposure Limits. 7th European Conference on Antennas                    21. Pfeifer S, Fallahi A, Xi J, Neufeld E, Kuster N. Forward transformation from
+    and Propagation (EuCAP). (2013) 1762–1766. Available online at: https://                   reactive near-field to near and far-field at millimeter-wave frequencies. Appl
+    ieeexplore.ieee.org/document/6546585                                                       Sci. (2020) 10:1–16. doi: 10.3390/app10144780
+ 8. Int. Electrotechnical Commission. IEC TR 62669 - Case Studies Supporting               22. Lundgren J, Helander J, Gustafsson M, Sjöberg D, Xu B, Colombi
+    IEC 62232 - Determination of RF Field Strength and SAR in the Vicinity of                  D, et al. Near-field measurement and calibration technique: radio-
+    Radiocommunication Base Stations for the Purpose of Evaluation Human                       frequency electromagnetic field exposure assessment of millimeter-
+    Exposure. Geneva: International Electrotechnical Commission (2019).                        wave 5G devices. IEEE Antennas Propag Mag. (2021) 63:77–88.
+    Available online at: https://webstore.iec.ch/publication/62014                             doi: 10.1109/MAP.2020.2988517
+ 9. Int. Electrotechnical Commission. 106/550(F)/CDV Draft Standard IEC                    23. He W, Xu B, Scialacqua L, Ying Z, Scannavini A, Foged LJ, et al.
+    62232 ED3 - Determination of RF field strength, power density and SAR in                   Fast power density assessment of 5G mobile handset using equivalent
+    the vicinity of radiocommunication base stations for the purpose of evaluating             currents method. IEEE Trans Antennas Propag. (2021) 69:6857–69.
+    human exposure (2021). Available online at: https://documents.iec.ch/ords/f?               doi: 10.1109/TAP.2021.3070725
+    p=700:610:::::P610_DOCUMENT_FILE_ID:1110725                                            24. Omi S, Sasaki K, Wake K. Performance analysis of incident power density
+10. Thors B, Furuskar A, Colombi D, Törnevik C. Time-averaged                                  evaluation by inverse source method for compliance assessment at quasi-
+    realistic maximum power levels for the assessment of radio                                 millimeter and millimeter wave bands. IEEE Trans Electromagn Compat.
+    frequency exposure for 5G radio base stations using massive MIMO.                          (2021) 63:1649–57. doi: 10.1109/TEMC.2021.3100575
+    IEEE Access. (2017) 5:19711–19. doi: 10.1109/ACCESS.2017.27                            25. Xu B, Gustafsson M, Shi S, Zhao K, Ying Z, He S. Radio frequency
+    53459                                                                                      exposure compliance of multiple antennas for cellular equipment based on
+11. Baracca P, Weber A, Wild T, Grangeat C. A Statistical Approach for RF                      semidefinite relaxation. IEEE Trans Electromagn Compat. (2018) 61:327–36.
+    Exposure Compliance Boundary Assessment in Massive MIMO Systems.                           doi: 10.1109/TEMC.2018.2832445
+    WSA 2018 - 22nd Int ITG Work Smart Antennas (2018) 1–6. Available online               26. Xu B, Zhao K, Ying Z, Sjöberg D, He W, He S. Analysis of impacts
+    at: https://ieeexplore.ieee.org/abstract/document/8385449                                  of expected RF EMF exposure restrictions on peak EIRP of 5G user
+12. Pinchera D, Migliore M, Schettino F. Compliance boundaries of                              equipment at 28 GHz and 39 GHz bands. IEEE Access. (2019) 7:20996–1005.
+    5G massive MIMO radio base stations: a statistical approach.                               doi: 10.1109/ACCESS.2019.2897271
+    IEEE Access. (2020) 8:182787–800. doi: 10.1109/ACCESS.2020.30                          27. He W, Xu B, Yao Y, Colombi D, Ying Z, He S. Implications of
+    28471                                                                                      incident power density limits on power and EIRP levels of 5G
+13. Shikhantsov S, Thielens A, Aerts S, Verloock L, Torfs G, Martens L, et al. Ray-            millimeter-wave user equipment. IEEE Access. (2020) 8:148214–25.
+    tracing-based numerical assessment of the spatiotemporal duty cycle of 5g                  doi: 10.1109/ACCESS.2020.3015231
+    massive MIMO in an outdoor urban environment. Appl Sci. (2020) 10:1–15.                28. Diao Y, Hirata A. Assessment of mmWave exposure from antenna
+    doi: 10.3390/app10217631                                                                   based on transformation of spherical wave expansion to plane wave
+14. Xu B, Colombi D, Törnevik C, Ghasemifard F, Chen J. On actual                              expansion. IEEE Access. (2021) 9:111608–15. doi: 10.1109/ACCESS.2021.
+    maximum exposure from 5G multicolumn radio base station                                    3103813
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                      10                                           January 2022 | Volume 9 | Article 777759
+Xu et al.                                                                                                               Millimeter-Wave RBS Actual Maximum Exposure
+
+
+
+29. Li K, Sasaki K, Wake K, Onishi T, Watanabe S. Quantitative comparison                frequency fields from wireless communication devices operating between
+    of power densities related to electromagnetic near-field exposures with              6 GHz and 100 GHz (2018). Available online at: https://webstore.iec.ch/
+    safety guidelines from 6 to 100 GHz. IEEE Access. (2021) 9:115801–12.                publication/62012
+    doi: 10.1109/ACCESS.2021.3105608                                                 36. IEEE. C95.1-2019 - IEEE Standard for Safety Levels with Respect to Human
+30. Zhekov SS, Zhao K, Franek O, Zhang S. Test reduction for power density               Exposure to Electric, Magnetic, and Electromagnetic Fields, 0 Hz to 300 GHz.
+    emitted by handset mmwave antenna arrays. IEEE Access. (2021) 9:23127–38.            IEEE (2019).
+    doi: 10.1109/ACCESS.2021.3055420
+31. Diao Y, Hirata A. Exposure assessment of array antennas at 28 GHz using          Conflict of Interest: BX, DA, DC, and CT are employed by the company
+    hybrid spherical near-field transformation and FDTD method. IEEE Trans           Ericsson AB.
+    Electromagn Compat. (2021) 63:1690–8. doi: 10.1109/TEMC.2021.3074658
+32. Dahlstedt M. Radio frequency exposure from 5G small cells                        Publisher’s Note: All claims expressed in this article are solely those of the authors
+    utilizing massive MIMO [master’s thesis]. Uppsala (Sweden):                      and do not necessarily represent those of their affiliated organizations, or those of
+    Uppsala University (2020).                                                       the publisher, the editors and the reviewers. Any product that may be evaluated in
+33. Anguiano Sanjurjo D. Investigation of Hybrid Simulation Methods for              this article, or claim that may be made by its manufacturer, is not guaranteed or
+    Evaluation of EMF Exposure in Close Proximity of 5G Millimeter-Wave              endorsed by the publisher.
+    Base Stations [master’s thesis]. Stockholm (Sweden): KTH Royal Institute
+    of Technology (2020).                                                            Copyright © 2022 Xu, Anguiano Sanjurjo, Colombi and Törnevik. This is an open-
+34. Colombi D, Xu B, Anguiano Sanjurjo D, Joshi P, Ghasemifard, Di Paola             access article distributed under the terms of the Creative Commons Attribution
+    C, et al. Implications of ICNIRP 2020 exposure guidelines on the RF              License (CC BY). The use, distribution or reproduction in other forums is permitted,
+    EMF compliance boundary of base stations. Front Communicat Networks.             provided the original author(s) and the copyright owner(s) are credited and that the
+    (in press).                                                                      original publication in this journal is cited, in accordance with accepted academic
+35. Int. Electrotechnical Commission. IEC TR 63170 - Measurement procedure           practice. No use, distribution or reproduction is permitted which does not comply
+    for the evaluation of power density related to human exposure to radio           with these terms.
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                11                                             January 2022 | Volume 9 | Article 777759
+

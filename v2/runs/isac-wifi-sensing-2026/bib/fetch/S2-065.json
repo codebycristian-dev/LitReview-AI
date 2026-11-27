@@ -1,0 +1,309 @@
+{
+ "study_id": "S2-065",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Toward+Integrated+Sensing+and+Communications+in+IEEE+802.11bf+Wi-Fi+Networks&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:02Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "",
+  "title": "Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks"
+ },
+ "extracted": {
+  "authors": [
+   "Meneghello, Francesca",
+   "Chen, Cheng",
+   "Cordeiro, Carlos",
+   "Restuccia, Francesco"
+  ],
+  "title": "Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks",
+  "year": "2023",
+  "venue": "IEEE Communications Magazine",
+  "volume": "61",
+  "issue": "7",
+  "pages": "128-133",
+  "doi": "10.1109/mcom.001.2200806",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1109/mcom.001.2200806",
+   "title": [
+    "Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Francesca",
+     "family": "Meneghello",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Padova,Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cheng",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Intel Corporation,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Carlos",
+     "family": "Cordeiro",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Intel Corporation,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Francesco",
+     "family": "Restuccia",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Northeastern University,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      7
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      7
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Magazine"
+   ],
+   "event": null,
+   "volume": "61",
+   "issue": "7",
+   "page": "128-133",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/mcom.001.2200806",
+   "title": [
+    "Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Francesca",
+     "family": "Meneghello",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Padova,Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cheng",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Intel Corporation,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Carlos",
+     "family": "Cordeiro",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Intel Corporation,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Francesco",
+     "family": "Restuccia",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Northeastern University,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      7
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      7
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Magazine"
+   ],
+   "event": null,
+   "volume": "61",
+   "issue": "7",
+   "page": "128-133",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1109/mcom.001.2200806",
+    "title": [
+     "Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       7
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/infocom59046.2026.11571715",
+    "title": [
+     "UNI-FI: Integrated Multi-Task Wi-Fi Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       18
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/c2016-0-01169-5",
+    "title": [
+     "Compressed Sensing in Li-Fi and Wi-Fi Networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "edited-book"
+   },
+   {
+    "DOI": "10.1016/b978-1-78548-200-7.50007-5",
+    "title": [
+     "Compressed Sensing in LiFi Systems in Mobile Communications and Cryptography"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.1016/b978-1-78548-200-7.50014-2",
+    "title": [
+     "Dedication"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   }
+  ]
+ }
+}

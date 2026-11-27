@@ -1,0 +1,63 @@
+\section{Matriz de secciones y anclas}\label{ap:matriz}
+
+Cada sección de la fuente queda representada en este documento al menos una vez. Las líneas se refieren al snapshot
+\src{} (478 líneas, SHA-256 \texttt{c12b0231\ldots056093b3}).
+
+{\small
+\begin{longtable}{@{}P{0.245\linewidth}P{0.122\linewidth}P{0.290\linewidth}P{0.233\linewidth}@{}}
+\toprule
+Sección de la fuente & Líneas & Tratada en & Figuras\\
+\midrule
+\endhead
+Encabezado y metadatos & \lin{1}--\lin{19} & Portada; \S\ref{sec:proposito} & ---\\
+\S1 Propósito e invariantes & \lin{21}--\lin{34} & \S\ref{sec:proposito} & Fig.~\ref{fig:panorama}\\
+\S2 Entradas & \lin{36}--\lin{57} & \S\ref{sec:entradas} & Fig.~\ref{fig:paradas}\\
+\S3 Fase 0: protocolo & \lin{59}--\lin{85} & \S\ref{sec:fase0} & Fig.~\ref{fig:panorama}\\
+\S3.1 Garantías de ejecución & \lin{87}--\lin{119} & \S\ref{sec:garantias} & Figs.~\ref{fig:panorama}, \ref{fig:completitud}\\
+\S3.2 Perfiles de ejecución & \lin{122}--\lin{129} & \S\ref{sec:entradas} & ---\\
+\S4.1 Fuentes & \lin{133}--\lin{147} & \S\ref{sec:fase1} & ---\\
+\S4.2 Consultas y paradas & \lin{149}--\lin{161} & \S\ref{sec:fase1} & Figs.~\ref{fig:cobertura}, \ref{fig:paradas}\\
+\S4.3 Recuperación y deduplicación & \lin{163}--\lin{176} & \S\ref{sec:fase1} & Fig.~\ref{fig:ciclo}\\
+\S4.4 Cribado & \lin{178}--\lin{201} & \S\ref{sec:fase1} & Fig.~\ref{fig:ciclo}\\
+\S4.5 Cambios de protocolo & \lin{203}--\lin{205} & \S\ref{sec:fase0} & Fig.~\ref{fig:panorama}\\
+\S4.6 Persecución de citas & \lin{207}--\lin{232} & \S\ref{sec:fase1} & Fig.~\ref{fig:chasing}\\
+\S5.1 Registro DELTA & \lin{236}--\lin{250} & \S\ref{sec:fase2} & Fig.~\ref{fig:delta}\\
+\S5.1.1 Apreciación derivada de DELTA & \lin{252}--\lin{268} & \S\ref{sec:fase2} & Fig.~\ref{fig:delta}\\
+\S5.1.2 SI-01 (opcional) & \lin{270}--\lin{282} & \S\ref{sec:fase2} & ---\\
+\S5.2 Síntesis & \lin{284}--\lin{293} & \S\ref{sec:fase2} & ---\\
+\S5.3 Árbol taxonómico & \lin{295}--\lin{353} & \S\ref{sec:fase2} & Fig.~\ref{fig:arbol}\\
+\S6 Fase 3: redacción & \lin{355}--\lin{369} & \S\ref{sec:fase3} & ---\\
+\S7 Salida \id{InputGatedEvidence.md} & \lin{371}--\lin{396} & \S\ref{sec:salida} & Fig.~\ref{fig:panorama}\\
+Verificaciones finales & \lin{398}--\lin{429} & Apéndice~\ref{ap:checklist} & ---\\
+\S8 Ejemplo & \lin{431}--\lin{464} & \S\ref{sec:ejemplo} & Fig.~\ref{fig:cobertura}\\
+\S9 Integración opcional & \lin{466}--\lin{474} & \S\ref{sec:integracion} & ---\\
+Nota de revisiones (no normativa) & \lin{476}--\lin{478} & Excluida deliberadamente: la historia de revisiones y los
+asuntos abiertos viven en \texttt{CHANGELOG.md} y no forman parte de la especificación. & ---\\
+\bottomrule
+\end{longtable}
+}
+
+\subsection*{Figuras y su origen}
+
+{\small
+\begin{tabularx}{\linewidth}{@{}P{0.230\linewidth}P{0.295\linewidth}Y@{}}
+\toprule
+Figura & Ancla & Qué representa\\
+\midrule
+\ref{fig:panorama} Panorama & \S3, \S3.1 \lin{101}--\lin{108}, \S4.5, \S7 & Fases, compuertas, acoplamiento búsqueda-cribado y
+entregable único.\\
+\ref{fig:ciclo} Ciclo de registro & \S4.2 \lin{155}, \S4.3, \S4.4 \lin{180}--\lin{201} & Disposiciones posibles, ledger por
+cláusula, duplicados fusionados, inciertos y tope.\\
+\ref{fig:cobertura} Cobertura & \S4.2 \lin{153}; \S8 \lin{464} & Obligación subtópico $\times$ fuente y, por separado,
+subtópico $\times$ contexto en al menos una fuente.\\
+\ref{fig:paradas} Paradas & \S4.2 \lin{159}--\lin{162} & Techo por subtópico con saturación heurística y contador por consulta
+con \id{no_yield_limit}.\\
+\ref{fig:arbol} Anatomía del árbol & \S5.3 \lin{297}--\lin{342} & Niveles, tiers con topes y prioridad de marcadores.\\
+\ref{fig:delta} DELTA y E--T--A & \S5.1, \S5.1.1 \lin{254}--\lin{266} & Campos del registro y apreciación no excluyente.\\
+\ref{fig:completitud} Fin de corrida & \S3.1 \lin{97}--\lin{108}, \S7 \lin{390} & Obligaciones de esfuerzo frente a ítems
+acotados, y eje separado de validez.\\
+\ref{fig:chasing} Persecución de citas & \S4.6 \lin{209}--\lin{232} & Modos, disparadores evaluados una vez, una ronda y
+clasificación de fallos.\\
+\bottomrule
+\end{tabularx}
+}

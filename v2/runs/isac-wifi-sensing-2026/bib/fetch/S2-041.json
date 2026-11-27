@@ -1,0 +1,133 @@
+{
+ "study_id": "S2-041",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1016/j.dib.2026.113303?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:16Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1016/j.dib.2026.113303",
+  "title": "CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates"
+ },
+ "extracted": {
+  "authors": [
+   "Aman, Nakib",
+   "Dutta, Durjoy Kumar",
+   "Wadud, Abdul Wadud",
+   "Ahmad, Al Arian"
+  ],
+  "title": "CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates",
+  "year": "2026",
+  "venue": "Data in Brief",
+  "volume": "69",
+  "issue": "",
+  "pages": "113303-113303",
+  "doi": "10.1016/j.dib.2026.113303",
+  "arxiv_id": "",
+  "record_type": "data-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7212692626",
+   "doi": "https://doi.org/10.1016/j.dib.2026.113303",
+   "title": "CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates",
+   "display_name": "CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates",
+   "publication_year": 2026,
+   "type": "data-paper",
+   "biblio": {
+    "volume": "69",
+    "issue": null,
+    "first_page": "113303",
+    "last_page": "113303"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nakib Aman"
+     },
+     "raw_author_name": "Nakib Aman"
+    },
+    {
+     "author": {
+      "display_name": "Durjoy Kumar Dutta"
+     },
+     "raw_author_name": "Durjoy Kumar Dutta"
+    },
+    {
+     "author": {
+      "display_name": "Abdul Wadud Wadud"
+     },
+     "raw_author_name": "Md. Abdul Wadud"
+    },
+    {
+     "author": {
+      "display_name": "Al Arian Ahmad"
+     },
+     "raw_author_name": "Al Arian Ahmad"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Data in Brief",
+     "id": "https://openalex.org/S2481029507"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7212692626",
+    "doi": "https://doi.org/10.1016/j.dib.2026.113303",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/42894876",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13677237"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7212692626",
+  "doi": "https://doi.org/10.1016/j.dib.2026.113303",
+  "title": "CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates",
+  "display_name": "CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates",
+  "publication_year": 2026,
+  "type": "data-paper",
+  "biblio": {
+   "volume": "69",
+   "issue": null,
+   "first_page": "113303",
+   "last_page": "113303"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Nakib Aman"
+    },
+    "raw_author_name": "Nakib Aman"
+   },
+   {
+    "author": {
+     "display_name": "Durjoy Kumar Dutta"
+    },
+    "raw_author_name": "Durjoy Kumar Dutta"
+   },
+   {
+    "author": {
+     "display_name": "Abdul Wadud Wadud"
+    },
+    "raw_author_name": "Md. Abdul Wadud"
+   },
+   {
+    "author": {
+     "display_name": "Al Arian Ahmad"
+    },
+    "raw_author_name": "Al Arian Ahmad"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Data in Brief",
+    "id": "https://openalex.org/S2481029507"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7212692626",
+   "doi": "https://doi.org/10.1016/j.dib.2026.113303",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/42894876",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13677237"
+  }
+ }
+}

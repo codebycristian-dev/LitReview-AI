@@ -1,0 +1,11 @@
+resolution attempt record for S2-101 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=ACM DL year=2026 identifier=none on record
+record title: Channel state information-based object detection: techniques and open challenges
+route 1: Crossref bibliographic title search -> failed (best title match 0.85 below 0.90 (Channel state information–based object detection: Techniques, performance trade-offs, and ))
+route 2: OpenAlex works/doi:10.1016/j.phycom.2026.103154 -> no abstract (none returned)
+title-search identification accepted: 10.1016/j.phycom.2026.103154
+resolved metadata: year=2026 venue=Physical Communication doi=10.1016/j.phycom.2026.103154 type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: channel-state-information object-detection review identified at title level; no abstract retrievable
+unresolved_impact: potentially_consequential

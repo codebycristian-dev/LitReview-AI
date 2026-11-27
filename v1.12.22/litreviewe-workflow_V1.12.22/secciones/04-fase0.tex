@@ -1,0 +1,78 @@
+\section{Fase 0: protocolo}\label{sec:fase0}
+
+Antes de buscar, se presenta un protocolo conciso y se \textbf{espera la aprobación del usuario}; no se ejecuta ninguna
+búsqueda antes de esa aprobación (\lin{61}, \lin{85}). El protocolo contiene trece elementos (\lin{63}--\lin{75}):
+
+\begin{enumerate}[label=\arabic*.]
+  \item la pregunta y el alcance, en palabras del propio usuario;
+  \item el perfil de ejecución (\id{standard} o \id{extended}, por defecto \id{standard}), sus diferencias de esfuerzo
+        listadas con precisión y una opción de aprobación para cambiarlo antes de recuperar;
+  \item los valores por defecto aplicados, incluidos \id{taxonomy_mode} y \id{per_query_stop}; el segundo se identifica
+        como límite operativo de profundidad de cribado (20 resultados consecutivos sin rendimiento por defecto), se exige
+        observar hits cribados y no cribados observables, se especifica el reporte \id{no_yield_limit} y se declara que
+        ampliarlo requiere aprobación bajo \S4.5;
+  \item en modo \id{landscape}, para cada exclusión, si queda oculta (por defecto) o puede aparecer como contexto;
+  \item las familias de métodos aprobadas, tal como están en el alcance. Si el alcance no lista ninguna, se pregunta si se
+        quieren nombrar; si el usuario declina, se declara que las categorías de nivel 2 se derivarán solo de la evidencia
+        (\S5.3);
+  \item los contextos, si los hay, porque definen las celdas de cobertura de \S4.2;
+  \item la regla de elegibilidad, la prueba de suficiencia de evidencia (\S4.4) y la apreciación descriptiva derivada de
+        DELTA (\S5.1.1), explicando que la apreciación nunca excluye estudios elegibles;
+  \item la fracción aprobada de \id{bounded_limits} (0.10 por defecto), caracterizada explícitamente como tolerancia
+        operativa y no como garantía de calidad de la evidencia; se exige procedencia por estudio no resuelto, historial de
+        intentos de resolución y una evaluación cualitativa de impacto potencial. Cambiarla exige \S4.5;
+  \item una fuente de datos de citas, solo si la revisión hará afirmaciones sobre trabajos influyentes (\S5.2);
+  \item las fuentes planificadas, agrupadas por las clases de \S4.1: proponer al menos los mínimos del perfil, conservar
+        toda fuente nombrada por el usuario y marcar cada fuente como alcanzada de forma directa o por búsqueda web, con un
+        sustituto opcional aprobado y, para una fuente de clase G, los subtópicos para los que se planifica. Antes de
+        presentar el protocolo se permite una sonda de conectividad por fuente (una consulta o lectura de un registro
+        conocido, sin recuperar candidatos), que no es una búsqueda; se reporta qué fuentes respondieron. Una clase que el
+        usuario declina se registra como eximida;
+  \item el modo de persecución de citas (\id{off}, \id{conditional} o \id{on}; por defecto \id{conditional}), las reglas
+        precisas de disparador y el límite de una ronda de \S4.6, y los umbrales de diversidad de fuentes si difieren de
+        los valores por defecto;
+  \item el presupuesto de consultas por subtópico (\S4.2), contado en consultas distintas y propuesto junto con las fuentes
+        planificadas, etiquetado explícitamente como techo operativo y no como medida de completitud; se especifica que la
+        cobertura de fuentes y contextos es una obligación separada, que la saturación heurística temprana puede detener la
+        búsqueda y que cualquier ampliación del techo exige aprobación bajo \S4.5;
+  \item cuando exista un estado persistente de una corrida anterior, la lista de reutilización: las consultas y registros
+        arrastrados, cada uno con su fecha original (\S3.1).
+\end{enumerate}
+
+\subsection{Regla de elegibilidad}
+
+Un registro es elegible si cumple \emph{todas} las condiciones siguientes (\lin{77}--\lin{83}):
+
+\begin{itemize}
+  \item cae dentro de la ventana de publicación;
+  \item está en el idioma especificado;
+  \item es de un tipo de publicación incluido;
+  \item aborda directamente la pregunta dentro del alcance;
+  \item no está cubierto por una exclusión declarada.
+\end{itemize}
+
+\textbf{Parada y espera.} Tras presentar el protocolo se detiene la ejecución y se espera la aprobación del usuario antes
+de correr cualquier búsqueda. Las ambigüedades materiales --- incluidas las de la propia regla de elegibilidad --- se
+preguntan en ese punto, no después (\lin{85}).
+
+\subsection{Compuerta G0 y cambios posteriores}
+
+G0 pasa solo cuando el protocolo está aprobado y sus campos requeridos de alcance, fuentes y elegibilidad están fijados
+(\S3.1, \lin{103}). Después de G0, si el rendimiento parece insuficiente --- por ejemplo, un subtópico que se detuvo sin
+un solo resultado que pasara la etapa 1 --- se informa al usuario y se proponen cambios concretos; la worklist de \S7 los
+propone por adelantado. \textbf{Ningún cambio surte efecto sin la aprobación descrita} y, una vez aprobado, la sección
+Protocolo de la salida se actualiza a la versión revisada (\S4.5, \lin{205}).
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+el protocolo se presenta antes de buscar y se espera aprobación; sin búsqueda antes de G0 & \S3, \lin{61}, \lin{85}; \S3.1, \lin{103} & Fig.~\ref{fig:panorama}\\
+los trece contenidos obligatorios del protocolo & \S3, \lin{63}--\lin{75} & ---\\
+regla de elegibilidad de cinco cláusulas & \S3, \lin{77}--\lin{83} & Fig.~\ref{fig:ciclo}\\
+ambigüedades materiales se preguntan en Fase 0 & \S3, \lin{85} & ---\\
+cambios de protocolo solo con aprobación y actualización de la sección Protocolo & \S4.5, \lin{205} & Fig.~\ref{fig:panorama}\\
+\\\bottomrule\end{longtable}}

@@ -1,0 +1,771 @@
+                                                     Sitara: Spectrum Measurement Goes Mobile Through
+                                                                       Crowd-sourcing
+                                                         Phillip Smith                                  Anh Luong                                  Shamik Sarkar
+                                                      University of Utah                        Carnegie Mellon University                       University of Utah
+                                                    phillip.smith@utah.edu                         anhluong@cmu.edu                           shamik.sarkar@utah.edu
+
+                                                      Harsimran Singh                                  Neal Patwari                                 Sneha Kasera
+                                                       University of Utah                           University of Utah                            University of Utah
+                                                      hsing4@cs.utah.edu                          npatwari@ece.utah.edu                          kasera@cs.utah.edu
+
+
+
+
+arXiv:1905.13172v1 [cs.NI] 30 May 2019
+                                                                                  Kurt Derr                              Samuel Ramirez
+                                                                             Idaho National Labs                        Idaho National Labs
+                                                                              kurt.derr@inl.gov                       samuel.ramirez@inl.gov
+
+                                         ABSTRACT                                                               1    INTRODUCTION
+                                         Software-defined radios (SDRs) are often used in the experimental      Future mobile wireless advancements will continue a trend of in-
+                                         evaluation of next-generation wireless technologies. While crowd-      creasing densification, distribution and coordination, and spectrum-
+                                         sourced spectrum monitoring is an important component of future        agile operation [24, 25, 28]. The performance of these new tech-
+                                         spectrum-agile technologies, there is no clear way to test it in the   nologies depends not only on the mobility of individual users with
+                                         real world, i.e., with hundreds of users each with an SDR in their     respect to base stations, but users’ mobility with respect to each
+                                         pocket participating in RF experiments controlled by, and data up-     other. Ideally, to quantify performance experimentally, one would
+                                         loaded to, the cloud. Current fully functional SDRs are bulky, with    run a large-scale distributed wireless experiment with tens or hun-
+                                         components connected via wires, and last at most hours on a single     dreds of software-defined radios (SDR) programmed to deploy/test
+                                         battery charge. To address the needs of such experiments, we de-       a new technology, while individual volunteers each carry these
+                                         sign and develop a compact, portable, untethered, and inexpensive      SDRs with them during their normal daily activities. Such an exper-
+                                         SDR we call Sitara. Our SDR interfaces with a mobile device over       iment would allow technologies to be tested with users’ real-world
+                                         Bluetooth 5 and can function standalone or as a client to a central    mobilities, including temporal, spatial, and person-to-person corre-
+                                         command and control server. The Sitara offers true portability: it     lations, rather than in artificial testbed or simulation environments
+                                         operates up to one week on battery power, requires no external         that implicitly or explicitly assume independence and stationarity.
+                                         wired connections and occupies a footprint smaller than a credit           For researchers to be able to run such experiments, the SDR must
+                                         card. It transmits and receives common waveforms, uploads IQ sam-      be truly portable, so that a volunteer participant is not burdened by
+                                         ples or processed receiver data through a mobile device to a server    the carrying of the device, and in fact does not ordinarily notice it.
+                                         for remote processing and performs spectrum sensing functions.         Furthermore, the hardware must be low cost to enable experiments
+                                         Multiple Sitaras form a distributed system capable of conducting       with hundreds of volunteers. We define portable to mean capable of
+                                         experiments in wireless networking and communication in addition       operating for extended periods of time without an external power
+                                         to RF monitoring and sensing activities. In this paper, we describe    supply, small enough to carry without encumbering the user —
+                                         our design, evaluate our solution, present experimental results from   small enough to easily fit into a pocket — and not tethered to wires,
+                                         multi-sensor deployments and discuss the value of this system in       cables, or external connectors. Its energy consumption must allow
+                                         future experimentation.                                                it to last as long as most smartphones so that volunteers can charge
+                                                                                                                it on the same schedule as their mobile device. In terms of cost, a
+                                                                                                                researcher should be able to purchase a set of 100 on a standard
+                                                                                                                grant, which would translate to around US $50 or less per device.
+                                                                                                                    Unfortunately, no existing SDR meets the requirements of per-
+                                         CCS CONCEPTS                                                           forming such experiments. Recent products include devices such as
+                                         • Networks → Wireless access points, base stations and infrastruc-     the Kickstarter-funded “portable SDR” (PSDR) [6], RTL-SDR [23],
+                                         ture; • Hardware → Digital signal processing; Sensor devices and       LimeSDR [26] and Ettus USRP radios [9]. While each of these pos-
+                                         platforms.                                                             sess useful capabilities, all fall short in one area or another for large
+                                                                                                                scale mobile experiments. The most suitable among these would
+                                                                                                                be the Ettus USRP E312, a battery-powered portable SDR [10]. The
+                                                                                                                E312, however, is far too large to fit into a pocket and it must be
+                                                                                                                tethered, i.e., it would still require a cable connection to a mobile
+                                         KEYWORDS                                                               device or laptop to provide a control channel. Additionally, the
+                                         Spectrum Monitoring, Wireless Networks, Crowd-sourcing, Software-      steep price of the E312 would present a practical limit to large scale
+                                         Defined Radio
+                 Phillip Smith, Anh Luong, Shamik Sarkar, Harsimran Singh, Neal Patwari, Sneha Kasera, Kurt Derr, and Samuel Ramirez
+
+
+distributed experiments. The RTL-SDR is low cost, but requires an         not designed as an SDR transceiver, has an IQ sample feature as well
+external processor, to which it must be connected to by USB cable,        as transmit capability. This transceiver supports operation below 1
+and most importantly, has no transmit capability. Most true SDRs,         GHz. The experiments we perform in this paper are in the 902-928
+capable of digital processing of RF samples and RX/TX, cost at least      MHz ISM band. Our firmware limits transmission to one of sev-
+US $100 in the most basic form and quickly reach 10 times that cost       eral ISM bands below 1 GHz. The Sitara complements the CC1200
+for more sophisticated offerings. Such SDRs quickly become cost-          with a Nordic Semiconductor nRF52840 system on chip (SoC) and
+prohibitive for large-scale experiments, and are not appreciated by       supporting circuitry [20]. This SoC contains a single-core ARM mi-
+volunteers for their size or tethering requirements.                      crocontroller (µC) as well as a Bluetooth 5 stack for communication
+   We also point out that current mobile phones, while packed             with a mobile device/gateway and a serial peripheral interface (SPI)
+with cellular, Wi-fi and Bluetooth radios, do not provide the flexi-      for communication with the CC1200 transceiver. Any mobile app
+bility to make arbitrary changes across layers which researchers          compatible with the Nordic UART Bluetooth service can interact
+want to explore, despite their suitability for some particular ap-        with the device. The Sitara supports reading from and writing to
+plications in localization and sensing [4, 29, 31]. Differences in        arbitrary registers on the CC1200 radio, tuning radio frequency,
+chipsets, firmware implementation, protocols and carrier-imposed          measuring RSSI, continuously capturing IQ samples, sample cap-
+restrictions preclude uniform or arbitrary access and control of the      ture on carrier-sense, frequency phase lock, and transmission and
+underlying hardware. Even with unrestricted access to the under-          reception of messages using various modulations.
+lying hardware, such operation would disrupt data services and
+inconvenience the volunteer — something we wish to avoid.
+
+1.1    A Novel Software-Defined Radio
+Our contribution is a novel open-source device and cloud frame-
+work aimed at enabling large-scale experimental research in mobile
+dynamic spectrum access, propagation modeling, distributed and
+coordinated reception, and localization. Our device, that we call
+Sitara, is a truly portable software-defined radio. It is especially
+suited for distributed, crowd-sourced experiments. It is designed to
+have a battery life of up to a week on a single charge, to be smaller
+than a credit card, and to cost less than existing fully-featured SDRs.
+Our Sitara is convenient for volunteers to carry and is accessible to a
+broad set of researchers. We anticipate this to be particularly useful
+for scenarios in which simultaneous, near real-time, geographi-
+cally distributed narrow-band RF measurements are desired. We
+will later demonstrate how the Sitara can become a valuable tool,
+quickly amassing measurement inputs for models and providing              Figure 1: Sitara PCB with antenna and rechargable battery
+insights to inform decisions for wireless research.                       housed in an ABS plastic enclosure
+
+1.2    Achieving True Portability
+The aim of achieving a compact, cordless, energy efficient device         1.3    Balancing Power and Throughput
+constrains key design decisions. The inconvenience of frequent            For any mobile device, the power budget is always an area of con-
+charging and limited space for batteries make the power require-          cern. For our application, while targeting low-cost, lower power
+ments of field-programmable gate arrays (FPGAs) commonly used             components, we introduce the challenge of maintaining high sam-
+in other SDR solutions unfeasible [18]. For a device to be practical      ple throughput on hardware that was originally designed for in-
+for crowd-sourcing it must also be convenient for volunteers to           termittent, bursty operation; continuously operating the µC alone
+carry, which means we cannot connect it via cable to their smart-         would deplete our initially specified battery in a matter of hours.
+phone, and little to no interaction should be required from the           We address this problem by designing an architecture that maxi-
+volunteer. With the recent availability of Bluetooth 5 devices and        mizes efficiency by exploiting hardware peripherals to maintain a
+the ubiquity of smartphones, we arrive at the solution presented          high data rate while minimizing µC activity. To prove useful as an
+here: a low power transceiver paired with a Bluetooth interface.          SDR, we must maintain a uniform sampling rate for IQ data. This
+By pairing with the volunteer’s phone, we can piggyback on the            requires solving a difficult problem to achieve a careful coordina-
+phone’s WiFi or cellular connection to communicate with a remote          tion between transceiver data acquisition, sample processing and
+server, as well as its location service.                                  the Bluetooth radio.
+   But how can we avoid the large cost and size of most fully-               In general terms, we achieve this by minimizing processing over-
+functional SDRs? We apply a lesson from the RTL-SDR, which                head in software and optimizing parameters for Bluetooth trans-
+re-purposed a mass-produced digital video receiver (the RTL2832U)         mission. Among the Bluetooth features that make this possible
+for its ability to output complex-baseband (IQ) samples. We use the       are Low-Energy Data Packet Length Extension introduced in Blue-
+Texas Instruments (TI) CC1200 transceiver [27] which, although            tooth 4.2 and the optional 2 Mb/s bit rate, LE 2M PHY, introduced
+Sitara: Spectrum Measurement Goes Mobile Through Crowd-sourcing
+
+
+in Bluetooth 5 [2]. Because the Bluetooth stack is implemented as a
+“SoftDevice”, a precompiled binary image, which runs on the single
+ARM core, there is inherent contention for the µC’s resources. Any
+timing anomalies occurring while servicing interrupts by the Soft-
+Device result in a critical fault. Consequently, the SoftDevice must
+be given interrupt priority, resulting in non-deterministic timing
+for servicing other interrupts such as sample capture. To overcome
+this challenge and guarantee uniform sampling, we use the on-chip
+programmable peripheral interconnect (PPI) together with receive
+buffers accessed through a direct memory access (DMA) controller
+to automate necessary tasks, independent of the µC. To maintain
+timing uniformity during sampling, we synchronize transfers with
+                                                                       Figure 2: Sitara backhaul system includes the Bluetooth con-
+a hardware-enabled timer to record the delay caused by any buffer
+                                                                       nection (blue) between the Sitara and mobile gateway, and
+overflows. This allows us to preserve relative symbol timing even
+                                                                       the WiFi or cellular connection (green) between the mobile
+if some samples are lost due to an overflow. We further explain
+                                                                       device and the remote cloud server.
+this approach and provide more details in Section 3. Our solution
+allows continuous sample capture over SPI and only requires µC
+intervention to rotate between receive buffers. The result of our
+efforts is a maximum, hardware-limited, continuous sampling rate
+up to 104 kS/s across the SPI interface and Bluetooth data rates
+exceeding 1Mb/s. The maximum sampling rate across the SPI in-
+terface effectively limits our receiver bandwidth to 52 kHz for IQ
+sampling.
+
+
+
+1.4     Cloud-based Command and Control Server                         Figure 3: Sitara measures signals from other Sitaras or other
+In addition to the Sitara, we develop a mobile application and com-    test devices, and uses the phone and its data connection and
+mand and control server interface allowing hundreds of devices to      GPS to log data and receive commands.
+operate in coordination, as shown in Fig. 2. The server provides
+a convenient web-based GUI for live monitoring and control of
+connected clients (Fig. 7) and processing of historical measure-       We conclude by comparing our solution to existing systems and
+ment data. This allows monitoring real-time measurements in a          discussing future areas of research related to our crowd-sourced
+distributed, mobile environment or delayed logging and upload for      measurement approach.
+later analysis. Accessible records contain RSSI measurements, IQ
+samples, location, time and device ID. These capabilities enable       2     SYSTEM AT A GLANCE
+passive crowd-sourced measurements using remote control, or to         The system as presented consists of three primary components
+function as a standalone SDR, controlled wirelessly through a user’s   depicted in Fig. 2. These are the Sitara, app on the mobile gateway
+mobile device. This architecture provides many benefits which al-      (typically a smartphone), and the remote command and control
+low adaptation for use with additional devices and increased pro-      server. The Sitara produces measurement data which is then sent to
+cessing and analysis capabilities. For example, abstracted software    the mobile gateway over Bluetooth. The Crowdsourcer application
+interfaces and open protocols allow straightforward adaptation for     on the mobile gateway either uploads the measurement data to
+use with other sensor platforms and software-defined radios; the       the server over a cellular or WiFi connection or logs the data for
+server also provides a convenient platform to run and test various     upload at a later time. This architecture is designed to accommodate
+transmitter localization algorithms.                                   hundreds of simultaneous users. We provide a brief overview of
+   In this paper we provide a system overview discussing the con-      these three components and later continue with implementation
+cept and function of the Sitara. We then share implementation          details in Section 3.
+details, design choices and technical specifications. Experimental
+results from the following usage scenarios illustrate the utility of   2.1    Sitara
+our SDR:
+                                                                       The Sitara functions as the mobile low-power software-defined
+                                                                       radio, responding to commands (Table 1), performing RF signal
+      • Transmitter localization using RSSI measurements               capture and spectrum measurements, and processing acquired data
+      • Crowd-sourced measurements using multiple concurrent           for transfer to the mobile gateway and, subsequently, the server.
+        participants, suitable for spectrum monitoring or RF propa-    The Sitara features a single circuit board populated with a Texas
+        gation modeling                                                Instruments CC1200 transceiver acting as the radio and a low-
+      • Server-side demodulation from IQ sample captures of a 2-       power Nordic nRF52840 SoC as its µC. The SoC is equipped with a
+        FSK transmission                                               Bluetooth 5 transceiver to maintain high throughput of the raw IQ
+                Phillip Smith, Anh Luong, Shamik Sarkar, Harsimran Singh, Neal Patwari, Sneha Kasera, Kurt Derr, and Samuel Ramirez
+
+
+samples generated by the Texas Instruments CC1200 transceiver [15,     Future development could add an RF switch or wide-band matching
+16]. The Sitara relies on a Bluetooth connection for operation.        network to improve performance across other bands.
+                                                                          The CC1200 transceiver operates using a SPI interface to read
+2.2    Mobile Gateway - Crowdsourcer                                   and write data and control registers, respectively. General-purpose
+                                                                       IO (GPIO) connections between the CC1200 and SoC µC allow
+Local and remote control of the device operate over a Bluetooth
+                                                                       interrupt-driven functions such as IQ sample acquisition and RF
+link to the mobile gateway. The mobile gateway hosts our Android
+                                                                       power level triggering. We adapt the register configurations for
+Crowdsourcer application. This application runs on the mobile gate-
+                                                                       optimal spectrum monitoring. The CC1200 provides 3 registers
+way, sends commands and receives information from the Sitara. The
+                                                                       (17 bits total) of magnitude and 2 registers (10 bits total) of angle
+Crowdsourcer application is designed to capture and log samples
+                                                                       measurements from the output of its coordinate rotation digital
+from several different RF measurement devices. For the Sitara, the
+                                                                       computer (CORDIC) algorithm.
+application permits two configurations: standalone manual opera-
+                                                                          We choose the nRF52840 SoC because it was one of the first avail-
+tion and unattended remote control. In remote control, the server
+                                                                       able low-power Bluetooth 5 SoCs with a well-supported SDK [20].
+interfaces with the application to issue commands to specific de-
+                                                                       Additionally, the ARM Cortex-M4 within the SoC provides a float-
+vices with no need for input from the participant. During local
+                                                                       ing point unit (FPU) which is necessary for some SDR applications.
+operation the mobile owner is able to issue commands and view
+                                                                       Once powered on, the SoC initializes the CC1200 transceiver and
+measurements using the Crowdsourcer application.
+                                                                       executes the program stored in flash. The PPI together with the
+                                                                       DMA controller allows many tasks to be automated independent
+2.3    Command and Control Server                                      of the µC. In our application this allows repeated magnitude and
+The Crowdsourcer application communicates with a cloud-based           angle sample reads from registers on the CC1200 to be loaded di-
+server. All requests are served by a Python Flask [22] application     rectly into RAM allocated as receive buffers within the program.
+through a Gunicorn Web Server Gateway Interface (WSGI) [5].            This feature is essential to provide uniform sample capture for DSP
+An Apache server is used as a pass-through for security on the         applications which would otherwise be subject to interrupt-driven
+front-end. Our application serves the web-based GUI for command        µC preemption by the Bluetooth stack, resulting in jitter and other
+and control as well as back-end socket communications among            non-deterministic timing anomalies. While all sample acquisition
+clients. A database stores uploaded measurements in addition to        and storage is accomplished in hardware, a software interrupt is
+their timestamp, latitude, longitude and unique device ID. Uploaded    necessary to switch buffers.
+measurement data may consist of RSSI or complex baseband (IQ)             The RF output from the nRF52840 is connected to a 2.4 GHz
+sample data. The server provides a client list to show current con-    3dBi SMD chip antenna [19]. While chip antennas are inefficient,
+nections as well as a page for measurement data.The web-based          the use case is to have a very short Bluetooth link, for example a
+GUI provides an embedded Google Map object to monitor sensor           volunteer might carry both devices in the same handbag, or in two
+location and an input terminal for issuing commands. Additionally,     different pockets. Such short links can be reliable even with the
+the server accommodates scripts to automate commands and test          antenna loss as we can see from the Bluetooth throughput measure-
+scenarios — a feature which becomes invaluable for the types of        ments in section 4.1. A power management IC (PMIC) regulates
+experiments we present in section 5.                                   voltage, charges and manages the LiPo battery connected through
+                                                                       the standard JST connector. Sitara contains a JLink interface to al-
+3     DESIGN AND IMPLEMENTATION                                        low programming, terminal logging and debugging. The CC1200’s
+                                                                       RF chain interfaces with an RF-tuned circuit terminating on a µ.FL
+In this section, we examine some of the technical challenges and
+                                                                       connector. For our experiments and the results presented here, we
+design decisions during the development of the Sitara, beginning at
+                                                                       use a Yageo Penta-Band WWAN antenna [30], but other antennas
+the hardware component level and then continue with the firmware
+                                                                       could also be used. The board, battery, and antenna are designed
+development. We also briefly discuss the software development
+                                                                       to fit within a standard 70 by 50 by 20 mm plastic case, which
+associated with the mobile gateway and server applications.
+                                                                       provides mechanical protection while being carried by a volunteer.
+                                                                       The battery is recharged by the volunteer using a standard micro
+3.1    Component Choice                                                USB cable, likely to be familiar to an Android phone user.
+In order to develop a low cost, low power solution we look at             At the time of writing, the total cost for the bill of materials
+transceivers capable of RF digital sample output. After considering    (BOM) in quantities of 1000 was estimated to be $38.00 per device.
+many options we tended toward wireless transceivers such as the        Please refer to our github repository to view the current BOM,
+TI CC1200, Atmel RF-233, AT86RF215, Atmel AT86RF215IQ, and             source code and design documents: https://github.com/SPAN-UofU.
+Silicon Labs EFR32FG. Among these, interface options and opera-
+tional frequencies lead us to the CC1200 which tunes to frequency
+bands between 137 MHz and 950 MHz [27]. The CC1200 is energy
+efficient and allows raw IQ samples to be exported while still oper-   3.2    Sitara Firmware
+ating over a wide enough frequency range to prove useful. The RF       We develop the SoC firmware using the nRF5 SDK v13.0.0 from
+network can be configured to match the frequency and bandwidth         Nordic Semiconductor [20], compiled using the GNU ARM toolchain
+of operation. In this paper, Sitara uses a 915 MHz balun, which        v7.2.1 [1]. The firmware executable code resides in flash on-board
+places the optimal operating frequency between 902 to 928 MHz.         the nRF52840 SoC. The SoftDevice, a pre-compiled protocol stack,
+Sitara: Spectrum Measurement Goes Mobile Through Crowd-sourcing
+
+
+                                                                      These commands are encoded as ASCII characters and correspond
+                                                                      to the functions listed in Table 1; a state diagram is shown in Fig. 5.
+
+                                                                       Command            Description
+                                                                       ACCESS REG-        Allow access to any (or all) registers in the
+                                                                       ISTER              CC1200
+                                                                       SAMPLE CAP-        Begin continuous or carrier-triggered sampling
+                                                                       TURE               of magnitude, angle or RSSI and upload values
+                                                                                          to gateway via Bluetooth
+                                                                       TUNE FREQ          Tune the radio to a user-provided frequency
+                                                                                          with 1 kHz resolution
+                                                                       CHANGE PHY         Increase the Bluetooth data rate to 2 Mbps for
+                                                                                          compatible devices
+            Figure 4: Sitara printed circuit board                     TRANSMIT           Transmit provided text string over the air us-
+                                                                                          ing a supported modulation scheme or contin-
+                                                                                          uously transmit a single RF tone
+is also stored in flash and loaded into RAM at run-time. An event-     RECEIVE            Receive incoming transmissions using a sup-
+driven API allows the firmware to interface with the SoftDevice to                        ported modulation scheme and send the results
+access Bluetooth functions.                                                               across the Bluetooth link
+                                                                       LOCK FREQ          Attempts to phase lock to the strongest signal
+                                                                                          near a selected frequency
+                                                                       STOP               Halt any current measurement or transmit op-
+                                                                                          eration and return the radio to a low-power
+                                                                                          idle state
+                                                                       RESET              Reset the Sitara
+
+                                                                                      Table 1: List of Sitara commands
+
+                                                                         Most commands perform a single function then return the µC
+                                                                      to a sleep state. The SAMPLE CAPTURE command enters a loop in
+                                                                      which data is continuously acquired and sent via the Bluetooth inter-
+                                                                      face. Because continuous sample capture is an important aspect of
+                                                                      our design we will discuss its operation in more detail. The SAMPLE
+                                                                      CAPTURE command allows additional parameters to determine
+                                                                      how and which data will be captured and uploaded. These param-
+                                                                      eters include MAGNITUDE, RSSI-DIRECT, RSSI-CALCULATED,
+                                                                      PHASE and TRIGGERED. The differences between these parame-
+                                                                      ters are presented in Table 2 below.
+
+                                                                       Parameter           Description
+                                                                       MAGNITUDE           continuously captures both magnitude and an-
+                                                                                           gle (I/Q) data
+                                                                       RSSI-DIRECT         continuously captures RSSI as reported by the
+                                                                                           CC1200 with 8-bit resolution
+        Figure 5: Simplified state diagram for Sitara                  CALCULATED          continuously captures magnitude and calcu-
+                                                                                           lates RSSI with 17-bit resolution
+   Once powered on, the µC initializes and configures the external     PHASE               continuously captures angle measurements
+CC1200 transceiver, on-chip Bluetooth radio and other peripherals                          with 10-bit resolution
+then enters a sleep state while awaiting commands. As we mention,      TRIGGERED           continuously captures data while RSSI is above
+minimizing power consumption is a key design driver, so mini-                              a threshold
+mizing the time that components are powered on and active is a
+recurring theme. This allows us to achieve an 80% power reduction               Table 2: Sitara sample capture parameters
+for most applications. As a result, most functions and all commands
+are event-driven. Commands are received on incoming Bluetooth            Sample capture utilizes the Programmable Peripheral Intercon-
+packets, triggering an event that wakes the µC and enters an event    nect (PPI), which permits on-chip peripherals to interact through
+handler which parses the message and extracts a valid command.        task-event relationships, independent of the CPU. We configure an
+                 Phillip Smith, Anh Luong, Shamik Sarkar, Harsimran Singh, Neal Patwari, Sneha Kasera, Kurt Derr, and Samuel Ramirez
+
+
+interrupt event associated with the magnitude-valid output signal        to fit into the 244 byte Bluetooth packet payload. This process is
+from the CC1200 to trigger a burst-read SPI transaction task which       shown in Fig. 6 below.
+reads the registers containing the sample data. The magnitude-valid
+signal asserts when a new IQ sample is ready on the CC1200 and
+occurs at a set rate dependent on the configured receiver filter
+bandwidth. The sample data automatically load into a pre-allocated
+receive buffer using the PPI and DMA. The completion of the SPI
+transaction triggers another event which increments a counter
+using the PPI. Once this counter reaches a predetermined count,
+another task begins which temporarily disables the capture func-
+tion and triggers a software interrupt event. The purpose of this
+software interrupt is to assign the pointer to the receive buffer to
+a new memory address so sample capture can resume while the
+previously-filled buffer is processed and sent over the Bluetooth in-
+terface. Unfortunately, the nRF52840 SoC does not provide a method
+of switching receive buffers for the SPI-DMA transaction without         Figure 6: Sitara buffer system designed to maximize through-
+µC intervention; however, the time required to service the interrupt     put
+is approximately 22 µs. Therefore, sampling rates with a period
+equal to or greater than 22 µs (45 kS/s) may be delayed by at most          Bluetooth transfer of packets is not real-time, and due to packet
+1 sample period. An additional factor that complicates this process      collisions and errors, MAC delays and retransmissions, any finite
+and limits the maximum sampling rate over SPI is the absence of a        buffer can experience an overflow. This is handled by pausing cap-
+hardware-enabled control function which allows consecutive burst         ture acquisition and discarding samples while the Bluetooth inter-
+reads from multiple registers (although this is available for repeated   face catches up. This is problematic for RF sample capture because
+reads from a single register). This negatively impacts performance       it can break continuity and introduce timing offsets. In order to
+in two ways:                                                             compensate for these errors, we maintain a 16 MHz counter during
+                                                                         acquisition which is activated while sample capture is paused and
+    • Each sample read must include two command bytes for SPI            then reports the elapsed pause time once sample capture resumes.
+      burst read which are added to the total length of the trans-       This information is then also sent over Bluetooth so the end-user
+      action, thus increasing each transfer duration.                    is able to accurately reconstruct and preserve timing of sample
+    • During a SPI transfer, a byte is received during each clock        captures.
+      cycle, thus the receive buffer will always contain the two
+      status bytes received during the clock cycles which the two        3.3    Crowdsourcer and Server Software
+      command bytes are sent, in addition to the bytes containing
+                                                                         The choice of server architecture and software frameworks were
+      the actual data.
+                                                                         driven primarily by convenience, ease of use and adaptability rather
+This results in inefficient use of memory and a receive buffer con-      than resource optimization as we see for the Sitara. The server
+taining status bytes interleaved with sample data requiring extra        application uses the Python Flask micro web framework on an
+processing steps to extract samples. Nevertheless, this does not         Apache front-end paired with Gunicorn, a Python WSGI server. The
+impact performance because the Bluetooth connection ultimately           control functions are accessed from an interactive Javascript-based
+limits throughput as we discuss in Section 4.1.                          GUI in a web browser. Socket.IO libraries for Python, Javascript and
+   We define three rotating buffers to store received samples. This      Java provide low-latency, standardized event-based communication
+allows SPI transfer using DMA to occur in one buffer while simulta-      between different the server, Web GUI and the device gateways,
+neously processing another in preparation for Bluetooth transmis-        respectively.
+sion. The third buffer stores the processed data awaiting awaiting           The user issues commands from the web client which are sent
+Bluetooth transmission. Prior to transmission over Bluetooth the         to the server and relayed to the appropriate client device gateways.
+samples are compressed to increase transport efficiency and im-          The web client, server, and gateway each activate a set of event
+prove the data rate. During sample capture, up to 5 bytes are read       listeners which filter relevant messages. Messages containing mea-
+from the magnitude/angle registers but the values are represented        surement results in response to commands, such as RSSI and IQ
+by 17 and 10 bits, respectively. Because the Bluetooth serial service    data, are stored in the server’s database. The web interface pro-
+operates on bytes and supports flow control and acknowledgement,         vides a Google Maps overlay which can display real time client
+we compress this data into 3 bytes as follows. We observed through       location and associated measurement data as shown in Fig 7. In
+initial experimentation that the 3 least significant bits of magnitude   addition to real-time monitoring of sensors, the web client also
+are mostly measurement noise, thus we remove them from the               provides convenient tools for filtering and displaying subsets of
+magnitude and keep the full 10 bits of angle, for a total of 24 bits.    measurements according to a number of parameters such as time,
+The number of captured samples per array and array size were             frequency, RSSI threshold and location. Some of these capabilities
+chosen to fill a maximum-length Bluetooth packet data payload            will be demonstrated in section 5.
+of 244 bytes. During IQ sampling 81, 5-byte samples are captured,            Messages to and from the server are formatted as JSON data rel-
+sent over the SPI interface and then compressed to 3-byte samples        evant to the context. Using the Crowdsourcer application installed
+Sitara: Spectrum Measurement Goes Mobile Through Crowd-sourcing
+
+
+                                                                         SigMF specification [11]. We find that such specifications provide a
+                                                                         level a complexity beyond our immediate needs. Specifically, SCOS
+                                                                         implements a restful API requiring each sensor to host a web server;
+                                                                         we instead use the Socket.IO protocol to maintain persistent connec-
+                                                                         tions necessary for managing mobile devices. Notwithstanding the
+                                                                         differences, our implementation could be adapted to comply with
+                                                                         the SCOS standard as follows: Rather than implementing a RESTful
+                                                                         API on each sensor, a gateway could be installed on the server
+                                                                         which is compatible with the SCOS standard and emulates the API
+                                                                         for each device. As requests are received at this server, the SCOS
+                                                                         gateway would forward the appropriate commands to the server
+                                                                         application. This would provide all the benefits of compatibility
+                                                                         with the SCOS standard without a system redesign.
+
+                                                                         4     EVALUATING OUR SOLUTION
+                                                                         We now present measurements characterizing the performance of
+Figure 7: Server homepage showing locations of active sen-               our system under varying conditions. A large enough sample size
+sors                                                                     of Sitara devices was not available to thoroughly characterize the
+                                                                         statistical variability for mass production/manufacturing purposes,
+                                                                         so instead we present these results as a reasonable expectation of
+on the mobile gateway, the user initiates a connection to the server     performance.
+which persists until manually terminated at either end. The server
+can issue the following commands:                                        4.1    Data Throughput
+    • Report RSSI - commands the Sitara to report measured RSSI          Three data paths potentially limit the real-time throughput of the
+      values at a user-configured rate                                   Sitara system. The Bluetooth data rate, the SPI interface from the
+    • Triggered Capture - commands the Sitara to report measure-         CC1200 radio to the µC, and the on-board µC itself. Depending
+      ments once an RF threshold is achieved                             on the use case, any of these could become a bottleneck. In our
+    • Continuous Capture - commands the Sitara to continuously           application, the maximum data transfer across the SPI bus exceeds
+      upload IQ data                                                     the data rate of the Bluetooth link.
+    • Clock - synchronizes the Sitara clock with GPS time obtained          The CC1200 specifications limit the minimum SPI clock rate to
+      by the mobile gateway                                              7.7 MHz for extended register reads, which include the registers of
+    • Stop - disables any capture mode and returns Sitara to idle        interest. In practice we have successfully achieved an 8 MHz clock
+      state                                                              rate. Two common modes of operation read from the CC1200 either
+    • Transmit - commands the Sitara to transmit a CW signal or          three magnitude and two angle registers (8-bits each) or only the
+      modulated message                                                  two angle registers. The maximum achievable sampling rates for
+    • Upload - upload captured data beginning at user-specified          these two modes were 64 kS/s and 104 kS/s, respectively. This was
+      time point                                                         determined experimentally by gradually increasing the sampling
+    • Debug mode - sends arbitrary commands directly to the              rate while measuring the actual transfer rate on an oscilloscope
+      Sitara                                                             until data transfer ceased. These sampling rates were achieved
+   The Server application was designed to provide a high-level           using the programmable peripheral interconnect (PPI) of the nRF
+abstraction for commands, leaving the implementation details and         chip which allows a burst (consecutive) read of multiple registers —
+low-level commands to the client device gateways. For example, a         up to five in this case. This allows a faster and more consistent (in
+server RSSI command emits a single message containing several            terms of timing) sample transfer than would be achievable with µC
+parameters such as frequency, bandwidth, reporting interval and          software interrupts.
+report type. The device gateway receives this message and issues            The Bluetooth 5 standard defines a maximum transfer rate of
+multiple commands as appropriate, such as frequency tune and RSSI        2 Mbps [2]. By utilizing this LE 2M PHY option, packet length exten-
+capture, over Bluetooth to individual Sitara devices. A Sitara in turn   sion and configuring the Bluetooth Maximum Transmission Unit
+will interpret each of these commands and perform additional steps       (MTU) to match the packet length, we achieved highest through-
+to accomplish this task. Combining and abstracting commands              put. Initial throughput testing using special firmware achieved a
+at the top level in this way reduces latency, preserves bandwidth        peak effective data rate of approximately 1.3 Mbps between a Sitara
+and spares server resources by minimizing the number of message          device and Bluetooth 5 capable mobile phone. In typical usage sce-
+exchanges for a given task. This abstraction also provides a modular     narios we observe an average throughput greater than 1 Mbps. This
+approach making the sensor implementation-agnostic to the server.        determination results from a series of tests under varying envi-
+   While developing this architecture, we considered implementing        ronmental conditions using two different mobile phones, denoted
+an existing standard such as IEEE 802.22.3 Spectrum Characteriza-        device 1 and device 2 in Fig. 8. For each of these measurements,
+tion and Occupancy Sensing (SCOS) Sensor [21], an extension of the       244KB of data was transmitted over the Bluetooth link while the
+                 Phillip Smith, Anh Luong, Shamik Sarkar, Harsimran Singh, Neal Patwari, Sneha Kasera, Kurt Derr, and Samuel Ramirez
+
+
+Sitara recorded the transmit time on its system clock. The 244KB        throughput, therefore no attempt was made to evaluate load or
+transmission was then repeated at least 10 times for each test. For     processor utilization on the Sitara. If additional signal processing
+the environmental test (Fig. 8, top) we used two controls, the first    were to be carried out on the Sitara, then this may require further
+places a mobile phone within 15 cm of the Sitara in an environment      investigation.
+without in-band WiFi or Bluetooth activity as observed on a spec-
+trum analyzer. The second control repeats this test, but separates      4.2    Power Characteristics
+the paired devices by 12 meters. We then perform additional mea-        The Sitara’s power consumption ranges from approximately 18
+surements as follows: with the participant keeping the Sitara in a      mW to 180 mW depending on operational mode. Power usage in
+pocket while holding the phone in hand (Test 1), with the Sitara        typical scenarios is shown in Fig. 9 below. In the Sitara idle state, the
+inside a backpack while the participant holds the phone in hand         CC1200 radio is set to a low powered state, maintaining power only
+(Test 2), and finally, in a variety of different indoor and outdoor     to the crystal oscillator and digital core; when no other commands
+environments with the Sitara in the participant’s pocket (Test 3). In   are present the µC in the nrRF52840 chip receives the wait-for-event
+addition to the environmental tests, we also conduct interference       (WFE) command which likewise powers down nonessential mod-
+tests (Fig. 8, bottom). For these experiments, up to four interfering   ules. The µC will periodically wake up to handle events necessary
+devices transmit over Bluetooth at their maximum data rate while        to maintain a Bluetooth connection. During RX and TX states, the
+the unit under test performs measurements. For these tests, the         CC1200 remains powered on along with necessary RF, clock and
+paired devices are separated by one meter. The controls consist of      interface peripherals; the µC is more heavily utilized in these states,
+the same test, with no interferers (Control 1) and four interferers     but no quantitative analysis was performed to determine the duty
+(Control 2); though in the case of the latter, the separation is re-    cycle of the active versus inactive/WFE state. It is worth noting that
+duced to 15 cm while other conditions remain the same. Test 3 of        our implementation of the continuous triggered measurement mode
+the interference measurements notably exhibits higher deviation         continuously captures RF samples but will only retain and send
+than others. We speculate that this is due to characteristics of the    the data across the Bluetooth link if the RSSI threshold is reached.
+Bluetooth protocol at marginal capacity or differences in hardware      This is not particularly energy-efficient but was implemented this
+among devices. Further analysis of the Bluetooth performance and        way to maintain a brief history of samples before the trigger event.
+characterization is beyond this scope of this work as these tests are   A much more energy-efficient implementation is possible which
+intended only to approximate worst-case conditions expected in          would allow the ARM core to sleep while awaiting a threshold
+real-world scenarios.                                                   detection trigger event from the CC1200, at which point sample
+                                                                        acquisition would begin. The trade-off is that this would introduce
+                                                                        a delay between the trigger event and sample capture that could
+                                                                        be as long as a millisecond. For spectrum measurements this may
+                                                                        suffice, but for IQ sample measurements, a signal of interest could
+                                                                        be missed during this delay.
+
+
+
+
+                                                                        Figure 9: Comparison of maximum Sitara energy consump-
+                                                                        tion across a range of operational states.
+Figure 8: Measured Bluetooth 5 data rate between Sitara and
+two mobile devices under varying test scenarios (top). Mea-                We initially tested battery life with a 3.7 V 180 mAh LIPO battery,
+sured Bluetooth 5 data rate in the presence of varying num-             allowing the Sitara to operate for several hours in any state. Re-
+bers of interferers, where test number refers to the number             peated tests demonstrate that at full charge, the Sitara maintains a
+of interferers (bottom). All error bars represent standard de-          consistent Bluetooth connection until loss of power after 37 hours;
+viations.                                                               this is consistent with the estimated battery life based on the mea-
+                                                                        sured idle power consumption. After testing we chose to replace
+  In our application, minimal processing was required by the on-        the 180 mAh battery with a 850 mAh battery to extend battery life
+board µC during sample acquisition and was not found to impact          up to a week with a commensurate improvement in high duty-cycle
+Sitara: Spectrum Measurement Goes Mobile Through Crowd-sourcing
+
+
+operation. For comparison, the USRP E312 SDR uses a 3200 mAh            explain how these demonstrations can extend to much more com-
+battery to achieve 5.5 hours at idle [9].                               plicated experiments. In our two examples we use the terms local
+                                                                        and remote, respectively, to denote a user who manually performs
+                                                                        measurements using the mobile gateway at the location of measure-
+4.3    Timing and Synchronization
+                                                                        ment and a user who issues a command from the server to perform
+The CC1200 contains a phase-locked loop (PLL) which allows tim-         measurements at a remote location where a Sitara is present. Addi-
+ing recovery in hardware for available modulation schemes. In           tionally, in a crowd-sourced environment, we say a participant can
+other applications, our firmware performs a phase-lock function to      be active or passive, respectively, meaning the participant has some
+effectively tune to a signal of interest. While the Sitara proved ef-   information or direction from the user conducting the experiment
+fective for our scenarios, there remains a temperature dependency       or the participant has no knowledge about or communication with
+in the oscillator which could present a challenge for long term         the user conducting the experiment. For example, if a user conduct-
+clock stability in some applications. Use cases requiring higher        ing an experiment instructs participants to sweep location X to find
+clock stability and accuracy such as Doppler, time-of-arrival, or       a transmitter, then these would be considered active participants.
+synchronous RF network architectures may not be possible or may            Note that for experiments involving volunteers, to ensure con-
+required frequent re-synchronize of devices. A future board revi-       sent and handling of potentially sensitive user data is adequately
+sion will incorporate a more accurate temperature compensated           addressed, we maintain an institutionally-approved IRB.
+crystal oscillator to mitigate these effects.
+   For system timing and timestamp information relating to sig-
+                                                                        5.1    Spectrum Sensing
+nal measurement, the Sitara maintains a system clock. The Sitara
+can synchronize its clock by receiving a clock command contain-         One of our primary design goals for the Sitara is to offer a con-
+ing current GPS time from the mobile gateway over Bluetooth.            venient platform for crowd-sourced spectrum sensing. As such,
+Multiple such clock commands are sent until the mobile gateway          we demonstrate the versatility of our system in this capacity in
+observes a minimum round-trip time between the sent time and            real-world settings.
+command acknowledgement — a technique not very different from
+many network time protocols. This provides a simple method of           5.1.1 Transmitter Localization: Single Sitara. In this scenario, we
+synchronizing devices with GPS time with an error on the order of       deploy one Sitara acting as a receiver which is controlled locally
+milliseconds. In order to achieve a more accurate synchronization,      using an open-source third-party mobile application: nRF UART
+Sitara devices can perform a triggered RSSI measurement which will      v2.0. The user walks around the test site, issues commands from
+upload a timestamp associated with the trigger event to the server.     the mobile gateway to capture RSSI measurements which are later
+From a collection of triggered RSSI measurements on the server          used to estimate the location of a “rogue" transmitter.
+for a single transmit event, relative clock offsets between different       A USRP B210 radio serves as a transmitter, broadcasting a 910
+devices can then be easily computed. If an application requires a       MHz continuous wave signal at 20dBm as measured at the an-
+more accurate node synchronization, then a more sophisticated           tenna interface. Considering the typical output power of consumer
+approach would be appropriate [12, 14].                                 wireless devices and the propagation characteristics within this
+                                                                        frequency band, 20dBm would be a conservative value bordering
+4.4    Server Performance                                               on worst case for the purposes of detecting a disruptive transmit-
+Although some performance compromises are necessary to meet             ter; a malicious actor, intent on disruption, would likely employ a
+our hardware design goals for the Sitara, server-side resources         more powerful transmitter to degrade performance of devices over
+present few practical constraints as they are easily re-configurable    a wider area. The transmitter broadcasts through a 3dBi vertical
+at run-time. By hosting our server on a cloud-computing service,        omni-directional antenna.
+our application can quickly scale to meet demand. As a base config-         Multiple RSSI measurements are taken to estimate the location
+uration we reserve a host with 1 vCPU and 0.5 GB of RAM. We find        of a receiver. The measurement points are chosen arbitrarily along
+this adequate to display and manage 250 simultaneous clients each       pedestrian-accessible paths. The measurement points used for local-
+reporting one RSSI measurement per second. Additional clients re-       ization are indicated by green circles overlaid onto the site map in
+porting RSSI, or multiple clients uploading IQ samples may require      Fig. 10 (Left). The radius of the green circles are proportional to the
+a more capable server if the live reporting mode is desired. As our     measured RSSI value at each of these points. The red circle denotes
+system is expected to handle dropouts and latency associated with       the transmitter location. The test site covers a roughly 28,000 m 2
+mobile data links, we place no hard timing requirements on server       area, with the farthest discernible measurement captured at a dis-
+resources and assume best-effort.                                       tance approximately 120 m from the transmitter. In order to ensure
+                                                                        that the intended signal is measured, each sample measurement
+                                                                        is recorded after issuing a LOCK FREQ (See Table 1) command to
+5     CASE STUDIES                                                      the Sitara at 910 MHz. Any measurements that do not converge
+In this section, we present experimental results demonstrating how      to a phase lock, fall below the noise floor, or fall outside the span
+our system is used in two different applications. We specifically       of 10kHz centered at 910 MHz are discarded. The user is able to
+choose these applications to demonstrate the versatility and key        observe the frequency scan and lock in real time.
+features of our system namely: the portability of the Sitara for            Once the data is captured, the coordinates of the measurement
+crowd-sourced measurement and its utility as an SDR. We also            points are associated with individual pixels of a captured overhead
+                  Phillip Smith, Anh Luong, Shamik Sarkar, Harsimran Singh, Neal Patwari, Sneha Kasera, Kurt Derr, and Samuel Ramirez
+
+
+                                                                                Fig. 12 (right) shows a server-generated overlay from prior mea-
+                                                                            surements stored in the database using an automated command
+                                                                            script. This image is generated by querying the server for measure-
+                                                                            ments (blue dots) from a specific device between two time points.
+                                                                            These measurements are not intended to locate a known transmit-
+                                                                            ter, but instead demonstrate the passive crowd-sourcing capability.
+                                                                            Regardless, if our object was to determine locations of possible sen-
+                                                                            sors, we could request another overlay including multiple devices
+                                                                            and an RSSI threshold. Along one path in the figure, we also see
+                                                                            a drop in measurements, this likely indicates a loss of mobile data
+                                                                            service in that particular area. In cases where cellular service is
+                                                                            less reliable, or where large amounts of data are required, it may
+                                                                            be more appropriate to use the logging report mode; during live
+Figure 10: (left) Outdoor test area with transmitter location               measurement mode, the Sitara makes a best effort attempt to send
+(•) and measurement locations (•), with radius proportional                 measurement data back to the server, but in the absence of a net-
+to the measured RSSI value. (right) Transmitter location es-                work connection, no data is available. If logging mode is enabled,
+timation map and true location (×).                                         the Sitara will continuously record measurements, log them to a
+                                                                            file on the mobile device and later upload the data upon request
+                                                                            from the server.
+image of the test site retrieved from Google Maps. To make localiza-
+tion more challenging, we choose to discard the highest three RSSI
+measurements. The remaining points are used to produce Fig. 10
+(left), then as inputs to a Matlab interpolant object from which
+Fig. 10 (right) is generated. In this case, linear interpolation is used.
+We can see that this small data set performs reasonably well in
+locating the transmitter. The true location is approximately 9 m
+away from the best estimate as indicated by the peak of the yellow
+region in the figure. Clearly with more measurements, either from
+an increased sampling rate or multiple simultaneous devices, we
+would see this accuracy improve.
+   Here, we deploy a single Sitara with a local, active participant to
+capture RSSI measurements at different points. Local Sitara opera-          Figure 11: A snapshot in time showing path loss using RSSI
+tion may be convenient for directed experiments which may not               measurements from multiple Sitaras, distinguished by color,
+accommodate multiple passive users in a crowd-sourced scenario.             as a function of distance from a transmitter. Using Sitara,
+A more typical use case will involve multiple participants–active           such data sets are easily generated and can be used for prop-
+or passive–and rely on automated, server-initiated measurement              agation models.
+commands. We demonstrate these capabilities next.
+                                                                               We present these examples to demonstrate the utility of the
+5.1.2 Crowd-sourcing: Multiple Sitaras. We deploy up to twelve              Sitara for conducting distributed spectrum measurement experi-
+Sitaras among passive participants in a series of experiments. Again,       ments. In Section 7, we discuss ways we can adapt our platform to
+by passive we mean the participants are not directed but walk               accommodate much more sophisticated experiments.
+around freely while the nodes are operated remotely from the
+server, requiring no interaction from participants. By automating           5.2    Server-side Processing with GNU Radio
+different test scenarios using server-side scripts, we are able to          In this application, we report the capability of the Sitara to cap-
+rapidly acquire large volumes of data. Fig. 11 depicts path loss in         ture IQ samples from an over-the-air FSK transmission, upload the
+a suburban environment calculated from RSSI measurements and                raw data to a remote server and recover the original message by
+GPS coordinates of multiple devices obtained using a round-robin            demodulating the signal in software using GNU Radio. While this
+transmit scheme, in which individual nodes take turns operating             may superficially appear to be an unnecessarily complex method
+as a transmitter while others measure RSSI. This is a fast and effi-        of performing a relatively simple demodulation, we present this as
+cient method to generate data for inputs into complex propagation           a proof of concept and later discuss the compelling implications
+models that may otherwise be difficult to obtain [17]. Fig. 12 (left)       when extended to future areas of research.
+presents a server-generated overlay of RSSI measurements obtained              The experimental setup uses two Sitaras, one acting as the trans-
+from twelve Sitaras scanning a range of frequencies over a user-            mitter, the other as the receiver. The user gives the transmitter a
+specified duration. Here, each point radius scales relative to RSSI         transmit (see Table 1) command which directs the Sitara’s radio
+and each color, again, represents a unique device. These measure-           to send a short message consisting of a preamble, sync word and
+ments could be used for transmitter localization as we demonstrated         user-defined payload, using the CC1200’s native 2-FSK modulation
+previously, or as inputs to environmental RF propagation models.            format. The receiving Sitara, instead of demodulating the signal
+Sitara: Spectrum Measurement Goes Mobile Through Crowd-sourcing
+
+
+
+
+Figure 12: Server-generated overlays of remote RSSI mea-
+surements from twelve devices carried by participants over a
+series of experiments, where each color represents a unique            Figure 14: Waveform phase measurements obtained from a
+device and each point radius is scaled relative to RSSI value          triggered waveform capture using three Sitaras
+(left) and server generated overlay of RSSI measurements
+from one device over a wide-area (right).
+                                                                       event. Here the waveforms do not appear to be synchronized, but
+                                                                       the relative timing information can be recovered using the cap-
+directly in hardware, is configured to perform a triggered capture     ture timestamp and correlating between waveforms. This example
+command while a carrier signal is detected. Once the sample cap-       demonstrates the Sitara’s capability to capture an RF signal and
+ture is complete, the IQ samples, consisting of 16 bit integers, are   upload the data to the server for cloud-based reception. We want
+uploaded to the server where further processing occurs. In this        to enable experimentation in coordinated mobile multi-antenna
+case, the measurements are converted to floating point for ease        reception, using centralized cloud computing, to be able to separate
+of use with our GNU Radio flow-graph. A plot of the angle sam-         signal from interference and demodulate signals that may not be
+ples can be seen in Fig. 14. A Python script is generated from the     recoverable from any one receiver alone. Such experiments have
+flow-graph which extracts the payload message from the signal          been demonstrated to be powerful with static receivers [8], and
+after synchronizing on the preamble and sync-word. A screen cap-       Sitara can enable such experiments with crowd-sourced mobile
+ture of the GNU Radio flow graph is shown in Fig. 13. Beginning        endpoints.
+with an initial estimate for sampling rate and frequency offset, an
+iterative approach is used for symbol timing recover. As this exper-   6   RELATED WORK
+iment was only for demonstration purposes we opted for a naive         We briefly compared Sitara with other SDRs in Section 1. In this
+implementation for the software receiver.                              section, we expand the comparison to examine their capabilities
+                                                                       and suitability for our application. Table 3 provides a side-by-side
+                                                                       comparison of size, control interface, power source and approximate
+                                                                       price for a number of SDRs.
+
+                                                                             SDR            Size (mm)    Interface   Power     Price
+                                                                             USRP           133x68x32    USB/Eth      batt.    $3200
+                                                                             PSDR           110x70x30      USB        batt.     $500
+                                                                             HackRF         124x80x18      USB        USB       $300
+                                                                             LimeSDR          100x60       USB        USB       $300
+                                                                             PlutoSDR       117x79x24      USB        USB       $100
+                                                                             RTL-SDR         69x27x13      USB        USB       $20
+                                                                             Charm           89x57x25       Eth       PoE        n/a
+Figure 13: A GNU Radio flow-graph used to generate the 2-                    Sitara          70x50x20      BT 5       batt.     $38
+FSK demodulator script
+                                                                       Table 3: Price and portability comparison of alternative SDR
+   Although only one captured signal was needed to demodulate          platforms
+the incoming signal in this case, using multiple Sitaras, several
+copies of the same waveform captured at different geographical lo-        We immediately see clear distinctions between these devices.
+cations can be uploaded to the server for more sophisticated signal    Sitara is the only device that allows data transfer and control with-
+processing. Fig. 14 presents example snapshots from such a capture     out external connections. High speed Bluetooth 5 was not available
+                 Phillip Smith, Anh Luong, Shamik Sarkar, Harsimran Singh, Neal Patwari, Sneha Kasera, Kurt Derr, and Samuel Ramirez
+
+
+during development of most of the devices in the list, and prior Blue-    and Bluetooth throughput constrain the SDR to narrowband oper-
+tooth versions offered either high throughput or energy efficiency,       ation. This is a direct consequence of the design choices made to
+but not both [2]. Other wireless solutions such as WiFi-direct pro-       minimize cost and maximize portability via a wireless back-channel.
+vided high throughput but consume too much power [3] and can              A more sophisticated receiver would require an FPGA or another
+be inconvenient to configure. Beyond power consumption, a direct          ASIC with a much higher clock frequency and a delicate analog RF
+WiFi connection would not be suitable for our application because         front-end. This would not only substantially reduce battery life, but
+it would be disruptive to the user’s smartphone WiFi connection           also increase device cost. Our platform is designed to operate in ISM
+and require the cellular connection for access to the server. Sitara      bands where transmission is permissible and operating frequency
+is also among the smallest of the devices listed, second only to the      is inherently restricted; it is not intended to be a wideband receiver.
+RTL-SDR, which cannot function without a USB host. The PSDR               Despite these limitations, there still exist many applications where
+is noteworthy in that it is relatively small, battery powered and         Sitara would be a suitable test platform [13].
+can perform many functions as a standalone device; however, its
+hardware is limited to shortwave radio operation, up to about 30
+MHz [6]. It does contain a GPS sensor, but it provides no mechanism
+to conveniently aggregate and monitor signals over a wide area for
+                                                                          7.3     Challenges of Crowd-Sourcing
+spectrum monitoring functions. The other devices could be used to         A final topic not previously addressed in this paper but vital to the
+perform spectrum monitoring functions and signal processing but           success of any crowd-sourced operation is that of user participation.
+are not suitable for wide scale, mobile experiments.                      A valid concern relating to the deployment of any crowd-sourced
+   Beyond a comparison of sensor devices and software radios,             system is privacy. Increased scrutiny about how user data is col-
+we can also compare our system to other recent distributed soft-          lected, and potential for misuse, would necessarily impact how this
+ware defined radio and spectrum sensing efforts. Two examples of          system could be deployed. Does the information collected guar-
+distributed sensing systems which offer similarities are the Elec-        antee an appropriate level of anonymity? What techniques are
+trosense [7] and Charm [8] systems. Each of these employ stationary       possible which could conceal the precise location of participants
+sensors and gateways which upload IQ measurements to a server.            but still provide enough information to capture useful information
+Electrosense is specifically designed for crowd-sourced spectrum          for sensing applications? Another question of equal if not greater
+monitoring, offering an open API and web-based frontend with a            importance is that of recruitment. What incentive do individuals
+convenient waterfall display to visualize measurement data. Charm         have to participate in such a system–especially if participation
+similarly samples RF spectrum to upload to a server, but instead          could present a burden in any way to daily activities? If we wish to
+of being used for spectrum monitoring specifically, it uses similar       use the system to locate unauthorized transmitters then we could
+concepts to coherently combine distributed sensor measurements            seek to determine the actual economic cost of RF spectrum abuse
+to recover degraded RF signals [8].                                       in order to assign a value to this data. Once the cost is established,
+                                                                          we would allocate a commensurate reward to individuals that help
+7 DISCUSSION                                                              locate an offender. These questions of privacy and incentive are
+                                                                          beyond the scope of the work presented here, but we intend to
+7.1 What is next?                                                         explore these ideas in future work.
+We plan to expand our framework to test more sophisticated lo-
+calization algorithms and develop propagation models enabled by
+our rapid data gathering capability across many sensors. Hundreds
+                                                                          8     CONCLUSION
+of participants can accumulate millions of pair-wise propagation          The absence of viable options for large scale, coordinated, crowd-
+measurements between different transmitting and receiving nodes           sourced spectrum sensing catalyzed our development of Sitara,
+to generate new highly accurate trained models. Extending the             which we present here. We characterize the system and highlight
+server-side GNU Radio application, we can apply Sitara to exper-          its advantages for distributed spectrum measurement activities. We
+iments in distributed, coordinated signal processing as proposed          promote our design based on its merits as follows:
+by others [7, 8, 12]. Our system can be adapted to operate as a
+                                                                                • Energy efficiency, with a battery life lasting up to one week
+mesh network with other devices, perhaps as a limited fallback for
+                                                                                  — sufficient for a broad range of experiments.
+cellular networks. By adapting the network topology and allowing
+                                                                                • An inexpensive, compact form-factor including a wireless
+a single mobile gateway to act as a central device to multiple Sitaras,
+                                                                                  back-haul, offering an ideal solution for mobile, crowd-sourced
+and improving the ability to synchronize the clock oscillator, we
+                                                                                  scenarios.
+may leverage diversity gain and perform experiments in distributed
+                                                                                • Capability of local, manual or automated, and remote opera-
+multiple input multiple output (MIMO) and coherent combining at
+                                                                                  tion of sensors within a network distributed across a wide
+each node.
+                                                                                  geographical area.
+                                                                                • SDR capabilities to measure complex temporal and spatial
+7.2    When should Sitara not be used?
+                                                                                  RF interactions.
+Having presented a number of applicable use cases for our system,
+there remain areas where the Sitara is not particularly well suited.      We showcase the Sitara’s capabilities in real-world scenarios and
+The CC1200 transceiver and RF front end limit the frequencies in          evaluate its performance. The Sitara is a valuable open-source re-
+which Sitara can operate. Additionally, the maximum sampling rate         source for research in distributed software-defined radio sensing.
+Sitara: Spectrum Measurement Goes Mobile Through Crowd-sourcing
+
+
+REFERENCES                                                                               [16] Luong, A., Hillyard, P., Abrar, A. S., Che, C., Rowe, A., Schmid, T., and
+ [1] ARM. GNU ARM embedded toolchain. [Online], June 2018.                                    Patwari, N. A stitch in time and frequency synchronization saves bandwidth.
+ [2] Bluetooth SIG. Bluetooth Core Specification, December 2016. v5.                          In Proceedings of the 17th ACM/IEEE International Conference on Information
+ [3] Carroll, A., and Heiser, G. An analysis of power consumption in a smart-                 Processing in Sensor Networks (Piscataway, NJ, USA, 2018), IPSN ’18, IEEE Press,
+     phone. In Proceedings of the 2010 USENIX Conference on USENIX Annual Technical           pp. 96–107.
+     Conference (Berkeley, CA, USA, 2010), USENIXATC’10, USENIX Association,             [17] Meng, Y. S., Lee, Y. H., and Ng, B. C. Empirical near ground path loss modeling
+     pp. 21–21.                                                                               in a forest at vhf and uhf bands. IEEE Transactions on Antennas and Propagation
+ [4] Chan, E. C. L. Introduction to wireless localization : with iPhone SDK examples.         57, 5 (May 2009), 1461–1468.
+     2012.                                                                               [18] MicroSemi. Energy Efficient Digital Frontend Designs With PolarFire FPGAs For
+ [5] Chesneau, B. Gunicorn WSGI Server. [Online], October 2017. v19.9.0.                      Small Cells, 2 2008.
+ [6] Colton, M. Portablesdr. [Online], June 2014.                                        [19] MOLEX. 2.4 GHz SMD On-Ground MID Chip Antenna 0479480001, June 2018. rev
+ [7] den Bergh, B. V., Giustiniano, D., Cordobés, H., Fuchs, M., Pollin, R. C.-               4.
+     P. S., Rajendran, S., and Lenders, V. Electrosense: Crowsourcing spectrum           [20] Nordic Semiconductor. nRF52840 Product Specification, March 2018. v1.0.
+     monitoring. IEEE International Symposium on Dynamic Spectrum Access Networks        [21] NTIA. IEEE 802.22.3 Spectrum Characterization and Occupancy Sensing, 1 2018.
+     (DySPAN 2017) (March 2017), 1–2.                                                         v0.0.2.
+ [8] Dongare, A., Narayanan, R., Gadre, A., Luong, A., Balanuta, A., Kumar, S.,          [22] Ronacher, A. Flask. [Online], May 2018. v1.0.2.
+     Iannucci, B., and Rowe, A. Charm: Exploiting geographical diversity through         [23] RTL-SDR. RTL-SDR. [Online].
+     coherent combining in low-power wide-area networks. In Proceedings of the 17th      [24] Shafi, M., Molisch, A. F., Smith, P. J., Haustein, T., Zhu, P., Silva, P. D., Tufves-
+     ACM/IEEE International Conference on Information Processing in Sensor Networks           son, F., Benjebbour, A., and Wunder, G. 5g: A tutorial overview of standards,
+     (Piscataway, NJ, USA, 2018), IPSN ’18, IEEE Press, pp. 60–71.                            trials, challenges, deployment, and practice. IEEE Journal on Selected Areas in
+ [9] Ettus, M. Universal Software Radio Peripheral. [Online].                                 Communications 35, 6 (June 2017), 1201–1221.
+[10] Ettus Research. Getting Started with the Ettus Research USRP E312 SDR, March        [25] Sharma, S. K., Bogale, T. E., Le, L. B., Chatzinotas, S., Wang, X., and Otter-
+     2016. Rev 1.                                                                             sten, B. Dynamic spectrum sharing in 5G wireless networks with full-duplex
+[11] GNU Radio Foundation. Signal Metadata Format Specification, 7 2018.                      technology: Recent advances and research challenges. IEEE Communications
+[12] Hamed, E., Rahul, H., and Partov, B. Chorus: Truly distributed distributed-              Surveys Tutorials 20, 1 (Firstquarter 2018), 674–707.
+     mimo. In Proceedings of the 2018 Conference of the ACM Special Interest Group on    [26] Tamosevicius, Z., and Kiela, K. LimeSDR. [Online].
+     Data Communication (New York, NY, USA, 2018), SIGCOMM ’18, ACM, pp. 461–            [27] Texas Instruments. CC1200 Low-Power, High-Performance RF Transceiver, July
+     475.                                                                                     2013.
+[13] Hattab, G., and Cabric, D. Spectrum sharing protocols based on ultra-               [28] Wang, C., Haider, F., Gao, X., You, X., Yang, Y., Yuan, D., Aggoune, H. M., Haas,
+     narrowband communications for unlicensed massive iot. In 2018 IEEE Inter-                H., Fletcher, S., and Hepsaydir, E. Cellular architecture and key technologies
+     national Symposium on Dynamic Spectrum Access Networks (DySPAN) (Oct 2018),              for 5G wireless communication networks. IEEE Communications Magazine 52, 2
+     pp. 1–10.                                                                                (February 2014), 122–130.
+[14] He, J., Cheng, P., Shi, L., and Chen, J. Time synchronization for random mobile     [29] Xue, W., qiu, w., Hua, X., and Yu, K. Improved wi-fi rssi measurement for indoor
+     sensor networks. vol. 63, pp. 2712–2717.                                                 localization. IEEE Sensors Journal PP (01 2017), 1–1.
+[15] Luong, A., Abrar, A. S., Schmid, T., and Patwari, N. Rss step size: 1 db is not     [30] YAGEO. PCB type antenna ANTX100P001BWPEN3, June 2014. v0.0.
+     enough! In Proceedings of the 3rd Workshop on Hot Topics in Wireless (2016), ACM,   [31] Zhou, M., Tian, Z., Xu, K., Yu, X., and Wu, H. Theoretical entropy assessment
+     pp. 17–21.                                                                               of fingerprint-based wi-fi localization accuracy. Expert Systems with Applications
+                                                                                              40, 15 (2013), 6136 – 6149.
+

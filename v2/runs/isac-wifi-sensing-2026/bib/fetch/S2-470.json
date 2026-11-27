@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-470",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/ojcoms.2024.3411529?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:35Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/ojcoms.2024.3411529",
+  "title": "WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities"
+ },
+ "extracted": {
+  "authors": [
+   "Ahmad, Iftikhar",
+   "Ullah, Arif",
+   "Choi, Wooyeol"
+  ],
+  "title": "WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities",
+  "year": "2024",
+  "venue": "IEEE Open Journal of the Communications Society",
+  "volume": "5",
+  "issue": "",
+  "pages": "3595-3623",
+  "doi": "10.1109/ojcoms.2024.3411529",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4399425657",
+   "doi": "https://doi.org/10.1109/ojcoms.2024.3411529",
+   "title": "WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities",
+   "display_name": "WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "5",
+    "issue": null,
+    "first_page": "3595",
+    "last_page": "3623"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Iftikhar Ahmad"
+     },
+     "raw_author_name": "Iftikhar Ahmad"
+    },
+    {
+     "author": {
+      "display_name": "Arif Ullah"
+     },
+     "raw_author_name": "Arif Ullah"
+    },
+    {
+     "author": {
+      "display_name": "Wooyeol Choi"
+     },
+     "raw_author_name": "Wooyeol Choi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Open Journal of the Communications Society",
+     "id": "https://openalex.org/S4210202420"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4399425657",
+    "doi": "https://doi.org/10.1109/ojcoms.2024.3411529"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4399425657",
+  "doi": "https://doi.org/10.1109/ojcoms.2024.3411529",
+  "title": "WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities",
+  "display_name": "WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "5",
+   "issue": null,
+   "first_page": "3595",
+   "last_page": "3623"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Iftikhar Ahmad"
+    },
+    "raw_author_name": "Iftikhar Ahmad"
+   },
+   {
+    "author": {
+     "display_name": "Arif Ullah"
+    },
+    "raw_author_name": "Arif Ullah"
+   },
+   {
+    "author": {
+     "display_name": "Wooyeol Choi"
+    },
+    "raw_author_name": "Wooyeol Choi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Open Journal of the Communications Society",
+    "id": "https://openalex.org/S4210202420"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399425657",
+   "doi": "https://doi.org/10.1109/ojcoms.2024.3411529"
+  }
+ }
+}

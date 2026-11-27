@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-708",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3636534.3690669?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:55Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1145/3636534.3690669",
+  "title": "Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery"
+ },
+ "extracted": {
+  "authors": [
+   "Xu, Mingming",
+   "He, Yinghui",
+   "Li, Xin",
+   "Hu, Jingzhi",
+   "Chen, Zhe",
+   "Xiao, Fu",
+   "Luo, Jun"
+  ],
+  "title": "Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery",
+  "year": "2024",
+  "venue": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "volume": "",
+  "issue": "",
+  "pages": "908-922",
+  "doi": "10.1145/3636534.3690669",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4405031549",
+   "doi": "https://doi.org/10.1145/3636534.3690669",
+   "title": "Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery",
+   "display_name": "Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "908",
+    "last_page": "922"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Mingming Xu"
+     },
+     "raw_author_name": "Mingming Xu"
+    },
+    {
+     "author": {
+      "display_name": "Yinghui He"
+     },
+     "raw_author_name": "Yinghui He"
+    },
+    {
+     "author": {
+      "display_name": "Xin Li"
+     },
+     "raw_author_name": "Xin Li"
+    },
+    {
+     "author": {
+      "display_name": "Jingzhi Hu"
+     },
+     "raw_author_name": "Jingzhi Hu"
+    },
+    {
+     "author": {
+      "display_name": "Zhe Chen"
+     },
+     "raw_author_name": "Zhe Chen"
+    },
+    {
+     "author": {
+      "display_name": "Fu Xiao"
+     },
+     "raw_author_name": "Fu Xiao"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+     "id": "https://openalex.org/S4363608994"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4405031549",
+    "doi": "https://doi.org/10.1145/3636534.3690669"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4405031549",
+  "doi": "https://doi.org/10.1145/3636534.3690669",
+  "title": "Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery",
+  "display_name": "Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "908",
+   "last_page": "922"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Mingming Xu"
+    },
+    "raw_author_name": "Mingming Xu"
+   },
+   {
+    "author": {
+     "display_name": "Yinghui He"
+    },
+    "raw_author_name": "Yinghui He"
+   },
+   {
+    "author": {
+     "display_name": "Xin Li"
+    },
+    "raw_author_name": "Xin Li"
+   },
+   {
+    "author": {
+     "display_name": "Jingzhi Hu"
+    },
+    "raw_author_name": "Jingzhi Hu"
+   },
+   {
+    "author": {
+     "display_name": "Zhe Chen"
+    },
+    "raw_author_name": "Zhe Chen"
+   },
+   {
+    "author": {
+     "display_name": "Fu Xiao"
+    },
+    "raw_author_name": "Fu Xiao"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+    "id": "https://openalex.org/S4363608994"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4405031549",
+   "doi": "https://doi.org/10.1145/3636534.3690669"
+  }
+ }
+}

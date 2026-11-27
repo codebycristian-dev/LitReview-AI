@@ -1,0 +1,410 @@
+                                                                                                                                                      PERSPECTIVE
+                                                                                                                                              published: 19 April 2021
+                                                                                                                                     doi: 10.3389/frcmn.2021.635716
+
+
+
+
+                                          5G and EMF Exposure:
+                                          Misinformation, Open Questions,
+                                          and Potential Solutions
+                                          Ahmed Elzanaty 1*, Luca Chiaraviglio 2,3 and Mohamed-Slim Alouini 1
+                                          1
+                                            Computer, Electrical, and Mathematical Science and Engineering Division, King Abdullah University of Science and Technology
+                                          (KAUST), Thuwal, Saudi Arabia, 2Electrical Engineering Department, University of Rome Tor Vergata, Rome, Italy, 3Consorzio
+                                          Nazionale Interuniversitario per le Telecomunicazioni, Parma, Italy
+
+
+                                          The massive deployment of advanced wireless networks is essential to support
+                                          broadband connectivity, low latency communication, and Internet of Things
+                                          applications. Nevertheless, in the time of coronavirus disease (COVID-19) there is a
+                                          massive amount of misinformation and uncertainty about the impact of ﬁfth-generation
+                                          cellular network (5G) networks on human health. In this paper, we investigate the main
+                                          categories of misinformation regarding 5G, i.e., fake theories, the misconception of 5G
+                                          features, and open questions that require further research. Then, we propose two novel
+                                          approaches for the design of electromagnetic ﬁeld (EMF)-aware cellular networks that can
+                            Edited by:
+                                          reduce human exposure to radio frequency radiation.
+                          Nidal Nasser,
+      Alfaisal University, Saudi Arabia   Keywords: EMF (electromagnetic ﬁeld), 5G networks and beyond, radiation adverse effects, UAV (unmanned aerial
+                        Reviewed by:      vehicle), EMF-aware cellular systems, COVID-19
+                       Nathalie Mitton,
+    Institut National de Recherche en
+     Informatique et en Automatique,
+                                France
+                                          1 INTRODUCTION
+                        Luca Bedogni,
+    University of Modena and Reggio
+                                          The ﬁfth-generation cellular network (5G) is endorsed by its support of high data rate
+                  Emilia, Modena, italy   communications for an increasing number of users. One solution to approach the key
+                                          performance indicators of 5G is to adopt millimeter-waves (mm-waves) and install a massive
+                *Correspondence:
+                   Ahmed Elzanaty
+                                          number of base stations (BSs) and small cells, i.e., network densiﬁcation. Recently, a large portion of
+       ahmed.elzanaty@kaust.edu.sa        the population is concerned about potential health impacts from being exposed to 5G radio
+                                          frequency radiation (RFR) (Nyberg and Hardel, 2017). The arisen doubts about 5G can delay
+                   Specialty section:     the deployment of 5G in some countries, leading to unfavorable economic impacts (Jones, 2020).
+        This article was submitted to         RFR is non-ionizing radiation that involves waves with smaller energy that cannot ionize the
+                            Networks,     cells, thus preventing severe impacts on the exposed cells. Nevertheless, the electromagnetic ﬁeld
+              a section of the journal    (EMF) can cause the molecules to vibrate, leading to a possible heating effect on the exposed
+        Frontiers in Communications       tissues, i.e., thermal effect (Foster et al., 2017). In this regard, regulatory authorities such as
+                        and Networks
+                                          International Commission on Non-Ionizing Radiation Protection (ICNIRP) and Federal
+      Received: 30 November 2020          Communications Commission (FCC) quantify the maximum allowable radio frequency (RF)
+       Accepted: 15 February 2021
+                                          exposure to limit the temperature rising of the exposed tissues (Robert Cleveland and Sylvar,
+          Published: 19 April 2021
+                                          1997; ICNIRP, 1998; IEEE, 2005; ICNIRP, 2020). Regarding the non-thermal long-term
+                            Citation:     exposure to 5G, there is a debate in the community about whether it has adverse health
+      Elzanaty A., Chiaraviglio L. and
+                                          impacts. However, no adverse effects have been proven for exposure that is coherent with the
+   Alouini M.-S. (2021) 5G and EMF
+    Exposure: Misinformation, Open
+                                          regulatory limits, as shown in Section 2.3.1.
+  Questions, and Potential Solutions.         The doubt about 5G is induced by fake theories and hoaxes that are not based on any scientiﬁc
+      Front. Comms. Net 2:635716.         evidence. Also, the misconception of 5G operational principles and the open questions, always
+   doi: 10.3389/frcmn.2021.635716         associated with new technologies, can drive the population to overly perceive the health risks from
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                    1                                             April 2021 | Volume 2 | Article 635716
+Elzanaty et al.                                                                                                                  5G and EMF Exposure
+
+
+
+5G exposure. One of these fake theories attribute coronavirus            2.2.1 Massive MIMO
+disease (COVID-19) spread to the EMF exposure from 5G. The               In 5G, the BS adopts MIMO and beamforming techniques, which
+massive number of hoaxes trigger the World Health Organization           have also been considered in 4G networks. However, there are
+(WHO) to use the expression “infodemic” to describe the vast             two substantial differences compared to previous networks,
+amount of misinformation regarding Covid19, which can have               i.e., higher maximum output power and dynamic pencil
+severe impacts on the community (WHO, 2020a). For example,               beamforming with a larger number of antenna elements. The
+several sabotage actions have been committed toward 5G towers            maximum transmitted power by a 5G BS can reach up to 200 W,
+in some countries (BBC, 2020; Liverpoolecho, 2020). In the next          almost double the corresponding value for a 4G BS (Ericsson,
+section, we investigate some arguments that drive the fair from          2018, 2013). This increase in power can trigger the population’s
+5G networks.                                                             concern about potential health risks.
+                                                                             Before judging the EMF exposure, we recall that the radiation
+                                                                         pattern of BS is different from the previous generation, where it is
+2 MISINFORMATION AND OPEN                                                more dynamic and adaptable to the spatial and temporal trafﬁc
+QUESTIONS                                                                distribution. On the contrary, the radiation pattern of MIMO 4G
+                                                                         BSs is almost static with ﬁxed beams over the area. Since the
+In this section, we discuss the misinformation regarding 5G,             radiation pattern with massive MIMO varies over time and space,
+which can be classiﬁed into two main groups: 1) fake theories and        traditional assessment of compliance procedures to quantify the
+hoaxes and 2) misconception of 5G features. Also, some open              exposure can be misleading. These classical methods rely on
+questions requiring further research are investigated.                   conservative assumptions, e.g., all the users are in the same
+                                                                         location that coincides with the testing point. These
+2.1 Fake Theories and Hoaxes                                             assumptions overly estimate the exposure from 5G BSs,
+Many fake and conspiracy theories have been circulating in the           leading to a lower maximum allowable power and a larger
+media regarding alleged adverse health impacts due to the EMF            exclusion zone (Baracca et al., 2018; Chiaraviglio et al., 2020c).
+exposure from 5G. Several fake theories allege that human                    To accurately quantify the exposure from 5G BSs, we should
+exposure to radiations from 5G BSs can spread the Covid19                adopt statistical assessment of compliance procedures to account for
+(Cellan-Jones, 2020; Temperton, 2020). Some examples of those            the trafﬁc and users’ spatial distribution. In this regard, a statistical
+fake theories are as follows.                                            method to assess the exposure from 5G BSs is proposed in (Keller,
+                                                                         2019). Although the maximum radiated power in 5G is higher than
+   • Cities that have started the deployment of 5G networks, e.g.,       that of 4G, the radiation intensity is 25% of the maximum exposure
+     Wuhan and Milan, have a wider spread of the virus                   for 95% of the cases. Also, the size of the exclusion zone is estimated
+     compared to those employing legacy networks (Dailystar,             to be less than half the value predicted by non-statistical methods
+     2020);                                                              (Thors et al., 2017). Therefore, we should consider statistical models
+   • The RFR from 5G severely interacts with the                         to provide a realistic estimate of the exposure levels instead of the
+     DeoxyriboNucleic Acid (DNA) of the cells in the lungs,              pessimistic conventional approaches that can wrongly trigger
+     leading to a deadly inﬂammation of lungs;                           dispensable fair among the population.
+   • The RFR from 5G weaken our immunity system, allowing
+     the Covid19 to attack our bodies easily (Temperton, 2020);          2.2.2 5G Network Densiﬁcation
+   • The Covid19 is a cover to embed microchips within the               In order to support an increasing number of users with higher data
+     coronavirus vaccine to control humans via 5G (Goodman               rates, installing additional BSs over the territory is essential, i.e., network
+     and Carmichael, 2020).                                              densiﬁcation. Therefore, the distance between the users and the nearest
+                                                                         cell shrinks, increasing the perceived health impacts.
+    The fake theories and hoaxes reported above do not rely on               Unlike the common opinion, network densiﬁcation can
+any scientiﬁc evidence, and most of them are biologically                signiﬁcantly reduce the average EMF exposure for a given
+impossible. For example, Covid19 has spread worldwide,                   required rate (Chiaraviglio et al., 2020a; Chiaraviglio et al.,
+mostly in cities that have not deployed 5G networks yet. Also,           2019). In fact, the cell coverage area is smaller for networks
+there is no proven interaction between the RFR and DNA of the            with higher BS density, requiring lower transmitted power. On
+cells. Moreover, 5G radiations do not affect the immune system           the contrary, networks with fewer BSs exhibit a larger coverage
+because the radiation level is below the heating thresholds,             area and a higher radiated power for each cell. Furthermore,
+deﬁned by the well-established guidelines (Tuschl et al., 2006).         dense networks are endowed with a homogeneous distribution of
+                                                                         power over the territory; hence, the EMF exposure is distributed
+2.2 Misconception of 5G Principal Concepts                               more uniformly among the population. For networks with
+In this part, we investigate the potential health impacts of 5G          smaller densities, users close to BSs are exposed to higher
+from a communication theory viewpoint. We focus on the novel             radiation than those at the edge. In other words, network
+features in 5G that trigger health concerns among the                    densiﬁcation reduces both the average and the variance of the
+community, i.e., massive multiple-input multiple-output                  exposure over the area compared to legacy networks
+(MIMO) and network densiﬁcation.                                         (Chiaraviglio et al., 2020a, Chiaraviglio et al., 2020d).
+
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org       2                                            April 2021 | Volume 2 | Article 635716
+Elzanaty et al.                                                                                                               5G and EMF Exposure
+
+
+
+
+2.3 Open Questions                                                        (Chiaraviglio et al., 2020b). In particular, the animals are exposed
+One of the controversial aspects in the scientiﬁc community is the        to signiﬁcantly higher power intensities compared to the
+long-term non-thermal health impacts due to the exposure to               exposure from a real BS and a user equipment (UE). Also, the
+non-ionizing RFR from cellular networks. The main reason is that          signal format, exposure distance, average transmitted power per
+there is not an established mechanism for inducing non-thermal            day, and maximum radiated power are not well conﬁgured to
+severe health impacts. Nevertheless, some studies observe                 simulate the actual EMF exposure from 5G equipment.
+biological effects due to non-ionizing EMF exposure                          In summary, more experiments are needed to investigate the
+(Szmigielski et al., 1982; Chou et al., 1992; INTERPHONE                  biological effects, if any, of RFR from 5G. The studies should
+Study Group, 2011; Larjavaara et al., 2011). In this regard, the          consider a sufﬁcient number of animals and a duration longer
+International Agency on Research on Cancer (IARC) classiﬁed               than two years. Moreover, the RF sources should generate signal
+RFR as “Possibly carcinogenic to humans” (Group 2B) (IARC,                formats and modulation techniques adopted in 5G with
+2011; IARC, 2013). Most of the studies investigating the biological       maximum and average transmitted power that results in EMF
+impacts of RFR are animal-based experiments, where rats are               exposure miming that of 5G BSs and UE.
+exposed to RFRs to resemble the radiation from cellular networks.
+A massive number of animal-based experiments have been                    2.3.2 Communications in the Millimeter-Wave Band
+conducted to investigate the carcinogenic impacts of RFR                  Some of the population is concerned that human exposure to
+(Wiktor-Jedrzejczak et al., 1980; Magras and Xenos, 1997; Lee             EMF with higher frequencies such as mm-Waves in 5G can have
+et al., 2009; Hussein et al., 2016; Recordati et al., 2019; Yinhui        severe health impacts compared to lower frequencies, adopted in
+et al., 2019). However, most of the studies have some                     legacy networks. However, the penetration depth of mm-Waves
+methodological issues regarding the adequacy to investigate               inside the biological tissues is small, so the heating effect is mainly
+carcinogenic agents. For example, the duration of the studies,            for the skin and eyes. In fact, the biological effects of mm-Waves
+the number of animals, and the number of power intensity levels           have been investigated in several studies (Erwin and Hurt, 1981;
+usually do not achieve the minimum requirements set in National           Gandhi and Riazi, 1986; Riu et al., 1997; Kues et al., 1999; Ryan
+Toxicology Program (NTP) and WHO to accurately judge the                  et al., 2000; Walters et al., 2000), albeit not in the context of 5G
+carcinogenicity of an agent (NTP, 2011; Gift et al., 2013). In the        communications. The studies did not ﬁnd adverse health impacts
+following, we investigate the potential health impacts of the             for mm-Wave exposure with levels below the guidelines (WHO,
+exposure to RFR for frequencies below 6 GHz and in the mm-                2020).
+Wave band.                                                                    Nevertheless, since 5G BSs operating in mm-Wave bands have
+                                                                          not been widely deployed yet, more measurement studies and
+2.3.1 Non-thermal Health Impacts of RFR Below 6 GHz                       trials are needed to quantify the resulting exposure. Also, more
+Two recent studies by the NTP and Ramazzini Institute                     bioassays should be conducted to investigate the non-thermal
+investigate potential biological impacts for the exposure to              biological effects for the exposure to mm-Waves with
+RFR with frequencies below 6 GHz. Both the experiments                    conﬁgurations, e.g., the power intensity and frequency, that
+follow the adequacy guidelines in (National Toxicology                    simulate the radiation from a real BS and/or UE.
+Program, 2018a; National Toxicology Program, 2018b; Falcioni
+et al., 2018). In the NTP study, Sprague-Dawley rats were put
+in special chambers and exposed to RFR for several hours                  3 PROPOSED EMF PRECAUTIONARY
+per day till nature death. The radio source generates                     MEASURES
+modulated signals that mimic the signals produced by 2G
+and 3G networks. The considered center frequencies of the                 As aforementioned, there are no proven adversary health impacts
+modulated signals are 900 and 1800MHz in (National                        due to the exposure to the radiation from 5G BSs, provided that
+Toxicology Program, 2018b) and (National Toxicology                       the RFR adheres to the exposure guidelines. However, EMF-
+Program, 2018a), respectively. In (National Toxicology                    aware cellular system design is beneﬁcial as a precautionary
+Program, 2018b), a malignant Schwannoma of the heart                      measure. In particular, cellular systems can be designed to
+and a glioma of the brain were noticed in male rats                       preserve a given quality of service (QoS) in terms of the data
+exposed to high RFR intensity. Nevertheless, no statistically             rate and coverage while having minimal radiation. In this regard,
+signiﬁcant evidence for malignant tumors has been found in                two EMF-aware architectures for beyond 5G networks by
+female rats in (National Toxicology Program, 2018b) and                   exploiting emerging communication technologies are
+(National Toxicology Program, 2018a). Similarly, in                       proposed. The ﬁrst scheme considers the use of tethered
+(Falcioni et al., 2018), an increase in the number of male                unmanned aerial vehicles (UAVs), while the second exploits a
+rats diagnosed with Schwannomas in the heart is noticed only              reconﬁgurable intelligent surface (RIS) in smart environments.
+for the highest EMF level.
+    Although the NTP and Ramazzini institute experiments follow           3.1 EMF-Aware Design With Tethered UAVs
+the guidelines for investigating carcinogenicity (National                The exposure to EMF is usually dominated by the uplink (UL)
+Toxicology Program, 2018a; National Toxicology Program,                   exposure, as the UE is close to the users (Chiaraviglio et al.,
+2018b; Falcioni et al., 2018), they have several issues in                2020b). Hence, one possible solution to reduce the UL exposure is
+miming the radiation of 5G networks in realistic environments             considering green antennas, which operate in receiving-only
+
+
+Frontiers in Communications and Networks | www.frontiersin.org        3                                        April 2021 | Volume 2 | Article 635716
+Elzanaty et al.                                                                                                                   5G and EMF Exposure
+
+
+
+
+  FIGURE 1 | The proposed EMF-aware cellular system design using tethered green UAVs for beyond 5G networks.
+
+
+
+
+mode. In this case, since the antennas are close to the user, the               rooftops to minimize the exposure, and consequently the
+power transmitted from the UE and the UL exposure can be                        users’ transmitted power along with their power consumption,
+decreased. This is achieved by decoupling the downlink (DL) and                 while preserving a minimum target data rate for the users. Also,
+UL, where all DL can be served by the macro cell BSs, while UL is               the tethered length and position of UAVs within their hovering
+fulﬁlled through green small cells (Ezri and Shilo, 2009). One                  area over the buildings can be optimized to minimize the
+possible issue is that once the green antennas are installed, they              exposure. The proposed scheme allows reducing the exposure
+are ﬁxed. Hence, these small cells cannot adapt to different users’             by more than 50% compared to legacy networks with only macro
+spatial distribution and trafﬁc. UAVs carrying small cells can                  cells while achieving a target data rate for the users, as shown in
+offer a solution for the non-ﬂexible deployment of green                        the initial results obtained in (Lou et al., 2021).
+antennas. Nevertheless, there are some possible issues
+associated with UAVs: 1) they have limited battery capacity,
+limiting the ﬂight time, payload, and number of serving users; 2)               3.2 EMF-Aware Design in Smart
+they need a wireless backhaul, which can increase the EMF                       Environments
+exposure; 3) there are safety and privacy concerns for the free                 In order to support a high data rate, the adoption of mm-Wave
+navigation of UAVs, especially in restricted areas near airports.               communication is vital. Nevertheless, the Line-of-Sight (LoS)
+   In this regard, an architecture is proposed in (Lou et al., 2021)            path can be easily obstructed by blockages for mm-Waves,
+to alleviate some of the problems associated with traditional                   leading to severe performance deterioration. Hence, the UE
+UAVs, mainly the limited ﬂight time and high power                              has to increase its transmission power to cope with the path
+consumption. Regarding the ﬂight time, tethered UAVs that                       loss, escalating their EMF exposure. A possible solution to this
+can be connected to a pre-installed ground station at the top                   problem is considering a relay to divide the link into two LoS
+of some buildings are proposed, as shown in Figure 1. The                       propagation channels. The ﬁrst is between the BS and relay, while
+tethering cable provides both power and data required for the                   the second is from the relay to UE. Nevertheless, relays are active
+UAV operation and their backhauling with the core cellular                      devices with RFR that can increase the EMF exposure. On the
+network,      respectively.   The      proposed     scheme       can            other hand, RISs themselves are semi-passive elements, as they do
+simultaneously solve limited battery capacity, safety and                       not have RF chains, but work as reﬂectors, reducing the power
+privacy concerns, and escalation of exposure due to wireless                    consumption. The only power needed for them is just to run the
+backhauling via tethering the UAVs. Also, green (i.e., receiving                circuits that control the phase, which is negligible compared to
+only) antennas are considered for the UAVs to support users’ UL.                the power needed for transmission, as in relays.
+Therefore, only the RF chain elements responsible for the UL are                   The EMF exposure can be minimized by exploiting a passive
+kept, reducing the power consumption. For instance, the RF                      controllable scatterer, i.e., RIS (Ibraiwish et al., 2021), as in
+chain does not necessitate having high power ampliﬁers, which                   Figure 2. RISs are reﬂecting surfaces that can improve the
+are usually adopted for the DL to deliver a high amount of power.               wireless channel by focusing the signal toward the receiver to
+Those ampliﬁers have low power efﬁciency and consume                            establish a LoS link for the UE, especially when the direct LoS
+considerable power, especially for higher frequency bands such                  paths between the devices and BS are blocked. In this regard, RISs
+as mm-Waves. For the EMF exposure and power consumption of                      have been considered to maximize the communication and
+the UE, the UAV locations are selected among the possible                       localization performance, e.g., the rate, coverage, and energy
+
+
+Frontiers in Communications and Networks | www.frontiersin.org              4                                      April 2021 | Volume 2 | Article 635716
+Elzanaty et al.                                                                                                                                         5G and EMF Exposure
+
+
+
+
+  FIGURE 2 | The proposed EMF-aware cellular system design using a RIS for beyond 5G networks.
+
+
+
+efﬁciency (Basar et al., 2019; Huang et al., 2019; Renzo et al., 2019;                   is required on long-term non-thermal impacts for EMF exposure,
+Elzanaty et al., 2020; Kishk and Alouini, 2020). In the proposed                         especially for mm-Waves. The experiments should consider RF
+scheme in (Ibraiwish et al., 2021), the RIS phase proﬁle and the                         sources that mimic the radiation from BSs and UEs with realistic
+beamformer at the BS are designed to minimize the population                             signal formats, exposure distance, carrier frequency, and radiation
+exposure to EMF quantiﬁed by an exposure index. The exposure                             power. As a precautionary measure, EMF-aware architectures for
+index is a function of the transmitted power from the device and                         cellular systems can be considered to minimize the RFR. In this
+speciﬁc absorption rate (SAR) reference per unit transmission                            regard, emerging techniques in communications for beyond 5G
+power, which depends on how the user grabs the UE among other                            systems, e.g., UAVs and RISs, can reduce the EMF exposure and
+factors. The scheme also necessitates achieving a target QoS in                          increase the QoS.
+terms of required data rates for the users. The proposed
+architecture with optimized RIS phases can signiﬁcantly
+reduce the users’ exposure, transmitted power, and power                                 DATA AVAILABILITY STATEMENT
+consumption. For instance, compared to schemes without
+RISs, a 60% reduction in the exposure index and a 30%                                    The original contributions presented in the study are included in
+increase in the data rate can be achieved, as shown in the                               the article/Supplementary Material, further inquiries can be
+initial work (Ibraiwish et al., 2021).                                                   directed to the corresponding author.
+
+
+4 CONCLUSION                                                                             AUTHOR CONTRIBUTIONS
+The fair from 5G among the population is mainly due to fake theories                     The work was developed as a collaboration among all authors.
+and misconceptions of novel 5G features. There are no scientiﬁcally                      MA, LC conceived the work. The manuscript was mainly drafted
+proven adverse health impacts from the exposure to RFR with levels                       by AE and was revised and corrected by all co-authors. All
+below those suggested by the guidelines. Nevertheless, more research                     authors have read and approved the ﬁnal manuscript.
+
+
+                                                                                            surfaces. IEEE Access 7, 116753–116773. doi:10.1109/ACCESS.2019.
+REFERENCES                                                                                  2935192
+                                                                                         BBC (2020). Coronavirus: derby 5G phone mast set on ﬁre. Available at: https://
+Baracca, P., Weber, A., Wild, T., and Grangeat, C. (2018). “A statistical approach          www.bbc.com/news/uk-england-derbyshire-52790399 (Accessed November 9,
+   for RF exposure compliance boundary assessment in massive MIMO systems,”                 2020).
+   in Proc. 22nd international ITG workshop on smart antennas (WSA 2018).                Cellan-Jones, R. (2020). Coronavirus: fake news is spreading fast. Available at: https://
+   Bochum, Germany: VDE-VERLAG Publishing House.                                            www.bbc.com/news/technology-51646309 (Accessed November 29, 2020).
+Basar, E., Di Renzo, M., De Rosny, J., Debbah, M., Alouini, M.-S., and Zhang, R.         Chiaraviglio, L., Bianchi, G., Blefari-Melazzi, N., and Fiore, M. (2020a). “Will the
+   (2019). Wireless communications through reconﬁgurable intelligent                        proliferation of 5G base stations increase the radio-frequency ‘pollution’?,” in
+
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                       5                                                 April 2021 | Volume 2 | Article 635716
+Elzanaty et al.                                                                                                                                                   5G and EMF Exposure
+
+
+
+   Proc. IEEE Vehicular Technology Conference (VTC-Spring), Antwerp,                              Ibraiwish, H., Elzanaty, A., Al-Badarneh, Y. H., and Alouini, M.-S. (2021). EMF-
+   Belgium, May 25–28, 2020. doi:10.1109/vtc2020-spring48590.2020.9128888                            aware cellular networks in RIS-assisted environments. Available at: http://hdl.
+Chiaraviglio, L., Elzanaty, A., and Alouini, M.-S. (2020b). Health risks associated                  handle.net/10754/666963.
+   with 5G exposure: a view from the communications engineering perspective.                      ICNIRP (1998). Guidelines for limiting exposure to time-varying electric,
+   Preprint arXiv:2006.00944.                                                                        magnetic, and electromagnetic ﬁelds (up to 300 GHz). International
+Chiaraviglio, L., Rossetti, S., Saida, S., and Bartoletti, S. (2020c). Pencil                        Commission on Non-Ionizing Radiation Protection. Health Phys. 74, 494–522.
+   beamforming increases human exposure to electromagnetic ﬁelds: true or                         ICNIRP (2020). ICNIRP guidelines on limiting exposure to time-varying
+   false? Preprint arXiv:2010.16288.                                                                 electric, magnetic and electromagnetic ﬁelds (100 kHz to 300 GHz). Health
+Chiaraviglio, L., Turco, S., Bianchi, G., and Melazzi, N. B. (2020d). “5G                            Phys. 118, 483–524. Avaiable at: https://www.icnirp.org/cms/upload/
+   densiﬁcation increases human exposure to radio-frequency pollution”: true                         publications/ICNIRPrfgdl2020.pdf.
+   or false? Preprint arXiv:2010.00933.                                                           IEEE (2005). C95.1-2005 IEEE standard for safety levels with respect to human
+Chiaraviglio, L., Fiore, M., and Rossi, E. (2019). “5G technology: which risks from                  exposure to radio frequency electromagnetic ﬁelds, 3 kHz to 300GHz. Tech.
+   the health perspective?,” in The 5G Italy book 2019: a multiperspective view of                   Rep. New York, NY, US: Institute of Electrical and Electronics Engineers (IEEE).
+   5G. 1st edn, Editors M. Ajmone Marsan, N. Blefari Melazzi, and S. Buzzi                        INTERPHONE Study Group (2011). Acoustic neuroma risk in relation to mobile
+   Consorzio Nazionale Interuniversitario per le Telecomunicazioni (CNIT), Italy                     telephone use: results of the INTERPHONE international case-control study.
+   Vol. 1.                                                                                           Cancer Epidemiol. 35, 453–464. doi:10.1016/j.canep.2011.05.012
+Chou, C.-K., Guy, A. W., Kunz, L. L., Johnson, R. B., Crowley, J. J., and Krupp, J. H.            Jones, S. (2020). Switzerland halts rollout of 5G over health concerns.
+   (1992). Long-term, low-level microwave irradiation of rats. Bioelectromagnetics                   Available        at:     https://www.ft.com/content/848c5b44-4d7a-11ea-95a0-
+   13, 469–496. doi:10.1002/bem.2250130605                                                           43d18ec715f5 (Accessed November 29, 2020).
+Dailystar (2020). Coronavirus: Activists in bizarre claim 5G could be acting as                   Keller, H. (2019). On the assessment of human exposure to electromagnetic ﬁelds
+   “accelerator” for disease. Available at: https://www.dailystar.co.uk/news/weird-                  transmitted by 5G NR base stations. Health Phys. 117, 541–545. doi:10.1097/hp.
+   news/coronavirus-fears-5g-wiﬁ-networks-21728189 (Accessed November 29, 2020).                     0000000000001089
+Elzanaty, A., Guerra, A., Guidi, F., and Alouini, M.-S. (2020). Reconﬁgurable                     Kishk, M. A., and Alouini, M.-S. (2020). Exploiting randomly-located blockages for
+   intelligent surfaces for localization: position and orientation error bounds.                     large-scale deployment of intelligent surfaces, in IEEE J. Selected Areas
+   arXiv preprint arXiv:2009.02818.                                                                  Commun. 39 (4), 1043–1056. doi:10.1109/JSAC.2020.3018808
+Ericsson (2013). Base Stations and networks. Tech. Rep., Ericsson. Available at                   Kues, H. A., D’Anna, S. A., Osiander, R., Green, W. R., and Monahan, J. C. (1999).
+   https://tinyurl.com/y69eb2vf (Accessed April 21, 2020).                                           Absence of ocular effects after either single or repeated exposure to 10 mW/cm2
+Ericsson (2018). EMF test report: Ericsson AIR 5121. Tech. Rep. Ericsson.                            from a 60 GHz CW source. Bioelectromagnetics 20, 463–473. doi:10.1002/(sici)
+   Available      at     https://fccid.io/TA8AKRD901059-1/RF-Exposure-Info/RF-                       1521-186x(199912)20:8<463::aid-bem1>3.0.co;2-t
+   Exposure-information-3845517.pdf (Accessed March 24, 2020).                                    Larjavaara, S., Schüz, J., Swerdlow, A., Feychting, M., Johansen, C., Lagorio, S., et al.
+Erwin, D. N., and Hurt, W. D. (1981). Assessment of possible hazards associated                      (2011). Location of gliomas in relation to mobile telephone use: a case-case and
+   with applications of millimeter-wave systems. Available at: https://apps.dtic.                    case-specular analysis. Am. J. Epidemiol. 174, 2–11. doi:10.1093/aje/kwr071
+   mil/dtic/tr/fulltext/u2/a112014.pdf (Accessed May 27, 2020).                                   Lee, H.-J., Lee, J.-S., Pack, J.-K., Choi, H.-D., Kim, N., Kim, S.-H., et al. (2009). Lack
+Ezri, D., and Shilo, S. (2009). “Green cellular — optimizing the cellular network for                of teratogenicity after combined exposure of pregnant mice to CDMA and
+   minimal emission from mobile stations,” in IEEE International Conference on                       WCDMA radiofrequency electromagnetic ﬁelds. Radiat. Res. 172, 648–652.
+   Microwaves, Communications, Antennas and Electronics Systems, Tel Aviv,                           doi:10.1667/RR1771.1
+   Israel, November 9–11, 2009. 1–5. doi:10.1109/COMCAS.2009.5385989                              Liverpoolecho (2020). 5G mast “on ﬁre” hours after mayor slams “bizarre” coronavirus
+Falcioni, L., Bua, L., Tibaldi, E., Lauriola, M., De Angelis, L., Gnudi, F., et al. (2018).          conspiracy theories. Available at: https://www.liverpoolecho.co.uk/news/liverpool-
+   Report of ﬁnal results regarding brain and heart tumors in Sprague-Dawley rats                    news/5g-mast-on-ﬁre-hours-18041768 (Accessed November 09, 2020).
+   exposed from prenatal life until natural death to mobile phone radiofrequency                  Lou, Z., Elzanaty, A., and Alouini, M.-S. (2021). Green tethered UAVs for EMF-
+   ﬁeld representative of a 1.8 GHz GSM base station environmental emission.                         aware cellular networks. Available at: https://tinyurl.com/yxf8q9km.
+   Environ. Res. 165, 496–503. doi:10.1016/j.envres.2018.01.037                                   Magras, I. N., and Xenos, T. D. (1997). RF radiation-induced changes in the
+Foster, K. R., Ziskin, M. C., and Balzano, Q. (2017). Thermal modeling for the next                  prenatal development of mice. Bioelectromagnetics 18, 455–461. doi:10.1002/
+   generation of radiofrequency exposure limits. Health Phys. 113, 41–53. doi:10.                    (sici)1521-186x(1997)18:6<455::aid-bem8>3.0.co;2-1
+   1097/hp.0000000000000671                                                                       National Toxicology Program (2018a). Toxicology and carcinogenesis studies in
+Gandhi, O. P., and Riazi, A. (1986). Absorption of millimeter waves by human                         B6C3F1/N mice exposed to whole-body radio frequency radiation at a
+   beings and its biological implications. IEEE Trans. Microwave Theor. Techn. 34,                   frequency (1,900 MHz) and modulations (GSM and CDMA) used by cell
+   228–235. doi:10.1109/tmtt.1986.1133316                                                            phones. NTP Tech. Rep. Ser., NTP–TR–596. doi:10.22427/NTP-TR-596
+Gift, J. S., Caldwell, J. C., Jinot, J., Evans, M. V., Cote, I., and Vandenberg, J. J.            National Toxicology Program (2018b). Toxicology and carcinogenesis studies in
+   (2013). Scientiﬁc considerations for evaluating cancer bioassays conducted by                     Hsd: Sprague dawley SD rats exposed to whole-body radio frequency radiation at
+   the Ramazzini institute. Environ. Health Perspect. 121, 1253–1263. doi:10.1289/                   a frequency (900 MHz) and modulations (GSM and CDMA) used by cell phones.
+   ehp.1306661                                                                                       Triangle Park, NC: NTP Technical Report.
+Goodman, J., and Carmichael, F. (2020). Coronavirus: 5G and microchip                             NTP (2011). Speciﬁcations for the conduct of studies to evaluate the toxic and
+   conspiracies around the world. Available at https://www.bbc.com/news/                             carcinogenic potential of chemical, biological, and physical agents in laboratory
+   53191523 (Accessed November 8, 2020).                                                             animals for the national toxicology program.
+Huang, C., Zappone, A., Alexandropoulos, G. C., Debbah, M., and Yuen, C. (2019).                  Nyberg, R., and Hardel, L. (2017). 5G appeal: scientists and doctors warn of
+   Reconﬁgurable intelligent surfaces for energy efﬁciency in wireless                               potential serious health effects of 5G. Available at: https://www.jrseco.com/wp-
+   communication. IEEE Trans. Wireless Commun. 18, 4157–4170. doi:10.                                content/uploads/2017-09-13-Scientist-Appeal-5G-Moratorium.pdf. 5G appeal
+   1109/twc.2019.2922609                                                                             submitted to the European union (Accessed November 29, 2020).
+Hussein, S., El-Saba, A.-A., and Galal, M. K. (2016). Biochemical and histological                Recordati, C., De Maglie, M., Marsella, G., Milite, G., Rigamonti, A., Paltrinieri, S.,
+   studies on adverse effects of mobile phone radiation on rat’s brain. J. Chem.                     et al. (2019). Long-term study on the effects of housing C57BL/6NCrl mice in
+   Neuroanat. 78, 10–19. doi:10.1016/j.jchemneu.2016.07.009                                          cages equipped with wireless technology generating extremely low-intensity
+IARC (2011). IARC classiﬁes radiofrequency electromagnetic ﬁelds as possibly                         electromagnetic ﬁelds. Toxicol. Pathol. 47, 598–611. doi:10.1177/
+   carcinogenic to humans. Press release 208International Agency for Research                        0192623319852353
+   on Cancer and others. Lyon, France: IARC. . Available at: https://www.iarc.fr/                 Renzo, M. D., Ntontin, K., Song, J., Danufane, F. H., Qian, X., Lazarakis, F., et al.
+   wp-content/uploads/2018/07/pr208_E.pdf (Accessed November 29, 2020).                              (2019). Reconﬁgurable intelligent surfaces vs. relaying: differences, similarities,
+IARC (2013). Non-ionizing radiation, Part 2: radiofrequency electromagnetic                          and performance comparison. Available at https://arxiv.org/pdf/1908.08747
+   ﬁelds. IARC Monogr. Eval. Carcinog. Risks Hum. 102, 1–460.                                        (Accessed May 27, 2020).
+
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                                6                                                  April 2021 | Volume 2 | Article 635716
+Elzanaty et al.                                                                                                                                           5G and EMF Exposure
+
+
+
+Riu, P. J., Foster, K. R., Blick, D. W., and Adair, E. R. (1997). A thermal model for            comparison to a simple thermal model. Health Phys. 78, 259–267. doi:10.1097/
+   human         thresholds       of   microwave-evoked         warmth      sensations.          00004032-200003000-00003
+   Bioelectromagnetics 18, 578–583. doi:10.1002/(sici)1521-186x(1997)18:                      WHO (2020a). Managing the COVID-19 infodemic: promoting healthy behaviours
+   8<578::aid-bem6>3.0.co;2-#                                                                    and mitigating the harm from misinformation and disinformation. Available at:
+Robert Cleveland, F. J. L. U., and Sylvar, David. M. (1997). Ofﬁce of engineering                https://tinyurl.com/y5crrd22 (Accessed November 29, 2020).
+   technology (OET) bulletin 65. Tech. Rep. Ed. 97-01. Federal Communications                 WHO (2020b). Radiation: 5G mobile networks and health. Available at https://
+   Commission (FCC).                                                                             www.who.int/news-room/q-a-detail/5g-mobile-networks-and-health (Accessed
+Ryan, K. L., DʼAndrea, J. A., Jauchem, J. R., and Mason, P. A. (2000). Radio                     November 15, 2020).
+   frequency radiation of millimeter wave length: potential occupational safety               Wiktor-Jedrzejczak, W., Ahmed, A., Czerski, P., Leach, W. M., and Sell, K. W.
+   issues relating to surface heating. Health Phys. 78, 170–181. doi:10.1097/                    (1980). Effect of microwaves (2450-MHz) on the immune system in mice:
+   00004032-200002000-00006                                                                      studies of nucleic acid and protein synthesis. Bioelectromagnetics 1, 161–170.
+Szmigielski, S., Szudzinski, A., Pietraszek, A., Bielec, M., Janiak, M., and Wrembel,            doi:10.1002/bem.2250010206
+   J. K. (1982). Accelerated development of spontaneous and benzopyrene-                      Yinhui, P., Hui, G., Lin, L., Xin, A., and Qinyou, T. (2019). Effect of cell phone
+   induced skin cancer in mice exposed to 2450-MHz microwave radiation.                          radiation on neutrophil of mice. Int. J. Radiat. Biol. 95, 1178–1184. doi:10.1080/
+   Bioelectromagnetics 3, 179–191. doi:10.1002/bem.2250030202                                    09553002.2019.1607605
+Temperton, J. (2020). The rise and spread of a 5G coronavirus conspiracy theory.
+   Available       at:     https://www.wired.com/story/the-rise-and-spread-of-a-5g-           Conﬂict of Interest: The authors declare that the research was conducted in the
+   coronavirus-conspiracy-theory/ (Accessed November 08, 2020).                               absence of any commercial or ﬁnancial relationships that could be construed as a
+Thors, B., Furuskär, A., Colombi, D., and Törnevik, C. (2017). Time-averaged                  potential conﬂict of interest.
+   realistic maximum power levels for the assessment of radio frequency exposure
+   for 5G radio base stations using massive MIMO. IEEE Access 5, 19711–19719.                 Copyright © 2021 Elzanaty, Chiaraviglio and Alouini. This is an open-access article
+   doi:10.1109/access.2017.2753459                                                            distributed under the terms of the Creative Commons Attribution License (CC BY).
+Tuschl, H., Novak, W., and Molla-Djafari, H. (2006). In vitro effects of GSM                  The use, distribution or reproduction in other forums is permitted, provided the
+   modulated radiofrequency ﬁelds on human immune cells. Bioelectromagnetics                  original author(s) and the copyright owner(s) are credited and that the original
+   27, 188–196. doi:10.1002/bem.20191                                                         publication in this journal is cited, in accordance with accepted academic practice.
+Walters, T. J., Blick, D. W., Johnson, L. R., Adair, E. R., and Foster, K. R. (2000).         No use, distribution or reproduction is permitted which does not comply with
+   Heating and pain sensation produced in human skin by millimeter waves:                     these terms.
+
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                            7                                               April 2021 | Volume 2 | Article 635716
+

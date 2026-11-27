@@ -1,0 +1,10 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local tool caches (regenerated on demand)
+.codegraph/
+.atl/
+
+# Acquired fulltext PDFs are committed on purpose: they are the run corpus.

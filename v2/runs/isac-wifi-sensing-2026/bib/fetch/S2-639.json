@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-639",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.23919/fusion52260.2023.10224098?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:46Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.23919/fusion52260.2023.10224098",
+  "title": "Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data"
+ },
+ "extracted": {
+  "authors": [
+   "Cominelli, Marco",
+   "Gringoli, Francesco",
+   "Kaplan, Lance",
+   "Srivastava, Mani B.",
+   "Cerutti, Federico"
+  ],
+  "title": "Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data",
+  "year": "2023",
+  "venue": "International Conference on Information Fusion (FUSION)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-8",
+  "doi": "10.23919/fusion52260.2023.10224098",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4386159134",
+   "doi": "https://doi.org/10.23919/fusion52260.2023.10224098",
+   "title": "Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data",
+   "display_name": "Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "8"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Marco Cominelli"
+     },
+     "raw_author_name": "Marco Cominelli"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Gringoli"
+     },
+     "raw_author_name": "Francesco Gringoli"
+    },
+    {
+     "author": {
+      "display_name": "Lance Kaplan"
+     },
+     "raw_author_name": "Lance M. Kaplan"
+    },
+    {
+     "author": {
+      "display_name": "Mani B. Srivastava"
+     },
+     "raw_author_name": "Mani B. Srivastava"
+    },
+    {
+     "author": {
+      "display_name": "Federico Cerutti"
+     },
+     "raw_author_name": "Federico Cerutti"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Information Fusion (FUSION)",
+     "id": "https://openalex.org/S4363608153"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4386159134",
+    "doi": "https://doi.org/10.23919/fusion52260.2023.10224098"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4386159134",
+  "doi": "https://doi.org/10.23919/fusion52260.2023.10224098",
+  "title": "Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data",
+  "display_name": "Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "8"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Marco Cominelli"
+    },
+    "raw_author_name": "Marco Cominelli"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Gringoli"
+    },
+    "raw_author_name": "Francesco Gringoli"
+   },
+   {
+    "author": {
+     "display_name": "Lance Kaplan"
+    },
+    "raw_author_name": "Lance M. Kaplan"
+   },
+   {
+    "author": {
+     "display_name": "Mani B. Srivastava"
+    },
+    "raw_author_name": "Mani B. Srivastava"
+   },
+   {
+    "author": {
+     "display_name": "Federico Cerutti"
+    },
+    "raw_author_name": "Federico Cerutti"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Information Fusion (FUSION)",
+    "id": "https://openalex.org/S4363608153"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4386159134",
+   "doi": "https://doi.org/10.23919/fusion52260.2023.10224098"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Latex,font=\scriptsize]
+\node[caja,text width=5.6cm] (g) at (3.00,0)
+  {compuertas G0--G5 sobre el estado registrado\\ $+$ cobertura obligatoria};
+\node[avis,text width=5.6cm] (q1) at (3.00,-1.60)
+  {¿queda una \textbf{obligación de esfuerzo}\\ sin cumplir? (\S3.1, \lin{99})};
+\node[avis,text width=5.6cm] (q2) at (3.00,-3.20)
+  {¿queda un \textbf{bounded item} abierto\\ dentro de su límite?};
+\node[ok,text width=5.6cm] (met) at (3.00,-4.90)
+  {\id{PROTOCOL_MET}\\ protocolo ejecutado; ningún ítem abierto\\ (también exige \id{state_valid})};
+
+\node[mal,text width=5.2cm] (part) at (10.60,-1.60)
+  {\id{PROTOCOL_PARTIAL}\\ se entrega solo si \id{state_valid}, con sus\\ Obligaciones y Límites declarados};
+\node[avis,text width=5.2cm] (metb) at (10.60,-3.20)
+  {\id{PROTOCOL_MET_BOUNDED}\\ solo ítems acotados dentro de su límite\\ (también exige \id{state_valid})};
+
+\draw[fle] (g) -- (q1);
+\draw[fle] (q1) -- node[above,font=\tiny,fill=white,inner sep=1pt]{sí} (part);
+\draw[fle] (q1) -- node[right,font=\tiny,fill=white,inner sep=1pt]{no} (q2);
+\draw[fle] (q2) -- node[above,font=\tiny,fill=white,inner sep=1pt]{sí} (metb);
+\draw[fle] (q2) -- node[right,font=\tiny,fill=white,inner sep=1pt]{no} (met);
+
+% eje independiente: validez
+\node[mal,text width=4.4cm] (inv) at (2.60,-6.50)
+  {\id{state_valid} $=$ false\\ (invariante de consistencia violada)};
+\node[mal,text width=8.6cm] (nodel) at (9.30,-6.50)
+  {antes de entregar cualquier estado: si \id{state_valid} es falso no se entrega contenido; se repara
+   \textbf{una sola vez} recomputando o retirando, nunca añadiendo, y se revalida; si sigue inválido,
+   se reportan las invariantes violadas (\lin{97})};
+\draw[fle] (inv) -- (nodel);
+
+\node[nota,text width=12.8cm] at (7.00,-8.05)
+  {La verificación es independiente de la validez y de la completitud: \id{structural_verification},
+   \id{source_claim_check} y \id{scientific_interpretation_check} se reportan por separado y nunca elevan
+   por sí mismos la elegibilidad ni el estado de completitud (\S3.1, \lin{110}). Ningún estado significa que la
+   búsqueda fuera exhaustiva ni que las conclusiones sean correctas (\lin{97}, I6).};
+\end{tikzpicture}

@@ -1,0 +1,194 @@
+{
+ "study_id": "S2-713",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/mnet.2024.3518514?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:55Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/mnet.2024.3518514",
+  "title": "Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Meng",
+   "Huang, Jinyang",
+   "Zhang, Xiang",
+   "Liu, Zhi",
+   "Li, Meng",
+   "Zhao, Peng",
+   "Yan, Huan",
+   "Sun, Xiao Na",
+   "Dong, Mianxiong"
+  ],
+  "title": "Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing",
+  "year": "2024",
+  "venue": "IEEE Network",
+  "volume": "39",
+  "issue": "5",
+  "pages": "201-208",
+  "doi": "10.1109/mnet.2024.3518514",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4405429634",
+   "doi": "https://doi.org/10.1109/mnet.2024.3518514",
+   "title": "Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing",
+   "display_name": "Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "39",
+    "issue": "5",
+    "first_page": "201",
+    "last_page": "208"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Meng Wang"
+     },
+     "raw_author_name": "Meng Wang"
+    },
+    {
+     "author": {
+      "display_name": "Jinyang Huang"
+     },
+     "raw_author_name": "Jinyang Huang"
+    },
+    {
+     "author": {
+      "display_name": "Xiang Zhang"
+     },
+     "raw_author_name": "Xiang Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Zhi Liu"
+     },
+     "raw_author_name": "Zhi Liu"
+    },
+    {
+     "author": {
+      "display_name": "Meng Li"
+     },
+     "raw_author_name": "Meng Li"
+    },
+    {
+     "author": {
+      "display_name": "Peng Zhao"
+     },
+     "raw_author_name": "Peng Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Huan Yan"
+     },
+     "raw_author_name": "Huan Yan"
+    },
+    {
+     "author": {
+      "display_name": "Xiao Na Sun"
+     },
+     "raw_author_name": "Xiao Sun"
+    },
+    {
+     "author": {
+      "display_name": "Mianxiong Dong"
+     },
+     "raw_author_name": "Mianxiong Dong"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Network",
+     "id": "https://openalex.org/S186584794"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4405429634",
+    "doi": "https://doi.org/10.1109/mnet.2024.3518514"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4405429634",
+  "doi": "https://doi.org/10.1109/mnet.2024.3518514",
+  "title": "Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing",
+  "display_name": "Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "39",
+   "issue": "5",
+   "first_page": "201",
+   "last_page": "208"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Meng Wang"
+    },
+    "raw_author_name": "Meng Wang"
+   },
+   {
+    "author": {
+     "display_name": "Jinyang Huang"
+    },
+    "raw_author_name": "Jinyang Huang"
+   },
+   {
+    "author": {
+     "display_name": "Xiang Zhang"
+    },
+    "raw_author_name": "Xiang Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Zhi Liu"
+    },
+    "raw_author_name": "Zhi Liu"
+   },
+   {
+    "author": {
+     "display_name": "Meng Li"
+    },
+    "raw_author_name": "Meng Li"
+   },
+   {
+    "author": {
+     "display_name": "Peng Zhao"
+    },
+    "raw_author_name": "Peng Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Huan Yan"
+    },
+    "raw_author_name": "Huan Yan"
+   },
+   {
+    "author": {
+     "display_name": "Xiao Na Sun"
+    },
+    "raw_author_name": "Xiao Sun"
+   },
+   {
+    "author": {
+     "display_name": "Mianxiong Dong"
+    },
+    "raw_author_name": "Mianxiong Dong"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Network",
+    "id": "https://openalex.org/S186584794"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4405429634",
+   "doi": "https://doi.org/10.1109/mnet.2024.3518514"
+  }
+ }
+}

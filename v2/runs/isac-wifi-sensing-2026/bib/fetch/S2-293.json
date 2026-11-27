@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-293",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jsen.2026.3690368?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:20Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/jsen.2026.3690368",
+  "title": "Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation"
+ },
+ "extracted": {
+  "authors": [
+   "Hu, Bin",
+   "Lu, Chang",
+   "Kwak, Daehan",
+   "Lei, Jiaxin",
+   "Xu, Meng",
+   "You, Junyong",
+   "Feng, Yunhe"
+  ],
+  "title": "Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation",
+  "year": "2026",
+  "venue": "IEEE Sensors Journal",
+  "volume": "26",
+  "issue": "13",
+  "pages": "20317-20331",
+  "doi": "10.1109/jsen.2026.3690368",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7160874751",
+   "doi": "https://doi.org/10.1109/jsen.2026.3690368",
+   "title": "Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation",
+   "display_name": "Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "26",
+    "issue": "13",
+    "first_page": "20317",
+    "last_page": "20331"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Bin Hu"
+     },
+     "raw_author_name": "Bin Hu"
+    },
+    {
+     "author": {
+      "display_name": "Chang Lu"
+     },
+     "raw_author_name": "Chang Lu"
+    },
+    {
+     "author": {
+      "display_name": "Daehan Kwak"
+     },
+     "raw_author_name": "Daehan Kwak"
+    },
+    {
+     "author": {
+      "display_name": "Jiaxin Lei"
+     },
+     "raw_author_name": "Jiaxin Lei"
+    },
+    {
+     "author": {
+      "display_name": "Meng Xu"
+     },
+     "raw_author_name": "Meng Xu"
+    },
+    {
+     "author": {
+      "display_name": "Junyong You"
+     },
+     "raw_author_name": "Junyong You"
+    },
+    {
+     "author": {
+      "display_name": "Yunhe Feng"
+     },
+     "raw_author_name": "Yunhe Feng"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Sensors Journal",
+     "id": "https://openalex.org/S189694085"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7160874751",
+    "doi": "https://doi.org/10.1109/jsen.2026.3690368"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7160874751",
+  "doi": "https://doi.org/10.1109/jsen.2026.3690368",
+  "title": "Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation",
+  "display_name": "Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "26",
+   "issue": "13",
+   "first_page": "20317",
+   "last_page": "20331"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Bin Hu"
+    },
+    "raw_author_name": "Bin Hu"
+   },
+   {
+    "author": {
+     "display_name": "Chang Lu"
+    },
+    "raw_author_name": "Chang Lu"
+   },
+   {
+    "author": {
+     "display_name": "Daehan Kwak"
+    },
+    "raw_author_name": "Daehan Kwak"
+   },
+   {
+    "author": {
+     "display_name": "Jiaxin Lei"
+    },
+    "raw_author_name": "Jiaxin Lei"
+   },
+   {
+    "author": {
+     "display_name": "Meng Xu"
+    },
+    "raw_author_name": "Meng Xu"
+   },
+   {
+    "author": {
+     "display_name": "Junyong You"
+    },
+    "raw_author_name": "Junyong You"
+   },
+   {
+    "author": {
+     "display_name": "Yunhe Feng"
+    },
+    "raw_author_name": "Yunhe Feng"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Sensors Journal",
+    "id": "https://openalex.org/S189694085"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7160874751",
+   "doi": "https://doi.org/10.1109/jsen.2026.3690368"
+  }
+ }
+}

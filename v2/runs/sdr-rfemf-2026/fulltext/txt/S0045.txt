@@ -1,0 +1,1036 @@
+Received January 5, 2022, accepted February 27, 2022, date of publication March 3, 2022, date of current version March 18, 2022.
+Digital Object Identifier 10.1109/ACCESS.2022.3156477
+
+
+
+
+Electromagnetic Characterization of UHF-RFID
+Fixed Reader in Healthcare Centers Related
+to the Personal and Labor Health
+VICTORIA RAMOS 1 , (Senior Member, IEEE), OSCAR JAVIER SUÁREZ2 ,
+VÍCTOR M. FEBLES SANTANA3 , DAVID SAMUEL SUÁREZ RODRÍGUEZ3 , ERIK AGUIRRE4 ,
+SILVIA DE MIGUEL-BILBAO 1 , PABLO MARINA1 , LUIS ENRIQUE RABASSA LÓPEZ-CALLEJA3 ,
+MIKEL CELAYA-ECHARRI5 , FRANCISCO FALCONE 4,6 , (Senior Member, IEEE),
+AND JOSE ÁNGEL HERNÁNDEZ-ARMAS 3
+1 Telemedicine and Digital Health Research Unit, Instituto de Salud Carlos III, 28029 Madrid, Spain
+2 Radiofrequency Laboratory, Dirección General de Telecomunicaciones y Ordenación de los Servicios de Comunicación Audiovisual, 28071 Madrid, Spain
+3 Engineering Department, Hospital Universitario de Canarias, La Laguna, 38320 Tenerife, Spain
+4 Electric, Electronic, and Communication Engineering Department, Universidad Pública de Navarra, 31006 Pamplona, Spain
+5 School of Engineering and Sciences, Tecnológico de Monterrey, Monterrey, NL 64849, Mexico
+6 Institute of Smart Cities, Universidad Pública de Navarra, 31006 Pamplona, Spain
+
+Corresponding author: Victoria Ramos (vramos@isciii.es)
+This work was supported in part by the Instituto de Salud Carlos III Project ‘‘Electromagnetic Characterization in Smart Environments of
+Healthcare, and Their Involvement in Personal, Occupational, and Environmental Health’’ under Grant PI14CIII/00056, and in part by the
+Sub-Directorate-General for Research Assessment and Promotion through the Project ‘‘Metrics Development for Electromagnetic Safety
+Assessment in Healthcare Centers in the Context of 5G [(PI19CIII/00033) TMPY 508/19].’’
+
+
+  ABSTRACT Hospitals and healthcare centers are experiencing a remarkable implementation of new
+  systems based on wireless communications technologies. Many of these systems provide location services
+  and identification of materials, instrumentation and even patients, which promotes the increase of the
+  quality and the efficiency of healthcare. A tracking system based on short-range radio frequency, UHF-
+  RFID is evaluated. This system helps with location of orthopedic prosthesis according to the criteria and
+  requirements of a specific hospital environment. It is characterized the influence of UHF-RFID system in
+  the electromagnetic environment by measuring the parameters and characteristics of the emission levels. The
+  results of the assessment are represented through 2D contour maps and simulations have been performed by
+  means of an in-house 3D-RL algorithm. The proposed graph aims to provide a methodology of studying
+  the electromagnetic environments and the evaluation of the safety conditions of workers, patients, and
+  people in general. E field exposure levels due to the RFID localization system were analyzed in order to
+  verify regulations concerning the safety of patients and the general public in the labor and healthcare fields.
+  Localized electromagnetic field exposure at levels which may cause electromagnetic hazards in the specific
+  healthcare environment have been found and potentially excessive exposure to EMF emitted by UHF RFID
+  devices may apply to patients or bystanders. In all cases, insufficient electromagnetic immunity of electronic
+  devices (including AIMD and other medical devices) should be considered and the electromagnetic hazards
+  may be limited also by relevant preventive measures, as also shown in this paper, together with the principles
+  of an in-situ evaluation of electromagnetic hazards near the UHF-RFID devices.
+
+
+  INDEX TERMS UHF-RFID, E-field strength distribution, electromagnetic hazard, healthcare centers,
+  radiofrequency exposure, 2D contour maps, 3D ray launching (3D-RL), environmental assessment, radiation
+  protection.
+
+I. INTRODUCTION                                                                                   in the last years. In the context of Smart Cities/Smart
+The implementation of new systems based on wireless com-                                          Health, heterogeneous wireless network operation is piv-
+munications technologies in healthcare centers has increased                                      otal in order to provide context-awareness, increasing the
+                                                                                                  use of wireless systems in these centers. The use and
+   The associate editor coordinating the review of this manuscript and                            presence of wireless technologies (employing non-ionizing
+approving it for publication was Su Yan            .                                              radiation, mostly from the radiofrequency (RF) range of
+
+                     This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/
+28614                                                                                                                                                                 VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+electromagnetic field (EMF) have increased exponentially                          respect to the biophysical effects of EMF influence and
+at the same time, extending the technological advances and                        their significance with respect to the safety and health of
+developments to a large number of applications and services.                      the population: human body characterization is a complex
+With more than half of the population living in cities [1] and                    task, where the behavior of human tissues is based on the
+an average (constantly increasing) of more than 2.4 devices                       frequency under analysis and, hence, there is a vast range of
+per user connected to the internet in 2018 [2], billions of                       frequencies to study; biological interactions may be thermal
+devices and wireless technologies, interconnected by Het-                         from tissue being physically heating by absorbed electromag-
+erogeneous Networks (HetNet), are and will be coexisting                          netic energy, or more complex non-thermal bioelectromag-
+as Complex Heterogeneous Environments. Information and                            netic effects involving various biochemical or bioelectrical
+Communications Systems (ICS) are, unavoidably, sources                            processes [19]–[30].
+of electric and magnetic fields, to which a large proportion                         Moreover, exposure to EMF can also cause indirect effects
+of the population is exposed. We are immersed in a grow-                          by the presence of an object in an EMF, which may become
+ing trend of implementation and adoption of new wireless                          the cause of a safety or health hazard, such as interference
+systems in various domains such as domestic, work envi-                           with medical electronic equipment and devices (including
+ronments, and of course the healthcare environment with                           implants or medical devices worn on the body), which can
+dynamic condition changes and cumulative exposures in                             even lead to fatal consequences in critical health cases [31].
+terms of spatial and technical features as well as the dif-                       The pervasive use of wireless communication devices has
+ferent user densities, distributions and communication link                       emphasized the need for assessing RF-EMF exposure, with
+requirements. EMF exposure characterization, monitoring                           great interest in ensuring safe exposure conditions consid-
+and evaluation is particularly needed in indoor environ-                          ering the health impact and/or potential malfunctions in
+ments, [3], from domestic household to public environment                         electronic devices caused by the RF-EMF emissions from
+such as administrative, commercial centers and healthcare                         the combination of all the available wireless communica-
+environments [4]–[9]. Smart solutions for medical purposes                        tion systems [32]–[43]. Fig. 1 presents a schematic view
+(e-Health) are one of the earliest and already the most                           of UHF-RFID system that can be involved in healthcare
+widely worldwide implemented smart solutions. Especially                          environments [44].
+the applications of information systems based on Short-range
+technologies are experiencing a notable boom in the afore-
+mentioned environments, especially the following technolo-
+gies: Radio Frequency Identification (RFID), Bluetooth (BT),
+ZigBee, ANT, Ultra Wide Band (UWB), Wi-Fi, and Near
+Field Communication (NFC). Recently also new systems
+such as fifth-generation (5G) networks, along with technical                      FIGURE 1. RFID basic system components.
+improvements in miniaturization, the development of novel,
+smart, small-sized wireless wearable sensors for biomoni-                            Preliminary experimental results were represented through
+toring and sensing applications, popularly known as Short-                        2D contour maps as conference article [45]. This work is
+Range Devices (SRDs), has been enabled for general use [10].                      focused on exposure levels due to the UHF-RFID localization
+   Many of these systems provide location services and iden-                      system in order to verify regulations concerning the safety
+tification of materials, instrumentation and even patients.                       of patients and the general public in the labor and health-
+In the healthcare field, these wireless systems are being used                    care fields. A complete E-field strength distribution study,
+to control, record, and transmit a variety of health related                      focusing on UHF-RFID frequency band, is carried out con-
+data. In relation to the development of medical activity and                      sidering the usual E-Field exposure levels in realistic oper-
+which constitutes an imminent need in any healthcare envi-                        ational scenario to provide an intensive and comprehensive
+ronment, is monitoring the location of the material and the                       in-depth a tracking system based on short-range radio fre-
+location of people or patients. In this scope, they are usually                   quency, UHF-RFID E-field characterization study. An ane-
+recognized as crucial Healthcare Treatment relying on remote                      choic chamber evaluation of this technology has allowed to
+medicine safety, wellness or location control and the track-                      assess the exposure conditions in the worst case. The experi-
+ing of personnel, patients, biological materials and medical                      mental and simulated results are represented through 2D con-
+devices [11]–[16].                                                                tour maps, and have been compared with the recommended
+   It is projected and installed a tracking system based on                       safety and exposure thresholds. Finally, simulations have
+UHF-RFID, to locate orthopedic prosthesis according to the                        been performed by means of an in-house 3D-RL algorithm.
+criteria and requirements of a specific hospital environment.                     It must be pointed out that considering the low exposure levels
+   Hence, it is compulsory to analyze the effects of exposure                     and research results collected to date, there is no convincing
+of the general and occupational public to electromagnetic                         scientific evidence that the weak RF signals can cause adverse
+fields in healthcare environment, because these scenarios                         health effects. Nevertheless, research is still being promoted
+can be affected by UHF-RFID sources of EMF expo-                                  by WHO [46] to determine whether there are any health
+sure [17], [18]. There are multiple factors to consider with                      consequences from the lower RF exposures levels.
+
+VOLUME 10, 2022                                                                                                                            28615
+                                    V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+A. UHF-RFID TECHNOLOGY                                                     lives and address our health in so-called assisted environ-
+The bar codes are already fully integrated into the san-                   ments with a minimum of human intervention.
+itary operation and their utility was unquestionable to                       One of the frequency bands in which they can operate is
+avoid the incorrect interpretation of handwritten texts, both              that of UHF, in Spain 865-868 MHz, on which this work
+when labeling devices, products and biological samples,                    focuses. An UHF-RFID reader reads and writes data on tags
+and when filling in medical records. RFID is the most                      and power up the passive tags that receive electromagnetic
+common and fastest-growing wireless technology of auto-                    energy by wireless interaction from a nearby UHF-RFID
+matic identification and data capture, which identifies and                reader interrogating tags. They may use fixed readers and
+tracks RFID sensors (tags) attached to objects. RFID tech-                 handheld readers equipped with antennas of various dimen-
+nology dates back to the 1970s (some sources mention                       sions. Handheld readers usually operate with antennas of
+even the 1950s). Over time, RFID technology has evolved,                   dimensions smaller than 20 centimeters, which are built into
+introducing different frequencies, ranges, higher data rates               small portable electronic intelligent devices or are a kind of
+and upgraded characteristics and may be integrated with                    periphery accessory [48].
+various wireless communication networks such as WSNs                          The advantages of this technology in healthcare centers
+or WLANs.                                                                  has promoted it’s use in a wide variety of rapidly developing
+   The most commonly used RFID systems in the world are                    applications, such as monitoring, controlling or managing
+low frequency (LF band: 30–300 kHz; operating typically                    objects in medical centers and the public environment. Tak-
+at 125 kHz), high frequency (HF band: 3–30 MHz; operat-                    ing into account the popularity and widespread use of this
+ing typically at 13.56 MHz frequency), ultra-high frequency                technology, it is compulsory to analyze in-depth non-ionizing
+(UHF band: 300–1000 MHz; operating in the frequency range                  radiation exposure in this type of environment and verify
+860–965 MHz (in Europe, 865–868 MHz) for passive tags                      compliance with legal exposure limits.
+and 443 MHz for active tags), and super-high frequency (SHF                   One of the most prominent applications of RFID within
+bands: 2.400–2.4835 GHz and 5.725–5.875 GHz; operating                     health centers is the monitoring of clinical material and
+typically at 2.45 and 5.8 MHz frequency) [47].                             other hospital goods. The utility for the monitoring and loca-
+   Like bar code, RFID allows digital marking, but also con-               tion of patients, especially those most vulnerable by age
+tains certain exclusive attributes that introduce promising new            (elderly and children) or by the type of ailment (dementia,
+use cases for telemedicine and telecare. Thus, while barcodes              Alzheimer’s . . . ) as well as in relation to the treatment of
+contain fixed information and can only communicate data                    blood, is becoming more important, either for diagnostic or
+when read, requiring visual alignment with the receiver, RFID              therapeutic purposes. As with barcodes, the environment of
+allows objects to identify themselves without requiring such               hemotherapy and transfusion medicine pioneered the incor-
+alignment. On the other hand, the information is not static,               poration of RFID innovations that positively result in patient
+but is stored in a rewritable memory contained in a tag which              safety.
+can be attached or incorporated into products, animals and                    For the author’s knowledge, there are a limited amount
+people.                                                                    of studies of EMF exposure about the human exposure to
+   These tags embed antennas, which allow them to receive                  RFID systems in these clinical applications, operating at a
+and respond to requests for information via radio frequency.               frequency of the present work of 865-868 MHz. The evalu-
+The data exchanged will, in turn, be processed in a remote                 ation of the EMF exposure of an RFID reader with respect
+computer system for a specific use, for example, for the                   to the limits established for the implant-bearing population
+management of stocks in any warehouse, for the monitoring                  may be insufficient to protect the implant user. In these envi-
+of the drugs themselves from the laboratory to the point of                ronments, electromagnetic fields exposure presents particular
+sale to avoid theft or adulterations, or, within the sanitary              features, given by the fact that individual exposure levels can
+precincts for the trace of the clinical or surgical material               be affected by the emission from personal communication
+(marking goods, wares, devices, and books, document track-                 devices of nearby users.
+ing in offices, or even patients, biological material or pharma-              Previously, the authors presented in [49] the study of EMF
+ceuticals). This software can be configured in order to provide            emitted by RFID handheld readers (UHF-RFID guns) and
+access of real-time data relevant to each tracked material for             tags and were characterized and evaluated with respect to
+different groups or specific personnel and provide informa-                humans exposure metrics – the strength of the electric field
+tion of historical reporting functionality and to demonstrate              affecting anyone present near UHF (ultra-high frequency)
+compliance with various regulations and provides a pow-                    RFID guns and the specific absorption rate (SAR) values in
+erful data collection tool for facilities seeking to improve               their body.
+operational efficiency and reduce costs of various processes.
+Applications based on the integration of radiofrequency iden-              1) SCENARIOS OF EXPOSURE TO EMF NEXT UHF-RFID
+tification with other ubiquitous computing technologies, such              DEVICES
+as communications protocols and wireless sensor networks,                  Reports in the literature on RFID technology mainly con-
+Internet of Things (IoT) and specially Internet of Medical                 cern the design of low cost, simplified antennas with cir-
+Things (IoMT) are also being introduced to support our daily               cular polarization, allowing tag detection from the greatest
+
+28616                                                                                                                                   VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+possible range [49]. In this context, estimations of SAR
+(6-minutes averaged) for various anatomical human body
+models exposed to EMF emitted by a UHF RFID reader with
+an antenna of circular polarization, in various locations and
+distances (10, 20, 50 cm) against human body models have
+been obtained. Within the vicinity of readers with higher
+power ratings, SAR values may be exceeded in an exposure
+time shorter than the 6 minutes interval considered above.
+    Other applications of RFID are those based on the integra-
+tion of radio frequency identification with other ubiquitous
+computing technologies, such as communications protocols
+and wireless sensor networks, to support assisted environ-
+ments in the health context. However, it is not possible to
+ignore that the immediate consequence of creating environ-
+                                                                                  FIGURE 2. Devices of location and identification of material,
+ments supported by wireless systems will be the notable                           instrumentation and even of patients frequently used UHF-RFID: fixed
+increase in electromagnetic emissions and EMF around peo-                         reader RFID xArray Gateway R680 (ETSI).
+ple, which makes it essential to analyze their risks and deter-
+mine, if necessary, the most appropriate security measures.
+The advantages of wireless technology in healthcare centers                       contour, surface, wireframe, vector, image, shaded relief, and
+is leading to a wide variety of rapidly developing applications,                  post maps.
+such as monitoring, controlling or managing objects. The
+expected benefits of RF identification technologies for health                    3) EMF EXPOSURE METRICS AND EVALUATION
+could be questioned if the acceptable thresholds for EMF                          In most countries, EMF regulations and legislation and thus,
+exposure of multiple field components and in many cases,                          RF-EMF radiation exposure limits, are based generally on the
+continuous, are not determined exactly. It is also essential that                 two most international adopted guidelines and standards, the
+the technical conditions that would avoid interference with                       International Commission on Non-Ionizing Radiation Protec-
+other devices or systems, mainly electromedical, be estab-                        tion (ICNIRP) guidelines (ICNIRP 2020) [19] or the Insti-
+lished unequivocally. How these critical factors are addressed                    tute of Electrical and Electronics Engineers (IEEE) standard
+may depend on their acceptance or rejection by health service                     C95.1-2019 by the IEEE International Committee on Elec-
+providers, sector professionals and patients.                                     tromagnetic Safety [50]. In general, EMF exposure limits are
+    The UHF-RFID platform under analysis is located within                        adequately established in order to attend two main different
+different floor levels and locations of the Hospital Univer-                      group of population: occupational and general public, with
+sitario de Canarias (HUC), where the different devices that                       independency of the selected EMF standard or guideline.
+integrate the platform will be deployed, which influences the                        On March 2020, the International Commission on Non
+areas that will be affected by radio emissions frequency from                     Ionizing Radiation Protection (ICNIRP) announced that it
+UHF-RFID devices. The operation protocol was determined                           had released new guidelines on radiofrequency radiation (RF)
+and once the platform was installed, the requirements com-                        exposure levels. These will replace the current guidelines that
+pliance were checked. The UHF-RFID device evaluated are                           have been in place since 1998. The ICNIRP Guidelines are
+presented in Fig. 2:                                                              promoted by the World Health Organization and form the
+    In general, UHF RFID systems have the limit of effective                      basis for radiation standards in many countries. The updated
+radiated power (ERP) from the antenna fixed maximum 2 W                           Guidelines cover the frequencies that will be used for new 5G
+for devices where use does not require special permission in                      technologies, as well as those currently used for wireless and
+accordance with ETSI/EN 302-208 V3.1.1:2016-12, being a                           radio transmissions in the range 100 kHz to 300 GHz.
+harmonized standard with Directive 2014/53/EU (recognized                            Limits for general public and worker exposure are dif-
+as the RED directive). This is the case for the deployment                        ferent in the 2020 ICNIRP recommendation based on the
+under analysis in this work.                                                      guidelines of the International Commission on Non-Ionizing
+                                                                                  Radiation Protection (ICNIRP) [19] that updates the radiofre-
+2) GENERATION OF 2D CONTOUR MAPS                                                  quency electromagnetic field (RF EMF) part of the ICNIRP
+This paper analyzes the signals emitted by our RFID sys-                          1998 guidelines and recognized by the World Health Orga-
+tem in a ward of the HUC, and presents a methodology                              nization (WHO) [46]. The body of scientific information
+to generate a graphic and accurate 2D contour map of the                          has not increased greatly higher than the ICNIRP (1998)
+EM fields. After collecting all data, they were transferred                       restrictions, particularly in terms of thermal effects. However,
+to the specific software (SURFER 8) to create 2D contour                          there are two new restrictions in ICNIRP (2020) that have
+maps according to the previously measured levels of intensity.                    the potential to further strengthen health protection. The first
+Surfer is a contouring and surface mapping program that runs                      relates to the development of technologies that utilize EMF
+under Microsoft Windows. It converts data into outstanding                        frequencies >6 GHz, such as 5G, with new restrictions to
+
+VOLUME 10, 2022                                                                                                                                    28617
+                                   V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+better protect against excessive temperature rise in the body.
+The second relates to brief RF EMF exposures (<6 minutes),
+to ensure that transient temperature rise is not sufficient to
+cause pain or adversely affect tissue, although the present
+guidelines do not provide protection for low intensity expo-
+sure of long durations and over the whole body.
+   The averaging time for this restriction has also been
+changed from 6 minutes in ICNIRP (1998) to 30 minutes
+in ICNIRP (2020), to better match the time taken for body
+core temperature to rise. Particularly relevant for ensuring
+safety with future technologies, such as 5G, which beams
+are not ‘sufficiently’ focused to cause harm. ICNIRP (2020)
+provides additional restrictions to ensure that exposures over            FIGURE 3. Whole body average reference levels for the general public for
+brief intervals do not result in excessive temperature rises.             the ICNIRP (1998), ICNIRP (2010) and ICNIRP (2020) guidelines, for the
+These restrictions are set as a function of exposure duration,            100 kHz to 300 GHz frequency range [5]. Note that the units of the two
+                                                                          y-axes (i.e. electric field and power density) are independent of each
+and are applicable to both continuous (e.g. sinusoidal) and               other.
+discontinuous (e.g. pulsed) RF EMF. ICNIRP (1998) pro-
+vided reference levels for continuous whole-body exposures.
+However, those reference levels did not cover all of the types
+of basic restriction. ICNIRP (2020) provides reference levels
+corresponding to all the basic restrictions.
+   Research has now better determined the relations between
+basic restrictions and both the electric and magnetic field
+reference levels, and ICNIRP (2020) has updated these ref-
+erence levels to incorporate our improved knowledge and the
+reference levels have been increased accordingly.
+   The experimental data have been compared with the rec-
+ommended safety and exposure thresholds to provide relia-
+bility of the prediction procedures of the exposure levels in
+the indicated environments. Evaluation of exposure levels due
+to the UHF-RFID localization system is provided in order to
+verify regulations concerning the safety of workers, patients             FIGURE 4. Whole body average reference levels for workers for the
+and the general public in the healthcare environment and                  ICNIRP (1998), ICNIRP (2010) and ICNIRP (2020) guidelines, for the
+                                                                          100 kHz to 300 GHz frequency range. Note that the units of the two y-axes
+should be considered to assure a proper, reliable and safe                (i.e. electric field and power density) are independent of each other [5].
+usage of the RFID localization system.
+   Research has shown that to match the whole-body basic
+restrictions, this increase should start at 30 MHz. ICNIRP
+(2020) thus has a monotonous increase in both the E- and                  public domain, restrictions on radioelectric emissions and
+H-field reference level values with decreasing frequency, that            sanitary protection measures against radioelectric emis-
+begins at 30 MHz. These differences can be seen in Fig. 3 and             sions, the transposition of the European recommendation
+Fig. 4. New scientific knowledge allowed rules to be set in               1999/519/EC allowed a harmonized vision of the protection
+ICNIRP (2020) for the application of reference levels in the              of health against non-ionizing radiation in all the European
+near- and far-field separately. This will ensure that exposures           Union [52].
+within the near-field zone will not result in over-exposure.                 Regarding the protection of workers, the transposition of
+In addition, although ICNIRP (1998) allowed E-field and                   the European Directive 2013/35/EU of the European Parlia-
+H-field to be used for whole-body average reference levels                ment and of the Council of 26 June 2013 [31] is reflected
+across the entire 100 kHz to 300 GHz frequency range, this                in the Spanish Royal Decree 299/2016, of July 22 [53] on the
+method can potentially result in inaccuracies for frequencies             protection of the health and safety of workers against the risks
+above about 2 GHz within the near-field zone and so is                    related to exposure to electromagnetic fields. ‘‘Occupational
+not permitted within the new guidelines; measures of power                exposure’’ is applied to those individuals who are exposed to
+density must be used instead.                                             EMFs as a result of performing their regular job activities.
+   The evaluation has been carried out in accordance with the             This legal text establishes exposure limits for the protection
+regulations applicable in Spanish territory. With regard to the           of workers’ health from the immediate effects of short time
+protection of the general public, Royal Decree 1066/2001,                 exposures to non-ionizing radiation, which in the case at
+of September 28 [51], which approves the Regulation that                  hand, of RF signals, would be potentially harmful thermal
+establishes conditions for the protection of the radioelectric            effects.
+
+28618                                                                                                                                  VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+   In real conditions, the exposure to the emissions of the                       designed and installed for the location of prostheses attend-
+equipment studied will be considered occupational, with                           ing to HUC criteria. The implementation of the UHF-RFID
+the workers being exposed in a non-continuous and non-                            platform involves the choice of the location where the differ-
+homogeneous way. In Fig. 3 and Fig. 4 are showed the expo-                        ent devices that make up the platform were located, which
+sure limits for electric and magnetic fields, for occupational                    influences the areas that will be affected by radio frequency
+and general public exposure, published by ICNIRP 2020, the                        emissions from RFID devices. Once the platform is installed,
+most extended standard in Europe.                                                 the fulfillment of requirements are analyzed. The evaluation
+   There are a range of improvements to the ICNIRP                                of electromagnetic emission levels were carried out in order
+(2020) restrictions, including the addition of new restric-                       to guarantee the safety of patients, workers and the general
+tions, amendments to old restrictions, and the removal of                         population. The characterization measures of the EIRP in the
+some restrictions. Additional restrictions were introduced to                     worst case were carried out in the Radio Frequency Labora-
+account for situations whereby the ICNIRP (1998) restric-                         tory, Dirección General de Telecomunicaciones y Ordenación
+tions would not adequately account for new technological                          de los Servicios de Comunicación Audiovisual (Madrid).
+developments, such as aspects of 5G technologies; amend-                             On the other hand, the generated electric field values,
+ments to existing restrictions were made to improve preci-                        both in far-field and near-field conditions, must be taken into
+sion based on scientific advances since 1998, such as more                        account to analyze the possible operating problems that may
+accurate knowledge concerning the relation between spatial                        affect the operation of other wireless networks operating in
+averaging of exposure and temperature rise. There are a range                     the vicinity, including in addition the appliances that can emit
+of improvements to the ICNIRP (2020) restrictions, including                      in the same frequency of operation. For each of the distances
+the addition of new restrictions, amendments to old restric-                      from the antenna to the equipment, the measurements were
+tions, and the removal of some restrictions.                                      made by accumulating a maximum of three measurement
+   A new restrictions in ICNIRP (2020) that have the potential                    cycles to obtain the maximum emission measurement of the
+to further strengthen health protection. One of them relates to                   equipment. Once the EIRP was characterized the adequacy of
+the development of technologies that utilize EMF frequencies                      the established European regulations was verified.
+>6 GHz, such as 5G, with new restrictions to better protect                          There are different strategies and methodologies to monitor
+against excessive temperature rise in the body. This allows                       the EMF exposure. In this work, two types of evaluations
+a simpler means of assessing compliance with all the basic                        have been carried out: in the HUC the measurements have
+restrictions as is showed in Fig. 3 and Fig. 4. ‘Guidance’                        done in the places where the UHF-RFID technology has been
+has been provided to help inform those responsible for occu-                      installed for evaluation: an array on the roof of a wide room.
+pational RF EMF exposures, to assist them in ensuring that                        In Madrid, evaluation was carried out in anechoic chamber in
+this hazard is understood, and accounted for in an appropriate                    worse case situation. Both methods are experimental protocol
+health and safety program.                                                        for measuring the spectral distribution of radio frequency
+   This work is organized as follows: in Section II (MATE-                        (RF) energy by means of frequency selective measurement
+RIALS AND METHODS), the measurements campaign,                                    equipment (band 865 - 868 MHz) to determine the signal
+graphic presentation and simulation scenario are presented.                       strength of a specific frequency in positions and configura-
+In Section III (RESULTS), the results obtained are explained,                     tions of maximum emission. The system under test is a Fixed
+the indoor geographical representation of the UHF-RFID                            RFID reader xArray Gateway R680 (ETSI), connected to
+device where different transmission positions have been                           Impinj’s ItemSense software, to enable asset or item identifi-
+showed as well as simulation parameters. Section IV                               cation, location information and zone transition information,
+(DISCUSSION) presents discussion in relation with the sim-                        among others.
+ulation and measurements results and different exposure level
+thresholds, showing that E-Field results are below the max-                       1) HOSPITAL MEASUREMENTS
+imum reference levels of ICNIRP. In Section V (CONCLU-                            The spectral distribution of radio frequency (RF) energy has
+SIONS) are presented. In consequence, a simulation-based                          been studied via selective frequency measurement tools in
+analysis methodology is provided, aiding in the assessment                        the HUC at 865-868 MHz frequency range. The influence of
+of future wireless deployments.                                                   RFID on the environment is defined by the measurement of
+                                                                                  the variables and features of the emission levels [45].
+                                                                                     The monitoring has been performed by means of a Rhode
+II. MATERIALS AND METHODS                                                         & Schwartz FSH6 spectrum analyzer and a receiving antenna
+A. MEASUREMENTS CAMPAIGN                                                          ETS-LINDGREN, Mod.3182 (500MHz-9GHz), shown in
+A campaign of measurements was designed and implemented                           Fig. 5. The spectrum analyzer performs measurements of
+in two different locations in Spain, (Tenerife, Canary Islands                    E, and the representation, identification and monitoring of
+and Madrid) to analyze the UHF-RFID technology. The                               the signals within the environment under study. The broad-
+corresponding received E-field distribution levels has been                       band omni-directional antenna is designed for surveillance,
+obtained, thus, compliance with legal exposure thresholds                         spectrum monitoring, and shielding studies. The polariza-
+can be assessed. An UHF-RFID location system has been                             tion offering the highest field intensity was chosen. In the
+
+VOLUME 10, 2022                                                                                                                             28619
+                                        V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+                                                                               FIGURE 6. Floor plan of the scenario generated with AutoCAD in which
+FIGURE 5. Equipment for spectrum evaluation: Rhode & Schwartz FSH6
+                                                                               the fixed RFID reader xArray Gateway R680 is introduced.
+spectrum analyzer and receiving antenna on tripod ETS-LINDGREN,
+Mod. 3182.
+
+
+
+TABLE 1. Fixed RFID reader xArray gateway R680 (ETSI).
+
+
+
+
+                                                                               FIGURE 7. Measurement setup for the radiation patterns measurements
+                                                                               inside the anechoic chamber.
+
+
+
+                                                                               able to analyze different areas, measuring E-field levels in
+                                                                               the closest area where devices are in use.
+
+                                                                               2) EVALUATION IN SEMI ANECHOIC CHAMBER
+                                                                               The radiated emission characteristics of the devices under
+                                                                               test have been obtained by performing measurements within
+rooms where it was installed, prior to installation, there was                 the RF Laboratory of the Dirección General de Telecomu-
+no radiant technology at the operating frequencies that we                     nicaciones y Ordenación de los Servicios de Comunicación
+have evaluated. Impinj’s ItemSense software enables real-                      Audiovisual (Ministerio de Asuntos Económicos y Transfor-
+time Item Intelligence, centralizes, and automates the man-                    mación Digital), which includes among others equipment and
+agement and monitoring infrastructure that offers item or                      software relevant to the topic considered such as showed in
+asset identification, location information, and zone transition.               Table 2. Laboratory measurements have been carried out to
+   The xArray provides always-on, wide-area monitoring                         characterize and analyze the emissions of a XArray that oper-
+for real-time identification, location, and direction of RFID                  ates at 865-868 MHz, in order to obtain the radiation pattern
+tagged items. The technical characteristics are presented in                   of the XArray and identify maximum field orientation.
+Table 1. The xArray was positioned on center of the ceiling of                    The measurements to obtain the radiation pattern in worst
+a room without windows and with a door, around 3.5 m high,                     case were performed in a semi anechoic chamber, shown in
+covering an estimated zone of 4 × 4 meters. Measurements                       Fig. 7 and Fig. 8. The room has dimensions of 9.76 m ×
+are carried out at 100 cm and 170 cm heights from floor level.                 6.71 m × 6.10 m, the walls are lined with a foam based
+   The solution offers automated control of stock in real time                 radiofrequency absorber material (RANTEC Ferrosorb300)
+in areas at room temperature. This is done automatically                       specified to have a re-flection/absorption coefficient of
+thanks to the previous tagging with RFID TAGs of the stored                    −18 dB at the frequency of RFID center frequency 865.73 ±
+product, being able to manage the products individually or                     0.05 MHz, at a distance of 3 meters and the distance to
+through double compartment management in ISO baskets or                        the floor was 1.5 m.. The measurement antenna was placed
+shelves. The monitoring, reporting and control of the system                   in the two polarizations and moved in height to find the
+is carried out by the management software, which is respon-                    maximum signal level, at the 0◦ angle (measurement antenna
+sible for device management and at the same time provides                      facing the emitting equipment). Once the maximum level of
+access to parameter reports. With this procedure, we were                      field intensity had been recorded, the intensity values were
+
+28620                                                                                                                                       VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+FIGURE 8. Measuring antenna and positioners required for the radiation
+patterns measurements inside the anechoic chamber.
+                                                                                  FIGURE 9. Grid and measure points in a care room of the HUC for XArray
+                                                                                  spectrum evaluation.
+TABLE 2. Laboratory equipments.
+
+
+
+                                                                                  of the EM fields of RFID xArray has been developed. The
+                                                                                  experimental data are represented by means of 2D con-
+                                                                                  tour maps, and have been compared with the recommended
+                                                                                  thresholds for both safety and exposure to provide reliabil-
+                                                                                  ity of the prediction methods of the exposure levels in our
+                                                                                  environments. Evaluation of our exposure levels results is
+                                                                                  provided so as to verify regulations regarding the safety of
+                                                                                  workforce, patients and the general public in the healthcare
+                                                                                  environment and should be contemplated to guarantee an
+                                                                                  appropriate, reliable and safe usage of the RFID localization
+                                                                                  system. Data collected were transferred to the graphic soft-
+                                                                                  ware SURFER 8 which draws lines and colors areas accord-
+characterized by rotating the antenna in steps of 45 degrees.                     ing to the previously measured levels of E field intensity.
+Subsequently, the same was done, at distances of 1 and                            Radiation graph with the measurement points were located
+0.5 meters, in these cases, the level of Effective Radiated                       and the measurement points selected are represented in
+Power (ERP).was measured and with these data the level of                         Fig. 9. An alphanumeric codification system was established,
+field intensity was calculated. Moreover, this location was                       in order to identify the location of any measurement point in
+employed in order to measure the EMF exposure levels in                           the database designed for the storage and management of the
+the most probable location for patients, workers or general                       measurements.
+public. In addition, no other wireless devices, were used dur-
+ing the data collection process, avoiding inaccurate or incor-                    4) RAY LAUNCHING SIMULATION
+rect measurements. A positioner with an EMCO 1051 motor                           With the aim of analyzing electromagnetic environment due
+allows the changes of the measuring antenna between the                           to UHF-RFID devices within hospital, it is highly impor-
+horizontal and vertical position. The measurements were                           tant to have the knowledge of the effects that exposure
+carried out with an EMI Test Receiver ESIB26, Rhode &                             to electromagnetic fields has in the human body. A priori,
+Schwartz with a frequency range of 20 Hz - 26.5 GHz, and                          the most precise way to estimate electromagnetic exposure
+the measuring antenna is an EMCO 3146 log-period antenna                          and perform dosimetric evaluation is obtained by in situ
+with a frequency range of 200 MHz - 1 GHz and those showed                        measurements. However, to obtain insight on the potential
+in Table 2.                                                                       impact of different wireless devices and their integration as
+   After obtaining the radiation pattern, the position of each                    complete systems requires the use of theoretical estimations.
+tested device at which the electric field strength is maximum                     On the other hand, these theoretical estimations exhibit some
+was fixed. In that position the electric field strength was                       problems, related to the accuracy of the radio propagation
+measured as a function of the distance in near field conditions                   parameters and to the human body characteristics. There is
+to check the influence on other wearable electrical devices                       a great assortment of techniques to estimate radio propaga-
+                                                                                  tion and representing the human body. The most accurate
+3) 2D GRAPHIC REPRESENTATION                                                      method to perform dosimetric estimation is directly solving
+A methodology for the generation of 2D contour maps that                          Maxwell’s equations, in which SAR calculations are achieved
+provide a graphic, immediate and accurate representation                          using full wave techniques such as Finite Difference Time
+
+VOLUME 10, 2022                                                                                                                                   28621
+                                    V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+Domain [54]–[56], or equivalent methods, which enable near                 TABLE 3. Material properties for 3D ray launching simulations.
+field calculations. This leads to a commitment between the
+computational complexity in terms of calculation time and the
+final accuracy of the results. However, the large requirements
+in terms of memory use and the high computational cost
+make them inappropriate for large area calculations at high
+frequency bands. The search for optimized evaluation of SAR
+values has led to enhanced estimation procedures, including
+modification of the measurement setup to maintain level of
+exposure and field uniformity, such as described in [57]–[59].
+   In order to obtain E field estimations within the complete
+volume of the indoor scenario under analysis, an in-house
+implemented simulation algorithm has been employed, based
+on deterministic 3D Ray Launching technique in Matlab envi-
+ronment. In this way, estimations based on reference level,
+in far field conditions can be provided within the scenario,
+considering all of the topological parameters, as well as                  TABLE 4. Parameter configuration for 3D ray launching simulations.
+the frequency dispersive material parameters (i.e., dielectric
+permittivity and conductivity) for each one of the elements
+included. The simulation code is based in the application
+of Geometric Optics combined with Uniform Theory of
+Diffraction, in which rays are launched following a solid
+angle distribution, for each one of the transmitting sources
+considered within the scenario and computing transmitted,
+refracted and reflected rays by application of frequency and
+polarization depended Fresnel coefficients. Diffraction is also
+taken into account by performing edge detection and comput-
+ing losses based on diffraction coefficient estimation. In order
+to decrease computational cost and hence enable charac-
+terization of large, complex scenario, a hybrid simulation
+approach has been implemented, based in the use of neural                  other phenomena like reflection, diffraction or refraction.
+network ray interpolators (to decrease launching resolution),              Different simulations have been performed emulating UHF-
+the combined use of 3D RL with electromagnetic diffusion                   RFID device emitting at the same positions as they worked in
+equation, based on transport theory in order to decrease com-              the measurement campaigns. These simulations give results
+putational cost related with the consideration of diffraction in           for E-field levels for the whole 3D scenario, which enable the
+2D planes and the use of deep learning techniques, based on                comparison of the received E-field levels at the same spatial
+collaborative filtering, in order to reduce computational cost,            point as the measurements. The frequency band simulated has
+by taking advantage of pre-computed canonical scenarios.                   been 865-868 MHz. The considered transmitted power for
+   The application of the 3D RL simulation code is based                   simulation follows the maximum and minimum transmitted
+in the implementation of the scenario under test (i.e.                     power permitted for the frequency band, shown in Table 4.
+hospital ward previously described) at Departamento de                     EU 2014/53/EU (RED) Commission Implementing Decision
+Ingeniería Eléctrica, Electrónica y de Comunicación, Univer-               of the operation of the Radio Equipment Directive on harmo-
+sidad Pública de Navarra (UPNA). To this extent, the sizes,                nization of the radio spectrum for use by short-range devices.
+shapes and specific materials have been considered, with                      In order to gain insight in relation with the E-field distribu-
+the parameters, obtained from consolidated characterization                tion with the hospital ward, two different simulation scenarios
+found in the literature, given in Table 3. Once the scenario               have been implemented. The first one emulates the hospital
+has been implemented, the scenario is meshed employing                     ward, considering the real dimensions of the scenario, as well
+variable sized cuboids. The simulation parameters (angular                 as the topo-morphological characteristics. A second scenario
+ray resolution, cuboid mesh size and maximum number of                     has also been implemented, corresponding to the previously
+rays until extinction) are given in Table 4 and have been                  described test scenario (i.e., 8.2m∗ 8.2m room) in which mea-
+chosen based on previous convergence studies as well as                    surements have been performed. The characteristics of the
+meshing effect studies performed on the specific 3D RL                     RFID transmitter antenna have been considered within the
+code implemented. The same scenarios of Fig. 6 have been                   3D RL algorithm, defining volumetric radiation diagram and
+implemented in the 3D-RL tool, considering in both cases                   the corresponding transmitter output power. The results have
+all furnishings and the dielectric properties of the materials             been obtained for the complete volume of the scenario under
+employed, considering not only the free space loses, but also              analysis, with particular cut planes presented for the sake of
+
+28622                                                                                                                                   VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+FIGURE 10. E-field distribution within the hospital ward simulation
+scenario.
+
+
+
+
+                                                                                  FIGURE 12. E-field estimation detail within the 8m∗ 8m test scenario
+                                                                                  a) cut plane height 1m, b) cut plane height 1.7m.
+FIGURE 11. E-field distribution within the hospital ward simulation
+scenario particularized for a) cut plane XZ Y=4.6m, b) cut plane YZ
+X=5.4m.
+
+
+
+
+clarity. For the case of the ward scenario, E-field distribution
+within cut plane heights at h=1m and h=1.7m are presented
+in Fig. 10. As expected, higher values are observed inside the
+room in which the RFID array is located, being detectable
+along the complete surface of the scenario. As height is
+increased, the average detected E-field values also increase,
+as the observation points are closer the to the transmit array,
+an effect that can be observed in more detail in the E-field
+distributions within XZ planes locations, depicted in Fig. 11.
+   The simulation scenario for the specific room in which the
+RFID equipment is located has also been implemented and
+volumetric E-field estimations have also been obtained for
+this case. The corresponding results for specific XY as well
+XZ planes are shown in Fig. 12 and Fig. 13, respectively,                         FIGURE 13. E-field estimation detail within the 8m∗ 8m test scenario
+                                                                                  a) cut plane XZ, Y=4-1m, b) cut plane YZ, X=4.1m.
+following a similar trend in relation with E-field amplitude
+as a function of height and relative observation location.
+   In order to validate the E-field estimations obtained with                     and different cut-plane heights (h=1m and h=1.7m) within
+the 3D RL deterministic approach, measurement results have                        the room. The results are given in Figs. 14 to 17, for each
+been obtained for the ward scenario, considering different                        of the radial angles previously indicated, showing good
+angular radials (with orientations of 0◦ , 45◦ , 90◦ and 135◦ )                   agreement between the simulation and measurement values,
+
+VOLUME 10, 2022                                                                                                                                     28623
+                                          V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+FIGURE 14. E-field estimation within a linear radial distribution,
+0◦ orientation a) cut plane height 1m, b) cut plane height 1.7m.
+                                                                                 FIGURE 16. E-field estimation within a linear radial distribution,
+                                                                                 90◦ orientation a) cut plane height 1m, b) cut plane height 1.7m.
+
+
+
+
+FIGURE 15. E-field estimation within a linear radial distribution, 45◦
+orientation a) cut plane height 1m, b) cut plane height 1.7m.
+
+
+                                                                                 FIGURE 17. E-field estimation within a linear radial distribution,
+indicating the adequate estimation capability of the proposed                    135◦ orientation a) cut plane height 1m, b) cut plane height 1.7m.
+3D RL deterministic approach to perform volumetric E-field
+estimation mapping.
+                                                                                 have been represented on them. The recording distances were
+III. RESULTS                                                                     measured from the vertical on the floor of the center of
+A. MEASUREMENTS RESULTS                                                          the transmitter (d = 0) to a distance d = 4 meters, taking
+1) HOSPITAL MEASUREMENTS                                                         intensity values every 50 cm. For the measurement angles,
+Several graphs have been obtained with the measurements                          the xArray itself was taken as a reference, and records were
+corresponding to two height planes from the floor in case of                     made between 0 and 315◦ , with a 45◦ spacing. The electric
+XArray antenna system. Level curves of the EMF observed                          field measures were taken at 100 and 170 cm heights above
+
+28624                                                                                                                                         VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+TABLE 5. xArray maximum electric field values in dBµV / m at 100 cm.              TABLE 7. Summary xArray maximum electric field emitted (V/m).
+
+
+
+
+TABLE 6. XArray maximum electric field values in dBµV / m at 170 cm.
+
+
+
+
+                                                                                  FIGURE 18. Radiation pattern of the measured E-Field.
+
+the floor, resembling the position of the head of the seated or
+standing workers respectively. Values obtained are presented                      to recover a maximum value (12.16 V / m) at 315◦ . As can
+in Table 5, Table 6, Table 7 and Table 8.                                         be seen, these values, transmitted by the XArray equip-
+   At both heights, 100 and 170 cm, recorded E field intensity                    ment, decline significantly with distance, reaching values of
+values were generally in the range 92.04 and 99.08 dBµV/m.                        7.9 V / m and 5.3 V / m at the angles at a distance of 100 cm,
+However, at the angle 0◦ , at the height of 100 cm and at                         0◦ and 45◦ , respectively, and 1.5 V / m at angles between
+a distance of 150 cm in the vertical of the emitter a peak                        90◦ -270◦ . The lowest values were recorded at 3 meters from
+of intensity of 106.44 dBµV/m was recorded. Somewhat                              the emitter, with levels of 1.49 V / m and 0.71 V / m in the
+lower values of 102.92 dBµV/m and 101.58 dBµV/m were                              0◦ and 45◦ angles, respectively, and 0.25 V / m in the angles
+recorded at the 180◦ angle, at distances of 150 and 200 cm,                       between 90◦ -270◦ . Table 8 presents E-field strength in the
+respectively.                                                                     orientation of maximum radiation from the tested device in
+   Also at the height of 170 cm, at the 0◦ angle and at a                         function of the distance.
+distance of 100 cm, a peak of 105.58 dBµV/m intensity was                            In Fig. 18 and Fig. 19 are presented two graphs of the
+recorded, obtaining somewhat lower values, 104.08 dBµV/m                          E-field strength in the orientation of maximum radiation from
+and 102.28 dBµV/m, at the 180◦ angle, at distances of                             the tested device in function of the distance. Fig 18 shows the
+100 and 150 cm respectively.                                                      radiation pattern of the XArray evaluated. Fig.19 presents E
+                                                                                  field calculated at different distances.
+2) EVALUATION IN SEMI ANECHOIC CHAMBER
+The maximum values, 15.88 V / m and 10.68 V / m,                                  3) 2D GRAPHIC REPRESENTATION
+were recorded, as expected, at the shortest distance, 50 cm                       Fig. 9 presents points of measurement marked. In each mea-
+from the transmitting antenna and at the 0◦ and 45◦ angles,                       surement point the antenna has been oriented to detect the
+respectively. The values were drastically reduced (to approx-                     maximum value of the E-field at 100 cm and 170 cm heights
+imately 3.5 V / m) in the angles between 90◦ -270◦ , returning                    above the ground as was presented in [45]. In these locations,
+
+VOLUME 10, 2022                                                                                                                                   28625
+                                         V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+FIGURE 19. Radiation pattern of the XArray spectrum evaluation and
+calculated E-field.                                                             FIGURE 20. 2D Contour maps of the experimental values of the E-field
+                                                                                in dBµV/m in 100 cm high on XArray.
+
+TABLE 8. XArray maximum electric field values in different units at
+300 cm.
+
+
+
+
+the values of the E-field were collected and registered. The                    FIGURE 21. 2D Contour maps of the experimental values of the E-field
+2D contour maps of the data set, and the location of the                        in dBµV/m in 170 cm high, on XArray.
+radiation source are presented graphically in Fig. 20 and
+Fig. 21. Analyzing the graphs, characteristic features of the                   Directive 2013/35/EU (workers) are based on the electric and
+experimental results are remarkable. This specific rise of the                  magnetic field reference levels provided for an evaluation
+electric field intensity matches the position where there is a                  of the whole body EM exposure by the International Com-
+greater exposure to the EM radiation than the other points of                   mission of Non-ionizing Radiation Protection (in considered
+the scenario under test.                                                        case of exposure to EMF at 865-868 MHz frequency, E and
+   Another aspect that has been studied is the variation in                     H of approximately 90 V/m and 0.24 A/m or 40 V/m and
+results between 100 cm and 170 cm heights above the floor,                      0.11 A/m, for workers or general public exposure, respec-
+as the higher are more exposed and closer to the radiation                      tively) [31]. The ICNIRP published new guidelines in 2020
+sources. After measuring and calculating the EM conditions,                     (including additional provisions on the evaluation of the
+it is crucial to carry out a study of the results and to check                  localised EM exposure); these have not been included in
+whether the obtained values are under the thresholds of the                     any directive yet [19]. The use of UHF-RFID readers can
+recommended exposure levels [19].                                               also alter EM conditions affecting the safety of vulnera-
+                                                                                ble population. Article 15 of the Occupational Health and
+IV. DISCUSSION                                                                  Safety Framework Directive 89/391/EEC [60], requires that
+A. ICNIRP COMPARISON WITH MAXIMUM TRANSMITTED                                   ‘‘Particularly sensitive risk groups must be protected against
+POWER AND LIMITATIONS                                                           the dangers that specifically affect them’’. Factors of AIMD
+European regulations regarding human exposure to EMF                            use that influence the probability of EM interferences in
+include requirements on safety of workers, general public and                   its functioning and related to health and safety hazards to
+vulnerable populations, focused significantly on the safety                     its users include: EMF frequency and exposure level and
+of users of AIMD, including those exposed in assisted in                        duration, the EM performance of the AIMD, its settings and
+the context of health environments. The exposure limits set                     the method of implantation, as well as the health status of a
+by the Recommendation 1999/519/EC (general public) and                          particular user of AIMD. In this sense, some limitations about
+
+28626                                                                                                                                        VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+updated guidelines are observed. They have been developed                         device to EM influence from other frequency bands. As in the
+keeping the view that it’s only necessary to protect against                      real measurements, the same transmitter locations have been
+the thermal (heating) effects of exposure and not that harmful                    considered in the simulations to compare the obtained results
+effects occur at much lower levels. Secondly, ICNIRP has                          with the measured ones. Therefore, the comparison with cur-
+assumed that exposure measurements can be averaged over a                         rent legal exposure limits has been presented, verifying that,
+period of time. This is not necessarily the case, and the impact                  for all cases, E-field levels were below the aforementioned
+of short, intense exposure needs to be considered. So, too,                       limits. These results and the proposed simulation method-
+do the characteristics of the signal (polarization, pulsing and                   ology, can aid in an adequate assessment of EMF exposure
+modulation, for example) that affect how the body responds                        recommendations and limits, for this fixed readers.
+to exposure. By taking into account only the mean values of
+an exposure, the Guidelines underestimate its risk.                                V. CONCLUSION
+                                                                                  A holistic, immediate and accurate vision that can help to
+B. MEASUREMENTS RESULTS                                                           avoid EM interferences on electro medical equipment, and
+As previously explained in detail in Section II, an EMF cam-                      supervise the exposure to EM fields of the workers, the
+paign of measurements was designed and performed within                           patients and the general public may be obtained by the com-
+different types over fixed RFID readers. In Fig. 18 and                           putation of 2D contour maps of EMF presented, in this case
+Fig. 19, the E-field measurement results for two different                        in a healthcare center. The analysis and study of the EM
+protocols are depicted. The obtained EM levels are also under                     conditions in a healthcare environment using 2D contour
+the security threshold stated by ICNIRP-20 [19]. This means                       maps could be helpful for the following purposes:
+that E-field levels in healthcare are apparently safe according                      - Detection of over-exposed points to electromagnetic
+to the health and safety requirements concerning the exposure                          radiation and areas with greater absorption levels
+of patients, workers and the general public to the risks derived                     - To be avoided potential harm to patients due to the inter-
+from electromagnetic fields.                                                           ference on electromedical equipment and on implantable
+   Some concern involves the possibility of interference with                          personal devices.
+medical devices. The International Electrotechnical Commis-                          - To monitor appropriately the exposure to electromag-
+sion (IEC) Standard IEC 60601-1-2 [61] sets a minimum                                  netic fields of healthcare workers, patients and the gen-
+immunity level of 129.54 dBµV/m. Examining experimental                                eral public.
+results, the maximum value of the E-field is much lower than                         - To achieve emission levels under the recommended
+the 129.54 dBµV/m. The emissions of this equipment under                               thresholds, but enough levels to guarantee a high quality
+study are not continuous, but operate with a signal pattern                            service of wireless communication systems.
+in the form of very short duration pulses and the field levels                       - To plan and design new high-tech healthcare centers.
+decline significantly with distance.
+                                                                                     In accordance with all of the above, and considering the
+   In real conditions, the exposure to the emissions of the
+                                                                                  mean value of instantaneous emissions, the actual operating
+studied equipment will be considered occupational, with the
+                                                                                  distance and the fact that the exposures would be infrequent,
+user workers being exposed in a non-continuous and non-
+                                                                                  it can be concluded that there is no risk that the staff using
+homogeneous way. In case of occupational safety assessment
+                                                                                  the equipment evaluated or the public that may be found
+of exposures in the frequency range of interest in the present
+                                                                                  nearby suffers thermal damage owing to exposure to the sort
+case, the criteria is established in Directive 2013/35/EU of
+                                                                                  of emissions recorded in this study.
+the European Parliament and of the Council on the minimum
+health and safety requirements concerning the exposure of
+                                                                                   REFERENCES
+workers to the risks derived from physical agents (electro-
+                                                                                    [1] United Nations. (2018). Department of Economic and Social Affairs.
+magnetic fields) [31]. This legal text establishes exposure                             Accessed: Jul. 2021. [Online]. Available: https://www.un.org/
+limits for the protection of staff health from the immediate                            development/desa/en/news/population/2018-revision-of-world-
+effects of short exposures to non-ionizing radiation. The                               urbanization-prospects.html
+                                                                                    [2] White Paper. Cisco Annual Internet Report (2018–2023). Accessed:
+analysis of the data obtained reveals that of the maximum                               Jul. 2021. [Online]. Available: https://www.cisco.com/c/en/us/solutions/
+levels of E-field emitted by the equipment under test, the                              collateral/executive-perspectives/annual-internet-report/white-paper-c11-
+highest would be far from the Action Level established by                               741490.html
+the standard (AL = 158.92 dBuV/m).                                                  [3] A. Zeghnoun and F. Dor, ‘‘Description du budget espace temps et estima-
+                                                                                        tion de lexposition de la population francaise dans son logement,’’ Institut
+   In the vicinity of these equipment, general public can                               de Veille Sanitaire, Lyon, France, Tech. Rep., 2010.
+be present and in this case, their exposure levels would be                         [4] P. Lopez-Iturri, S. de Miguel-Bilbao, E. Aguirre, L. Azpilicueta,
+regulated by [51] which establishes a Reference Level RL =                              F. Falcone, and V. Ramos, ‘‘Estimation of radiofrequency power leakage
+                                                                                        from microwave ovens for dosimetric assessment at nonionizing radiation
+152.15 dBµV/m. In this case, the highest maximum levels                                 exposure levels,’’ BioMed Res. Int., vol. 2015, pp. 1–14, Feb. 2015.
+are also under the RL, and also correspond to the RFID                              [5] K. Gryz, J. Karpowicz, W. Leszko, and P. Zradziński, ‘‘Evaluation of expo-
+transmitter (approx. 1/3 RL) and in-situ experimental EMF                               sure to electromagnetic radiofrequency radiation in the indoor workplace
+                                                                                        accessible to the public by the use of frequency-selective exposimeters,’’
+evaluation needs to be performed using professional mea-                                Int. J. Occupational Med. Environ. Health, vol. 27, no. 6, pp. 1043–1054,
+surement devices and ensuring immunity of the measurement                               Dec. 2014.
+
+VOLUME 10, 2022                                                                                                                                              28627
+                                               V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+ [6] S. de Miguel-Bilbao, M. A. Martín, A. D. Pozo, V. Febles,                         [24] P. Zradziński, J. Karpowicz, and K. Gryz, ‘‘Electromagnetic energy absorp-
+     J. A. Hernández, J. C. F. de Aldecoa, and V. Ramos, ‘‘Analysis of                      tion in a head approaching a radiofrequency identification (RFID) reader
+     exposure to electromagnetic fields in a healthcare environment: Simulation             operating at 13.56 MHz in users of hearing implants versus non-users,’’
+     and experimental study,’’ Health Phys., vol. 105, no. 5, pp. S209–S222,                Sensors, vol. 19, no. 17, p. 3724, Aug. 2019, doi: 10.3390/s19173724.
+     Nov. 2013.                                                                        [25] H. Jalilian, M. Eeftens, M. Ziaei, and M. Röösli, ‘‘Public exposure to
+ [7] S. de Miguel-Bilbao, E. Aguirre, P. L. Iturri, L. Azpilicueta, J. Roldán,              radiofrequency electromagnetic fields in everyday microenvironments:
+     F. Falcone, and V. Ramos, ‘‘Evaluation of electromagnetic interference and             An updated systematic review for Europe,’’ Environ. Res., vol. 176,
+     exposure assessment from s-health solutions based on Wi-Fi devices,’’                  Sep. 2019, Art. no. 108517, doi: 10.1016/j.envres.2019.05.048.
+     BioMed Res. Int., vol. 2015, pp. 1–9, Jan. 2015.                                  [26] V. Leach, S. Weller, and M. Redmayne, ‘‘A novel database of bio-
+ [8] S. de Miguel-Bilbao, J. García, V. Ramos, and J. Blas, ‘‘Assessment                    effects from non-ionizing radiation,’’ Rev. Environ. Health, vol. 33, no. 3,
+     of human body influence on exposure measurements of electric field                     pp. 273–280, Sep. 2018, doi: 10.1515/reveh-2018-0017.
+                                                                                       [27] G. Dürrenberger, J. Fröhlich, M. Röösli, and M.-O. Mattsson, ‘‘EMF
+     in indoor enclosures,’’ Bioelectromagnetics, vol. 36, no. 2, pp. 118–132,
+                                                                                            monitoring—Concepts, activities, gaps and options,’’ Int. J. Environ. Res.
+     Feb. 2015.
+                                                                                            Public Health, vol. 11, no. 9, pp. 9460–9479, Sep. 2014.
+ [9] G. Neubauer, S. Cecil, W. Giczi, B. Petric, P. Preiner, J. Fröhlich, and          [28] M. Röösli, P. Frei, J. Bolte, G. Neubauer, E. Cardis, M. Feychting,
+     M. Röösli, ‘‘The association between exposure determined by radiofre-                  P. Gajsek, S. Heinrich, W. Joseph, S. Mann, L. Martens, E. Mohler,
+     quency personal exposimeters and human exposure: A simulation study,’’                 R. C. Parslow, A. H. Poulsen, K. Radon, J. Schüz, G. Thuroczy, J.-F. Viel,
+     Bioelectromagnetics, vol. 31, no. 7, pp. 535–545, Oct. 2010.                           and M. Vrijheid, ‘‘Conduct of a personal radiofrequency electromagnetic
+[10] J. Zheng, D. Simplot-Ryl, C. Bisdikian, and H. Mouftah, ‘‘The Inter-                   field measurement study: Proposed study protocol,’’ Environ. Health,
+     net of Things,’’ IEEE Commun. Mag., vol. 49, no. 11, pp. 30–31,                        vol. 9, no. 1, pp. 9–23, Dec. 2010.
+     Nov. 2011.                                                                        [29] U.S. Food & Drug Administration. (Mar. 2020). Review of Pub-
+[11] R. Dickerson, E. Gorlin, and J. Stankovic, ‘‘Empath: A continuous                      lished Literature between 2008 and 2018 of Relevance to Radiofre-
+     remote emotional health monitoring system for depressive illness, in Proc.             quency Radiation and Cancer. [Online]. Available: https://www.fda.gov/
+     2nd Conf. Wireless Health, San Diego, CA, USA, 2011, pp. 1–10, doi:                    media/135043/download
+     10.1145/2077546.2077552.                                                          [30] World Cancer Report 2020—Cancer Research for Cancer Prevention,
+[12] N. Carranza, V. Ramos, F. G. Lizana, J. García, A. Pozo, and                           IARC/OMS, Lyon, France, 2020.
+     J. L. Monteagudo, ‘‘A literature review of transmission effectiveness and         [31] Directive 2013/35/EU of the European Parliament and of the Council of
+     electromagnetic compatibility in home telemedicine environments to eval-               26 June 2013 on the Minimum Health and Safety Requirements Regarding
+     uate safety and security,’’ Telemed. J. E-Health, vol. 16, no. 7, pp. 818–826,         the Exposure of Workers to the Risks Arising From Physical Agents
+     2010, doi: 10.1089/tmj.2010.0036.                                                      (Electromagnetic Fields), 2013. Accessed: Mar. 2022. [Online]. Available:
+[13] N. Carranza et al., ‘‘Patient safety and electromagnetic protection:                   https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2013:179:
+     A review,’’ Health Phys., vol. 100, no. 5, pp. 530–541, 2011, doi:                     0001:0021:EN:PDF
+     10.1097/HP.0b013e3181f0cad5.                                                      [32] E. Chiaramello, ‘‘Radio frequency electromagnetic fields exposure assess-
+[14] G. Marques, R. Pitarma, N. M. Garcia, and N. Pombo, ‘‘Internet of Things               ment in indoor environments: A review,’’ Int. J. Environ. Res. Public
+     architectures, technologies, applications, challenges, and future directions           Health, vol. 16, no. 6, p. 955, 2019.
+                                                                                       [33] S. de Miguel-Bilbao, V. Ramos, and J. Blas, ‘‘Assessment of polarization
+     for enhanced living environments and healthcare systems: A review,’’
+                                                                                            dependence of body shadow effect on dosimetry measurements in the
+     Electronics, vol. 8, no. 10, p. 1081, Sep. 2019, doi: 10.3390/electron-
+                                                                                            2.4 GHz band,’’ Bioelectromagnetics, vol. 38, pp. 315–321, May 2017.
+     ics8101081.                                                                       [34] S. de Miguel-Bilbao, V. Ramos, and J. Blas, ‘‘Responses to comments on
+[15] J. Reiner and M. Sullivan, ‘‘RFID in healthcare: A panacea for the                     assessment of polarization dependence of body shadow effect on dosimetry
+     regulations and issues affecting the industry? UPS supply chain solu-                  measurements in the 2.4 GHz band,’’ Bioelectromagnetics, vol. 38, no. 8,
+     tions white paper,’’ United Parcel Service Amer., Atlanta, GA, USA,                    pp. 650–652, Dec. 2017.
+     Tech. Rep. WP.SCS.HC.631, 2005.                                                   [35] S. de Miguel-Bilbao, V. Ramos, and J. Blas, ‘‘Effective analysis of human
+[16] M. A. Hebert, B. Korabek, and R. E. Scott, ‘‘Moving research into practice:            exposure conditions with body-worn dosimeters in the 2.4 GHz band,’’ J.
+     A decision framework for integrating home telehealth into chronic illness              Vis. Exp., vol. 135, p. e56525, 2018, doi: 10.3791/56525.
+     care,’’ Int. J. Med. Informat., vol. 75, no. 12, pp. 786–794, Dec. 2006, doi:     [36] K. Gryz, P. Zradziński, and J. Karpowicz, ‘‘The role of the location of per-
+     10.1016/j.ijmedinf.2006.05.041.                                                        sonal exposimeters on the human body in their use for assessing exposure
+[17] S. Sagar, S. Dongus, A. Schoeni, K. Roser, M. Eeftens, B. Struchen,                    to the electromagnetic field in the radiofrequency range 98-2450 MHz and
+     M. Foerster, N. Meier, S. Adem, and M. Roosli, ‘‘Radiofrequency elec-                  compliance analysis: Evaluation by virtual measurements,’’ Biomed. Res.
+     tromagnetic field exposure in everyday microenvironments in Europe:                    Int., vol. 2015, Mar. 2015, Art. no. 272460.
+     A systematic literature review,’’ J. Exposure Sci. Environ. Epidemiol.,           [37] Exposure to High Frequency Electromagnetic Fields, Biological Effects
+     vol. 28, no. 2, pp. 147–160, 2018.                                                     and Health Consequences (100 kHz-300 GHz). Review of the Scientific
+[18] H. Jalilian, M. Eeftens, M. Ziaei, and M. Röösli, ‘‘Public exposure to                 Evidence on Dosimetry, Biological Effects, Epidemiological Observa-
+     radiofrequency electromagnetic fields in everyday microenvironments:                   tions, and Health Consequences Concerning Exposure to High Frequency
+     An updated systematic review for Europe,’’ Environ. Res., vol. 176,                    Electromagnetic Fields (100 kHz to 300 GHz), ICNIRP Sci. Secretary,
+     Sep. 2019, Art. no. 108517.                                                            Germany, 2009, vol. 16.
+[19] International Commission on Non-Ionizing Radiation Protection,                    [38] A. Ahlbom, M. Feychting, A. Green, L. Kheifets, D. A. Savitz, and
+     ‘‘Guidelines for limiting exposure to electromagnetic fields                           A. J. Swerdlow, ‘‘Epidemiologic evidence on mobile phones and tumor
+     (100 kHz to 300 GHz),’’ Health Phys., vol. 118, no. 5, pp. 483–524,                    risk: A review,’’ Epidemiology, vol. 20, no. 5, pp. 639–652, 2009.
+                                                                                       [39] INTERPHONE Study Group, ‘‘Brain tumour risk in relation to mobile
+     May 2020.
+                                                                                            telephone use: Results of the INTERPHONE international case–control
+[20] J. H. Kim, J.-K. Lee, H.-G. Kim, K.-B. Kim, and H. R. Kim, ‘‘Possi-                    study,’’ Int. J. Epidemiol., vol. 39, no. 3, pp. 675–694, Jun. 2010.
+     ble effects of radiofrequency electromagnetic field exposure on central           [40] Scientific Committee on Emerging and Newly Identified Health Risks,
+     nerve system,’’ Biomolecules Therapeutics, vol. 27, no. 3, pp. 265–275,                ‘‘Opinion on potential health effects of exposure to electromagnetic fields
+     May 2019, doi: 10.4062/biomolther.2018.152.                                            15 (EMF),’’ in Proc. 9th Plenary Meeting, Jan. 2015, p. 288.
+[21] Scientific Committee on Emerging and Newly Identified Health                      [41] L. Hardell, M. Carlberg, F. Söderqvist, and K. H. Mild, ‘‘Meta-analysis of
+     Risks. (2015). Opinion on Potential Health Effects of Exposure to                      long-term mobile phone use and the association with brain tumours,’’ Int.
+     Electromagnetic Fields (EMF). Luxembourg: European Commission.                         J. Oncol., vol. 32, no. 5, pp. 1097–1103, May 2008.
+     [Online].        Available:      http://ec.europa.eu/health/sites/health/files/   [42] International Agency for Research on Cancer (IARC), ‘‘Non-ionizing
+     scientific_committees/emerging/docs/scenihr_o_041.pdf                                  radiation, part 2: Radiofrequency electromagnetic fields,’’ WHO/IARC,
+[22] D. A. Sánchez-Hernández, High Frequency Electromagnetic Dosimetry.                     IARC Monographs, Lyon, France, 2013, vol. 102.
+     Norwood, MA, USA: Artech House, 2009.                                             [43] J. Karpowicz, S. de Miguel-Bilbao, P. Zradzinski, K. Gryz, F. Falcone,
+[23] P. Wust, B. Kortüm, U. Strauss, J. Nadobny, S. Zschaeck, M. Beck,                      and V. Ramos, ‘‘Comparative study of radiofrequency electromagnetic
+     U. Stein, and P. Ghadjar, ‘‘Non-thermal effects of radiofrequency elec-                exposure in the public shopping centers,’’ in Proc. Int. Symp. Electromagn.
+     tromagnetic fields,’’ Sci. Rep., vol. 10, no. 1, p. 13488, Dec. 2020, doi:             Compat. (EMC EUROPE), Amsterdam, The Netherlands, Aug. 2018,
+     10.1038/s41598-020-69561-3.                                                            pp. 972–975.
+
+28628                                                                                                                                                  VOLUME 10, 2022
+V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+[44] C. Alexander, ‘‘RFID and health care: Drug errors, surgical errors,                                        VICTORIA RAMOS (Senior Member, IEEE)
+     and telemedicine,’’ Int. J. Artif. Intell. Tools, vol. 4, no. 1, pp. 35–40,                                received the Ph.D. degree in biomedical engi-
+     Jun. 2012.                                                                                                 neering and telemedicine from the University
+[45] V. Ramos, A. M. Trillo, O. J. Suarez, S. Suarez, V. M. Febles,                                             of Alcalá, Madrid, Spain, in 2005. She was a
+     L. E. Rabassa, J. Karpowicz, J. C. F. de Aldecoa, and J. A. Hernandez,                                     Telecommunications Engineer with the Polytech-
+     ‘‘Electromagnetic characterization for UHF-RFID fixed reader in smart                                      nic University of Madrid, Spain. From 1985 to
+     healthcare environments,’’ in Proc. Int. Symp. Electromagn. Compat.,                                       1996, she worked as a Radio Communications
+     Rome, France, Sep. 2020, pp. 1–5.
+                                                                                                                Research and Development Engineer in the private
+[46] World Health Organization. Accessed: Mar. 2021. [Online]. Available:
+                                                                                                                industry. Since 1996, she has been a Research
+     http://www.who.int/home
+                                                                                                                Scientist and is currently a Tenure Scientist with
+[47] K. Finkenzeller, RFID Handbook: Fundamentals and Applications in
+                                                                                     the Research Area of Telemedicine and Digital Health, Instituto de Salud
+     Contactless Smart Cards, Radio Frequency Identyfication and Near-Field
+     Communication, 3rd ed. Chichester, U.K.: Wiley, 2010.                           Carlos III, Ministry of Science and Innovation, Madrid. Her research interests
+[48] D. Plets, W. K. Joseph, K. Vanhecke, G. J. Vermeeren, J. Wiart, S. Aerts,       include the area of wireless communications applications for home care and
+     N. Varsier, and L. Martens, ‘‘Joint minimization of uplink and downlink         the next generations of communications technologies for telemedicine appli-
+     whole-body exposure dose in indoor wireless networks,’’ BioMed Res. Int.,       cations. It involves standards related to human exposure, medical devices
+     vol. 2015, Feb. 2015, Art. no. 943415.                                          immunity, and radio communication EMC.
+[49] P. Zradziński, J. Karpowicz, K. Gryz, and V. Ramos, ‘‘An evaluation of
+     electromagnetic exposure while using ultra-high frequency radiofrequency
+     identification (UHF RFID) guns,’’ Sensors, vol. 20, no. 1, p. 202, 2020, doi:
+     10.3390/s20010202. [Online]. Available: https://www.mdpi.com/1424-
+     8220/20/1/202/pdf
+                                                                                                                OSCAR JAVIER SUÁREZ was a Telecommuni-
+[50] IEEE C95.1, IEEE Approved Draft Standard for Safety Levels With Respect
+     to Human Exposure to Electric, Magnetic and Electromagnetic Fields, 0 Hz                                   cations Engineer at the Polytechnic University of
+     to 300 GHz, 2019, no. 2, doi: 10.1109/IEEESTD.2019.8859679.                                                Madrid, Spain. From 1988 to 1989, he worked as a
+[51] Real Decreto 1066/2001, de 28 de Septiembre, Por el que se Aprueba                                         Technical Electronic Engineer at Spain television
+     el Reglamento que Establece Condiciones de Protección del Dominio                                          TVE. In 1989, he worked as a Telecommunica-
+     Público Radioeléctrico, Restricciones a las Emisiones Radioeléctricas                                      tion’s Inspector. From 1990 to 1991, he worked
+     y Medidas de Protección Sanitaria Frente a Emisiones Radioeléctricas,                                      as a Radiodetermination Associate Professor with
+     Boletín Oficial del Estado, Real Decreto 1066/2001, Spain. Accessed:                                       the ETSIS Telecommunication, Polytechnic Uni-
+     Mar. 2022. [Online]. Available: https://www.boe.es/buscar/act.php?id=                                      versity of Madrid. Since 1991, he has been work-
+     BOE-A-2001-18256                                                                                           ing with the RF Laboratory for the Surveillance
+[52] On the Limitation of Exposure of the General Public to Electromagnetic          market of the telecommunications equipment of the Spanish Administration,
+     Fields (0 Hz to 300 GHz), Standard 1999/519/EC, European Council                Ministry of Economy and Digital Transformation. He is currently the Head
+     Recommendation, 1999.                                                           of the RF Laboratory where radio, electromagnetic compatibility, safety, and
+[53] Real Decreto 299/2016, de 22 de Julio, Sobre la Protección de la Salud          health protection tests are carried out according to European regulations to
+     y la Seguridad de los Trabajadores Contra los Riesgos Relacionados con          verify the CE marking.
+     la Exposición a Campos Electromagnéticos, 2016. Accessed: Mar. 2022.
+     [Online]. Available: https://www.boe.es/buscar/pdf/2016/BOE-A-2016-
+     7303-consolidado.pdf
+[54] L. Azpilicueta, M. Rawat, K. Rawat, F. Ghannouchi, and F. Falcone, ‘‘A ray
+     launching-neural network approach for radio wave propagation analysis in
+     complex indoor environments,’’ IEEE Trans. Antennas Propag., vol. 62,                                     VÍCTOR M. FEBLES SANTANA received the
+     no. 5, pp. 2777–2786, May 2014.                                                                           Master of Electronic Engineering degree from the
+[55] L. Azpilicueta, E. Aguirre, P. López-Iturri, and F. Falcone, ‘‘An accurate                                University of La Laguna, in 2012, the Master of
+     UTD extension to a ray-launching algorithm for the analysis of complex                                    Telecommunication Engineering degree from the
+     indoor radio environments,’’ J. Electromagn. Waves Appl., vol. 30, no. 1,                                 Open University of Catalonia, in 2015, and the
+     pp. 43–60, Jan. 2016.                                                                                     Master of Industrial Engineering degree from the
+[56] F. Casino, P. Lopez-Iturri, E. Aguirre, L. Azpilicueta, F. Falcone, and
+                                                                                                               University of La Laguna, in 2018. He is currently
+     A. Solanas, ‘‘Enhanced wireless channel estimation through parametric
+                                                                                                               pursuing the Master of Biomedical Engineering
+     optimization of hybrid ray launching-collaborative filtering technique,’’
+     IEEE Access, vol. 8, pp. 83070–83080, May 2020.
+                                                                                                               degree with the International University of Valen-
+[57] L. Azpilicueta, F. Falcone, and R. Janaswamy, ‘‘Hybrid computational                                      cia. From 1999 to 2004, he worked as a Field
+     techniques: Electromagnetic propagation analysis in complex indoor envi-        Engineer in local telecommunications services company concessionaire in
+     ronments,’’ IEEE Antennas Propag. Mag., vol. 61, no. 6, pp. 20–30,              the Canary Islands. Since 2005, he has been working with the Biomedical
+     Dec. 2019, doi: 10.1109/MAP.2019.2943297.                                       Engineering Section, Canary University Hospital, where he has also been
+[58] L. Azpilicueta, M. Rawat, K. Rawat, F. Ghannouchi, and F. Falcone, ‘‘Con-       working with the Energy Engineering Section, since 2017. His research
+     vergence analysis in deterministic 3D ray launching radio channel esti-         interest includes electromagnetic radiation.
+     mation in complex environments,’’ ACES J., vol. 29, no. 4, pp. 256–271,
+     Apr. 2014.
+[59] L. Azpilicueta, P. López-Iturri, E. Aguirre, C. Vargas-Rosales, A. León,
+     and F. Falcone, ‘‘Influence of meshing adaption in convergence perfor-
+     mance of deterministic ray launching estimation in indoor scenarios,’’
+     J. Electromagn. Waves Appl., vol. 31, no. 5, pp. 544–559, 2017.                                           ERIK AGUIRRE received the M.Sc. degree in
+[60] Council Directive 89/391/EEC of 12 June 1989 on the Introduction of                                       telecommunications engineering from the Public
+     Measures to Encourage Improvements in the Safety and Health of Workers                                    University of Navarre, in 2012, and the Ph.D.
+     at Work, 1989. Accessed: Mar. 2022. [Online]. Available: https://eur-                                     degree, in 2014. After his M.S. degree, he has
+     lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31989L0391                                                  been working in a research project with the Uni-
+[61] European Committee for Electrotechnical Standardization (CENELEC)                                         versity of Vigo related to dispersive propagation.
+     EN 60601-1-2:2015. Medical Electrical Equipment—Part 1–2: General                                         His research interests include radio propagation in
+     Requirements for Basic Safety and Essential Porformance—Colateral                                         dispersive media, body centric communications,
+     Standard: Electromagnetic Disturbances—Requirements and Test, Brus-                                       and wireless sensor networks.
+     sels, Belgium, CENELEC, 2015.
+
+
+VOLUME 10, 2022                                                                                                                                             28629
+                                           V. Ramos et al.: Electromagnetic Characterization of UHF-RFID Fixed Reader in Healthcare Centers Related to Personal
+
+
+
+
+                          SILVIA DE MIGUEL-BILBAO received the                                              MIKEL CELAYA-ECHARRI (Graduate Student
+                          Telecommunication Engineering and Ph.D.                                           Member, IEEE) received the Computer Science
+                          degrees from the University of Valladolid (UVA),                                  Engineering and M.Sc. degrees in project man-
+                          Spain, in 2001 and 2015, respectively. From                                       agement from the Public University of Navarre
+                          2000 to 2009, she worked as a Research and                                        (UPNA), in 2011 and 2015, respectively, and the
+                          Development Engineer in the private industry,                                     Ph.D. degree in engineering and sciences from the
+                          and from 2005 to 2009, she was an Associate                                       Tecnológico de Monterrey, Mexico, in 2022. From
+                          Lecturer at UVA. Since 2010, she was a Researcher                                 2011 to 2014, he worked as a Research and Devel-
+                          with the Research Area of Telemedicine and e-                                     opment Engineer at Tafco Metawireless, Spain.
+                          Health, Instituto de Salud Carlos III, Madrid. Her                                From 2015 to 2017, he was a Visiting Assistant
+main research interests include experimental and numerical dosimetry in           with the Networks and Telecommunications Research Group, Tecnológico
+bio-electromagnetics, electromagnetic compatibility, smart health, radio-         de Monterrey, where he is currently working as a Postdoctoral Researcher.
+frequency electromagnetic fields, and assessment of exposure to no-ionizing       His research interests include radio frequency electromagnetic dosimetry,
+radiations. She was a recipient of the Doctorate Award 2016 in the engineer-      radio propagation, wireless sensor networks, project management, and com-
+ing and architecture area awarded by UVA.                                         puter science.
+
+
+                         PABLO MARINA received the Telecommu-
+                         nication Engineering, with a specialization in
+                         telematics, and Master of Telecommunications
+                         Engineering degrees from the University of
+                                                                                                              FRANCISCO FALCONE (Senior Member, IEEE)
+                         Valladolid (UVA), Spain, in 2018 and 2020,
+                                                                                                              received the Telecommunication Engineering and
+                         respectively. Since 2020, he has been a Researcher
+                                                                                                              Ph.D. degrees in communication engineering from
+                         with the Research Area of Telemedicine and e-
+                                                                                                              the Public University of Navarre, Spain, in 1999
+                         Health, Instituto de Salud Carlos III. His main
+                                                                                                              and 2005, respectively. From 1999 to 2000, he
+                         research interests include dosimetry, smart health
+                                                                                                              worked as a Microwave Commissioning Engi-
+                         and radiofrequency exposure, and its effects on
+                                                                                                              neer at Siemens-Italtel. From 2000 to 2008, he
+                         human body.
+                                                                                                              worked as a Radio Network Engineer at Telefónica
+                                                                                                              Móviles. In 2009, he co-founded Tafco Metawire-
+                                                                                                              less. From 2003 to 2009, he was an Assistant
+                         LUIS ENRIQUE RABASSA LÓPEZ-CALLEJA
+                                                                                  Lecturer at UPNA and became an Associate Professor, in 2009. His research
+                         received the Mechanical Engineering degree from
+                                                                                  interests include artificial EM media, complex EM scenarios, and wireless
+                         the University of León, Spain, in 2013.
+                                                                                  systems analysis.
+                            In 2003, he was the Technical Industrial Engi-
+                         neer and a Collegiate Member n◦ 899 of the Tech-
+                         nical Industrial Engineers Official College, Santa
+                         Cruz de Tenerife. He was a Mechanical Engineer
+                         with the Zaporizhzhia State Medical University,
+                         Ukraine, in coordination with the University of Las
+                         Villas, Cuba, from 1988 to 1994. From 2002 to                                      JOSE ÁNGEL HERNÁNDEZ-ARMAS received
+2004, he was a Researcher at the Photovoltaic Solar Energy Department,                                      the Telecommunication Engineering degree from
+Renewable Energies Technological Institute (ITER). Since 2007, he has                                       the European University of Madrid (UEM), in
+been working as an Engineer with the Engineering Subdirection, Hospital                                     2013, and the Master of Information System
+Universitario de Canarias (HUC).                                                                            Direction degree from University CEU Cardenal
+                                                                                                            Herrera, in 2015. He has been a Telecommuni-
+                                                                                                            cations Technical Engineer with the University
+                         DAVID SAMUEL SUÁREZ RODRÍGUEZ                                                      of Las Palmas de Gran Canaria (ULPGC), since
+                         received the Telecommunication Engineering                                         1995. He became an Universitarian Expert both
+                         degree, with a specialization in telecommunication                                 in telecommunication systems (2005) and project
+                         systems, from the Universidad de Las Palmas de           management (2006) at Remote Education University (UNED). Since 2000,
+                         Gran Canaria, in 2005. From 2005 to 2008, he             he has occupied several jobs related to engineering subdirection after work-
+                         worked as a Design Engineer in the private indus-        ing at several private technological companies associated with health ser-
+                         try. From 2008 to 2010, he was a Field Engineer          vices. Since 2014, he manages the implementation and maintenance of
+                         in radar systems. Since 2010, he has been working        ICT technologies at the Hospital Universitario de Canarias (HUC) as a
+                         with the Hospital Universitario de Canarias as an        Telecommunications and Telematics Chief Engineer.
+                         Engineering Technical Coordinator.
+
+
+
+
+28630                                                                                                                                          VOLUME 10, 2022
+

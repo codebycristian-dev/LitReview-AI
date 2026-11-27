@@ -1,0 +1,49 @@
+\section{Integración ejecutable opcional}\label{sec:integracion}
+
+Los requisitos normativos de \S\S1--8 pueden ejecutarse a mano o con herramientas adecuadas. La \emph{LitReviewE Execution
+Engine v0.6 + SI-01} que acompaña a la especificación es una \textbf{implementación parcial}, no un reemplazo de la
+habilidad (\S9, \lin{468}). Su registro persistente en SQLite puede asociar texto recuperado, spans de evidencia exactos y
+evaluaciones semánticas a estudios y campos DELTA. Su interfaz de evaluador \texttt{semantic.py} es inyectable por
+dependencia y sus pruebas controladas usan respuestas de fixture. Un evaluador instalado debe configurarse explícitamente,
+calibrarse con afirmaciones revisadas por expertos y evaluarse en falsos soportes e interpretaciones sobregeneralizadas
+antes de confiar en él para interpretación científica desatendida. El motor no ha demostrado conectividad viva confiable con
+OpenAlex en el entorno reportado, ni certificación completa del árbol y de G0--G5.
+
+Esta sección describe \textbf{expectativas de la fuente}, no pruebas ejecutadas para este documento.
+
+\subsection{Preflight de integración}
+
+Se comprueban integridad de la base, IDs estables de estudio y documento, compatibilidad de estado de acceso,
+disponibilidad del evaluador, procedencia del asesor, frescura de los hashes de fuente y autorización explícita del
+protocolo. Si un chequeo falla, se bloquea la operación automatizada afectada y se registra una obligación incumplida o una
+limitación según \S3.1; no se fabrica evidencia ni se declara una revisión completada. Un evaluador SI-01 no disponible, por
+sí solo, no invalida una revisión correctamente ejecutada y anclada en trabajo humano (\lin{470}).
+
+\subsection{Casos de regresión esperados para SI-01}
+
+La fuente enumera diez casos que la suite debe ejercitar (\lin{472}): (1) afirmaciones directamente soportadas; (2)
+sobregeneralización que requiere calificación o estado insuficiente; (3) contradicción en la fuente; (4) detalles necesarios
+no disponibles; (5) rechazo de racional vacío; (6) separación de estados de modelo y de humano; (7) invalidación por mutación
+de la fuente; (8) estudios contradictorios conservados y calificados; (9) requisitos DELTA completos; y (10) rechazo de
+calificación faltante. Deben incluirse además todas las pruebas existentes de cobertura, cribado, I1--I6 y consistencia
+G0--G5. Los resultados de fixtures, conectividad viva, exactitud semántica y revisión independiente se reportan por
+separado: una suite de fixtures que pasa no implica exactitud científica.
+
+\subsection{Contrato de entrega}
+
+\id{InputGatedEvidence.md} sigue siendo el \textbf{único entregable de revisión}; los libros SQLite de trabajo, los reportes
+de prueba y las cachés de fuentes siguen siendo activos de ejecución salvo petición expresa. Las divulgaciones de estado y
+verificación siguen \S\S3.1 y 7 (\lin{474}).
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+motor v0.6 + SI-01 como implementación parcial, no reemplazo & \S9, \lin{468} & ---\\
+preflight y bloqueo de la operación automatizada afectada & \S9, \lin{470} & ---\\
+diez casos de regresión y reporte separado de resultados & \S9, \lin{472} & ---\\
+\id{InputGatedEvidence.md} como único entregable de revisión & \S9, \lin{474} & Fig.~\ref{fig:panorama}\\
+\\\bottomrule\end{longtable}}

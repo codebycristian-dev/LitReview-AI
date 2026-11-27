@@ -1,0 +1,1440 @@
+                                                                                                                                                                                     1
+
+
+
+
+                                           EMForecaster: A Deep Learning Framework for
+                                          Time Series Forecasting in Wireless Networks with
+                                             Distribution-Free Uncertainty Quantification
+                                                Xavier Mootoo, Hina Tabassum, Senior Member IEEE, and Luca Chiaraviglio, Senior Member IEEE
+
+
+
+
+arXiv:2504.00120v1 [cs.LG] 31 Mar 2025
+                                             Abstract—With the recent advancements in wireless technolo-               maximum radio-frequency EMF exposure between 100 kHz
+                                         gies, forecasting electromagnetic field (EMF) exposure has be-                and 300 GHz [3], which are adopted by many nations across
+                                         come increasingly critical to enable proactive network spectrum               the world. ICNIRP guidelines initially published in 1998 have
+                                         and power allocation, as well as network deployment planning.
+                                         In this paper, we develop a deep learning (DL)-empowered time                 been revised in 2020 to reflect recent advancements in scien-
+                                         series forecasting framework referred to as EMForecaster. The                 tific understanding of EMF exposure effects. In addition to
+                                         proposed DL architecture employs patching to process temporal                 the ICNIRP guidelines, several countries adopt more stringent
+                                         patterns at multiple scales, complemented by reversible instance              EMF regulations [4].
+                                         normalization and mixing operations along both temporal and                       EMF monitoring and forecasting is thus becoming critical
+                                         patch dimensions for efficient feature extraction. We then aug-
+                                         ment EMForecaster with a conformal prediction mechanism,                      alongside the wireless technological advancements to ensure
+                                         which is independent of the data distribution, to enhance the                 regulatory compliance, perform proactive network deployment,
+                                         trustworthiness of model predictions through uncertainty quan-                spectrum allocation, and power management, and address
+                                         tification of forecasts. In particular, the conformal prediction              public health concerns. By providing insights into long-term
+                                         mechanism ensures that the ground truth lies within a prediction              EMF trends, reliable EMF forecasting enables proactive risk
+                                         interval with target error rate α, where 1 − α is referred to as
+                                         coverage. However, a trade-off exists, as increasing coverage often           management and informed decision-making, thereby balancing
+                                         results in wider prediction intervals. To address this challenge, we          wireless network innovation with safety and public trust. EMF
+                                         propose a new metric referred to as Trade-off Score, that balances            forecasting capabilities allow network operators to optimize
+                                         the trustworthiness of the forecast (i.e., coverage) and the width of         infrastructure placement and power settings while maintaining
+                                         prediction interval. Our empirical evaluation demonstrates that               EMF levels within regulatory limits, and enable public health
+                                         EMForecaster achieves superior performance across diverse EMF
+                                         datasets, spanning both short-term and long-term prediction                   agencies to better assess population exposure patterns and
+                                         horizons. In point forecasting tasks, EMForecaster substantially              implement preventive measures where necessary.
+                                         outperforms current state-of-the-art DL approaches, showing
+                                         improvements of 53.97% over the Transformer architecture                      A. Background Work
+                                         and 38.44% over the average of all baseline models. In terms                     To date, a variety of research studies have focused on
+                                         of conformal prediction performance, EMForecaster exhibits
+                                         excellent balance between prediction interval width and coverage,             EMF exposure modeling and resource optimization in cellular
+                                         as measured by the coverage-width tradeoff score. This balance                networks using analytical or simulation-based methods. For
+                                         is comparable to DLinear’s performance while showing marked                   instance, stochastic geometry tools such as Poisson Point Pro-
+                                         improvements of 24.73% over the average baseline and 49.17%                   cesses (PPP) and shot-noise processes have been considered to
+                                         over the Transformer architecture.                                            model the spatial distribution of EMF sources and analyze their
+                                           Index Terms—Electromagnetic Field (EMF), time series, fore-                 impact on EMF exposure and coverage in cellular networks
+                                         casting, conformal prediction, deep learning.                                 [5]–[13]. On the other hand, several studies have focused
+                                                                                                                       on minimizing EMF exposure in cellular systems [14], [15].
+                                                                  I. I NTRODUCTION                                     Resource management schemes, including user-scheduling
+                                            Amid rapid advancements in wireless technology, concerns                   [16], spectrum allocation [14], multi-cell scheduling [17], user
+                                         are growing about the potential increase in electromagnetic                   association [18], beamforming optimization [19], [20], and
+                                         field (EMF) exposure due to newer radio transmission frequen-                 cross-layer protocols [21], [22] have also been considered to
+                                         cies, massive radiating elements, and the dense deployment                    minimize EMF exposure. Network-based approaches consid-
+                                         of network infrastructure in fifth-generation (5G) and beyond                 ered minimizing EMF exposure by optimizing cellular network
+                                         (B5G) [1], [2]. EMF exposure can induce thermal effects,                      planning, as discussed in [23]–[28].
+                                         such as heating of the exposed tissues and organs, depending                     Nevertheless, the aforementioned model-based approaches
+                                         on the level of radiation absorbed. Consequently, regulatory                  often suffer from inaccuracies due to necessary modeling as-
+                                         authorities such as International Commission on Non-Ionizing                  sumptions, making them less applicable in complex real-world
+                                         Radiation Protection (ICNIRP) define rigorous limits on the                   environments. Developing analytical models for such scenarios
+                                                                                                                       is not only intractable, but also computationally demanding,
+                                            X. Mootoo and H. Tabassum are with the Department of Electrical            as they result in intricate mathematical expressions. Moreover,
+                                         Engineering and Computer Science, York University, Toronto, ON, Canada        these methods are constrained by specific wireless channel
+                                         (E-mail: xmootoo@my.yorku.ca, hinat@yorku.ca) L. Chiaraviglio is with the
+                                         Department of Electronic Engineering, University of Rome Tor Vergata, Rome,   assumptions, limiting their applicability to dynamic and un-
+                                         Italy (E-mail: luca.chiaraviglio@uniroma2.it).                                predictable network conditions. Additionally, they lack the
+                                                                                                                                   2
+
+
+
+ability to learn from historical patterns or trends, preventing     (maximum duration of 20 minutes). In addition, although the
+them from effectively performing proactive network resource         dataset was carefully collected with 24-hour recordings from
+management and planning. As a result, their practicality in         17 sites at 15-second intervals, it is relatively modest by DL
+real deployments remains a significant challenge.                   standards, where larger datasets typically enable more robust
+   Recently, deep learning (DL) approaches have gained sig-         performance evaluation. The limited temporal scope of the
+nificant attention in time series forecasting, an area histor-      data presents challenges in capturing multi-day patterns and
+ically dominated by statistical models and traditional ma-          long-term exposure trends, as the resulting non-stationary time
+chine learning methods [29]. Traditional techniques, such           series limits model predictive capabilities. Furthermore, our
+as Autoregressive Integrated Moving Average (ARIMA) [30]            analysis in Section V reveals high correlation in the data,
+combines differencing, autoregression, and moving average           suggesting limited diversity in EMF exposure scenarios, which
+components to model linear relationships in stationary time         may impact the ability to assess each model’s generalizability.
+series data [30], and has long been a standard benchmark            Moreover, the work employed classical DL architectures, not
+in time series modeling, often outperforming more modern            specifically designed for temporal modeling. Finally, although
+methods in standardized testing environments. However, the          hyperparameter values were documented, the absence of abla-
+advent of sophisticated DL architectures, such as transformers,     tion studies and sensitivity analyses makes it difficult to fully
+has begun to shift the paradigm [29]. DL methods offer distinct     understand each model’s behavior and validate design choices.
+advantages over conventional forecasting methods. These mod-
+els can learn complex nonlinear relationships without explicit      B. Contributions
+feature engineering and adapt to dynamic changes by modeling           None of the existing research has developed a reliable DL-
+hierarchical structures. Unlike traditional methods that require    empowered time series forecasting framework for wireless
+manual pre-processing such as seasonal decomposition, DL            cellular network applications in general, nor specifically for
+models can process raw time series data directly while han-         EMF forecasting. The black-box nature of DL models makes
+dling multiple input variables and their interactions.              it difficult to interpret predictions or understand the underly-
+   DL methods are increasingly being adopted for EMF pattern        ing decision-making process, raising concerns in applications
+analysis and prediction due to their ability to handle complex,     where transparency and reliability are paramount. To this end,
+nonlinear relationships in the data. In [31], Kiouvrekis et al.     our contributions are listed as follows:
+employed hierarchical clustering to analyze EMF measure-               • We develop a novel DL-driven time series forecasting
+ments across 205 schools in Thessaly, Greece. The findings          solution, referred to as EMForecaster, to forecast EMF patterns
+reveal that EMF exposure patterns were independent of urban         considering both long-term and short-term time series, across
+population density in the 27 MHz–3 GHz range. Bakcan et             a variety of locations with a forecast horizon of up to 50 hours.
+al. integrated static electric field measurements with artificial   EMForecaster exploits several modern DL techniques such as
+neural networks (ANN) in [32] to predict EMF exposure               Reversible Instance Normalization (RevIN), which minimizes
+at unmeasured locations across a campus setting, validating         the impact of distribution shifts or non-stationarity in the EMF
+results against Information and Communication Technology            data, in addition to a patching and patch-embedding module.
+Agency (ICTA) and ICNIRP standards. Focusing on temporal            EMForecaster then applies the spatiotemporal backbone (STB)
+prediction, Pala et al. in [33] analyzed EMF dataset comprised      to the patch-embedded data where we employ a mixing oper-
+of 60 monthly mean values in the range of 1 Hz - 400 kHz            ation on the learned patch representations, enabling learning
+using the Wavecontrol SMP2 device, and demonstrated that            of hierarchical patterns at multiple scales.
+long short-term memory (LSTM) outperforms recurrent neural             • We augment the EMForecaster with a CP framework to
+network (RNN) and traditional statistical approaches. However,      ensure that the ground truth lies within a certain prediction in-
+the model was based on a very limited dataset for both training     terval with error rate α. The performance is measured in terms
+and testing, raising concerns about overfitting. Moreover, the      of the independent coverage (IC) of each individual forecast
+study did not consider fundamental time series parameters           point, the joint coverage (JC) of the forecast points across
+such as lookback window (how much historical data to use),          the forecasted window, and mean prediction interval width
+forecast horizon (how far ahead to predict), and rolling window     (MIW). Unlike traditional uncertainty quantification methods,
+stride (how to slide the prediction window through time).           which often depend on strong distributional assumptions, CP is
+Furthermore, the dataset’s frequency range was significantly        agnostic to the original data distribution, making it compatible
+low to encompass modern wireless networks.                          with any DL model and dataset.
+   Very recently, Nguyen et al. in [34] demonstrated the               • We propose the Trade-off Score (TOS)—a unified metric
+effectiveness of Transformers [35] over the core DL archi-          that evaluates the effectiveness of CP methods by considering
+tectures, including the multilayer perceptron (MLP), LSTM,          two key aspects: (1) how often the true values fall within the
+and convolutional neural networks (CNNs) for short-term EMF         predicted ranges (coverage) and (2) how wide these predicted
+forecasting using the data provided in [36]. The training data      ranges are (interval width). TOS quantifies how well a method
+was collected from real measurements taken in a city of             balances this fundamental trade-off. While wider prediction
+Ordu, Turkey [36], considering multi-step input and output          ranges are more likely to contain the true values, they provide
+sequences. Building upon the pioneering application of DL           less precise and thus less useful forecasts. A higher TOS
+to EMF time series forecasting in [34], we note that the            indicates better performance, as the true values fall within the
+framework is restricted to short-term prediction windows            prediction range without requiring excessively wide intervals.
+                                                                                                                                       3
+
+
+
+   • Our experiments, covering a wide variety of environments can be classified as: weak stationarity, which only considers
+and forecast horizons, display EMForecaster’s capabilities over the covariance of a time series, and strict stationarity, which
+the existing DL models. In point forecasting, EMForecaster assumes distributions remain invariant over time. While classi-
+demonstrates improvements of 53.97% over the Transformer cal models such as ARIMA [30] explicitly require stationarity
+architecture and 38.44% over the average of all baseline to maintain their statistical properties, DL has introduced
+models. When compared to the DLinear architecture, EM- new perspectives on handling non-stationary data [37]. Tradi-
+Forecaster maintains 8.01% gains. For conformal forecasting, tional approaches necessitate explicit transformation of non-
+EMForecaster provides an excellent balance between predic- stationary data through techniques such as differencing or
+tion interval coverage and width, as measured by the TOS. seasonal decomposition, whereas DL models may learn and
+This balance is comparable to DLinear’s performance while adapt to certain types of non-stationarity through hierarchi-
+showing marked improvements of 24.73% over the average cal feature learning capabilities. However, empirical evidence
+baseline and 49.17% over the Transformer architecture.          suggests that even for DL models, highly non-stationary distri-
+   • We conduct a comprehensive EMF data analysis by butions can lead to suboptimal performance when compared
+applying spectral decomposition, stationarity testing, and spa- to traditional models. Thus, characterizing the stationarity of
+tial correlation analysis on both short-term and long-term a time series can improve the forecasting quality [38]. One
+EMF exposure datasets. Stationarity is particularly crucial, standard method to test stationarity is the Augmented Dickey-
+which implies that time windows are reasonably independently Fuller (ADF) test, which examines the presence of unit roots
+and identically distributed (i.i.d.), therefore satisfying the in time series using an autoregressive model estimated through
+exchangeability condition necessary for conformal prediction ordinary least squares regression [39]:
+(see Section II.C for more details).                                                                   Xp
+                                                                          xt = c + w1 t + w2 xt−1 +        φi ∆xt−i + εt    (1)
+C. Paper Organization                                                                                  i=1
+
+   The remainder of this paper is organized as follows. Sec- where xt is the time series value at time t, c is the estimated
+tion II introduces fundamental concepts in time series fore- drift constant, w1 is the estimated time trend coefficient
+casting. Section IV presents our proposed DL model, EM- capturing deterministic trends, w2 is the estimated process root
+Forecaster, followed by conformal prediction for uncertainty determining persistence, φi are the estimated autoregressive
+quantification in Section V. Section VI details the datasets, coefficients capturing short-term dynamics, ∆xt−i represents
+experimental setup, and comprehensive data analysis. Sec- lagged differences (xt−i − xt−i−1 ), and εt is white noise
+tion VII presents the baseline models, results, and discussion. with zero mean and constant variance. The test evaluates the
+Finally, Section VIII concludes the paper.                      hypothesis H0 : w2 = 1 (non-stationary) against Ha : w2 < 1
+                                                                (stationary) with test statistic [39]:
+   II. F UNDAMENTALS OF T IME S ERIES F ORECASTING                                                     ŵ2 − 1
+                                                                                              ADF =                                   (2)
+   In this section, we discuss the fundamental concepts related                                        SE(ŵ2 )
+to time series forecasting, such as stationarity and periodicity where ŵ is the estimated value of w and SE(ŵ ) is its stan-
+                                                                                   2                           2            2
+as well as the concepts related to building trustworthy fore- dard error measuring estimation uncertainty. A more negative
+casting such as exchangeability and conformal prediction.                test statistic provides stronger evidence for stationarity, with
+                                                                         the additional terms in the regression controlling for trends
+A. General Definitions                                                   and autocorrelation to ensure robust testing. In our analysis
+   Let (xt )Tt=1 be a time series of total length T . Given a provided in Figure 5, ADF testing reveals distinct stationarity
+subsequence (or window) x = (xt )K+L      t=K with starting index
+                                                                         characteristics among different EMF datasets.
+K and sequence length L, the goal of time series forecasting
+                                          K+L+O
+is to predict its continuation y = (xt )t=L+K+1         , where O is the C. Conformal Prediction and Exchangeability in Time Series
+length of the forecast horizon. We will typically view x ∈ RL               The goal of CP is to provide a prediction region, Γα , for
+and y ∈ RO as vectors. When preprocessing the initial time a given significance level (or error rate) α ∈ (0, 1), ensuring
+series (xt )Tt=1 , we use the sliding window technique, which that the ground truth falls within this region with a probability
+                                    L+1
+samples windows (xt )L                                 T
+                         t=1 , (xt )t=2 , . . . , (xt )t=L−T in which    of at least (1 − α). This framework’s key advantage lies
+we “slide" the starting index K by 1, and sample windows of in its ability to produce valid uncertainty estimates for any
+length L at each index. In general, this forms our dataset, while black-box predictor, making it particularly valuable in domains
+keeping training, validation, and test sets temporally separated, where reliable uncertainty quantification is crucial [40], [41].
+i.e., they consist of mutually exclusive regions of the sub- CP enables constructing prediction intervals with guaranteed
+sequence. Large values of O represents long-term forecasting finite-sample coverage under minimal assumptions on the data
+horizon and vice versa.                                                  distribution, requiring only exchangeability of the data.
+                                                                        Exchangeability is a key statistical property where the
+B. Stationarity of Time Series                                       order of time observations does not affect their joint probabil-
+   Stationarity is an invariant property where statistical proper-   ity—similar to how shuffling a well-mixed deck of cards does
+ties of a time series remain consistent over time. Stationarity      not change the probability of drawing any particular sequence.
+                                                                                                                                  4
+
+
+
+This property underpins CP’s theoretical guarantees, but poses      where K is the number of hidden layers, and σout is an acti-
+challenges for time series analysis. Time series data inherently    vation function appropriate for the task, for example, softmax
+violates exchangeability since future observations can depend       for time series classification or the identity function for time
+on past states. In wireless networks, for instance, network         series forecasting. By stacking multiple layers and introducing
+utilization at time t can depend on its state at t− 1. To address   nonlinearity, MLPs are capable of approximating complex
+this, several adaptations have been proposed, notably in [41],      functions, making them widely applicable in various machine
+where the strict exchangeability assumption is relaxed through      learning and time series forecasting contexts.
+locally exchangeable windows. This approach preserves CP’s
+validity while acknowledging the temporal nature of the data        B. Convolutional Neural Network (CNN)
+by treating similar historical patterns as locally exchangeable
+                                                                       A 1D Convolutional Neural Network (CNN) is a type of
+within defined contexts.
+                                                                    neural network designed to process sequential data, such as
+                                                                    time series or one-dimensional signals, by learning spatial or
+D. Fast-Fourier Transform and Periodicity                           temporal hierarchies through convolutional operations [57]–
+   The Fast Fourier Transform (FFT) decomposes complex              [59]. In a 1D CNN, the input signal x ∈ RL is convolved
+temporal patterns into their constituent frequency components,      with a set of learnable filters (or kernels), producing feature
+enabling efficient characterization of cyclical behaviors within    maps that capture local patterns. The output of the j th filter
+the data [42]. Mathematically, the FFT efficiently computes         in layer k is given by:
+the Discrete Fourier Transform (DFT), which decomposes a                              Mk
+                                                                                                                              !
+time series x = (xt )Tt=1 into its frequency components by:              (k)                (k)                           (k)
+                                                                                      X
+                                                                                                     (k−1)
+                                                                       hj [n] = σ         wj [m]h          [n − m + 1] + bj     ,
+                T
+                X                                                                    m=1
+         Xk =         xt e−2πikt/T ,   k = 0, . . . , T − 1   (3)          (k)                           (k)
+                                                                    where wj is the filter of size Mk , bj is the bias term, σ is a
+                t=1
+                                                                non-linear activation function, and n indexes the position in the
+where the amplitude |Xk | reveals the dominant frequency com- sequence. The feature maps from one layer are passed to the
+ponents (cyclical patterns) in the time series. By transforming next, allowing the network to progressively learn higher-level
+time-domain signals into the frequency domain, FFT analysis abstractions. At the output layer, these learned features can be
+reveals both the presence and strength of periodic patterns. fed into a fully connected layer or another downstream task.
+This spectral decomposition proves particularly valuable in The use of convolutional layers makes 1D CNNs particularly
+scenarios where multiple overlapping cycles may exist.          effective at capturing local dependencies in sequential data
+                                                                while reducing the number of parameters compared to fully
+  III. S TATE - OF - THE -A RT DL M ODELS FOR T IME S ERIES     connected architectures.
+                    F ORECASTING : A R EVIEW
+  In this section, we provide a review of existing DL models        C. Long-Short Term Memory (LSTM) Networks
+for time-series forecasting and summarized their benefits and          The Long Short-Term Memory (LSTM) network is a spe-
+drawbacks in Table 1. The described DL models have been
+                                                                    cialized recurrent neural network (RNN) designed to model
+applied for a variety of wireless applications to date including
+                                                                    long-term dependencies in sequential data by maintaining a
+EMF prediction [31]–[34], network traffic prediction [43]–
+                                                                    memory cell ct at each time step [60]–[62]. This structure
+[49], channel prediction [49], [50], and network quality-of-
+                                                                    mitigates vanishing and exploding gradient problems, making
+service (QoS) prediction [51], [52].                                LSTMs effective for univariate time series forecasting and
+                                                                    classification. At each time step t, a hidden state at ∈ Rd
+A. Multilayer Perceptron (MLP)                                      serves as a summary of the information processed by the
+   A Multilayer Perceptron (MLP) is a type of feedforward           model up to time t where d is the hidden state dimension. The
+neural network consisting of an input layer, one or more            goal of at is to capture both short-term patterns and contextual
+hidden layers, and an output layer, where each layer is             signals needed for immediate predictions. The memory cell
+fully connected to the next. The MLP can model complex,             ct ∈ Rd , on the other hand, provides a more stable, long-
+non-linear relationships by applying a non-linear activation        term storage, selectively preserving information that might be
+function σ at each node in the hidden and output layers. Given      important for future time steps. Together, the hidden state and
+an input time series x ∈ RL , the transformation at the k-th        memory cell allow the model to balance between remembering
+hidden layer is defined as                                          essential past information and responding to new inputs. Each
+                                                                  gate (update, forget, and output) produces a vector Γ ∈ Rd
+               h(k) = σ W(k) h(k−1) + b(k) ,                        that modulates the flow of information, ensuring that the model
+                                                                    learns to focus on relevant parts of the sequence while discard-
+where each W(k) is a learnable weight matrix and b(k) is a          ing irrelevant or redundant details. This formulation enables
+learnable bias vector for layer k, with h(0) = x. The output        the LSTM to handle both short-term dependencies (through at )
+layer computes the predicted forecast ŷ ∈ RO as:                   and long-term dependencies (through ct ) effectively, which is
+                                                                    crucial for univariate time series forecasting.
+                                             
+            ŷ = σout W(K+1) h(K) + b(K+1) ,
+                                                                                                                                               5
+
+
+
+               TABLE I: Comparison of Deep Learning Models for Time Series Forecasting in Wireless Networks
+
+  Model             Pros                                                          Cons
+  MLP      [31],    Simple architecture; Fewer parameters; Fast training/in-      Limited temporal modeling; Poor with long-range depen-
+  [32],    [34],    ference; Low computational cost; Adaptable to different       dencies; Requires feature engineering; Overfits on complex
+  [43], [44]        inputs                                                        EMF patterns; Cannot capture periodic patterns
+  CNN [34],         Captures local patterns effectively; Efficient parameter      Limited receptive field; Issues with irregular sampling;
+  [44],    [49],    sharing; Detects signal hierarchies; Noise-robust; Parallel   Weak global context modeling; Fixed kernel limitations;
+  [53], [54]        processing                                                    Requires careful design
+  LSTM [33],        Designed for long-term dependencies; Memory cell pre-         Sequential processing limits parallelization; Computation-
+  [34],    [44],    serves patterns; Effective gating mechanisms; Handles         ally expensive for long sequences; Gradient issues; Many
+  [45],    [48],    variable sequences; Models complex dynamics                   parameters; Difficult interpretation
+  [50], [52]
+  Transformer       Models dependencies at any distance; Parallel computation;    Quadratic complexity; High memory usage; Requires po-
+  [34],    [35],    Global context modeling; Multi-head attention; Scales to      sitional encoding; No inherent sequential understanding;
+  [46], [51]        long sequences                                                Weak with fine-grained patterns
+  PatchTST          Captures semantic information through patches; Channel        Sensitive to patch parameters; May lose fine-grained de-
+  [47], [55]        independence reduces overfitting; Efficient multi-channel     tails; Parameter tuning challenges; Higher complexity than
+                    processing; Better noise handling; Superior time series       linear models; More complex implementation
+                    performance
+  DLinear [47],     Effective seasonal-trend decomposition; Computationally       Limited non-linear modeling; Fixed decomposition con-
+  [56]              efficient; Outperforms many Transformer models; Resis-        straints; Lower expressiveness; Critical hyperparameter
+                    tant to overfitting; Simpler architecture                     selection; Struggles with non-stationary data
+  EMForecaster Patching with spatiotemporal mixing operations; Enhanced           More complex architectural design; Requires deeper under-
+  (Proposed)   feature extraction with reversible normalization; Superior         standing of the model; More challenging initial implemen-
+               performance across diverse datasets; Balanced prediction           tation; Requires adequate volume of data to generalize
+               intervals for conformal prediction; Effective for both
+               short/long-term forecasting; Low computational cost
+
+
+
+  Candidate memory cell and gates. The LSTM computes                     and new hidden state (activation) are computed as:
+a candidate memory cell c̃t as follows:
+                                                                                             ct = Γu ⊙ c̃t + Γf ⊙ ct−1                    (7)
+                   c̃t = tanh (Wc [at−1 , xt ] + bc )              (1)                       at = Γo ⊙ tanh (ct )                         (8)
+                            d+1
+Here, [at−1 , xt ] ∈ R      denotes the concatenation of the Here, ⊙ denotes element-wise multiplication. Given a time se-
+previous hidden state at−1 and the current scalar input xt . ries x = (xt )L , we first obtain the entire sequence of hidden
+                                                                             t=1
+The weight matrix Wc ∈ Rd×(d+1) maps the concatenated states {a1 , a2 , . . . , aL } recursively. A common approach is to
+vector to the hidden size d, and bc ∈ Rd is the bias vector.   use the final hidden state:
+  The gates are computed as:
+  • Update Gate: Controls how much of the candidate
+                                                                                      afinal = aL ∈ Rd                    (9)
+     memory cell to incorporate into the current memory cell. This representation is then passed through a fully connected
+                    Γ = σ (W [a , x ] + b )
+                        u          u   t−1   t       u     (4) layer to generate the forecast:
+                                                                                                      T
+    where Wu ∈ R        d×(d+1)
+                           and bu ∈ R .          d                                              ŷ = wout afinal + bout                  (10)
+  • Forget Gate: Determines how much of the previous                     where wout ∈ Rd and bout ∈ R produce a scalar output ŷ ∈ R
+    memory cell to retain.                                               for the one-step-ahead forecast. For multi-step forecasting in
+                      Γf = σ (Wf [at−1 , xt ] + bf )               (5)   the univariate case, we can either: (1) use a single output neu-
+                                                                         ron and apply the model recursively, feeding each prediction
+    where Wf ∈ Rd×(d+1) and bf ∈ Rd .                                    back as input; or (2) use multiple output neurons to directly
+  • Output Gate: Controls the prominence of the new acti-                predict the entire forecast horizon:
+    vation.
+                                                                                                ŷ = Wout afinal + bout                  (11)
+                       Γo = σ (Wo [at−1 , xt ] + bo )              (6)                      O×d                  O
+                                                                         where Wout ∈ R       and bout ∈ R produce an output ŷ ∈
+   where Wo ∈ Rd×(d+1) and bo ∈ Rd .                                     RO , with O being the length of the forecast horizon.
+  Memory and activation updates. The memory cell update
+                                                                         D. The Transformer
+                                                                            The Transformer architecture. The Transformer is a ver-
+                                                                         satile model architecture that uses self-attention mechanisms
+                                                                                                                                         6
+
+
+
+to capture dependencies across all time steps in a sequence, allowing multiple attention mechanisms to operate in parallel:
+regardless of their temporal distance [35]. This makes it par-
+                                                                          MultiHead(Z) = concat(H1 , H2 , . . . , Hh )WO ,             (18)
+ticularly suitable for time series forecasting, where both short-
+term and long-term patterns can be critical. Unlike recurrent where h is the number of attention heads, Hi ∈ RL×dh is the
+models such as LSTMs, which process sequences step-by- output of the i-th head, dh = d/h is the dimensionality of
+step, the Transformer architecture processes the entire input each head, and WO ∈ Rd×d is a learned projection matrix.
+sequence in parallel, enabling direct interactions between all Each attention head Hi is computed independently:
+positions through its self-attention mechanism. In this section,                                          (i)           (i)    (i)
+we focus on the encoder-only Transformer architecture for                       Hi = Attention(ZWQ , ZWK , ZWV ),                      (19)
+univariate time series forecasting.                                             (i)     (i)      (i)
+                                                                    where WQ , WK , WV ∈ Rd×dh are the learned projection
+   Input and positional encoding. For a univariate time series
+                                                                    matrices specific to the i-th head.
+with input sequence x ∈ RL , where L is the input sequence
+                                                                       Following multi-head attention, a position-wise feedforward
+length, we first project each scalar value to the model’s hidden
+                                                                    network   (FFN) is applied independently at each time step:
+dimension using a learned projection matrix Win ∈ Rd×1 .
+Since the Transformer lacks an inherent notion of temporal                        FFN(zt ) = W2 (σ(W1 zt + b1 )) + b2 ,                (20)
+order, a positional encoding vector pt = (pt,1 , . . . , pt,d )T ∈
+Rd is then added to each projected value, with each entry where W1 ∈ R
+                                                                                         dff ×d
+                                                                                                , W2 ∈ Rd×dff , b1 ∈ Rdff , b2 ∈ Rd ,
+defined by:                                                         and  dff is the   hidden    dimension    of the FFN. The Transformer
+                       (                                            encoder   block    also   includes  layer   normalization and residual
+                         cos(t/100002i/d)       if i is even        connections:
+              pt,i =                                           (12)
+                         sin(t/100002(i−1)/d) if i is odd                          Z′ = LayerNorm(Z + MultiHead(Z)),                   (21)
+The full projection transformation for each time point t is                         ′′                     ′
+                                                                                  Z = LayerNorm(Z + FFN(Z )).               ′
+                                                                                                                                       (22)
+given by:
+                                                                       Forecasting with Transformers. For univariate time se-
+                             zt = Win xt + pt ,                (13) ries forecasting with forecast horizon O, the final hidden
+                                                                    representations Zfinal = [z′′1 , z′′2 , . . . , z′′L ]T ∈ RL×d from the
+This produces an initial sequence representation Z =
+                                                                    last encoder block capture both local and global temporal
+[z1 , z2 , . . . , zL ]T ∈ RL×d .
+                                                                    dependencies across the input sequence. To generate the
+   The self-attention mechanism. The core of the Trans-
+                                                                    forecast sequence, we use all time points by first flattening
+former encoder is the self-attention mechanism, which allows
+                                                                    the final hidden representations and then applying a linear
+each time step to attend to all other time steps in the sequence.
+                                                                    transformation:
+For each embedded input zt , the model computes three vectors:
+the query qt , key kt , and value vt :                                                    zflat = flatten(Zfinal ) ∈ RLd               (23)
+            qt = WQ zt , kt = WK zt , vt = WV zt ,             (14)                          ŷ = zflat Wout + bout ,                  (24)
+                                                                                      Ld×O
+where WQ , WK , WV ∈ Rd×d are learned projection ma- where Wout ∈ R                           and bout ∈ RO . This produces
+trices. The attention score between time steps t and s is        the  forecast sequence   ŷ =   (ŷ1 , . . . , ŷO ]T )T ∈ RO , which
+computed as the scaled dot product:                              represents  the  predicted  values    for the next O time steps
+                                                                 following  the input sequence.
+                                     qTt ks
+                               αts = √      .               (15)
+                                         d
+                                                                 E. PatchTST
+   These scores are normalized across all time steps using the
+                                                                    Patching. Time series forecasting attempts to model the
+softmax function:
+                                                 T T           relationships between data points from different time steps. A
+                                                 qt K            single time  point does not equivocate to the level of semantic
+           αt1 , αt2 , . . . , αtL = softmax      √       , (16)
+                                                     d           meaning of words within a sentence, similar to how individual
+where K = [k1 , k2 , . . . , kL ]T ∈ RL×d . The output of the letters do not carry high semantic information by themselves.
+attention mechanism for time step t is the weighted sum:         In contrast, subseries-level patches enhances the model and
+                                                                 captures higher semantic information, similar to modeling the
+                                              L
+                                             X                   relationship of words or subwords in a sentence [55]. However,
+               Attention(qt , K, V) =            αts vs ,   (17) most Transformer-based methods for time series do not rely on
+                                             s=1
+                                                                 patching and patch-wise attention, and instead treat individual
+                                   T     L×d
+where V = [v1 , v2 , . . . , vL ] ∈ R         .                  time points as tokens [63]–[69]. Instead of using individual
+   Encoder block design. The Transformer encoder consists time points as tokens, PatchTST treats patches as tokens to be
+of N identical blocks stacked sequentially. Each encoder block fed into the standard Transformer architecture which greatly
+contains two main components: a multi-head self-attention improves forecasting performance [35], [55].
+layer and a position-wise feed-forward network, both wrapped
+with residual connections and layer normalization. The multi-
+head attention component enhances the model’s capacity by
+                                                                                                                                          7
+
+
+
+F. DLinear                                                        δ > 0, where xt is replaced with a linear interpolation of
+                                                                                                                                   T
+   DLinear is linear neural network that borrows ideas from its neighbors, xt−1 and xt+1 . We then partition (xt )t=1 into
+statistical time series modelling, and applies seasonal-trend training, validation, and test datasets. We obtain the mean and
+decomposition to the input time series x before processing standard deviation from the training set, and compute z−score
+it through two distinct linear transformations [56]. While to normalize the training, validation, and test datasets. Next,
+Transformer-based methods have been the most prevalent we apply the sliding window method with a stride of 1, to
+architecture for time series forecasting, they can often struggle obtain window pairs of size L and O, representing the input
+with the temporal information loss due to their permutation- and target, respectively. Thus, we obtain ourLdataset of n input-
+                                                                                                n
+invariant self-attention mechanism. DLinear, however, has output pairs, {(xi , yi )}i=1 where          O
+                                                                                                               xi ∈ R is the lookback
+demonstrated superior performance over many state-of-the- window (input), and yi ∈ R is its continuation (target), for
+art Transformer-based models across standardized benchmarks, any sequence i.
+questioning of the reliability of Transformer-based approaches
+and highlighting the effectiveness of more simpler deep learn- B. Reversible Instance Normalization (RevIN)
+ing approaches for time series forecasting. The method for           We first apply RevIN to the input time series window x
+DLinear is as follows. Given a time series x, we first pad x before feeding it into any temporal modules [70]. RevIN
+with m values on both sides of the series using its first and has been proven to be effective for reducing the impact
+last values, extending its length to L + 2m. We then define of distribution shifts and non-stationarity in time series by
+the moving average µt as:                                         using a symmetric structure to adjust and restore statistical
+                                 1
+                                       t+m
+                                       X                          information, leading to enhanced performance forecasting [70].
+                       µt =                 xk               (25) Given a window x ∈ RL , we first normalize by:
+                             2m + 1
+                                     k=t−m                                                                      x ⊖µ 
+                                                                                  x(r) = RevIN(x) = γ                     ⊕ δ,          (27)
+for each 0 ≤ t ≤ L, where m ∈ N is a hyperparameter.                                                                σ
+The local averaging window m smooths the input time se- where γ, δ ∈ R are learnable affine parameters, and µ =
+ries to form (µt )L   t=1 , which in practice should be tuned to
+                                                                                               q
+                                                                   1 PL                               1 PL                 2
+                                                                  L     i=1 x i  and    σ   =      L−1       i=1 (xi − µ) are the mean
+balance trend detection and noise reduction. To obtain the                                                                                T
+seasonal component we subtract the mean at each timestep, and standard deviation, respectively of x = (x1 , . . . , xL ) .
+i.e. xseason = (xt − µt )L                                        Here, ⊕ and ⊖ denote element-wise scalar-vector addition and
+                            t=1 , whereas the trend component is
+simply the moving average itself xtrend = (µt )t=1 . Viewing subtraction, respectively,
+                                                    L                                             e.g., v ⊕α = (v1 + α, · · · , vk + α)T
+                                                                                     k
+both xseason , xtrend ∈ RL×M as matrices with L time steps and for any v ∈ R and α ∈ R, and similarly for ⊖. Once the
+M channels, we apply the transformation:                          candidate forecast, ŷr , is computed—the output of the spa-
+                                                                  tiotemporal backbone defined in Section IV-D—we perform
+                     ŷ = W1 xtrend + W2 xseason             (26) the inverse operation (RevIN−1 ) of Equation (27) by adding
+                                                                  back the mean and multiplying the standard deviation into the
+where W1 , W2 ∈ RO×L are learnable matrices and ŷ ∈
+   O×M                                                            channel output:
+R         is the forecast. Note that operations from Equations
+(25)−(26) are both linear, thus the transformation ŷ = fθ (x)                                                  ŷ(r) ⊖ δ 
+                                                                                             −1     (r)
+is linear where fθ is the network, making it a unique case                    ŷ =  RevIN       (ŷ     ) =  σ               ⊕ µ,       (28)
+                                                                                                                     γ
+among neural networks.
+                                                                  where δ and γ are the learnable affine parameters, and µ and
+                                                                  σ are the mean and standard deviation of x from Equation
+  IV. EMF ORECASTER : P ROPOSED DL-E MPOWERED EMF                 (27). Note that: RevIN ◦ RevIN−1 = RevIN−1 ◦ RevIN = I,
+                 F ORECASTING A RCHITECTURE                       where I is the identity function.
+   Given a univariate time series representing EMF exposure
+over time, we detail the pre-processing and the architecture
+                                                                  C. Patching and Embedding
+of the proposed EMForecaster, shown in Figure ??. EMFore-
+caster incorporates RevIN, hierarchical patching, and a mixing       Inspired from the PatchTST and Vision Transformer (ViT)
+operation to process temporal patterns at multiple scales.        methods    [55], [71], we consider a patching mechanism along
+By decomposing the input signal into localized patches, the       with  a transformer     encoder backbone. Given the demonstrated
+architecture can efficiently capture both fine-grained temporal   effectiveness    of  patching   in time series forecasting compared
+dynamics and long-range dependencies, enabling effective          to non-patching      methods    [63], [72], we customize this mech-
+modeling compared to traditional approaches that process the      anism   for our   architecture.    After passing the input time series
+                                                                                   (r)
+entire sequence at once. In following subsections, we describe    x  to  obtain   x      =  RevIN(x),       we apply a patching module
+each component of the EMForecaster following the sequence         to  split up   the   sequence     into   equally-sized    contiguous sub-
+of the pipeline shown in Figure ??.                               sequences.     Given    a pre-determined        patch dimension   P , and
+                                                                  patch stride S—similar to a convolutional kernel—we obtain
+                                                                  N = ⌊ L−P S ⌋ + 1 patches in total:
+A. EMF Time Series Preprocessing
+   Consider a time series x = (xt )T , where xt ∈ R, ∀t.                                    x(p) = Patcher(x(r) ),                      (29)
+                                        t=1
+To eliminate outliers, we set a carefully selected threshold
+                                                                                                                                 8
+
+
+
+where x(p) ∈ RN ×P . Before applying patching, we pad x(r)          We provide the patch-embedded time series x(d) ∈ RN ×D
+with zeros at the end of the time series to ensure there are      as an input to STB composed of K blocks:
+enough positions to extract all N complete patches of size P .                                                     
+After patching, we perform patch embedding defined by:               x(b) = STB(x(d) ) = Block(K) ◦ · · · ◦ Block(1) (x(d) ).
+                                                                                                                           (35)
+        x(d) = PatchEmbed(x(p) )                           (30)
+                     (p)         (p)            (p)               where the lth block is modeled as:
+             = [Wd (x1 )    Wd (x2 ) · · · Wd (xN )]T      (31)
+                                                                       Block(l) (u) = u +fθ(l) (u) + gφ(l) u +fθ(l) (u) .
+                                                                                                                       
+             = x(p) WTd ,                                  (32)                                                               (36)
+
+where xi ∈ RP is the ith row of x(p) , x(d) ∈ RN ×D is the The above is the explicit form of composing fθ(l) and gφ(l)
+         (p)
+
+resultant embedding, and Wd ∈ RD×P is a learnable weight with two residual connections [74], which can be written
+matrix which embeds each patch of size P to a (typically equivalently as follows:
+larger) dimension of size D, which we refer to as the patch                                      u′ = u +fθ(l) (u),            (37)
+embedding dimension. This is in contrast to several other                                    (l)       ′          ′
+                                                                                     Block (x) = u +gφ(l) (u ).                (38)
+embedding mechanisms found in other DL time series models,
+which may apply an embedding along the sequence dimension where, fθ(l) “mixes" the temporal dimension N and gφ(l)
+with x(d) = Wd x(p) with Wd ∈ RD×N . The patch-wise “mixes" the embedding dimension D.
+embedding approach learns local temporal patterns while               Applying the STB to patch-embedded data represents a
+maintaining parameter efficiency, as the embedding weights novel fusion where the mixer operates on learned patch repre-
+are shared across all patches and independent of the sequence sentations rather than raw temporal slices, enabling the capture
+length. Selecting an appropriate patch dimension P and patch of hierarchical patterns at multiple scales. The combination of
+embedding dimension D for the task is critical, as P controls patch embeddings and mixing operations allows the model
+the temporal receptive field of local pattern learning, while D to learn relationships between these higher-level temporal
+determines the richness of the learned representations and the abstractions while maintaining the architectural simplicity of
+model’s capacity to capture complex temporal behavior.             MLP-based mixing. We then pass the output of the STB
+                                                                   through a nonlinear activation σ and a layer normalization
+D. Spatiotemporal Backbone (STB)                                   module [75], i.e., x(a) = LayerNorm(σ(x(b) )), and flatten x(a)
+                                                                   to x(f ) = Flatten(x(a) ), where x(f ) ∈ R(N D) , in which we
+   MLPMixer, a model proposed initially for computer vision,
+                                                                   obtain the candidate forecast by:
+processes information through two distinct MLP operations:
+one that mixes information across tokens and another that                               ŷ(r) = Head(x(f ) ) = Whead x(f ) ,   (39)
+mixes features within each token [73]. MLPMixer demon-                              (f )
+                                                                         where x = Flatten(LayerNorm(σ(x ))),       (b)
+                                                                                                                               (40)
+strated that MLP-based architectures could achieve state-of-
+the-art performance in computer vision, even when compared where Whead ∈ RO×(N D) is a learnable weight matrix, and
+to several modern Transformer variants [71], challenging the ŷ(r) ∈ RO is the candidate forecast, which is refined to obtain
+fact that convolutions or self-attention mechanisms are nec- the final forecast by ŷ = RevIN−1 (ŷ(r) ) given by (28).
+essary for visual processing. TSMixer adapts the MLPMixer
+architecture for time series by utilizing two distinct MLP oper-      V. EMF ORECASTER WITH C ONFORMAL P REDICTION
+ations per block: one that mixes information across temporal
+                                                                      CP is a powerful framework for uncertainty quantification
+locations and another that mixes features within each time step.
+                                                                   that provides rigorous statistical guarantees [76]. The goal
+For a layer l, the temporal MLP fθ(l) : RN ×D → RN ×D is
+                                                                   of CP is to provide a prediction region, Γα , for a given
+defined as:
+                                                                   significance level (or error rate) α ∈ (0, 1), ensuring that the
+                                                
+                fθ(l) (u) = Wθ(l) σ(Wθ(l) u) ,               (33) true outcome falls within this region with a probability of at
+                               2           1
+                                                                   least (1 − α). Most CP approaches rely on an inductive ap-
+for any u ∈ RN ×D , where Wθ(l) ∈ RDh ×N and Wθ(l) ∈ proach, where predictions are generated using a combination
+                                    1                      2
+                                                      (l)
+RN ×Dh are learnable matrices with parameters θ1 and θ2
+                                                               (l) of an underlying model f and an additional calibration set—a
+respectively, σ is a nonlinearity (e.g., ReLU), and Dh is the technique referred to as inductive conformal prediction (ICP)
+hidden dimension of the MLP. Similarly, the patch MLP gφ(l) : [77], [78]. Rather than providing point predictions, such as a
+RN ×D → RN ×D is defined as:                                       single numerical value in regression, models calibrated with
+                                                T                ICP generate a continuous interval in which ground truth is
+                                              T
+             gφ(l) (u) = Wφ(l) (σ(Wφ(l) u ) ,                (34) theoretically guaranteed to be contained with probability 1−α.
+                               2          1
+                                                                      In this section, we first describe CP in the context of
+for any x ∈ RN ×D , where Wφ(l) ∈ RDh ×D and Wφ(l) ∈ regression with functions of the form f : RL → R. We
+                                                           2
+
+RD×Dh are learnable matrices with parameters φ1 and φ2 , then discuss the             extension of CP to regression functions of
+                                                     (l)      (l)
+                                                                                   L
+respectively. The hidden dimension Dh and nonlinearity σ are       the form  f : R   →    RO to predict multiple future time points
+the same as in the temporal MLP.                                   simultaneously. Next, we discuss the evaluation metrics and
+                                                                   the proposed metric referred to as Trade-off Score (TOS).
+                                                                                                                                          9
+
+
+
+A. CP: Single Time-Step Forecast                                     Theorem 1 (Vovk, Gammerman, and Saunders [79]): Sup-
+                                                                             α                                                   α
+    While CP has been widely studied, its application to time pose Γ is defined as in Equation (43), then Γ is a conformal
+series forecasting was limited due to the exchangeability predictor and Property (1) is satisfied.
+condition which requires that any reordering of the dataset
+is equiprobable.                                                 B. CP: Multiple Time-Step Forecast
+    Definition 1 (Exchangeability): Given a dataset with n           In univariate time series forecasting with horizon O > 1
+observations D = {(x(i) , y (i) )}ni=1 ⊆ RT × R, we say that it and underlying model f : RL → RO , our goal is to generate
+is exchangeable if any of its n! permutations are equiproba- prediction intervals for each future time point. Specifically,
+ble. Note that independent and identically distributed (i.i.d.) for a model that produces predictions f (x(n+1) ) = ŷ =
+observations satisfy exchangeability.                            (ŷ1 , . . . , ŷO )T , we must construct intervals as follows:
+Given the exchangeability, the trustworthiness or reliability of
+                                                                                        (n+1)           (n+1)
+a conformal predictor is described by the conformal coverage                        [ŷt      − ε̂t , ŷt        + ε̂t ], 1 ≤ t ≤ O.
+guarantee defined below.
+                                                                 For any new observation (x(n+1) , y(n+1) ) where y(n+1) =
+    Property 1 (Conformal coverage guarantee): Under the ex-        (n+1)                (n+1) T
+                                                                 (y1          , . . . , yO      ) , and any time step 1 ≤ t ≤ O,
+changeability assumption, any conformal predictor will return
+                         α (i)                                   these intervals should satisfy the following coverage guarantee
+the prediction region Γ (x ) such that the probability of error
+                                                                 similar to Property (1):
+y (l+1) ∈
+        / Γα (x(l+1) ) is not greater than α, that is:
+                                                                             (n+1)            (n+1)            (n+1)          
+              P[y (l+1) ∈ Γα (x(l+1) ) | D] ≥ 1 − α.        (41)          P yt            ∈ [ŷt      − ε̂t , ŷt       + ε̂t ] ≥ 1 − α (44)
+
+Note that the exchangeability assumptions and validity prop-             For any example (x(i) , y(i) ), the nonconformity score can be
+erties are distribution-free; that is, there are no required distri-     generalized to:
+butional assumptions on the underlying data D, and applies to
+                                                                                          h                                        i
+                                                                                                                               (i)
+                                                                                     Ri = |y1(i) − ŷ1(i) |, . . . , |yO
+                                                                                                                       (i)
+                                                                                                                           − ŷO |   (45)
+any underlying predictive model so long as the exchangeability
+assumption is satisfied on D.                                            In [41], the authors indicate that the only restriction needed
+   Time series data, however, exhibits temporal dependencies,            is that the underlying model must map to all O predictions
+which inherently violating the exchangeability condition in              simultaneously, rather than recursively, such as in Bayesian
+most scenarios. As a result, directly applying CP to forecast            forecasting methods. Given this constraint, as all O pre-
+intervals in time series data may not provide theoretical                dicted values are obtained from the same representation, we
+guarantees. Recent advancements have demonstrated that the               employ a Bonferroni correction when obtaining the critical
+exchangeability assumption can be relaxed through problem                nonconformity scores, which are obtained by considering the
+reframing this to the exchangeability of windows, allowing               ⌈(m+1)(1−α/O)⌉-th smallest residuals ε̂1 , . . . , ε̂O from each
+CP to be effectively applied to time series tasks [40], [41].            score distribution. By defining:
+   The inductive variant of CP divides the dataset into two
+subsets: a proper training set and calibration set, such that                              Γα
+                                                                                            t (ŷt ) = [ŷt − ε̂t , ŷt + ε̂t ]        (46)
+D = Dtrain ∪ Dcal . Denote n = | D | and m = | Dcal |. The               for all 1 ≤ t ≤ O, we obtain our valid conformal predictor.
+training set is used to fit the underlying model f , while the             Theorem 2: Let D = {(x(i) , y(i) )}ni=1 be the dataset of
+calibration set is utilized to compute the nonconformity scores          exchangeable time series windows, where y(i) ∈ RO is the
+η(D, (x(i) , y (i) )) for all (x(i) , y (i) ) ∈ D cal , which measures   continuation of time series window x(i) ∈ RL , for every 1 ≤
+the distribution errors on the underlying model. CP guarantees           i ≤ n, generated from the same underlying distribution. Let
+validity for any choice of nonconformity score, even random              f : RL → RO be a forecasting model which maps to all
+ones, but in regression settings, a commonly used score is               forecasted values simulateneously. Then for any α ∈ (0, 1),
+defined as:                                                              using the method in Equation (46) we have that:
+         Ri = η(D, (x(i) , y (i) )) = d f (x(i) | D), y (i) ,
+                                                              
+                                                                  (42)              P[yt ∈ Γα
+                                                                                            t (ŷt ), for 1 ≤ t ≤ O] ≥ 1 − α           (47)
+where d : R × R → R is a distance metric. While the
+choice of d is flexible, it should reflect the problem’s ob-             C. Evaluation Metrics
+jectives with respect to the dataset and task. The residuals                For a set of predictions ŷ1 , . . . , ŷn with corresponding
+{Ri }mi=1 , computed from the calibration set, form an empirical         target sequences y1 , . . . , yn , the independent coverage (IC)
+distribution. The critical nonconformity score, ǫ̂, is selected          and joint coverage (JC) are defined by:
+as the (1 − α)-quantile of this distribution. To account for                                       n    O
+finite-sample effects, a correction is applied by considering                               1 XX
+                                                                                      IC =             1[yt(i) ∈ Γαt (ŷt(i) )]     (48)
+the ⌈(m + 1)(1 − α)⌉-th smallest residual. For any new input                               nO
+                                                                                               i=1 t=1
+x(n+1) , the prediction interval is defined by:                                               n
+                                                                                                   (O                        )
+                                                                                           1X
+                                                                                                 1
+                                                                                                     ^ (i)
+                                                                                                                  α (i)
+            Γα (x(n+1) ) = [ŷ (n+1) − ǫ̂, ŷ (n+1) + ǫ̂],       (43)                JC =                yt ∈ Γt (ŷt )             (49)
+                                                                                           n i=1     t=1
+where ŷ (n+1) = f (x(n+1) ) is the model prediction.                    where 1 is the indicator function and
+                                                                                                                 V
+                                                                                                                     denotes the logical
+                                                                         AND operation. IC measures the proportion of examples where
+                                                                                                                                         10
+
+
+
+the true value falls within the prediction interval at each TABLE II: Long-term EMF datasets from Italy with reported
+horizon time t separately, while JC measures the proportion the duration of measurement, year of recording, and reported
+of examples where the true values fall within their respective sampling rate (∆t).
+prediction intervals across the full horizon time points simulta- City                  Location                 Duration Year  ∆t
+neously. While the empirical IC and JC typically increase with    Rome Dept. of Electronic Engineering (DEE 22’) 190 days 2022 6 min
+lower significance levels α, the mean interval width (MIW) of     Rome Dept. of Electronic Engineering (DEE 23’) 491 days 2023 6 min
+the prediction given below:                                       Rome        University Hospital (UH 22’)       139 days 2022 6 min
+                                                                  Rome        University Hospital (UH 23’)       592 days 2023 6 min
+                                   O                                 Turin    Polytechnic University of Turin (PT)   168 days   2020   6 min
+                               1 X                                   Turin             Train Station (TS)             29 days   2022   6 min
+                      MIW =          2ε̂t ,                 (50)
+                               O t=1
+typically increases as well, which provides the average mea-
+sure of uncertainty for model predictions. Therefore, a funda-     comparisons, it is recommended to evaluate against a diverse
+mental trade-off exists between coverage and interval width:       set of methods that span different architectural families and
+models achieving higher JC often do so at the cost of wider        methodological approaches. This helps ensure robust normal-
+prediction intervals.                                              ization and provides comprehensive performance context.
+  The core challenge is therefore to minimize the MIW while
+maximizing JC and IC across a chosen significance level α.              VI. E XPERIMENTAL S ET- UP AND DATA A NALYSIS
+                                                                      In this section, we describe each of the selected datasets
+D. The Trade-off Score (TOS)                                       along with our experimental configuration for point forecasting
+  Given the fundamental trade-off between achieving optimal        and conformal forecasting. Our benchmarks include both short-
+coverage while maintaining efficient prediction intervals, we      term and long-term EMF exposure series. We define short-term
+propose a unified scoring metric that synthesizes JC, IC, and      to be any range within 24 hours, and long-term to exceed
+MIW into a single measure bounded in [0,1] referred to as          24 hours. We analyze the characteristics of EMF exposure in
+weighted-average coverage (WAC) defined below:                     several datasets through spectral decomposition, stationarity
+                                                                   testing, and spatial correlation analysis.
+                              βJC + (1 − β)IC
+                  WAC =                                     (51)
+                                      2
+                                                                   A. EMF Datasets
+where β ∈ [0, 1] is a hyperparameter controlling the relative
+importance of joint coverage versus independent coverage.          1) Long-term EMF Series (Italy): Adda et al. [80] pre-
+While the choice of β should reflect the practitioner’s ob-     sented long-term EMF measurements from four locations
+jectives, we recommend β > 12 as joint coverage typically       within Rome and Turin, Italy. Table II describes all mea-
+presents a more important and stricter criterion in CP. To      surement sites and their respective dataset specifications such
+incorporate the width of prediction regions, consider a col-    as the year of recording, total length of each time series
+lection of k conformal predictors derived from k models with    (i.e. duration of measurement), and reported sampling rate
+corresponding MIWs m1 , . . . , mk ∈ R+ . We standardize these  (∆t). Measurement sites include the Department of Electronic
+measures using z-score normalization zi = µ−m                   Engineering (DEE) at the University of Rome Tor Vergata, a
+                                                   σ , where µ
+                                                     i
+
+
+and σ denote the sample mean and standard deviation of          University Hospital (UH) in Rome, Polytechnic University of
+{m1 , . . . , mk }, respectively. Finally, we introduce our pro-Turin (PT), and the Porta Nuova Train Station (TS).
+posed trade-off score (TOS), a metric that combines both           Although each location exhibits different characteristics in
+coverage validity and prediction width. For each conformal      their EMF distribution, each site displays similar daily expo-
+predictor i, we define:                                         sure patterns with cyclical behaviour, as shown in Figure 1.
+                                                                Note that ∆t represents the 6 min sampling interval (pre-
+                                             1
+              TOS(i) = λWAC + (1 − λ)                      (52) processed from the data provider), where the true sampling rate
+                                          1 + ezi               of the device is 3 sec. For each location within Rome, narrow-
+where λ ∈ [0, 1] controls the balance between WAC and band monitoring was performed using an Anritsu MS27102A
+normalized MIW. The reflected sigmoid transformation of the spectrum monitor (9 kHz – 6 GHz) connected to a Keysight
+z-scores ensures the second term remains bounded in [0,1], N6850A omnidirectional antenna (20 MHz – 6 GHz) and
+resulting in TOS(i) ∈ [0, 1] for all conformal predictors. This the required EMF aggregated over all frequencies is then
+unified metric acknowledges that an ideal conformal predictor obtained by computing the root sum squared values of the
+should not only achieve the desired coverage levels, but do EMF measured at narrow-band frequencies. In Turin, a Narda
+so with reasonably tight prediction intervals. Without such 8059 wideband monitor with an electric field sensor (100 kHz
+a combined metric, we might favor methods that achieve – 7 GHz) was used. For more information regarding each
+perfect coverage at the cost of excessively wide intervals, or dataset, we refer the readers to [80].
+methods that produce deceivingly narrow intervals but fail to      2) Short-term EMF Series (Turkey): In [36], Kurnaz et
+maintain reliable coverage. The TOS enables practitioners to al. collected EMF exposure data in the Altınordu District
+make these trade-offs explicit through the tuning parameters of Ordu City, Turkey. Short-term (≤ 24hr) broadband EMF
+β and λ, while ensuring fair comparison across different measurements were conducted at 17 locations along the main
+methods through appropriate normalization. For meaningful streets of Altınordu, covering a frequency range of 100 kHz to
+                                                                                                                                                                                                                                         11
+
+
+
+                                          Department of Electronic Engineering 2022 (Rome, Italy)                                                                                                                            1.00
+
+
+
+
+EMF Exposure (V/m)
+                     0.6
+                                                                                                                                DEE 22’         1.00            0.11          -0.22        -0.43    -0.27        -0.23
+                     0.5
+                                                                                                                                                                                                                             0.75
+                     0.4
+                     0.3
+                     0.2                                                                                                        DEE 23’         0.11            1.00          0.41         -0.21    0.59          0.62       0.50
+                       June 26th, 2022     June 27th, 2022        June 29th, 2022      June 30th, 2022       July 2nd, 2022
+                                                        Unversity Hospital 2022 (Rome, Italy)
+
+
+
+
+                                                                                                                                                                                                                                      Correlation Coefficient
+EMF Exposure (V/m)
+                                                                                                                                                                                                                             0.25
+                     0.6
+                                                                                                                                 UH 22’         -0.22           0.41          1.00         -0.14    0.75          0.61
+                     0.5
+                     0.4
+                                                                                                                                                                                                                             0.00
+                     0.3
+                     0.2                                                                                                         UH 23’         -0.43           -0.21         -0.14        1.00     -0.10         0.12
+                       June 24th, 2022     June 26th, 2022        June 27th, 2022      June 28th, 2022      June 30th, 2022
+                                                                                                                                                                                                                             −0.25
+                                                        Unversity Hospital 2023 (Rome, Italy)
+                     1.0
+
+
+
+
+EMF Exposure (V/m)
+                     0.8                                                                                                                        -0.27           0.59          0.75         -0.10    1.00          0.76
+                                                                                                                                      PT                                                                                     −0.50
+                     0.6
+
+                     0.4
+                                                                                                                                                                                                                             −0.75
+                     0.2
+                     March 22nd, 2023     March 23rd, 2023       March 24th, 2023     March 26th, 2023     March 27th, 2023           TS        -0.23           0.62          0.61         0.12     0.76          1.00
+                                                             Polytechnic of Turin (Turin, Italy)
+                                                                                                                                                                                                                             −1.00
+                     1.8
+
+
+
+
+EMF Exposure (V/m)
+                     1.6
+                                                                                                                                                22’         23’              22’       23’         PT            TS
+                     1.4                                                                                                                   EE              EE            UH           UH
+                     1.2                                                                                                                   D            D
+                     1.0
+                     0.8
+                     0.6
+                                                                                                                                Fig. 2: Correlation heatmap of EMF exposure over a one week
+                     January 14th, 2020   January 16th, 2020    January 17th, 2020    January 18th, 2020   January 20th, 2020
+                                                                 Train Station (Turin, Italy)
+                                                                                                                                period for all 4 locations in Italy.
+                     1.8
+
+
+
+
+EMF Exposure (V/m)
+                     1.6
+                     1.4
+                                                                                                                                                                                                                             1.00
+                                                                                                                                 L1 1.00 0.50 0.41 0.55 0.49 0.48 0.46 0.50 0.56 0.64 0.43 0.70 0.44 0.47 0.40 0.46 0.55
+                     1.2
+                     1.0                                                                                                         L2 0.50 1.00 0.49 0.60 0.62 0.50 0.51 0.44 0.59 0.58 0.41 0.56 0.49 0.49 0.51 0.54 0.48
+                                                                                                                                                                                                                             0.75
+                     0.8
+                     February 1st, 2022   February 3rd, 2022     February 4th, 2022   February 6th, 2022   February 7th, 2022
+                                                                                                                                 L3 0.41 0.49 1.00 0.63 0.45 0.41 0.63 0.43 0.67 0.56 0.41 0.55 0.68 0.70 0.64 0.49 0.45
+                                                     L3 - Altinordu District (Ordu City, Turkey)                                 L4   0.55 0.60 0.63 1.00 0.64 0.54 0.59 0.50 0.68 0.67 0.47 0.66 0.60 0.60 0.58 0.60 0.57
+                                                                                                                                                                                                                             0.50
+
+
+
+EMF Exposure (V/m)
+                     3.0                                                                                                         L5 0.49 0.62 0.45 0.64 1.00 0.57 0.47 0.44 0.61 0.59 0.40 0.55 0.42 0.42 0.43 0.62 0.52
+                     2.5                                                                                                         L6 0.48 0.50 0.41 0.54 0.57 1.00 0.41 0.40 0.55 0.55 0.40 0.54 0.37 0.37 0.37 0.51 0.45
+                     2.0
+
+
+
+
+                                                                                                                                                                                                                                     Correlation Coefficient
+                                                                                                                                 L7 0.46 0.51 0.63 0.59 0.47 0.41 1.00 0.40 0.61 0.53 0.37 0.53 0.65 0.66 0.64 0.47 0.45     0.25
+                     1.5
+                                                                                                                                 L8 0.50 0.44 0.43 0.50 0.44 0.40 0.40 1.00 0.51 0.58 0.41 0.60 0.36 0.38 0.37 0.42 0.46
+                            00:00           04:00               08:00            12:00             16:00             20:00
+                                                                              Time (hours)                                       L9 0.56 0.59 0.67 0.68 0.61 0.55 0.61 0.51 1.00 0.66 0.49 0.66 0.62 0.61 0.61 0.60 0.55     0.00
+                                                    L14 - Altinordu District (Ordu City, Turkey)
+                     7                                                                                                          L10 0.64 0.58 0.56 0.67 0.59 0.55 0.53 0.58 0.66 1.00 0.52 0.75 0.51 0.54 0.50 0.56 0.61
+
+
+
+EMF Exposure (V/m)
+                     6
+                                                                                                                                L11 0.43 0.41 0.41 0.47 0.40 0.40 0.37 0.41 0.49 0.52 1.00 0.55 0.37 0.38 0.36 0.43 0.40     −0.25
+                                                                                                                                L12 0.70 0.56 0.55 0.66 0.55 0.54 0.53 0.60 0.66 0.75 0.55 1.00 0.51 0.55 0.49 0.56 0.64
+                     5
+                                                                                                                                L13 0.44 0.49 0.68 0.60 0.42 0.37 0.65 0.36 0.62 0.51 0.37 0.51 1.00 0.73 0.66 0.48 0.44     −0.50
+                     4
+
+                           00:00           04:00               08:00            12:00              16:00            20:00
+                                                                                                                                L14 0.47 0.49 0.70 0.60 0.42 0.37 0.66 0.38 0.61 0.54 0.38 0.55 0.73 1.00 0.66 0.48 0.45
+                                                                             Time (hours)
+                                                                                                                                L15 0.40 0.51 0.64 0.58 0.43 0.37 0.64 0.37 0.61 0.50 0.36 0.49 0.66 0.66 1.00 0.45 0.42     −0.75
+Fig. 1: Visualization of the EMF exposure (V/m) over time                                                                       L16 0.46 0.54 0.49 0.60 0.62 0.51 0.47 0.42 0.60 0.56 0.43 0.56 0.48 0.48 0.45 1.00 0.50
+from five locations in the Italy (DEE 22’, UH 22’, UH 23’,                                                                      L17 0.55 0.48 0.45 0.57 0.52 0.45 0.45 0.46 0.55 0.61 0.40 0.64 0.44 0.45 0.42 0.50 1.00
+                                                                                                                                                                                                                             −1.00
+PT, TS) and two locations from the Turkey dataset (L3, L14).                                                                          L1   L2   L3    L4   L5    L6     L7   L8    L9
+                                                                                                                                                                                  L1
+                                                                                                                                                                                  L1
+                                                                                                                                                                                  L1
+                                                                                                                                                                                  L10
+                                                                                                                                                                                    1
+                                                                                                                                                                                    2
+                                                                                                                                                                                  L1
+                                                                                                                                                                                  L1
+                                                                                                                                                                                  L1
+                                                                                                                                                                                  L13
+                                                                                                                                                                                    4
+                                                                                                                                                                                    5
+                                                                                                                                                                                    6
+                                                                                                                                                                                    7
+
+                                                                                                                                Fig. 3: Correlation heatmap of EMF over a 24 hour (total)
+3 GHz, with a sampling rate of 15 seconds and duration of 24                                                                    period for all 17 locations within the dataset from Turkey.
+hours. The authors used a PMM-8053 EMF meter equipped
+with an EP-330 electric field isotropic probe for the wideband
+measurements.                                                                                                                   characteristics indicate that our forecasting approach for the
+                                                                                                                                dataset from Italy can effectively model both the prominent
+B. Data Analysis & Visualization                                                                                                daily cycles and their deviations, whereas the dataset from
+                                                                                                                                Turkey presents us with a more challenging prediction scenario
+   1) Long-Term vs. Short-Term Forecasting: The datasets
+                                                                                                                                due to its shorter observation window and less apparent peri-
+from Italy and Turkey exhibit fundamental differences in their
+                                                                                                                                odicity, despite its higher temporal resolution. Our decision to
+exposure measurements that significantly impact our analysis                                                                    maintain the 15-sec sampling rate for the dataset from Turkey
+and potential model forecasting capabilities. The datasets from
+                                                                                                                                rather than downsampling to match the 6 min intervals of
+Italy contain extensive recordings spanning up to 592 days
+                                                                                                                                datasets from Italy was driven by data quantity considerations.
+across six different locations, showing clear and consistent                                                                    Averaging to 6 min intervals would have drastically reduced
+daily cyclical patterns throughout the extended monitoring
+                                                                                                                                our already limited amount of data available from the 24-hours
+period. On the other hand, the dataset from Turkey covers                                                                       recordings, which would be insufficient for a fair comparison
+24-hours periods for each of the 17 locations, but comes
+                                                                                                                                between our proposed DL model and baselines.
+with more frequent measurements at 15-sec intervals compared
+to Italy’s 6 min reported sampling rate. These contrasting
+                                                                                                                                                                  12
+
+
+
+                                                                                     datasets considering two scenarios: the original raw data and
+                                    103
+
+
+
+
+  Amplitude Spectrum (log scale)
+                                                                                     first-order differenced data (indicated by dark borders). The
+                                                                                     results reveal that all time series from Italy are stationary
+                                    102
+                                                                                     (p < 0.05), while many measurement sites in Turkey exhibit
+                                                                                     non-stationary behavior. This distinction can be attributed
+                                    101
+                                                                                     to the limited 24-hours recording period in Turkey, which
+                                                                                     captures only a single daily cycle and thus appears as a non-
+                                    100
+                                                                                     stationary time series. In contrast, the Italy measurements,
+                                                                                     as demonstrated in the previous section, display cyclical
+                                   10−1
+                                                                                     patterns centered around a mean value without persistent
+                                          1h   2h        4h     8h 12h   24h   48h
+                                                                                     trends, confirming their stationary nature. Upon applying first-
+                                                Period (1/Hz)                        order differencing, we observe improved (more negative) ADF
+                                                                                     statistics across both datasets, with all time series from Italy
+  (a) FFT magnitude (DEE 22’) with respect to the period (1/Hz).
+                                                                                     becoming increasingly stationary with significantly reduced
+                                                                                     ADF statistics.1
+
+
+
+
+  Amplitude Spectrum (log scale)
+                                    102
+
+                                                                                     C. Training Configuration for DL Models
+                                    101
+                                                                                        We partition (xt )Tt=1 into training, validation, and test
+                                                                                     datasets, with proportions of 70%, 10%, and 20%, respectively.
+                                    100                                              For all considered DL models, including EMForecaster and
+                                                                                     baselines, we conduct training using the Adam optimizer
+                                   10−1                                              across 100 epochs with a batch size of 2048, employing early
+                                                                                     stopping with a patience of 20 epochs on the validation Mean
+                                          1h   2h        4h     8h 12h   24h   48h   Square Error (MSE) [81]. We use the MSE as our objective
+                                                Period (1/Hz)                        function and main evaluation metric on the test set, given by:
+  (b) FFT magnitude (UH 22’) with respect to the period (1/Hz).                                                                 O
+                                                                                                                     1 X
+                                                                                                        MSE(y, ŷ) =       (yi − ŷi )2 ,                      (53)
+                Fig. 4: FFT magnitude plots of DEE 22’ and UH 22’.                                                   O i=1
+
+                                                                                     for a prediction ŷ ∈ RO and label y ∈ RO . We performed
+   2) Correlation of Measurement Sites: Figures 2 and                                comprehensive hyperparameter tuning through grid search,
+3 illustrate the correlation between measurement sites for                           optimizing separately for model, dataset, and prediction length
+Italy and Turkey through heatmap visualizations, respectively.                       O. Model training was executed on a single NVIDIA RTX
+While datasets from Italy exhibit selective high correlations                        6000 Ada Generation GPU with 48GB of memory. The
+between specific measurement pairs, such as PT and TS, the                           reported performance metrics on the test set represent averages
+majority of sites demonstrate weak inter-site correlations. In                       across five random seeds, using the model configuration that
+contrast, Turkey reveals consistent positive correlations across                     achieved the lowest validation MSE (for the specific dataset
+all measurement site pairs. This uniform correlation pattern                         and prediction length).
+in the Turkish data may be attributed to the environmental
+conditions during data collection and geographical proximity,                               VII. BASELINES , R ESULTS , AND D ISCUSSIONS
+in addition to the the limited 24-hours sampling period, which                          In this section, we describe the considered baselines and
+could potentially inflate the observed correlation coefficients                      analyze the performance of the proposed EMForecaster for
+due to the shorter temporal window.                                                  both point forecasting, which provides deterministic predic-
+   3) Cyclical Pattern Analysis: We observe that all time                            tions, and conformal forecasting, which generates prediction
+series within the dataset from Italy exhibit cyclical patterns,                      intervals with statistical guarantees.
+as shown in Figure 1. Using the FFT, we analyze these peri-
+odicities in the frequency domain, as illustrated in Figures 4a
+and 4b, which display the magnitude of Fourier coefficients                          A. Baselines
+as a function of period (1/Hz) rather than frequency (Hz).                              The considered baselines are listed as follows:
+This representation, where a red vertical line marks the 24-                         • MLP processes the input time series through multiple fully-
+hours period, clearly reveals dominant peaks at both 12-hours                        connected layers, capturing non-linear relationships between
+and 24-hours duration, demonstrating strong daily periodic                           historical and future values through a direct mapping approach.
+components in the EMF exposure signals across both DEE ’22                             1 The stationarity of a time series, i.e., maintaining consistent statistical
+and UH ’22 environments. Similar observations were noted for                         properties over time, suggests that windows drawn from it are more likely
+other datasets from Italy.                                                           to be i.i.d., and thus exchangeable. This connection to exchangeability is
+   4) Stationarity of EMF Exposure: We apply the ADF test                            particularly relevant for CP-based forecasting. This observation aligns with our
+                                                                                     empirical results, where we achieved state-of-the-art performance in both point
+to assess stationarity, as shown in Figure 5, which displays                         forecasting and CP tasks on the stationary Italy datasets, while experiencing
+the ADF test statistics and statistical significance (p) for the                     modest results on the non-stationary Turkey dataset.
+                                                                                                                                                            13
+
+
+
+ TABLE III: EMF point forecasting in terms of MSE with lookback window L = 336 and prediction lengths O ∈ {96, 192, 336, 512}.
+
+                                    EMForecaster           DLinear       TSMixer    PatchTST      Transformer   LSTM      CNN       MLP     ARIMA
+                        O             (2025)               (2023)         (2023)     (2023)          (2017)     (1997)   (1988)    (1986)   (1970)
+                        96               0.3019             0.3488        0.3119     0.3710         0.7744      0.3409   0.3217    0.3217    1.2371
+
+            DEE 22’
+                        192              0.3461             0.4055        0.3561     0.4151         1.1312      0.4033   0.3794    0.3794    1.4484
+                        336              0.3811             0.4791        0.3911     0.4664         1.1417      0.4426   0.4314    0.4314    1.4193
+                        512              0.4436             0.5420        0.4536     0.5336         1.3673      0.4854   0.4806    0.4806    1.4333
+                        96               0.2404             0.2841        0.2685     0.2992         1.2874      0.3540   0.3599    0.4059    1.6604
+
+            UH 22’
+                        192              0.2726             0.3159        0.3026     0.3345         1.2291      0.4863   0.4185    0.4175    1.9352
+                        336              0.3148             0.3735        0.3580     0.3801         0.8394      0.5407   0.4733    0.4733    1.9328
+                        512              0.3535             0.4165        0.4045     0.3973         0.6675      0.6049   0.5463    0.5463    1.9635
+                        96               0.2999             0.3251        0.3003     0.3490         1.0483      0.3180   0.3133    0.3133    1.0896
+
+            UH 23’
+                        192              0.3158             0.3417        0.3158     0.4017         0.7665      0.3453   0.3391    0.3393    1.1964
+                        336              0.3346             0.3716        0.3326     0.4083         0.6530      0.3517   0.3600    0.3600    1.2197
+                        512              0.3434             0.3945        0.3429     0.4422         0.7776      0.3670   0.3787    0.3787    1.2328
+                        96               0.1383             0.1423        0.1481     0.1460         0.3441      0.2027   0.1554    0.1554    0.2151
+                        192              0.1476             0.1483        0.1564     0.1509         0.3970      0.2536   0.1616    0.1616    0.2931
+            PT
+                        336              0.1571             0.1592        0.1697     0.1632         0.3977      0.2546   0.1723    0.1723    0.3348
+                        512              0.1656             0.1670        0.1756     0.1675         0.3314      0.2571   0.1787    0.1787    0.3574
+                        96               0.4174             0.4054        0.4396     0.4822         0.5349      0.7714   0.7660    0.8014    0.8014
+
+            Turkey
+                        192              0.4564             0.4422        0.4793     0.5348         0.5804      0.8221   0.7758    0.8143    0.8143
+                        336              0.4885             0.4818        0.5106     0.6050         0.6007      0.7917   0.7827    0.8296    0.8296
+                        512              0.5230             0.5101        0.5463     0.6612         0.6241      0.8018   0.7848    0.8356    0.8356
+
+
+
+  DEE 22’
+                                                                                              it to capture both long-range dependencies and local patterns.
+   UH 22’                                                                                     The parallel processing nature of attention makes it particularly
+   UH 23’
+      PT
+                                                                                              effective at modeling complex temporal interactions [35]. In
+      TS                                                                                      this work, we use the standard encoder-only architecture.
+      L1
+      L2
+                                                                                              • DLinear decomposes time series into trends and seasonal
+      L3                                                                                      components, processing each through separate linear layers,
+      L4
+      L5
+                                                                                              providing an interpretable approach that can capture both long-
+      L6                                                                                      term trends and seasonal patterns [56].
+      L7
+      L8
+                                                                                              • TSMixer is an MLP-based time series model, inspired by
+      L9                                                                                      MLP-mixer [73], [82]. TSMixer processes time series through
+     L10
+     L11
+                                                                                              parallel MLPs that separately handle temporal patterns (across
+                            Strongly Stationary
+     L12
+                            Moderately Stationary
+                                                                                              time steps) and feature interactions (across measurements).
+     L13
+     L14
+                            Weakly Stationary                                                 • PatchTST segments input time series into patches and
+                            Non-Stationary
+     L15                    p < 0.05                                                          processes them using a Transformer architecture, combining
+     L16                    Original
+     L17                    Differenced                                                       the benefits of local pattern extraction through patching with
+                      −40     −35       −30      −25    −20        −15   −10   −5    0
+                                                                                              the global modeling capabilities of self-attention [55].
+                                                ADF Test Statistic                            • ARIMA is a traditional statistical learning model, which
+Fig. 5: ADF Test to characterize stationarity of the dataset                                  combines differencing, autoregression, and moving average
+from Turkey (17 locations) and Italy (4 locations). ADF test                                  components to model linear relationships in stationary time
+statistics and their statistical significance (p) are shown.                                  series data [30].
+
+                                                                                              B. Results and Discussions: Point Forecasting
+• LSTM uses gating mechanisms and recurrent connections
+                                                                                                 1) Comparative Analysis of EMForecaster with Baselines:
+to model temporal dependencies, enabling selective retention
+                                                                                               We evaluate the performance of point forecasting, i.e., fore-
+of relevant historical information across the series [62].
+                                                                                              casting individual future time points in the traditional sense
+• CNNs utilize 1D convolutions sliding over the input se-
+                                                                                              on all datasets. Window sampling is performed on all 17 time
+quence to extract local temporal patterns, effectively capturing
+                                                                                              series from Turkey, before taking the union of all windows to
+hierarchical features through shared parameters.
+                                                                                              produce a full, multi-measurement site dataset. In contrast, we
+• Transformer employs self-attention mechanisms to model
+                                                                                              considered each dataset from Italy separately (DEE 22’, UH
+relationships among all time steps simultaneously, allowing
+                                                                                                                                              14
+
+
+
+
+      1.2                                             0.3856                             1.2   0.4228
+
+                                  0.3581
+      1.0                                                                                1.0
+                                                                                                        0.3778
+      0.8                                                                                0.8
+MSE                                                                             MSE
+      0.6    0.3213                                                                      0.6
+                                                                                                                  0.3404
+
+                                                                                                                            0.3203
+      0.4                                                                                0.4                                         0.3118
+
+
+      0.2                                                                                0.2
+                8                  24                   36                                      32       64        128       256      512
+                            Patch Dimension                                                             Patch Embedding Dimension
+
+Fig. 6: Boxplot of MSE for the patch dimension P and patch embedding dimension D, over multiple different hyperparameter configurations;
+MSE reported at the top for each configuration.
+
+
+22’, UH 23’, PT) due to their distributional differences and              DEE 22’           UH 22’         UH 23’        PT             Turkey
+weaker correlation compared to Turkey, as shown in Fig. 3.
+   For each dataset, we evaluate four prediction lengths O ∈        0.6
+{96, 192, 336, 512} independently, with a fixed lookback win-
+dow of L = 336. The reported sampling rate is 6 min for             0.5
+Italy, thus the forecast ranges from 9.6 hrs to 51.2 hrs with a
+
+
+
+                                                                        Tradeoff Score
+lookback window of 33.6 hrs. For the dataset from Turkey, the       0.4
+lookback window is fixed at 84 min, with prediction lengths
+ranging from 24 min to 128 min. Therefore, although the units       0.3
+for L and O are identical, the forecasting lengths differ as the
+                                                                    0.2
+reported sampling rate is different in the two datsets.
+   Table III displays point forecasting performance across all
+                                                                    0.1
+baselines. EMForecaster achieves consistently superior MSE
+performance compared to modern DL baselines (PatchTST,
+                                                                    0.0
+TSMixer, DLinear), while traditional approaches (Transformer,                      ter ear       S T xe r     M NN
+                                                                                                                        ML
+                                                                                                                            P             er
+LSTM, CNN, MLP, and ARIMA) show higher MSE on                                re casDLin     tch T S Mi L S T      C                sf orm
+                                                                          Fo             Pa        T                             n
+                                                                       EM                                                    Tra
+average. While DLinear and TSMixer achieve comparable
+performance on the PT and Turkish datasets, their performance Fig. 7: Performance comparison of different forecasting mod-
+degrades significantly on other datasets, particularly with els across datasets using the Tradeoff Score (TOS) metric
+increasing forecast horizons O. EMForecaster demonstrates using α = 0.01, β = 2 , and λ = 1 .
+                                                                                              3             2
+robust performance across the Italian datasets, though it shows
+slightly lower performance on the Turkish dataset due to
+inherent non-stationarity and limited data availability. These (D) enhance model performance by providing greater represen-
+results indicate that in stationary environments, EMForecaster tational capacity for each patch. This increased dimensionality
+exhibits strong generalization capabilities across diverse set- allows the patch MLP and time MLP components to learn
+tings and forecast horizons.                                     more expressive mappings, enabling better adaptation to di-
+   2) Analysis of Patch Dimension and Patch Embedding Di- verse temporal patterns. The empirical benefits of D ≫ P
+mension: In Figure 6, we analyze how the patch dimension support our architectural choice of expanding patch represen-
+(P ) and patch embedding dimension (D) affect EMFore- tations through the embedding layer.
+caster’s performance through MSE scores, averaged across
+hyperparameter configurations and random seeds. Our results C. Results and Discussions: Conformal Forecasting
+reveal distinct patterns: increasing P leads to higher MSE
+(worse performance), while increasing D consistently reduces        We conduct our conformal forecasting experiments on the
+MSE (better performance). The inverse relationship between       same    datasets used for point forecasting for the prediction
+patch size and performance suggests that smaller patches         length   O = 96 with lookback window L = 336 using the
+enable more effective representation learning by providing       framework       in section V-B on EMForecaster and the baselines.
+focused, localized views of the time series. Larger patches         1)  Comparative        Analysis of EMForecaster with CP:
+may introduce redundant information that obscures relevant       Fig.  7  displays    the  results   across all datasets for each model
+temporal patterns. Conversely, larger embedding dimensions       with  respect     to the  TOS.     We  see that EMForecaster achieves
+                                                                 comparable performance to DLinear while achieving superior
+                                                                                                                                                                    15
+
+
+
+
+                                                            EMForecaster         LSTM
+                                                                                                ∆t = 30 min, where the latter is obtained by averaging five
+                                0.8                         DLinear              CNN            consecutive 6 min measurements. While independent coverage
+                                                            PatchTST             MLP
+                                                            TSMixer              Transformer    remains consistent across both sampling rates, we observe a
+
+
+
+
+      Tradeoff Score (UH 23’)
+                                0.7
+                                                                                                notable decrease in joint coverage for the UH ’22 dataset at
+                                0.6
+                                                                                                ∆t = 30 min. The coarser temporal resolution (∆t = 30 min)
+                                                                                                generally yields lower MSE due to the smoothing effect that re-
+                                0.5                                                             duces high-frequency noise. Interestingly, despite higher MSE
+                                                                                                values, the ∆t = 6 min resolution achieves narrower mean
+                                0.4                                                             prediction intervals, suggesting superior conformal forecasting
+                                                                                                performance. This demonstrates a trade-off between point fore-
+                                0.3                                                             cast accuracy and the precision of uncertainty quantification
+                                                                                                across different temporal resolutions.
+                                      0.0   0.2   0.4       0.6            0.8            1.0
+                                                        λ                                       TABLE IV: Performance evaluation of EMForecaster, examining
+Fig. 8: Tradeoff Score (TOS) as a function of λ with α = 0.01                                   the effect of sampling rates ∆t across several datasets, with lookback
+                                                                                                window L = 336 and prediction length O = 96.
+and β = 23 for UH 23’ dataset.
+                                                                                                                         ∆t     MSE     JC    IC   MIW
+
+
+                                                                                                               DEE 22’
+                                                            EMForecaster         LSTM
+                                                            DLinear              CNN
+                                                                                                                         6min   0.3008 82.89 98.98 4.99
+                                0.8
+                                                            PatchTST             MLP
+                                                            TSMixer              Transformer
+                                                                                                                         30min 0.2104 84.96 99.49 6.93
+
+
+
+
+      Tradeoff Score (PT)
+                                                                                                               UH 22’
+                                0.7                                                                                      6min   0.2467 73.70 97.95 4.11
+                                                                                                                         30min 0.2133 51.19 96.07 5.94
+                                0.6
+                                                                                                                         6min   0.1372 62.41 98.58 2.73
+                                                                                                               PT
+                                                                                                                         30min 0.1181 65.04 98.81 3.09
+                                0.5
+
+
+                                0.4
+                                                                                                E. Computational Complexity
+                                      0.0   0.2   0.4       0.6     For DET 22’ with lookback window L = 336, forecast
+                                                                           0.8            1.0
+                                                        λ        horizon O = 96, and α = 0.01, the combined point forecasting
+Fig. 9: Tradeoff Score (TOS) as a function of λ with α = 0.01 and conformal forecasting training and evaluation durations
+and β = 23 for PT dataset.                                       were 38.51 sec for EMForecaster, 27.19 sec for DLinear, 10.98
+                                                                 min for TSMixer, 10.87 min for PatchTST, 1.25 min for
+                                                                 the Transformer, 1.04 min for the LSTM, 52.68 sec for the
+performance compared to all other baselines. For this exper- MLP, and 54.99 sec for the CNN. Our computational results
+iment, we used β = 23 and λ = 21 , as suggested in the demonstrate that EMForecaster is the second fastest model,
+discussion from section V-D. β = 32 skews the WAC to the with only DLinear achieving marginally faster execution times.
+joint coverage as it is a harder metric to optimize, while still Modern architectures such as TSMixer and PatchTST exhibit
+optimizing partly for the IC, while λ = 12 provides an equal significantly longer training times, approximately 17 times that
+importance between coverage and prediction interval width of EMForecaster, indicating less efficient parameter utiliza-
+when computing the TOS.                                          tion. In addition, EMForecaster outperforms traditional DL
+   2) Choice of λ in Conformal Forecasting: Fig. 8 and architectures including LSTM and Transformer in terms of
+Fig. 9 examine the impact of λ on the TOS for the UH 23’ computational efficiency, executing 1.6-2x faster, which makes
+and PT datasets respectively. Both EMForecaster and DLinear it particularly suitable for applications requiring rapid training
+outperform all other baselines up to λ ≈ 0.8. Beyond this or deployment under computational constraints.
+point, the TOS becomes heavily influenced by coverage. Thus,
+while many baselines can achieve good coverage, it requires                            VIII. C ONCLUSION
+a very large λ to achieve an optimal TOS, indicating a poor
+                                                                    In this work, we have introduced EMForecaster, a DL-
+balance between obtaining coverage and interval widths for
+                                                                 empowered time series forecasting framework designed to
+most baselines. In contrast, EMForecaster and DLinear strike predict EMF trends across diverse locations and varying fore-
+an optimal balance, avoiding excessively wide intervals while
+                                                                 cast horizons beyond 50 hours. To improve the reliability of
+maintaining strong coverage.
+                                                                 EMF predictions, we integrated a distribution-free uncertainty
+                                                                 quantification framework, using CP, ensuring the ground truth
+D. Analysis of Differencing and Temporal Resolution              falls within a specified prediction interval with a user-specified
+   Table IV presents EMForecaster’s performance across differ- error rate. To enhance the evaluation of conformal forecasting,
+ent temporal resolutions. We compare results at the original we introduce a novel TOS evaluation metric which balances
+sampling rate of ∆t = 6 min and a down-sampled rate of prediction interval width and empirical coverage, allowing for
+                                                                                                                                                             16
+
+
+
+objective comparisons across different conformal predictors.                    [13] C. Wiame, S. Demey, L. Vandendorpe, P. De Doncker, and C. Oestges,
+Our extensive experiments demonstrate that EMForecaster                              “Joint data rate and EMF exposure analysis in manhattan environments:
+                                                                                     Stochastic geometry and ray tracing approaches,” IEEE Trans. on Veh.
+significantly outperforms existing DL models in both point                           Tech., vol. 73, no. 1, pp. 894–908, 2024.
+forecasting and conformal forecasting. Future research direc-                   [14] Y. A. Sambo, M. Al-Imari, F. Héliot, and M. A. Imran, “Electromagnetic
+tions include extending EMForecaster to Beyond 5G (B5G)                              emission-aware schedulers for the uplink of OFDM wireless communica-
+                                                                                     tion systems,” IEEE Trans. on Veh. Tech., vol. 66, no. 2, pp. 1313–1323,
+data and expanding the forecast horizon to multiple years.                           2016.
+                                                                                [15] H. Jiang, L. You, A. Elzanaty, J. Wang, W. Wang, X. Gao, and M.-
+                                                                                     S. Alouini, “Rate-splitting multiple access for uplink massive MIMO
+                     IX. ACKNOWLEDGMENTS                                             with electromagnetic exposure constraints,” IEEE Jrnl. on Sel. areas in
+   We sincerely appreciate Dr. Sara Adda from Agenzia Re-                            Commun., vol. 41, no. 5, pp. 1383–1397, 2023.
+                                                                                [16] Y. A. Sambo, F. Héliot, and M. A. Imran, “A user scheduling scheme
+gionale Protezione Ambiente Piemonte (ARPA Piemonte),                                for reducing electromagnetic emission in the uplink of mobile commu-
+Ivrea, Italy, and Dr. Cetin Kurnaz from the Department of                            nication systems,” in IEEE Online Conf. on Green Commun. (Online-
+Electrical and Electronics Engineering, Ondokuz Mayis Uni-                           GreenComm), 2014, pp. 1–5.
+                                                                                [17] Y. A. Sambo, F. Heliot, and M. A. Imran, “Electromagnetic emission-
+versity, Turkey, for generously providing valuable datasets that                     aware scheduling for the uplink of multicell OFDM wireless systems,”
+contributed to this study. While the majority of our results are                     IEEE Trans. on Veh. Tech., vol. 66, no. 9, pp. 8212–8222, 2017.
+based on datasets from the Department of Electronic Engi-                       [18] M. Matalatala, M. Deruyck, E. Tanghe, S. Goudos, L. Martens, and
+                                                                                     W. Joseph, “Joint optimization towards power consumption and elec-
+neering at the University of Rome Tor Vergata and University                         tromagnetic exposure for massive MIMO 5G networks,” in IEEE 29th
+Hospital in Rome, the datasets from Dr. Adda published in [80]                       Annual Intl. Symposium on Personal, Indoor and Mobile Radio Commun.
+and Dr. Kurnaz published in [36] were used for benchmarking                          (PIMRC), 2018, pp. 1208–1214.
+                                                                                [19] M. Wang, L. Lin, J. Chen, D. Jackson, W. Kainz, Y. Qi, and P. Jar-
+purposes. Interested researchers are encouraged to contact the                       muszewski, “Evaluation and optimization of the specific absorption rate
+respective authors for data access.                                                  for multi-antenna systems,” IEEE Trans. on electromagnetic compatibil-
+                                                                                     ity, vol. 53, no. 3, pp. 628–637, 2011.
+                                                                                [20] D. Ying, D. J. Love, and B. M. Hochwald, “Beamformer optimization
+                             R EFERENCES                                             with a constraint on user electromagnetic radiation exposure,” in 47th
+ [1] M. A. Saeidi, H. Tabassum, and M. Alizadeh, “Molecular absorption-              Annual Conf. on Information Sciences and Sys.(CISS), 2013, pp. 1–6.
+     aware user assignment, spectrum, and power allocation in dense THz         [21] J. Penhoat, R. Agüero, F. Heliot, and M. Tesanovic, “Enabling low
+     networks with multi-connectivity,” IEEE Trans. on Wireless Commun.,             electromagnetic exposure multimedia sessions on an LTE network with
+     pp. 1–1, 2024.                                                                  an IP multimedia subsystem control plane,” in Mobile Networks and
+ [2] L. Chiaraviglio, A. Elzanaty, and M.-S. Alouini, “Health risks associ-          Management: 6th Intl. Conf., MONAMI. Springer, 2015, pp. 207–216.
+     ated with 5G exposure: A view from the communications engineering          [22] L. Diez, R. Aguero, and J. Penhoat, “Reducing the electromagnetic
+     perspective,” IEEE Open Jrnl. of the Commun. Society, vol. 2, pp. 2131–         exposure over LTE networks by means of an adaptive retransmission
+     2179, 2021.                                                                     scheme: A use case based on a video service,” in IEEE 81st Veh. Tech.
+ [3] (ICNIRP), “Guidelines for limiting exposure to electromagnetic fields           Conf. (VTC Spring), 2015, pp. 1–5.
+     (100 kHz to 300 GHz),” Health Physics, 2020. [Online]. Available:          [23] L. Chiaraviglio, A. S. Cacciapuoti, G. Di Martino, M. Fiore, M. Mon-
+     https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf              tesano, D. Trucchi, and N. B. Melazzi, “Planning 5G networks under
+ [4] R. Stam, “Comparison of international policies on electromagnetic               EMF constraints: State of the art and vision,” IEEE Access, vol. 6, pp.
+     fields:(power frequency and radiofrequency fields),” 2018.                      51 021–51 037, 2018.
+ [5] M. Al Hajj, S. Wang, L. Thanh Tu, S. Azzi, and J. Wiart, “A statistical    [24] International Telecommunication Union, “Guidance on complying
+     estimation of 5G massive MIMO networks’ exposure using stochastic               with limits for human exposure to electromagnetic fields,”
+     geometry in mmwave bands,” Applied Sciences, vol. 10, no. 23, 2020.             https://www.itu.int/rec/T-REC-K.Sup14-201909-I, 2019, accessed:
+     [Online]. Available: https://www.mdpi.com/2076-3417/10/23/8753                  2025-01-02.
+ [6] Q. Gontier, C. Wiame, J. Wiart, F. Horlin, C. Tsigros, C. Oestges,         [25] M. Matalatala, M. Deruyck, S. Shikhantsov, E. Tanghe, D. Plets,
+     and P. D. Doncker, “On the impact of dynamic beamforming on EMF                 S. Goudos, K. E. Psannis, L. Martens, and W. Joseph, “Multi-objective
+     exposure and network coverage: A stochastic geometry perspective,”              optimization of massive MIMO 5G wireless networks towards power
+     2024. [Online]. Available: https://arxiv.org/abs/2405.01190                     consumption, uplink and downlink exposure,” Applied Sciences, vol. 9,
+ [7] N. A. Muhammad, N. Seman, N. I. A. Apandi, C. T. Han, Y. Li,                    no. 22, p. 4974, 2019.
+     and O. Elijah, “Stochastic geometry analysis of electromagnetic field      [26] M. Matalatala, M. Deruyck, E. Tanghe, L. Martens, and W. Joseph,
+     exposure in coexisting sub-6 GHz and millimeter wave networks,” IEEE            “Optimal low-power design of a multicell multiuser massive MIMO
+     Access, vol. 9, pp. 112 780–112 791, 2021.                                      system at 3.7 GHz for 5G wireless networks,” Wireless Commun. and
+ [8] Q. Gontier, C. Wiame, J. Wiart, F. Horlin, C. Tsigros, C. Oestges,              Mobile Computing, vol. 2018, no. 1, p. 9796784, 2018.
+     and P. D. Doncker, “On the uplink and downlink EMF exposure and            [27] E. Amaldi, A. Capone, and F. Malucelli, “Planning UMTS base station
+     coverage in dense cellular networks: A stochastic geometry approach,”           location: Optimization models with power control and algorithms,” IEEE
+     2024. [Online]. Available: https://arxiv.org/abs/2312.08978                     Trans. on Wireless Commun., vol. 2, no. 5, pp. 939–952, 2003.
+ [9] Q. Gontier, C. Wiame, S. Wang, M. Di Renzo, J. Wiart, F. Horlin,           [28] E. J. Oughton, K. Katsaros, F. Entezami, D. Kaleshi, and J. Crowcroft,
+     C. Tsigros, C. Oestges, and P. De Doncker, “Joint metrics for EMF               “An open-source techno-economic assessment framework for 5G deploy-
+     exposure and coverage in real-world homogeneous and inhomogeneous               ment,” IEEE Access, vol. 7, pp. 155 930–155 940, 2019.
+     cellular networks,” IEEE Trans. on Wireless Commun, vol. 23, no. 10,       [29] J. A. Miller, M. Aldosari, F. Saeed, N. H. Barna, S. Rana, I. B.
+     pp. 13 267–13 284, 2024.                                                        Arpinar, and N. Liu, “A survey of deep learning and foundation
+[10] Y. Qin, M. A. Kishk, A. Elzanaty, L. Chiaraviglio, and M.-S. Alouini,           models for time series forecasting,” 2024. [Online]. Available:
+     “Unveiling passive and active EMF exposure in large-scale cellular              https://arxiv.org/abs/2401.13912
+     networks,” IEEE Open Jrnl. of the Commun Society, vol. 5, pp. 2991–        [30] G. E. Box, G. M. Jenkins, G. C. Reinsel, and G. M. Ljung, Time series
+     3006, 2024.                                                                     analysis: forecasting and control. John Wiley & Sons, 2015.
+[11] L. Chen, A. Elzanaty, M. A. Kishk, L. Chiaraviglio, and M.-S. Alouini,     [31] Y. Kiouvrekis, I. Givisis, T. Panagiotakopoulos, I. Tsilikas, A. Ploussi,
+     “Joint uplink and downlink EMF exposure: Performance analysis and               E. Spyratou, and E. P. Efstathopoulos, “A comparative analysis of
+     design insights,” IEEE Trans. on Wireless Commun, vol. 22, no. 10, pp.          explainable artificial intelligence models for electric field strength pre-
+     6474–6488, 2023.                                                                diction over eight european cities,” Sensors, vol. 25, no. 1, p. 53, 2024.
+[12] Q. Gontier, L. Petrillo, F. Rottenberg, F. Horlin, J. Wiart, C. Oestges,   [32] M. R. Bakcan et al., “Measurement and prediction of electromagnetic
+     and P. De Doncker, “A stochastic geometry approach to EMF exposure              radiation exposure level in a university campus,” Tehnivcki vjesnik,
+     modeling,” IEEE Access, vol. 9, pp. 91 777–91 787, 2021.                        vol. 29, no. 2, pp. 449–455, 2022.
+                                                                                                                                                                   17
+
+
+
+[33] Z. Pala, “Examining EMF time series using prediction algorithms with           [56] A. Zeng, M. Chen, L. Zhang, and Q. Xu, “Are transformers effective
+     R,” IEEE Canadian Jrnl. of Electrical and Computer Engineering,                     for time series forecasting?” in Proc. of the AAAI Conf. on Artificial
+     vol. 44, no. 2, pp. 223–227, 2021.                                                  Intelligence, 2023.
+[34] C. Nguyen, A. A. Cheema, C. Kurnaz, A. Rahimian, C. Brennan, and               [57] K. Fukushima, “Neocognitron: A hierarchical neural network capable of
+     T. Q. Duong, “Deep learning models for time-series forecasting of RF-               visual pattern recognition,” Neural networks, vol. 1, no. 2, pp. 119–130,
+     EMF in wireless networks,” IEEE Open Jrnl. of the Commun. Soc.,                     1988.
+     2024.                                                                          [58] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner, “Gradient-based learning
+[35] A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez,             applied to document recognition,” Proc. of the IEEE, vol. 86, no. 11,
+     Ł. Kaiser, and I. Polosukhin, “Attention is all you need,” Advances in              pp. 2278–2324, 1998.
+     neural information processing systems, vol. 30, 2017.                          [59] S. Bai, J. Z. Kolter, and V. Koltun, “An empirical evaluation of generic
+[36] C. Kurnaz and M. Mutlu, “Comprehensive radiofrequency electromag-                   convolutional and recurrent networks for sequence modeling,” arXiv
+     netic field measurements and assessments: a city center example,”                   preprint arXiv:1803.01271, 2018.
+     Environmental Monitoring and Assessment, vol. 192, pp. 1–14, 2020.             [60] D. E. Rumelhart, G. E. Hinton, and R. J. Williams, “Learning internal
+[37] Y. Liu, H. Wu, J. Wang, and M. Long, “Non-stationary transformers:                  representations by error propagation, parallel distributed processing,
+     Exploring the stationarity in time series forecasting,” Advances in Neural          explorations in the microstructure of cognition, ed. de rumelhart and j.
+     Information Processing Systems, vol. 35, pp. 9881–9893, 2022.                       mcclelland. vol. 1. 1986,” Biometrika, vol. 71, no. 599-607, p. 6, 1986.
+[38] D. Santoro, T. Ciano, and M. Ferrara, “A comparison between machine            [61] D. Bahdanau, K. Cho, and Y. Bengio, “Neural machine translation by
+     and deep learning models on high stationarity data,” Scientific Reports,            jointly learning to align and translate,” arXiv preprint arXiv:1409.0473,
+     vol. 14, no. 1, p. 19409, 2024.                                                     2014.
+[39] S. E. Said and D. A. Dickey, “Testing for unit roots in autoregressive-        [62] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural
+     moving average models of unknown order,” Biometrika, vol. 71, no. 3,                computation, vol. 9, no. 8, pp. 1735–1780, 1997.
+     pp. 599–607, 1984.                                                             [63] S. Li, X. Jin, Y. Xuan, X. Zhou, W. Chen, Y.-X. Wang, and X. Yan, “En-
+[40] C. Xu and Y. Xie, “Conformal prediction interval for dynamic time-                  hancing the locality and breaking the memory bottleneck of transformer
+     series,” in Intl. Conf. on Machine Learning. PMLR, 2021, pp. 11 559–                on time series forecasting,” Advances in neural information processing
+     11 569.                                                                             systems, vol. 32, 2019.
+[41] K. Stankeviciute, A. M Alaa, and M. van der Schaar, “Conformal time-           [64] N. Kitaev, L. Kaiser, and A. Levskaya, “Reformer: The efficient
+     series forecasting,” Advances in neural information processing systems,             transformer,” in Intl. Conf. on Learning Representations, 2020. [Online].
+     vol. 34, pp. 6216–6228, 2021.                                                       Available: https://openreview.net/forum?id=rkgNKkHtvB
+[42] P. Bloomfield, Fourier analysis of time series: an introduction. John          [65] H. Zhou, S. Zhang, J. Peng, S. Zhang, J. Li, H. Xiong, and W. Zhang,
+     Wiley & Sons, 2004.                                                                 “Informer: Beyond efficient transformer for long sequence time-series
+[43] A. Y. Nikravesh, S. A. Ajila, C.-H. Lung, and W. Ding, “Mobile                      forecasting,” in Proc. of the AAAI Conf. on artificial intelligence, vol. 35,
+     network traffic prediction using MLP, MLPWD, and SVM,” in IEEE                      no. 12, 2021, pp. 11 106–11 115.
+     Intl. congress on big data (BigData Congress), 2016, pp. 402–409.              [66] H. Wu, J. Xu, J. Wang, and M. Long, “Autoformer: Decomposition
+[44] M. Di Mauro, G. Galatro, F. Postiglione, W. Song, and A. Liotta, “Multi-            transformers with auto-correlation for long-term series forecasting,”
+     variate time series characterization and forecasting of VoIP traffic in real        Advances in Neural Information Processing Systems, vol. 34, pp. 22 419–
+     mobile networks,” IEEE Trans. on Network and Service Management,                    22 430, 2021.
+     vol. 21, no. 1, pp. 851–865, 2023.                                             [67] T. Zhou, Z. Ma, Q. Wen, X. Wang, L. Sun, and R. Jin, “FEDformer:
+[45] A. Dalgkitsis, M. Louta, and G. T. Karetsos, “Traffic forecasting in                Frequency enhanced decomposed transformer for long-term series fore-
+     cellular networks using the LSTM RNN,” in Proc.of the 22nd Pan-                     casting,” in Proc. 39th Intl. Conf. on Machine Learning (ICML 2022),
+     Hellenic Conf. on informatics, 2018, pp. 28–33.                                     2022.
+[46] M. A. Habib, P. E. I. Rivera, Y. Ozcan, M. Elsayed, M. Bavand,                 [68] S. Liu, H. Yu, C. Liao, J. Li, W. Lin, A. X. Liu, and S. Dustdar,
+     R. Gaigalas, and M. Erol-Kantarci, “Transformer-based wireless traffic              “Pyraformer: Low-complexity pyramidal attention for long-range time
+     prediction and network optimization in O-RAN,” in 2024 IEEE Intl.                   series modeling and forecasting,” in Intl. Conf. on Learning Represen-
+     Conf. on Commun. Workshops (ICC Workshops). IEEE, 2024, pp. 1–6.                    tations, 2022.
+[47] P. F. Perez, C. Fiandrino, M. Fiore, and J. Widmer, “Dissecting advanced       [69] R.-G. Cirstea, C. Guo, B. Yang, T. Kieu, X. Dong, and S. Pan,
+     time series forecasting models with aichronolens,” in IEEE INFOCOM                  “Triformer: Triangular, variable-specific attentions for long sequence
+     2024-IEEE Conf. on Computer Commun. Workshops (INFOCOM WK-                          multivariate time series forecasting,” in IJCAI, 2022.
+     SHPS). IEEE, 2024, pp. 01–02.                                                  [70] T. Kim, J. Kim, Y. Tae, C. Park, J.-H. Choi, and J. Choo, “Reversible
+[48] D. P. Isravel, S. Silas, J. W. Kathrine, E. B. Rajsingh, and J. Andrew,             instance normalization for accurate time-series forecasting against dis-
+     “Multivariate forecasting of network traffic in SDN based ubiquitous                tribution shift,” in Intl. Conf. on Learning Representations, 2021.
+     healthcare system,” IEEE Open Journal of the Communications Society,           [71] A. Dosovitskiy, L. Beyer, A. Kolesnikov, D. Weissenborn, X. Zhai,
+     2024.                                                                               T. Unterthiner, M. Dehghani, M. Minderer, G. Heigold, S. Gelly,
+[49] S. P. Sone, J. J. Lehtomäki, and Z. Khan, “Wireless traffic usage                   J. Uszkoreit, and N. Houlsby, “An image is worth 16x16
+     forecasting using real enterprise network data: Analysis and methods,”              words: Transformers for image recognition at scale,” in Intl.
+     IEEE Open Journal of the Communications Society, vol. 1, pp. 777–797,               Conf. on Learning Representations, 2021. [Online]. Available:
+     2020.                                                                               https://openreview.net/forum?id=YicbFdNTTy
+[50] Y. Zhang, Y. Wu, A. Liu, X. Xia, T. Pan, and X. Liu, “Deep learning-           [72] S. Lee, T. Park, and K. Lee, “Learning to embed time series patches
+     based channel prediction for leo satellite massive mimo communication               independently,” arXiv preprint arXiv:2312.16427, 2023.
+     system,” IEEE Wireless Commun. Letters, vol. 10, no. 8, pp. 1835–1839,         [73] I. O. Tolstikhin, N. Houlsby, A. Kolesnikov, L. Beyer, X. Zhai,
+     2021.                                                                               T. Unterthiner, J. Yung, A. Steiner, D. Keysers, J. Uszkoreit et al.,
+[51] A. Hameed, J. Violos, A. Leivadeas, N. Santi, R. Grünblatt, and                     “MLP-mixer: An all-MLP architecture for vision,” Advances in neural
+     N. Mitton, “Toward QoS prediction based on temporal transformers for                information processing systems, vol. 34, pp. 24 261–24 272, 2021.
+     IoT applications,” IEEE Trans. on Network and Service Management,              [74] K. He, X. Zhang, S. Ren, and J. Sun, “Deep residual learning for image
+     vol. 19, no. 4, pp. 4010–4027, 2022.                                                recognition,” in Proc. of the IEEE Conf. on computer vision and pattern
+[52] A. G. Colpitts and B. R. Petersen, “Short-term multivariate KPI fore-               recognition, 2016, pp. 770–778.
+     casting in rural fixed wireless LTE networks,” IEEE Networking Letters,        [75] J. Lei Ba, J. R. Kiros, and G. E. Hinton, “Layer normalization,” ArXiv
+     vol. 5, no. 1, pp. 11–15, 2023.                                                     e-prints, pp. arXiv–1607, 2016.
+[53] E. Ak and B. Canberk, “Forecasting quality of service for next-                [76] A. N. Angelopoulos and S. Bates, “A gentle introduction to confor-
+     generation data-driven wifi6 campus networks,” IEEE Transactions on                 mal prediction and distribution-free uncertainty quantification,” arXiv
+     Network and Service Management, vol. 18, no. 4, pp. 4744–4755, 2021.                preprint arXiv:2107.07511, 2021.
+[54] T. Zhou, H. Zhang, B. Ai, C. Xue, and L. Liu, “Deep-learning-based             [77] A. Angelopoulos, S. Bates, J. Malik, and M. I. Jordan, “Uncertainty
+     spatial–temporal channel prediction for smart high-speed railway com-               sets for image classifiers using conformal prediction,” arXiv preprint
+     munication networks,” IEEE Transactions on Wireless Communications,                 arXiv:2009.14193, 2020.
+     vol. 21, no. 7, pp. 5333–5345, 2022.                                           [78] H. Papadopoulos, “Inductive conformal prediction: Theory and applica-
+[55] Y. Nie, N. H. Nguyen, P. Sinthong, and J. Kalagnanam, “A time series is             tion to neural networks,” in Tools in artificial intelligence. Citeseer,
+     worth 64 words: Long-term forecasting with transformers,” in Intl. Conf.            2008.
+     on Learning Representations, 2023.
+                                                                                18
+
+
+
+[79] V. Vovk, A. Gammerman, and C. Saunders, “Machine-learning applica-
+     tions of algorithmic randomness,” PMLR, 1999.
+[80] S. Adda, L. Chiaraviglio, D. Franci, C. Lodovisi, N. Pasquino, S. Pavon-
+     cello, C. Pedroli, and R. Pelosini, “High noon for mobile networks:
+     Short-time EMF measurements to capture daily exposure,” IEEE Trans.
+     on Instrumentation and Measurement, vol. 72, pp. 1–10, 2023.
+[81] D. P. Kingma and J. Ba, “Adam: A method for stochastic optimization,”
+     arXiv preprint arXiv:1412.6980, 2014.
+[82] S.-A. Chen, C.-L. Li, N. Yoder, S. O. Arik, and T. Pfister, “TSmixer:
+     An all-MLP architecture for time series forecasting,” arXiv preprint
+     arXiv:2303.06053, 2023.
+

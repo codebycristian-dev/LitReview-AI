@@ -1,0 +1,90 @@
+{
+ "study_id": "S2-262",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/percomworkshops68308.2026.11585447?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:18Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/percomworkshops68308.2026.11585447",
+  "title": "Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation"
+ },
+ "extracted": {
+  "authors": [
+   "Schmid, Lasse"
+  ],
+  "title": "Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation",
+  "year": "2026",
+  "venue": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/percomworkshops68308.2026.11585447",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7167058233",
+   "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585447",
+   "title": "Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation",
+   "display_name": "Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Lasse Schmid"
+     },
+     "raw_author_name": "Lasse Schmid"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+     "id": "https://openalex.org/S7407086849"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7167058233",
+    "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585447"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7167058233",
+  "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585447",
+  "title": "Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation",
+  "display_name": "Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Lasse Schmid"
+    },
+    "raw_author_name": "Lasse Schmid"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+    "id": "https://openalex.org/S7407086849"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7167058233",
+   "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585447"
+  }
+ }
+}

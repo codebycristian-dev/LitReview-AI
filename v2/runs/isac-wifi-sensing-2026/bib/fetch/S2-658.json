@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-658",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/percomworkshops59983.2024.10503162?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:50Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/percomworkshops59983.2024.10503162",
+  "title": "WirelessEye - Seeing over WiFi Made Accessible"
+ },
+ "extracted": {
+  "authors": [
+   "Kindt, Philipp H.",
+   "Turetta, Cristian",
+   "Demrozi, Florenc",
+   "Masrur, Alejandro",
+   "Pravadelli, Graziano",
+   "Chakraborty, Samarjit"
+  ],
+  "title": "WirelessEye - Seeing over WiFi Made Accessible",
+  "year": "2024",
+  "venue": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+  "volume": "",
+  "issue": "",
+  "pages": "562-567",
+  "doi": "10.1109/percomworkshops59983.2024.10503162",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4395028977",
+   "doi": "https://doi.org/10.1109/percomworkshops59983.2024.10503162",
+   "title": "WirelessEye - Seeing over WiFi Made Accessible",
+   "display_name": "WirelessEye - Seeing over WiFi Made Accessible",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "562",
+    "last_page": "567"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Philipp H. Kindt"
+     },
+     "raw_author_name": "Philipp H. Kindt"
+    },
+    {
+     "author": {
+      "display_name": "Cristian Turetta"
+     },
+     "raw_author_name": "Cristian Turetta"
+    },
+    {
+     "author": {
+      "display_name": "Florenc Demrozi"
+     },
+     "raw_author_name": "Florenc Demrozi"
+    },
+    {
+     "author": {
+      "display_name": "Alejandro Masrur"
+     },
+     "raw_author_name": "Alejandro Masrur"
+    },
+    {
+     "author": {
+      "display_name": "Graziano Pravadelli"
+     },
+     "raw_author_name": "Graziano Pravadelli"
+    },
+    {
+     "author": {
+      "display_name": "Samarjit Chakraborty"
+     },
+     "raw_author_name": "Samarjit Chakraborty"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+     "id": "https://openalex.org/S7407086849"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4395028977",
+    "doi": "https://doi.org/10.1109/percomworkshops59983.2024.10503162"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4395028977",
+  "doi": "https://doi.org/10.1109/percomworkshops59983.2024.10503162",
+  "title": "WirelessEye - Seeing over WiFi Made Accessible",
+  "display_name": "WirelessEye - Seeing over WiFi Made Accessible",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "562",
+   "last_page": "567"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Philipp H. Kindt"
+    },
+    "raw_author_name": "Philipp H. Kindt"
+   },
+   {
+    "author": {
+     "display_name": "Cristian Turetta"
+    },
+    "raw_author_name": "Cristian Turetta"
+   },
+   {
+    "author": {
+     "display_name": "Florenc Demrozi"
+    },
+    "raw_author_name": "Florenc Demrozi"
+   },
+   {
+    "author": {
+     "display_name": "Alejandro Masrur"
+    },
+    "raw_author_name": "Alejandro Masrur"
+   },
+   {
+    "author": {
+     "display_name": "Graziano Pravadelli"
+    },
+    "raw_author_name": "Graziano Pravadelli"
+   },
+   {
+    "author": {
+     "display_name": "Samarjit Chakraborty"
+    },
+    "raw_author_name": "Samarjit Chakraborty"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+    "id": "https://openalex.org/S7407086849"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4395028977",
+   "doi": "https://doi.org/10.1109/percomworkshops59983.2024.10503162"
+  }
+ }
+}

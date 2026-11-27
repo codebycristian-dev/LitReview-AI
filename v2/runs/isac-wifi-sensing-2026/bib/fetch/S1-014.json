@@ -1,0 +1,194 @@
+{
+ "study_id": "S1-014",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/trs.2025.3645386?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:02Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/trs.2025.3645386",
+  "title": "System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC"
+ },
+ "extracted": {
+  "authors": [
+   "Oliveira, Lucas Giroto de",
+   "Long, Xueyun",
+   "Karle, Christian",
+   "Erdem, Umut Utku",
+   "Jeong, Taewon",
+   "Bekker, Elizabeth",
+   "Li, Yueheng",
+   "Zwick, Thomas",
+   "Nuß, Benjamin"
+  ],
+  "title": "System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC",
+  "year": "2025",
+  "venue": "IEEE Transactions on Radar Systems",
+  "volume": "4",
+  "issue": "",
+  "pages": "232-246",
+  "doi": "10.1109/trs.2025.3645386",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4417438434",
+   "doi": "https://doi.org/10.1109/trs.2025.3645386",
+   "title": "System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC",
+   "display_name": "System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "4",
+    "issue": null,
+    "first_page": "232",
+    "last_page": "246"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Lucas Giroto de Oliveira"
+     },
+     "raw_author_name": "Lucas Giroto"
+    },
+    {
+     "author": {
+      "display_name": "Xueyun Long"
+     },
+     "raw_author_name": "Xueyun Long"
+    },
+    {
+     "author": {
+      "display_name": "Christian Karle"
+     },
+     "raw_author_name": "Christian Karle"
+    },
+    {
+     "author": {
+      "display_name": "Umut Utku Erdem"
+     },
+     "raw_author_name": "Umut Utku Erdem"
+    },
+    {
+     "author": {
+      "display_name": "Taewon Jeong"
+     },
+     "raw_author_name": "Taewon Jeong"
+    },
+    {
+     "author": {
+      "display_name": "Elizabeth Bekker"
+     },
+     "raw_author_name": "Elizabeth Bekker"
+    },
+    {
+     "author": {
+      "display_name": "Yueheng Li"
+     },
+     "raw_author_name": "Yueheng Li"
+    },
+    {
+     "author": {
+      "display_name": "Thomas Zwick"
+     },
+     "raw_author_name": "Thomas Zwick"
+    },
+    {
+     "author": {
+      "display_name": "Benjamin Nuß"
+     },
+     "raw_author_name": "Benjamin Nuss"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Radar Systems",
+     "id": "https://openalex.org/S4387286330"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4417438434",
+    "doi": "https://doi.org/10.1109/trs.2025.3645386"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4417438434",
+  "doi": "https://doi.org/10.1109/trs.2025.3645386",
+  "title": "System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC",
+  "display_name": "System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "4",
+   "issue": null,
+   "first_page": "232",
+   "last_page": "246"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Lucas Giroto de Oliveira"
+    },
+    "raw_author_name": "Lucas Giroto"
+   },
+   {
+    "author": {
+     "display_name": "Xueyun Long"
+    },
+    "raw_author_name": "Xueyun Long"
+   },
+   {
+    "author": {
+     "display_name": "Christian Karle"
+    },
+    "raw_author_name": "Christian Karle"
+   },
+   {
+    "author": {
+     "display_name": "Umut Utku Erdem"
+    },
+    "raw_author_name": "Umut Utku Erdem"
+   },
+   {
+    "author": {
+     "display_name": "Taewon Jeong"
+    },
+    "raw_author_name": "Taewon Jeong"
+   },
+   {
+    "author": {
+     "display_name": "Elizabeth Bekker"
+    },
+    "raw_author_name": "Elizabeth Bekker"
+   },
+   {
+    "author": {
+     "display_name": "Yueheng Li"
+    },
+    "raw_author_name": "Yueheng Li"
+   },
+   {
+    "author": {
+     "display_name": "Thomas Zwick"
+    },
+    "raw_author_name": "Thomas Zwick"
+   },
+   {
+    "author": {
+     "display_name": "Benjamin Nuß"
+    },
+    "raw_author_name": "Benjamin Nuss"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Radar Systems",
+    "id": "https://openalex.org/S4387286330"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4417438434",
+   "doi": "https://doi.org/10.1109/trs.2025.3645386"
+  }
+ }
+}

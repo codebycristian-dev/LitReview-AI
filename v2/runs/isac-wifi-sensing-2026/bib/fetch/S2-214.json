@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-214",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2022.3156099?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:13Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.1109/jiot.2022.3156099",
+  "title": "CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Dazhuo",
+   "Yang, Jianfei",
+   "Cui, Wei",
+   "Xie, Lihua",
+   "Sun, Sumei"
+  ],
+  "title": "CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition",
+  "year": "2022",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "9",
+  "issue": "18",
+  "pages": "17323-17333",
+  "doi": "10.1109/jiot.2022.3156099",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4214928356",
+   "doi": "https://doi.org/10.1109/jiot.2022.3156099",
+   "title": "CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition",
+   "display_name": "CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition",
+   "publication_year": 2022,
+   "type": "article",
+   "biblio": {
+    "volume": "9",
+    "issue": "18",
+    "first_page": "17323",
+    "last_page": "17333"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Dazhuo Wang"
+     },
+     "raw_author_name": "Dazhuo Wang"
+    },
+    {
+     "author": {
+      "display_name": "Jianfei Yang"
+     },
+     "raw_author_name": "Jianfei Yang"
+    },
+    {
+     "author": {
+      "display_name": "Wei Cui"
+     },
+     "raw_author_name": "Wei Cui"
+    },
+    {
+     "author": {
+      "display_name": "Lihua Xie"
+     },
+     "raw_author_name": "Lihua Xie"
+    },
+    {
+     "author": {
+      "display_name": "Sumei Sun"
+     },
+     "raw_author_name": "Sumei Sun"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4214928356",
+    "doi": "https://doi.org/10.1109/jiot.2022.3156099"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4214928356",
+  "doi": "https://doi.org/10.1109/jiot.2022.3156099",
+  "title": "CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition",
+  "display_name": "CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition",
+  "publication_year": 2022,
+  "type": "article",
+  "biblio": {
+   "volume": "9",
+   "issue": "18",
+   "first_page": "17323",
+   "last_page": "17333"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Dazhuo Wang"
+    },
+    "raw_author_name": "Dazhuo Wang"
+   },
+   {
+    "author": {
+     "display_name": "Jianfei Yang"
+    },
+    "raw_author_name": "Jianfei Yang"
+   },
+   {
+    "author": {
+     "display_name": "Wei Cui"
+    },
+    "raw_author_name": "Wei Cui"
+   },
+   {
+    "author": {
+     "display_name": "Lihua Xie"
+    },
+    "raw_author_name": "Lihua Xie"
+   },
+   {
+    "author": {
+     "display_name": "Sumei Sun"
+    },
+    "raw_author_name": "Sumei Sun"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4214928356",
+   "doi": "https://doi.org/10.1109/jiot.2022.3156099"
+  }
+ }
+}

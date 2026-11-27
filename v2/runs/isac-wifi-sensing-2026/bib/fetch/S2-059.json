@@ -1,0 +1,34 @@
+{
+ "study_id": "S2-059",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2510.24744",
+ "fetched_at": "2026-11-18T16:24:58Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "2510.24744",
+  "title": "PulseFi: A Low Cost Robust Machine Learning System for Accurate Cardiopulmonary and Apnea Monitoring Using Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Kocheta, Pranay",
+   "Bhatia, Nayan Sanjay",
+   "Obraczka, Katia"
+  ],
+  "title": "PulseFi: A Low Cost Robust Machine Learning System for Accurate Cardiopulmonary and Apnea Monitoring Using Channel State Information",
+  "year": "2025",
+  "venue": "2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT), Lucca, Italy, 2025, pp. 226-230",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1109/DCOSS-IoT65416.2025.00037",
+  "arxiv_id": "2510.24744",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2510.24744v1</id>\n    <title>PulseFi: A Low Cost Robust Machine Learning System for Accurate Cardiopulmonary and Apnea Monitoring Using Channel State Information</title>\n    <updated>2025-10-15T22:53:31Z</updated>\n    <link href=\"https://arxiv.org/abs/2510.24744v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2510.24744v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Non-intrusive monitoring of vital signs has become increasingly important in a variety of healthcare settings. In this paper, we present PulseFi, a novel low-cost non-intrusive system that uses Wi-Fi sensing and artificial intelligence to accurately and continuously monitor heart rate and breathing rate, as well as detect apnea events. PulseFi operates using low-cost commodity devices, making it more accessible and cost-effective. It uses a signal processing pipeline to process Wi-Fi telemetry data, specifically Channel State Information (CSI), that is fed into a custom low-compute Long Short-Term Memory (LSTM) neural network model. We evaluate PulseFi using two datasets: one that we collected locally using ESP32 devices and another that contains recordings of 118 participants collected using the Raspberry Pi 4B, making the latter the most comprehensive data set of its kind. Our results show that PulseFi can effectively estimate heart rate and breathing rate in a seemless non-intrusive way with comparable or better accuracy than multiple antenna systems that can be expensive and less accessible.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-10-15T22:53:31Z</published>\n    <arxiv:comment>12 pages, 10 figures</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <arxiv:journal_ref>2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT), Lucca, Italy, 2025, pp. 226-230</arxiv:journal_ref>\n    <author>\n      <name>Pranay Kocheta</name>\n    </author>\n    <author>\n      <name>Nayan Sanjay Bhatia</name>\n    </author>\n    <author>\n      <name>Katia Obraczka</name>\n    </author>\n    <arxiv:doi>10.1109/DCOSS-IoT65416.2025.00037</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/DCOSS-IoT65416.2025.00037\" title=\"doi\"/>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2510.24744v1</id>\n    <title>PulseFi: A Low Cost Robust Machine Learning System for Accurate Cardiopulmonary and Apnea Monitoring Using Channel State Information</title>\n    <updated>2025-10-15T22:53:31Z</updated>\n    <link href=\"https://arxiv.org/abs/2510.24744v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2510.24744v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Non-intrusive monitoring of vital signs has become increasingly important in a variety of healthcare settings. In this paper, we present PulseFi, a novel low-cost non-intrusive system that uses Wi-Fi sensing and artificial intelligence to accurately and continuously monitor heart rate and breathing rate, as well as detect apnea events. PulseFi operates using low-cost commodity devices, making it more accessible and cost-effective. It uses a signal processing pipeline to process Wi-Fi telemetry data, specifically Channel State Information (CSI), that is fed into a custom low-compute Long Short-Term Memory (LSTM) neural network model. We evaluate PulseFi using two datasets: one that we collected locally using ESP32 devices and another that contains recordings of 118 participants collected using the Raspberry Pi 4B, making the latter the most comprehensive data set of its kind. Our results show that PulseFi can effectively estimate heart rate and breathing rate in a seemless non-intrusive way with comparable or better accuracy than multiple antenna systems that can be expensive and less accessible.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-10-15T22:53:31Z</published>\n    <arxiv:comment>12 pages, 10 figures</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <arxiv:journal_ref>2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT), Lucca, Italy, 2025, pp. 226-230</arxiv:journal_ref>\n    <author>\n      <name>Pranay Kocheta</name>\n    </author>\n    <author>\n      <name>Nayan Sanjay Bhatia</name>\n    </author>\n    <author>\n      <name>Katia Obraczka</name>\n    </author>\n    <arxiv:doi>10.1109/DCOSS-IoT65416.2025.00037</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/DCOSS-IoT65416.2025.00037\" title=\"doi\"/>\n  </entry>"
+ }
+}

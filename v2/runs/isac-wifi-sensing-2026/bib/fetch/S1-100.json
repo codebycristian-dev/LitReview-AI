@@ -1,0 +1,371 @@
+{
+ "study_id": "S1-100",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=A+RIS-Based+Single-Channel+Direction-of-Arrival+Estimation&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:02Z",
+ "records_tsv": {
+  "year": "",
+  "identifier": "",
+  "title": "A RIS-Based Single-Channel Direction-of-Arrival Estimation"
+ },
+ "extracted": {
+  "authors": [
+   "Ma, Keming",
+   "Li, Qinlong",
+   "Huang, Kaizhi",
+   "Yi, Ming",
+   "Jin, Liang"
+  ],
+  "title": "A RIS‐Based Single‐Channel Direction‐of‐Arrival Estimation Method for Communication Signals",
+  "year": "2025",
+  "venue": "IET Communications",
+  "volume": "19",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1049/cmu2.70012",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.78",
+  "raw": {
+   "DOI": "10.1049/cmu2.70012",
+   "title": [
+    "A RIS‐Based Single‐Channel Direction‐of‐Arrival Estimation Method for Communication Signals"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Keming",
+     "family": "Ma",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0006-1296-217X",
+     "authenticated-orcid": false,
+     "given": "Qinlong",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      },
+      {
+       "name": "Pengcheng Laboratory  Shenzhen China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kaizhi",
+     "family": "Huang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ming",
+     "family": "Yi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Liang",
+     "family": "Jin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      1
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      1
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      17
+     ]
+    ]
+   },
+   "container-title": [
+    "IET Communications"
+   ],
+   "event": null,
+   "volume": "19",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "A RIS-Based Single-Channel Direction-of-Arrival Estimation",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1049/cmu2.70012",
+   "title": [
+    "A RIS‐Based Single‐Channel Direction‐of‐Arrival Estimation Method for Communication Signals"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Keming",
+     "family": "Ma",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0006-1296-217X",
+     "authenticated-orcid": false,
+     "given": "Qinlong",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      },
+      {
+       "name": "Pengcheng Laboratory  Shenzhen China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kaizhi",
+     "family": "Huang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ming",
+     "family": "Yi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Liang",
+     "family": "Jin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University  Zhengzhou China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      1
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      1
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      17
+     ]
+    ]
+   },
+   "container-title": [
+    "IET Communications"
+   ],
+   "event": null,
+   "volume": "19",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.775,
+  "candidates": [
+   {
+    "DOI": "10.1049/cmu2.70012",
+    "title": [
+     "A RIS‐Based Single‐Channel Direction‐of‐Arrival Estimation Method for Communication Signals"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       1
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/lwc.2024.3406140",
+    "title": [
+     "A RIS-Assisted MUSIC-Like Single-Channel Blind Direction-of-Arrival Estimation Method"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       8
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/radar.2014.6875701",
+    "title": [
+     "Direction-of-arrival estimation for wideband array signals with a single channel receiver"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2014,
+       5
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/csrswtc71154.2026.11669568",
+    "title": [
+     "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       7
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.21437/interspeech.2025-647",
+    "title": [
+     "Multi-Channel Acoustic Echo Cancellation Based on Direction-of-Arrival Estimation"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       17
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

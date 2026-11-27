@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-059",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2306.17493",
+ "fetched_at": "2026-11-18T16:23:32Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "2306.17493",
+  "title": "Cramér-Rao Bound Minimization for IRS-Enabled Multiuser Integrated Sensing and Communications"
+ },
+ "extracted": {
+  "authors": [
+   "Song, Xianxin",
+   "Qin, Xiaoqi",
+   "Xu, Jie",
+   "Zhang, Rui"
+  ],
+  "title": "Cramér-Rao Bound Minimization for IRS-Enabled Multiuser Integrated Sensing and Communications",
+  "year": "2023",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2306.17493",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2306.17493v1</id>\n    <title>Cramér-Rao Bound Minimization for IRS-Enabled Multiuser Integrated Sensing and Communications</title>\n    <updated>2023-06-30T09:07:43Z</updated>\n    <link href=\"https://arxiv.org/abs/2306.17493v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2306.17493v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper investigates an intelligent reflecting surface (IRS) enabled multiuser integrated sensing and communications (ISAC) system, which consists of one multi-antenna base station (BS), one IRS, multiple single-antenna communication users (CUs), and one target at the non-line-of-sight (NLoS) region of the BS. The IRS is deployed to not only assist the communication from the BS to the CUs, but also enable the BS's NLoS target sensing based on the echo signals from the BS-IRS-target-IRS-BS link. We consider two types of targets, namely the extended and point targets, for which the BS aims to estimate the complete target response matrix and the target direction-of-arrival (DoA) with respect to the IRS, respectively. To provide full degrees of freedom for sensing, we consider that the BS sends dedicated sensing signals in addition to the communication signals. Accordingly, we model two types of CU receivers, namely Type-I and Type-II CU receivers, which do not have and have the capability of canceling the interference from the sensing signals, respectively. Under each setup, we jointly optimize the transmit beamforming at the BS and the reflective beamforming at the IRS to minimize the Cramér-Rao bound (CRB) for target estimation, subject to the minimum signal-to-interference-plus-noise ratio (SINR) constraints at the CUs and the maximum transmit power constraint at the BS. We present efficient algorithms to solve the highly non-convex SINR-constrained CRB minimization problems, by using the techniques of alternating optimization, semi-definite relaxation, and successive convex approximation. Numerical results show that the proposed design achieves lower estimation CRB than other benchmark schemes, and the sensing signal interference cancellation at Type-II CU receivers is beneficial when the number of CUs is greater than one.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-06-30T09:07:43Z</published>\n    <arxiv:comment>30 pages, 7 figures. arXiv admin note: substantial text overlap with arXiv:2210.16592</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Xianxin Song</name>\n    </author>\n    <author>\n      <name>Xiaoqi Qin</name>\n    </author>\n    <author>\n      <name>Jie Xu</name>\n    </author>\n    <author>\n      <name>Rui Zhang</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2306.17493v1</id>\n    <title>Cramér-Rao Bound Minimization for IRS-Enabled Multiuser Integrated Sensing and Communications</title>\n    <updated>2023-06-30T09:07:43Z</updated>\n    <link href=\"https://arxiv.org/abs/2306.17493v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2306.17493v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper investigates an intelligent reflecting surface (IRS) enabled multiuser integrated sensing and communications (ISAC) system, which consists of one multi-antenna base station (BS), one IRS, multiple single-antenna communication users (CUs), and one target at the non-line-of-sight (NLoS) region of the BS. The IRS is deployed to not only assist the communication from the BS to the CUs, but also enable the BS's NLoS target sensing based on the echo signals from the BS-IRS-target-IRS-BS link. We consider two types of targets, namely the extended and point targets, for which the BS aims to estimate the complete target response matrix and the target direction-of-arrival (DoA) with respect to the IRS, respectively. To provide full degrees of freedom for sensing, we consider that the BS sends dedicated sensing signals in addition to the communication signals. Accordingly, we model two types of CU receivers, namely Type-I and Type-II CU receivers, which do not have and have the capability of canceling the interference from the sensing signals, respectively. Under each setup, we jointly optimize the transmit beamforming at the BS and the reflective beamforming at the IRS to minimize the Cramér-Rao bound (CRB) for target estimation, subject to the minimum signal-to-interference-plus-noise ratio (SINR) constraints at the CUs and the maximum transmit power constraint at the BS. We present efficient algorithms to solve the highly non-convex SINR-constrained CRB minimization problems, by using the techniques of alternating optimization, semi-definite relaxation, and successive convex approximation. Numerical results show that the proposed design achieves lower estimation CRB than other benchmark schemes, and the sensing signal interference cancellation at Type-II CU receivers is beneficial when the number of CUs is greater than one.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-06-30T09:07:43Z</published>\n    <arxiv:comment>30 pages, 7 figures. arXiv admin note: substantial text overlap with arXiv:2210.16592</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Xianxin Song</name>\n    </author>\n    <author>\n      <name>Xiaoqi Qin</name>\n    </author>\n    <author>\n      <name>Jie Xu</name>\n    </author>\n    <author>\n      <name>Rui Zhang</name>\n    </author>\n  </entry>"
+ }
+}

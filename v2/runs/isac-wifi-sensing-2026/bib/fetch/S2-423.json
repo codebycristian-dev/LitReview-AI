@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-423",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1016/j.iot.2025.101634?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:29Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1016/j.iot.2025.101634",
+  "title": "Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Brunello, Andrea",
+   "Montanari, Angelo",
+   "Montoliu, Raúl",
+   "Moreira, Adriano J. C.",
+   "Saccomanno, Nicola",
+   "Sansano‐Sansano, Emilio",
+   "Torres-Sospedra, Joaquín"
+  ],
+  "title": "Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing",
+  "year": "2025",
+  "venue": "Internet of Things",
+  "volume": "32",
+  "issue": "",
+  "pages": "101634-101634",
+  "doi": "10.1016/j.iot.2025.101634",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4410419572",
+   "doi": "https://doi.org/10.1016/j.iot.2025.101634",
+   "title": "Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing",
+   "display_name": "Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "32",
+    "issue": null,
+    "first_page": "101634",
+    "last_page": "101634"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Andrea Brunello"
+     },
+     "raw_author_name": "Andrea Brunello"
+    },
+    {
+     "author": {
+      "display_name": "Angelo Montanari"
+     },
+     "raw_author_name": "Angelo Montanari"
+    },
+    {
+     "author": {
+      "display_name": "Raúl Montoliu"
+     },
+     "raw_author_name": "Raúl Montoliu"
+    },
+    {
+     "author": {
+      "display_name": "Adriano J. C. Moreira"
+     },
+     "raw_author_name": "Adriano Moreira"
+    },
+    {
+     "author": {
+      "display_name": "Nicola Saccomanno"
+     },
+     "raw_author_name": "Nicola Saccomanno"
+    },
+    {
+     "author": {
+      "display_name": "Emilio Sansano‐Sansano"
+     },
+     "raw_author_name": "Emilio Sansano-Sansano"
+    },
+    {
+     "author": {
+      "display_name": "Joaquín Torres-Sospedra"
+     },
+     "raw_author_name": "Joaquín Torres-Sospedra"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Internet of Things",
+     "id": "https://openalex.org/S4210174276"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4410419572",
+    "doi": "https://doi.org/10.1016/j.iot.2025.101634"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4410419572",
+  "doi": "https://doi.org/10.1016/j.iot.2025.101634",
+  "title": "Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing",
+  "display_name": "Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "32",
+   "issue": null,
+   "first_page": "101634",
+   "last_page": "101634"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Andrea Brunello"
+    },
+    "raw_author_name": "Andrea Brunello"
+   },
+   {
+    "author": {
+     "display_name": "Angelo Montanari"
+    },
+    "raw_author_name": "Angelo Montanari"
+   },
+   {
+    "author": {
+     "display_name": "Raúl Montoliu"
+    },
+    "raw_author_name": "Raúl Montoliu"
+   },
+   {
+    "author": {
+     "display_name": "Adriano J. C. Moreira"
+    },
+    "raw_author_name": "Adriano Moreira"
+   },
+   {
+    "author": {
+     "display_name": "Nicola Saccomanno"
+    },
+    "raw_author_name": "Nicola Saccomanno"
+   },
+   {
+    "author": {
+     "display_name": "Emilio Sansano‐Sansano"
+    },
+    "raw_author_name": "Emilio Sansano-Sansano"
+   },
+   {
+    "author": {
+     "display_name": "Joaquín Torres-Sospedra"
+    },
+    "raw_author_name": "Joaquín Torres-Sospedra"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Internet of Things",
+    "id": "https://openalex.org/S4210174276"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4410419572",
+   "doi": "https://doi.org/10.1016/j.iot.2025.101634"
+  }
+ }
+}

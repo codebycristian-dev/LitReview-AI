@@ -1,0 +1,391 @@
+                                                                                                                                              ORIGINAL RESEARCH
+                                                                                                                                       published: 03 November 2021
+                                                                                                                                     doi: 10.3389/frcmn.2021.731172
+
+
+
+
+                                           Strengths and Limitations of
+                                           Conventional Approaches to the Risk
+                                           Assessment and Management of EMF
+                                           Exposure From 5G and B5G Networks
+                                           Haim Mazar 1* and David J. Ball 2
+                                           1
+                                             ITU Intersector Coordinator on RF-EMF, Modiin, Israel, 2Centre for Decision Analysis & Risk Management, School of Science
+                                           and Technology, Middlesex University, London, United Kingdom
+
+
+                                           This paper describes the current science-based approach to ensuring public safety from
+                                           RF-EMF base stations. It acknowledges that a degree of public concern persists despite
+                                           the fact that dose limits are seldom if ever approached in practice. One plausible
+                                           contributor to the discord is a tendency within parts of academia and by some
+                                           planning authorities to pursue a technocratic policy approach to siting wherein public
+                                           concerns are attributed to scientiﬁc uncertainty over health risks, whereas the reality is that
+                                           societal concerns over base stations is broader. Thus, potential mis-framing of the debate
+                          Edited by:
+                       Adlen Ksentini,     as a purely scientiﬁc issue leads to inappropriate risk communication exercises which in
+                     Eurecom, France       fact polarise the situation by disenfranchising other potentially legitimate siting concerns. It
+                        Reviewed by:       is recommended that more attention should be paid to the non-health related siting issues,
+                       Kenneth Foster,
+            University of Pennsylvania,
+                                           which could be handled by a thoughtful democratic / deliberative process, and that this
+                          United States    should not be conﬂated with the scientiﬁc debate over the uncertain and possibly non-
+                          Martin Röösli,   existent risks posed by RF EMF complying with the existing science-based dose limits.
+     Swiss Tropical and Public Health
+    Institute (Swiss TPH), Switzerland     Keywords: base stations, EMF exposure, risk management, risk-framing, public perception
+
+                *Correspondence:
+                       Haim Mazar
+            h.mazar@atdi-group.com         INTRODUCTION
+
+                   Specialty section:
+                                           Wireless communication uses electromagnetic waves in the Radio Frequency (RF) ranges of the
+        This article was submitted to      spectrum, which are of a much lower frequency compared to ionizing radiation. As such, RF waves
+                             Networks,     do not have enough energy to either break molecular bonds or even cause ionization of atoms in the
+               a section of the journal    human body; hence, their classiﬁcation as Non-Ionizing Radiation (NIR). The heating capabilities of
+    Frontiers in Communications and        high-level RF-EMF exposure (e.g., from microwave ovens) are well known. The question is whether
+                             Networks      there are some other enduring health effects at levels of exposure below the International
+           Received: 26 June 2021          Commission on Non-Ionising Radiation Protection limit (ICNIRP, 2020). While some studies
+     Accepted: 23 September 2021           have indicated the possibilities of non-thermal effects in living organisms, these have never been
+     Published: 03 November 2021
+                                           substantiated. For example, a World Health Organization (WHO) Q&A on 5G mobile networks and
+                            Citation:      health says that “provided that the overall exposure remains below international guidelines, no
+Mazar H and Ball DJ (2021) Strengths       consequences for public health are anticipated” (ITU/EMF 5G, 2021) and an investigation published
+      and Limitations of Conventional
+                                           by Ofcom in February 2020 reports measurements of EMF exposures close to sixteen 5G-enabled
+ Approaches to the Risk Assessment
+  and Management of EMF Exposure
+                                           base stations plus other 2G, 3G and 4G locations in ten United Kingdom cities to be a small fraction
+        From 5G and B5G Networks.          of the reference levels for public exposure in the ICNIRP Guidelines (ITU/EMF 5G, 2021 p.31).
+       Front. Comms. Net 2:731172.            There is no scientiﬁc reason to use different exposure limits in different countries, but there is
+    doi: 10.3389/frcmn.2021.731172         a tension between policymaking and pressure from public concern in this ﬁeld. The recent
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                    1                                       November 2021 | Volume 2 | Article 731172
+Mazar and Ball                                                                                                                     Managing Risk of 5G/B5G Networks
+
+
+
+Covid-19 pandemic and the related spread of misinformation                             WHO acknowledges both the ICNIRP Guidelines and the IEEE
+around 5G has exacerbated this trend and fueled by social                              standard on its website, but promotes the adoption of ICNIRP
+media, has caused incidents in many countries. Updated to                              Guidelines.
+April 2021, 332 arson attacks have been reported in 21                                    For the 5G and B5G frequencies (above 450 MHz) ICNIRP
+countries in the past year1. In the context of 5G                                      (2020) power-density exposure levels around base-stations at
+infrastructure roll-out and ensuring the safety of existing                            450—2000 MHz equal fMHz/40 for occupational and fMHz/200
+infrastructure and continuity of services, the incidents pose                          for the general-public. At 2–300 GHz the exposure levels equal
+a signiﬁcant risk to the deployment and operation of existing                          10 W/m2 for occupational and 2 W/m2 for general-public. For the
+and next generation networks, despite the fact that                                    5G and B5G frequencies, the ICNIRP and IEEE power-density
+telecommunication networks have played a fundamental                                   limits (for whole-body exposure to continuous ﬁelds) are identical.
+part in securing countries’ resilience during the COVID crisis.                           Joshi, (2020) collected data from commercial 5G networks in
+   In this paper we ﬁrst summarize the regulations and agreed                          Australia and the Republic of Korea and found that median
+exposure limits for RF sources. We then consider the problem of                        device transmit power levels were 1 per cent of the maximum and
+acceptance from a risk management perspective.                                         comparable to 4G devices; this data is consistent with Ofcom’s
+                                                                                       measurements of EMF exposures.
+
+5G AND B5G ENGINEERING                                                                 International Exposure Limits
+                                                                                       The numeric standards for non-ionizing radiation exposure
+5G and B5G Frequencies                                                                 limits are the formal steps taken by governments to limit both
+Future mobile communications will deploy 5G and B5G.2 The                              the occurrence and consequences of risky exposures. The
+operating frequencies deﬁne the RF human hazards and the EMF                           following text is adopted in 2021 by ITU-D, ITU-T and by the
+exposure limits. Following the 2020 edition of the ITU Radio                           ITU-R Working Parties (WPs) 5A, 5B and 6A: “Administrations
+Regulations (RR), the following frequency bands are identiﬁed in                       are encouraged to follow the ICNIRP Guidelines or IEEE
+the ITU RR, to deploy International Mobile Communications                              Standard, or limits set by their own experts. The best practice
+(IMT)3: 450–470, 470–698, 694/698–960, 1 427–1 518, 1 710–2                            for administrations that choose to use international RF-EMF
+025, 2 110–2 200, 2 300–2 400, 2 500–2 690, 3 300–3 400,3 400–3                        exposure limits is to limit the exposure levels to the thresholds
+600, 3 600–3 700 and 4 800–4 990 MHz; 24.25–27.5, 37–43.5, 45.                         speciﬁed in ICNIRP (2020) Guidelines.”
+5–47 GHz, 47.2–48.2 and 66–71 GHz4. The updated IMT RF band                                To date, more than 40 countries have put in place national
+are detailed in Table 3 of ITU-D/Europe (ITU/EMF 5G, 2021).                            legislative frameworks covering static, low-frequency and high-
+                                                                                       frequency ﬁelds for the general public and workers on either a
+                                                                                       mandatory or voluntary basis. The details of these different legal
+EMF Updated Exposure Levels From 5G                                                    frameworks can be accessed from the WHO website.7 WHO
+and B5G                                                                                recommends that “an analysis of the balance between cost and
+The ICNIRP RF-EMF exposure Guidelines are backed by WHO                                potential hazards is essential”, and calls for “strict adherence to
+and constitute the current scientiﬁc consensus. “WHO encourages                        existing national or international safety standards”.8 WHO indicates
+the establishment of exposure limits and other control measures                        that the Framework “addresses how to develop science-based
+that provide the same or similar level of health protection for all                    quantitative EMF exposure limits” and “is intended for national
+people. It endorses the guidelines of ICNIRP and encourages                            advisory and/or regulatory bodies that are either developing new
+Member States to adopt these international guidelines”.5 WHO                           standards for EMF or reviewing the basis of their existing standards”.
+                                                                                       9
+advises that if regulatory authorities react to public pressure by                       The results of all of the studies and the measurement results further
+introducing precautionary limits in addition to the already                            support the advice provided by WHO in relation to base stations and
+existing science-based limits, they should be aware that this                          wireless technologies: “Considering the very low exposure levels and
+undermines the credibility of the science and exposure limits.6                        research results collected to date, there is no convincing scientiﬁc
+                                                                                       evidence that the weak RF signals from base stations and wireless
+                                                                                       networks cause adverse health effects”. 10
+1
+  Source: Rowley, J.T. and Knox, N., GSMA (personal communication), 31
+July 2021.
+2
+  Beyond 5G (B5G) will include novel architectural and technology concepts to be
+                                                                                       7
+linked with 6G.                                                                          WHO. Global Health Observatory data repository. Public health and the
+3
+  IMT encompasses IMT-2000, IMT-Advanced and IMT-2020, as speciﬁed in                  environment–EMF: Legislative status–Data by country. ﬁlter table | reset table
+Resolution ITU-R 56-2. In this paper 5G and IMT-2020 are interchanged. In              Last updated: 2018–06–11 https://apps.who.int/gho/data/node.main.
+this paper IMT is equivalent to 5G.                                                    EMFLEGISLATIVESTATUS?langen.
+4                                                                                      8
+  Frequencies above 24.25 GHz were revised at ITU World Radio Conference                 WHO. https://www.who.int/peh-emf/about/WhatisEMF/en/index5.html.
+(WRC)-19                                                                               9
+                                                                                         WHO. Electromagnetic ﬁelds (EMF). Framework for developing health-based
+5
+  WHO (2006). Framework for Developing Health-Based EMF Standards. https://            EMF standards. https://www.who.int/peh-emf/standards/framework/en/.
+www.who.int/peh-emf/standards/EMF_standards_framework%5b1%5d.pdf?                      10
+                                                                                          WHO (2006). Electromagnetic ﬁelds and public health. Base stations and wireless
+ua1, pp. 7-8.                                                                         technologies, Fact Sheet No. 304. https://www.who.int/teams/environment-
+6
+  WHO (2002). Establishing a dialogue on risks from electromagnetic ﬁelds.             climate-change-and-health/radiation-and-health/electromagnetic-ﬁelds-and-
+Available at https://www.who.int/peh-emf/publications/risk_hand/en/.                   public-health.
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                     2                                        November 2021 | Volume 2 | Article 731172
+Mazar and Ball                                                                                                                      Managing Risk of 5G/B5G Networks
+
+
+
+   In February 2021, Australia became one of the ﬁrst countries                          address growing trafﬁc requirements.20 In principle, the main
+to implement the ICNIRP (2020) Guidelines in a national                                  5G and B5G EMF risk is from handsets, transmitting into our
+standard.11 Uganda also adopted these Guidelines.                                        heads.
+                                                                                             However, despite the fact that the level of radiation from 5G
+                                                                                         roll-out to which the public is exposed is far below accepted
+The European Legal and Regulatory                                                        exposure limits, resistance to the technology should not come as a
+Framework for Siting Base Stations                                                       surprise as it is well known that people often associate new
+Europe in general12 follows the ICNIRP 2020 (and 2020) levels.                           technologies, of whatever kind, with hazards (see Renn and
+European regulatory rulings include the EC non-mandatory                                 Benighaus, 2013). As early as the 1960s Starr (1969) noted
+Council Recommendation 1999/519/EC 13 which refers to                                    that the public were willing to accept “voluntary” risks roughly
+workers’ protection and Council Directive 2013/35/EU 14. In                              1,000 times greater than “involuntary” risks Starr (1969), which
+addition there are European standards aimed at measurement of                            explains partially why most of the wrath is focused on base
+EMF exposures of workers and the public151617. The general                               stations as opposed to handsets. This bias is reinforced by Starr’s
+public limits of ICNIRP 2020 18 (p. 511, Table 7) and the 1999/                          other ﬁnding that the social acceptance of risk is directly
+519/EC (Annex III, Table 2) are identical, since ICNIRP (2020)                           inﬂuenced by public awareness of the beneﬁts of a technology.
+levels have been endorsed by the EC’s Scientiﬁc Steering                                 The beneﬁts of handsets are much more apparent than those of
+Committee. Directive 2013/35/EU Annex 3 Table A3 ‘Health                                 base stations.
+effects exposure limit values (ELVs) for exposure to EMF from 6                              Starr’s research prompted further work on public attitudes to
+to 300 GHz’ states the power-density, 50 W/m−2. So the European                          risk by economists, psychologists and sociologists e.g., Tversky
+Legal and regulatory framework for siting 5G and B5G base                                and Kahneman (1974), Slovic (2000) and Rayner (1992). A
+stations relies on ICNIRP (1998 identical to 2020) Guidelines, as                        conclusion which emerges is that the kind of technical and
+endorsed by WHO.                                                                         quantitative approaches described earlier in this paper provide
+                                                                                         inadequate reﬂections of how risk is perceived by individuals. The
+                                                                                         actual complexity of the situation has been described by Renn and
+RISK MANAGEMENT                                                                          Benighaus (2013).
+                                                                                             Within their scheme there are four levels of context, each of
+Origins of Controversy                                                                   which is split into collective and individual manifestations of risk
+Hesitancy over RF-EMF progress raises economic issues for                                perceptions. At the basic level heuristics or common-sense
+society. The delay in installing base stations causes harm to                            reasoning strategies are used to form opinions about hazards.
+users and delays service provision. Studies show that restrictive                        As you move up through the scheme cognitive and affective
+limits risk doubling the investment required in the order of                             factors (what people believe to be true about a risk), the social and
+billions19 and blocks the potential to use the spectrum and                              political institutions involved and their perceived trustworthiness
+                                                                                         (shaped inter alia by the media including social networks), and at
+                                                                                         the top level, cultural factors, come into play.
+11
+   Australian Radiation Protection and Nuclear Safety Agency (ARPANSA).                      With regard to the latter, a particular explanatory theory has
+ARPANSA releases new Australian radio wave safety standard, 25 February                  been developed by Douglas and Wildavsky (1983) and others,
+2021. https://www.arpansa.gov.au/news/arpansa-releases-new-australian-radio-             referred to as Cultural Theory. In brief, the theory posits four
+wave-safety-standard                                                                     plausible responses to a hazard depending on which of the
+12
+   Despite an EU Recommendation, some EU countries adopt more restrictive                following groups one is tied to: hierarchists, egalitarians,
+thresholds; see WHO ‘EMF world wide standards.
+13
+                                                                                         individualists or fatalists. The theory argues that each of these
+   Council Recommendation of 12 July 1999 on the limitation of exposure of the
+general public to electromagnetic ﬁelds (0 Hz–300 GHz)
+                                                                                         worldviews is valid on its own terms, and that each exists because
+14
+   ‘Minimum health and safety requirements regarding the exposure of workers to          the others exist.
+the risks arising from physical agents (electromagnetic ﬁelds)’                              To some extent in line with Cultural Theory’s projections,
+15
+   ‘Product standard to demonstrate the compliance of base station equipment with        research into public and expert attitudes to EMFs and
+radiofrequency electromagnetic ﬁeld exposure limits (110 MHz - 100 GHz), when            especially base stations in Germany (Ruddat et al., 2010)
+placed on the market’                                                                    identiﬁed a minority group of highly concerned individuals
+16
+   ‘Measurement and calculation procedures for human exposure to electric,
+                                                                                         which was distinct from a group showing little interest in the
+magnetic and electromagnetic ﬁelds (0 Hz - 300 GHz)
+17
+   ‘Procedure for the assessment of the exposure of workers to electromagnetic           health implications of the technology. A third group exhibited
+ﬁelds’                                                                                   concern which was fueled in part by the expectation that
+18
+   For ICNIRP 2020, see Table 9.2: (ICNIRP Table 5) Reference levels for exposure,       scientists should be able to come up with deﬁnitive answers
+averaged over 30 minutes and the whole body, to electromagnetic ﬁelds from               about the risks of EMF instead of, merely, guidance, a view
+100 kHz to 300 GHz (unperturbed rms values).                                             predicated on a misunderstanding of the scientiﬁc process
+19
+   An example of economic cost for society in Italy, which has 100 times stricter
+                                                                                         Mills (2021).
+power-density than EMF ICNIRP/IEEE limits, namely 10 W/m2 at frequencies
+2—300 GHz for 30 min whole-body exposure; see ICNIRP (2020) Table 5 and
+IEEE (2019) Table 7. Study from 2019 presented at the Italian Parliament argues
+                                                                                         20
+that avoiding installations of 27,900 5G base-stations approximately requires in           ITU-T K Suppl. 14 (09/2019) The impact of RF-EMF exposure limits stricter than
+total € 4 billion additional costs.                                                      the ICNIRP or IEEE guidelines on 4G and 5G mobile network deployment.
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                       3                                       November 2021 | Volume 2 | Article 731172
+Mazar and Ball                                                                                                                      Managing Risk of 5G/B5G Networks
+
+
+
+TABLE 1 | Principles of risk management EISMD (2019).
+
+                                     Guidance for decision makers on using risk concepts in making policy decisions
+
+Principle 1                                   Risk decision making involves more than numbers
+Principle 2                                   The concept of reasonableness must underpin all decisions
+Principle 3                                   There is an inextricable ethical dimension to risk decision making
+Principle 4                                   Risk elimination in public life is rarely sensible and potentially increases danger
+
+                                       Suggestions for improving the quality of risk analysis for public policy making
+
+Principle 5                                   Risk communication should be integral to risk management activity
+Principle 6                                   Policy makers should reﬂect on the appropriateness of attempts to alter people’s behaviour
+Principle 7                                   Approaches to risk management must address the issue of trust in institutions
+Principle 8                                   Participative / Deliberative approaches have potential both to promote sound risk management and legitimise decisions
+
+                                      Suggestions for helping the public to make better risk decisions for themselves
+
+Principle 9                                   Risk literacy can be improved
+Principle 10                                  The role of vested interests should be made more transparent
+Principle 11                                  It should be recognised that all approaches to risk are provisional and are based upon currently available evidence and
+                                              prevailing social mores
+
+
+
+
+    The experts believed the key to the problem was better                            To solve this dilemma, some countries have applied the
+communication by mobile phone companies and especially                                precautionary principle (e.g., Burgess (2004), Rowley (2008)
+those involved in the siting of base stations. It was                                 and Wardman and Lo€fstedt, (2018)), either replacing or
+considered that there was a breakdown in communication                                augmenting the two-state risk management (threshold) model.
+with affected citizens at the siting stage, a view which                              This constitutes a trade-off balance between the remaining
+extended to almost all respondents, expert or lay, and                                uncertainty and stricter requirements impacting on resources
+irrespective of whether they were sensitized or indifferent                           and quality of service21.
+to the issue of EMF.                                                                      As the choice between the two-state risk management model
+    Research by Hermans (2015) on siting concerns in the                              or the precautionary approach has implications for society and
+Netherlands, however, opened up additional viewpoints.                                the economy, it is important to involve all stakeholders in
+Commencing with a review of the social science literature on                          community awareness activities: government agencies, the
+mast siting controversies, she found that the academic research                       private Internet sector, non-governmental organization,
+focus was largely framed around citizens’ understanding of the                        community groups and the general public. This need for
+health risks associated with the technology. This framing, by                         communication is central to all modern risk management
+itself, introduced a clear bias and inexorably led to the conclusion                  strategies. For example, the European Institute for Science,
+that what was needed was public education via better risk                             Media and Democracy identiﬁed a set of Principles for the
+communication.                                                                        management of risk (EISMD, 2019), which note that risk
+    However, Hermans’ research showed that siting                                     communication should be an integral part of any risk
+controversies arose for a variety of reasons which could not                          management activity (see Table 1). Likewise, the International
+be labelled as “risk issues.” For example, concerns included lack                     Risk Governance Council sees communication as central (IRGC,
+of involvement in the siting decision process, landscape                              2021). The consequences of not following this route have the
+pollution, devaluation of property and ecological impacts,                            potential to create adverse socio-economic consequences for all
+and while health concerns were the most often mentioned                               stakeholders, for example, encouragement of misinformation,
+this appears to have been tied to a belief that such would                            delays in upgrading networks and realizing associated beneﬁts,
+give legitimacy to the complaint although, in the Dutch case,                         higher costs, environmental impacts and lost opportunities.
+this misﬁred because planning authorities were precluded from                             However, a further problem is that the debate may have been
+considering health risks.                                                             at least partially mis-framed. In particular, evidence from the
+    Hermans goes on to argue that the choice by the Dutch                             Dutch study Hermans (2015) is that the debate over base
+government to denote mast siting controversies as a scientiﬁc                         stations may have been inﬂuenced by a sector of the academic
+matter shifted the problem from the political arena and, in so                        community who depicted it as a health risk issue, whose
+doing, denied citizens’ rights to be engaged in the decision process                  origin was a gap between laypersons’ understandings and
+and reformulated the matter as one of baseless fears over health                      experts’ understandings, for which the remedy was further
+risks, which were best dealt with via education and risk                              communication of scientiﬁc knowledge. As Hermans says,
+communication.
+
+Possible Solutions                                                                    21
+                                                                                       Mobile Phone Use for Contacting Emergency Services in Life-threatening
+As absolute proof about the non-existence of harm from NIR                            Circumstances, Wu et al., The Journal of Emergency Medicine, 52(3):291–298.
+cannot be anticipated regulators are placed in a difﬁcult situation.                  e293, March 2012.
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                    4                                          November 2021 | Volume 2 | Article 731172
+Mazar and Ball                                                                                                  Managing Risk of 5G/B5G Networks
+
+
+
+
+ FIGURE 1 | The IRGC risk governance framework IRGC (2021).
+
+
+
+quoting Wynne (2008), “It becomes a real problem when                      wider consideration of base station impacts including aspects
+scientiﬁc knowledge is used as scientism or as public                      identiﬁed by Hermans (2015) such as choice of location, local
+authority knowledge.”                                                      planning authority decision making, landscape impacts and the
+    The matter of framing is by no means conﬁned to RF-EMF. In an          justiﬁcation for the technology. And, as noted by Rowley (2008), the
+analysis and categorization of environmental concerns in general,          importance of separating health issues from planning policy
+and their causes, Ball (2002) identiﬁed four main drivers of concern       guidance in a way that is transparent to all stakeholders should
+as having substance-derived origins, value-derived origins, process-       be acknowledged.
+derived origins or stakeholder-derived origins, and twelve sub-
+categories. EMF base stations were listed under substance-derived
+origins but in the sub-section denoted “the intention impinges             DATA AVAILABILITY STATEMENT
+adversely on some other aspect of life or the common good
+which is valued.” This is not to say that base station issues              The original contributions presented in the study are included in
+aligned solely with that category as values, processes and                 the article/Supplementary Material, further inquiries can be
+stakeholders were also implicated to some degree.                          directed to the corresponding author.
+    The foundational role of risk framing is illustrated by the
+IRGC (2021) risk governance framework (Figure 1). Framing is
+the ﬁrst task listed in the framework, coming under the pre-               AUTHOR CONTRIBUTIONS
+assessment stage.
+    Due to their large beneﬁts, mobile communications will deploy          HM conceived the work and suggested the outline of the paper.
+5G and B5G from 470 MHz to 71 GHz. The approach now                        HM researched and wrote the sections on RF EMF and the dose
+sanctioned is to follow the best scientiﬁc advice, and WHO’s               limits approach to public safety and DB did likewise with respect
+stress on a need to balance the cost of control and the potential          to the management of risk. Both authors contributed to the
+risk is also a feature of current guidelines on risk management. For       entire article and approved the submitted version.
+example, EISMD’s Principle 2 is “The concept of reasonableness
+must underpin all decisions” and Principle 4 is “Risk elimination in
+public life is rarely sensible and potentially increases danger.’          SUPPLEMENTARY MATERIAL
+    Also included, however, Principle 1 states that “Risk decision
+making involves more than numbers” and Principle 8 ‘Participative          The Supplementary Material for this article can be found online at:
+/ Deliberative approaches have potential to promote sound risk             https://www.frontiersin.org/articles/10.3389/frcmn.2021.731172/
+management and legitimize decisions.’ This opens the door for a            full#supplementary-material
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org         5                                 November 2021 | Volume 2 | Article 731172
+Mazar and Ball                                                                                                                                Managing Risk of 5G/B5G Networks
+
+
+
+
+REFERENCES                                                                                     Rayner, S. (1992). “Cultural Theory and Risk Analysis,” in Social Theories of Risk.
+                                                                                                  Editors S. Krimsky and D. Golding (Westport: Praeger), 83–115.
+                                                                                               Renn, O., and Benighaus, C. (2013). Perception of Technological Risk: Insights
+Ball, D. J. (2002). Environmental Risk Assessment and the Intrusion of Bias.                      from Research and Lessons for Risk Communication and Management. J. Risk
+   Environ. Int. 28, 529–544. doi:10.1016/s0160-4120(02)00061-2                                   Res. 16 (3-4), 293–313. doi:10.1080/13669877.2012.729522
+Burgess, A. (2004). Cellular Phones, Public Fears and a Culture of Precaution. New             Rowley, J. (2008). Good Practice in Regulatory Approaches for mobile
+   York: Cambridge University Press.                                                              Communications and Health. Revue Roumaine Des Sci. Tech. 53 (2bis), 65–78.
+Douglas, M., and Wildavsky, A. (1983). Risk and Culture: An Essay on the Selection             Ruddat, M., Sautter, A., Renn, O., Pfenning, U., and Ulmer, F. (2010).
+   of Technical and Environmental Dangers. Los Angeles: University of California                  Communication about a Communication Technology. J. Risk Res. 13 (3),
+   Press. Available at: https://www.amazon.com/Risk-Culture-Mary-Douglas/dp/                      261–278. doi:10.1080/13669870902899062
+   0520050630 (Accessed June 6, 2021).                                                         Slovic, P. (2000). The Perception of Risk. London: Earthscan.
+EISMD (2019). Improving Society’s Management of Risks: A Statement of                          Starr, C. (1969). Social Beneﬁt versus Technological Risk. Science 165 (3899),
+   Principles. Brussels: EISMD. Available at: https://www.eismd.eu/wp-                            1232–1238. doi:10.1126/science.165.3899.1232
+   content/uploads/2020/02/Capur-Statement-of-Principles.pdf                  (Accessed        Tversky, A., and Kahneman, D. (1974). Judgment under Uncertainty:
+   May 24, 2025).                                                                                 Heuristics and Biases. Science 185 (4151), 1124–1131. doi:10.1126/
+Hermans, M. (2015). Engaging with Risk: Citizens, Science and Policy in mobile Phone              science.185.4157.1124
+   Mast Siting Controversies. Maastricht, Netherland: Maastricht University, 253.              Wardman, J. K., and Löfstedt, R. (2018). Anticipating or Accommodating to Public
+   Available at: https://cris.maastrichtuniversity.nl/ws/portalﬁles/portal/1100557/guid-          Concern? Risk Ampliﬁcation and the Politics of Precaution Reexamined. Risk
+   3c7d0ede-9782-40fb-97c4-47eca54fe7ee-ASSET1.0.pdf (Accessed May, 2021).                        Anal. 38 (9), 1802–1819. doi:10.1111/risa.12997
+ICNIRP (2020). ICNIRP. RF EMF Guidel. 18 (5), 483–524. doi:10.1097/                            Wynne, B. (2008). Elephants in the Rooms where Publics Encounter "science"?: A
+   HP.0000000000001210                                                                            Response to Darrin Durant, "Accounting for Expertise: Wynne and the Autonomy of
+IEEE (2019). “C95.1-2019 - IEEE Standard for Safety Levels with Respect to                        the Lay Public". Public Underst Sci. 17, 21–33. doi:10.1177/0963662507085162
+   Human Exposure to Electric, Magnetic, and Electromagnetic Fields, 0 Hz to 300
+   GHz,” in IEEE Std C95.1-2019 (Revision of IEEE Std C95.1-2005/ Incorporates                 Conﬂict of Interest: The authors declare that the research was conducted in the
+   IEEE Std C95.1-2019/Cor 1-2019), 1–312. doi:10.1109/IEEESTD.2019.8859679                    absence of any commercial or ﬁnancial relationships that could be construed as a
+IRGC (2021). Risk Governance Framework. Lausanne: IRGC. Available at: https://                 potential conﬂict of interest.
+   irgc.org/risk-governance/irgc-risk-governance-framework/ (Accessed May 24,
+   2021).                                                                                      The reviewer MR is currently organizing a Research Topic with one author HM.
+ITU/EMF 5G (2021). Available at: https://www.itu.int/dms_pub/itu-d/opb/pref/
+   D-PREF-BB.5G_02-2021-PDF-E.pdf (Accessed October 10, 2021).                                 Publisher’s Note: All claims expressed in this article are solely those of the authors
+Joshi, P., Ghasemifard, F., Colombi, D., and Tornevik, C. (2020). Actual Output                and do not necessarily represent those of their afﬁliated organizations, or those of
+   Power Levels of User Equipment in 5G Commercial Networks and Implications                   the publisher, the editors, and the reviewers. Any product that may be evaluated in
+   on Realistic RF EMF Exposure Assessment. IEEE Access 8, 204068–204075.                      this article, or claim that may be made by its manufacturer, is not guaranteed or
+   doi:10.1109/access.2020.3036977 Available at: https://ieeexplore.ieee.org/                  endorsed by the publisher.
+   stamp/stamp.jsp?arnumber9252895 (Accessed June 6, 2021).
+Mills, M. J. (2021). “Reframing the Narrative of Victimhood,” in The Role of                   Copyright © 2021 Mazar and Ball. This is an open-access article distributed under
+   Judgment and Deliberation in Science-Based Policy. Centre for the Study of the              the terms of the Creative Commons Attribution License (CC BY). The use,
+   Administrative State. Editor C. W. 21-16, 21–38. doi:10.1007/978-3-030-75282-               distribution or reproduction in other forums is permitted, provided the original
+   8_3 Available at: https://administrativestate.gmu.edu/wp-content/uploads/                   author(s) and the copyright owner(s) are credited and that the original publication
+   sites/29/2021/02/Mills-the-Role-of-Judgment-and-Deliberation-in-Science-                    in this journal is cited, in accordance with accepted academic practice. No use,
+   Based-Policy.pdf (Accessed May 23, 2021).                                                   distribution or reproduction is permitted which does not comply with these terms.
+
+
+
+
+Frontiers in Communications and Networks | www.frontiersin.org                             6                                          November 2021 | Volume 2 | Article 731172
+

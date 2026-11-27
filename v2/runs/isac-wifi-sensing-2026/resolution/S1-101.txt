@@ -1,0 +1,9 @@
+resolution attempt record for S1-101 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Wiley/IET year=not reported identifier=none on record
+record title: Subspace leakage reduced sparse Fibonacci-like planar array for AoA and AoD
+route 1: Crossref bibliographic title search -> failed (best title match 0.61 below 0.90 (Subspace leakage reduced nonuniform sparse Fibonacci‐like planar array to estimate azimuth))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: sparse Fibonacci-like planar array for AoA/AoD; the only Crossref candidate is a 2020 paper, below the title-match acceptance threshold, so the record stays unidentified
+unresolved_impact: potentially_consequential

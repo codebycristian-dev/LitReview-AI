@@ -1,0 +1,9 @@
+resolution attempt record for S2-068 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE Xplore year=2022 identifier=none on record
+record title: EfficientFi: edge/cloud CSI compression and sensing
+route 1: Crossref bibliographic title search -> failed (best title match 0.59 below 0.90 (RSCNet: Dynamic CSI Compression for Cloud-Based WiFi Sensing))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: EfficientFi edge/cloud CSI compression; no identifier on the record and the best title candidate scored 0.54, below acceptance
+unresolved_impact: potentially_consequential

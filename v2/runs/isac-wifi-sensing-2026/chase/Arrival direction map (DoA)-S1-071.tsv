@@ -1,0 +1,71 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	Passive localization of noncircular sources in the near-field	10.1109/irs.2015.7226309	yes	stage1_excluded	window	backward
+2015	Stepped OFDM radar technique to resolve range and doppler simultaneously	10.1109/taes.2014.130753	yes	stage1_excluded	window	backward
+2004	MIMO radar: an idea whose time has come	10.1109/nrc.2004.1316398	yes	stage1_excluded	window	backward
+2003	A continuously variable digital delay element	10.1109/iscas.1988.15483	yes	stage1_excluded	window	backward
+2007	Near-Field Source Localization via Symmetric Subarrays	10.1109/lsp.2006.888390	yes	stage1_excluded	window	backward
+2005	A weighted linear prediction method for near-field source localization	10.1109/tsp.2005.855100	yes	stage1_excluded	window	backward
+1991	Near-field multiple source localization by passive sensor array	10.1109/8.86917	yes	stage1_excluded	window	backward
+1990	ESPRIT--Estimation of Signal Parameters via Rotational Invariance Techniques	10.1117/12.55606	yes	stage1_excluded	window	backward
+1978	Parallelism in random access machines	10.1145/800133.804339	yes	stage1_excluded	window	backward
+2011	Efficient Application of MUSIC Algorithm Under the Coexistence of Far-Field and Near-Field Sources	10.1109/tsp.2011.2180902	yes	stage1_excluded	window	backward
+1996	An adaptive filtering approach to spectral estimation and SAR imaging	10.1109/78.506612	yes	stage1_excluded	window	backward
+2015	Reconfigurable Antennas: Design and Applications	10.1109/jproc.2015.2396000	yes	stage1_excluded	window	backward
+2009	Efficient direct position determination of orthogonal frequency division multiplexing signals	10.1049/iet-rsn:20080097	yes	stage1_excluded	window	backward
+1969	High-resolution frequency-wavenumber spectrum analysis	10.1109/proc.1969.7278	yes	stage1_excluded	window	backward
+2013	A tutorial on synthetic aperture radar	10.1109/mgrs.2013.2248301	yes	stage1_excluded	window	backward
+2013	Joint wireless communication and radar sensing systems – state of the art and future prospects	10.1049/iet-map.2012.0450	yes	stage1_excluded	window	backward
+1972	Time-bounded random access machines	10.1145/800152.804898	yes	stage1_excluded	window	backward
+1963	A Method for Calculating Error Probabilities in a Radar Communication System	10.1109/tset.1963.4337601	yes	stage1_excluded	window	backward
+2010	Nested Arrays: A Novel Approach to Array Processing With Enhanced Degrees of Freedom	10.1109/tsp.2010.2049264	yes	stage1_excluded	window	backward
+1998	Joint angle and delay estimation using shift-invariance techniques	10.1109/78.655425	yes	stage1_excluded	window	backward
+2026	Pinching-Antenna-Assisted Sensing: A Bayesian Cramér–Rao Bound Perspective	10.1109/tcomm.2026.3690382	yes	stage1_excluded	not_question	forward
+2026	A Unified Multicarrier Waveform Framework for Next-Generation Wireless Networks: Principles, Performance, and Challenges	10.1109/comst.2026.3672602	yes	stage1_excluded	not_question	forward
+2026	Normalized Ambiguity Function Characteristics of OFDM, OTFS, AFDM, and CP-AFDM for ISAC	10.1109/icc59461.2026.11588054	yes	stage1_excluded	not_question	forward
+2026	Clutter-Aware Integrated Sensing and Communication: Models, Methods, and Future Directions	10.1109/jproc.2026.3675476	yes	stage1_excluded	not_question	forward
+2025	Near-Field ISAC for THz Wireless Systems	10.1109/mnet.2025.3598827	yes	stage1_excluded	not_question	forward
+2025	Ray Antenna Array Achieves Uniform Angular Resolution Cost-Effectively for Low-Altitude UAV Swarm ISAC	10.1109/twc.2025.3643458	yes	included	all clauses pass (uniform angular resolution, ray antenna array ISAC)	forward
+2026	You May Use the Same Channel Knowledge Map for Environment-Aware NLoS Sensing and Communication	10.1109/twc.2026.3678277	yes	stage1_excluded	not_question	forward
+2026	CKM-Enabled Joint Spatial--Doppler Domain Clutter Suppression for Low-Altitude UAV ISAC	10.1109/jiot.2026.3689485	yes	stage1_excluded	not_question	forward
+2026	Near-Field Physical Layer Security: Robust Beamforming Under Location Uncertainty	10.1109/twc.2026.3690730	yes	stage1_excluded	not_question	forward
+2026	Digital and Hybrid Precoding and RF Chain Selection Designs for Energy-Efficient Multi-User MIMO-OFDM ISAC Systems	10.1109/tvt.2026.3686565	yes	stage1_excluded	not_question	forward
+2026	OpenISAC: An Open-Source Real-Time Experimentation Platform for OFDM-ISAC	10.1109/jiot.2026.3710751	yes	stage1_excluded	not_question	forward
+2025	Accelerated LDM-Enabled Digital Twin of Channel for Massive MIMO Statistical CSI Generation	10.1109/twc.2025.3629739	yes	stage1_excluded	not_question	forward
+2026	Bi-Static ISAC Beamforming Design in Multi-User MIMO Systems	10.1109/tvt.2026.3659943	yes	stage1_excluded	not_question	forward
+2026	Sum Rate Maximization for Beyond Diagonal STAR-RIS Assisted Near-Field ISAC Systems	10.1109/twc.2026.3666905	yes	stage1_excluded	not_question	forward
+2026	Low-Altitude UAV Swarm ISAC: New Opportunities and Challenges	10.1631/eng.itee.2026.0030	yes	stage1_excluded	not_question	forward
+2026	Channel Knowledge Map-Enabled NLoS ISAC Localization	10.1109/wcnc65185.2026.11555540	yes	stage1_excluded	not_question	forward
+2026	CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation	10.1109/wcnc65185.2026.11555234	yes	included	all clauses pass (CRLB and parameter estimation, OFDM-ISAC)	forward
+2026	Near-Field Target Localization: Effect of Hardware Impairments	10.1109/twc.2026.3701912	yes	stage1_excluded	not_question	forward
+2026	Holographic Surface Enabled Integrated Sensing and Communications	10.1109/tcomm.2026.3717011	yes	stage1_excluded	not_question	forward
+2025	Ambiguity Function-Based Filter Designs for OFDM ISAC Systems	10.1109/lwc.2025.3623243	yes	stage1_excluded	not_question	forward
+2026	Node Optimization for Multi-Node Robust Integrated Sensing and Communications Networks	10.1109/tcomm.2026.3726729	yes	stage1_excluded	not_question	forward
+2026	Hybrid Mono- and Bi-static OFDM-ISAC via BS-UE Cooperation: Closed-Form CRLB and Coverage Analysis	10.48550/arxiv.2601.09057	yes	stage1_excluded	not_question	forward
+2025	Full-Dimensional Beamforming for Multi-User MIMO-OFDM ISAC for Low-Altitude UAV with Zero Sensing Resource Allocation	10.48550/arxiv.2508.06428	yes	stage1_excluded	not_question	forward
+2026	3D Spherical Directly-Connected Antenna Array for Low-Altitude UAV Swarm ISAC	10.48550/arxiv.2603.17620	yes	stage1_excluded	not_question	forward
+2026	Joint Communication and Sensing Security in MIMO-OFDM ISAC Systems via Artificial Noise and Ghosts	10.48550/arxiv.2602.20045	yes	stage1_excluded	not_question	forward
+2026	Pinching Antennas-Assisted Sensing: A Ziv-Zakai Bound (ZZB) Perspective	10.48550/arxiv.2607.00234	yes	stage1_excluded	not_question	forward
+2026	Wavenumber-Domain Virtual Arrays for Holographic Near-Field Localization	10.48550/arxiv.2608.09910	yes	stage1_excluded	not_question	forward
+2026	Near-Field Positioning for XL-MIMO Uniform Circular Arrays: An Attention-Enhanced Deep Learning Approach	10.48550/arxiv.2601.21550	yes	stage1_excluded	not_question	forward
+2026	Extremely Large Antenna Spacing Method for Enhanced Wideband Near-Field Sensing	10.48550/arxiv.2602.18076	yes	stage1_excluded	not_question	forward
+2026	MIMO OFDM-Enabled ISAC for Low-Altitude Non-Cooperative UAV Surveillance: A Survey	10.48550/arxiv.2604.02680	yes	stage1_excluded	not_question	forward
+2026	Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference	10.48550/arxiv.2607.14938	yes	stage1_excluded	not_question	forward
+2026	Low-Altitude UAV-Assisted Bistatic ISAC: Closed-form 3D CRLB and Coverage Analysis	10.48550/arxiv.2607.18766	yes	stage1_excluded	not_question	forward
+2026	Movable-Antenna-Empowered ISAC: 3D Ambiguity Function Analysis, Waveform Design and Antenna Position Optimization	10.48550/arxiv.2609.34737	yes	stage1_excluded	not_question	forward
+2025	Near-Field Range Estimation with Joint Spatial-Delay Processing for XL-MIMO OFDM ISAC	10.1109/icccworkshops67136.2025.11147212	yes	stage1_excluded	not_question	forward
+2026	UAV-Assisted Dynamic Distributed Antenna System for Integrated Sensing and Communication	10.1109/tvt.2026.3659100	yes	stage1_excluded	not_question	forward
+2026	Extended Target Sensing in MIMO-OFDM ISAC Systems: Modeling, Optimization and Estimation	10.48550/arxiv.2603.13580	yes	included	all clauses pass (extended-target parameter estimation, MIMO-OFDM ISAC)	forward
+2026	Ray-Tracing Channel Models for Near-Field Communication	10.25073/2588-1086/vnucsce.7077	yes	stage1_excluded	not_question	forward
+2026	Sparse XL-MIMO Bi-Static Near-Field ISAC for Low-Altitude UAV Swarm	10.1109/twc.2026.3702759	yes	stage1_excluded	not_question	forward
+2026	Robust Beamforming Design for Near-Field Multi-User Communications	10.1109/global6g69473.2026.11567015	yes	stage1_excluded	not_question	forward
+2026	Robust Beamforming for Near-Field Physical Layer Security under Location Uncertainty	10.1109/icc59461.2026.11587128	yes	stage1_excluded	not_question	forward
+2026	Feature Purification Using Extreme Learning Machine for RIS-ISAC Channel Estimation	10.3390/electronics15143123	yes	stage1_excluded	not_question	forward
+2026	Massive MIMO-OFDM ISAC for Sparse ISAR Imaging: Joint Power and Subcarrier Allocation	10.48550/arxiv.2607.17862	yes	stage1_excluded	not_question	forward
+2026	AI-Driven Channel State Prediction and Dynamic Resource Allocation Method for 5G-A Sensor-Sensing Integration	10.1109/icetci68937.2026.11610698	yes	stage1_excluded	not_question	forward
+2026	Location-based Near-field Beamforming under Spatially Non-stationary Channels	10.1109/acc6g70208.2026.11605752	yes	stage1_excluded	not_question	forward
+2026	Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective	10.48550/arxiv.2607.20200	yes	included	all clauses pass (CRB for angle estimation, MIMO ISAC array architectures)	forward
+2026	Beam Selection for Delay-Doppler Visibility in Multi-Target MIMO-OFDM Sensing	10.48550/arxiv.2607.25810	yes	stage1_excluded	not_question	forward
+2026	Joint AFDM Waveform and Beamforming Design for Resilient Cognitive ICAJ Systems	10.1109/ojcoms.2026.3719069	yes	stage1_excluded	not_question	forward
+2026	Integrated Sensing and Communications in 6G: A Review of Recent Advances and Challenges	10.1109/icufn69619.2026.11628705	yes	stage1_excluded	not_question	forward
+2026	Movable Antenna Enhanced Wireless Sensing via Steering Vector Correlation and CRB Optimization	10.48550/arxiv.2608.09383	yes	stage1_excluded	not_question	forward
+2026	ISAC in 3GPP: Evolution Toward 6G	10.48550/arxiv.2608.15283	yes	stage1_excluded	not_question	forward

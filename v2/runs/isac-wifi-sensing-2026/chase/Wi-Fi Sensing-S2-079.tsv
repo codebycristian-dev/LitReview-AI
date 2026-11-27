@@ -1,0 +1,61 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2014	Deep Domain Confusion: Maximizing for Domain Invariance	10.48550/arxiv.1412.3474	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2016	WiFinger: talk to your smart devices with finger-grained gesture	10.1145/2971648.2971738	no	duplicate_hit	dup_of=S2-154	backward
+2017	Position and Orientation Agnostic Gesture Recognition Using WiFi	10.1145/3081333.3081340	no	duplicate_hit	dup_of=S2-156	backward
+2017	Optimization as a Model for Few-Shot Learning	W2753160622	yes	stage1_excluded	window	backward
+2018	Learning to Compare: Relation Network for Few-Shot Learning	10.1109/cvpr.2018.00131	yes	stage1_excluded	window	backward
+2018	SignFi: Sign Language Recognition Using WiFi	10.1145/3191755	no	duplicate_hit	dup_of=S2-163	backward
+2018	Device-Free Occupant Activity Sensing Using WiFi-Enabled IoT Devices for Smart Homes	10.1109/jiot.2018.2849655	yes	stage1_excluded	window	backward
+2018	Multi-User Gesture Recognition Using WiFi	10.1145/3210240.3210335	yes	stage1_excluded	window	backward
+2018	Towards In-baggage Suspicious Object Detection Using Commodity WiFi	10.1109/cns.2018.8433142	yes	stage1_excluded	window	backward
+2020	A survey of the recent architectures of deep convolutional neural networks	10.1007/s10462-020-09825-6	yes	stage1_excluded	window	backward
+2019	Joint Activity Recognition and Indoor Localization With WiFi Fingerprints	10.1109/access.2019.2923743	yes	stage1_excluded	window	backward
+2019	Practical Device-Free Gesture Recognition Using WiFi Signals Based on Metalearning	10.1109/tii.2019.2909877	yes	stage1_excluded	window	backward
+2019	WiFi Sensing with Channel State Information: A Survey	10.1145/3310194	no	duplicate_hit	dup_of=S2-099	backward
+2015	WiGest: A ubiquitous WiFi-based gesture recognition system	10.1109/infocom.2015.7218525	yes	stage1_excluded	window	backward
+	(metadata not retrievable: W2964105864)	W2964105864	no	not_observable	metadata_unavailable_after_retry	backward
+2018	Wi-Fi CSI-Based Behavior Recognition: From Signals and Actions to Activities	10.1109/mcom.2018.1700144	no	duplicate_hit	dup_of=S2-133	backward
+2019	Learning Gestures From WiFi: A Siamese Recurrent Convolutional Architecture	10.1109/jiot.2019.2941527	yes	stage1_excluded	window	backward
+2019	Wiar: A Public Dataset for Wifi-Based Activity Recognition	10.1109/access.2019.2947024	no	duplicate_hit	dup_of=S2-192	backward
+2019	Free Your CSI: A Channel State Information Extraction Platform For Modern Wi-Fi Chipsets	10.1145/3349623.3355477	yes	stage1_excluded	window	backward
+2020	FingerDraw: Sub-wavelength Level Finger Motion Tracking with WiFi Signals	10.1145/3380981	yes	stage1_excluded	window	backward
+2020	WiFi Vision: Sensing, Recognition, and Detection With Commodity MIMO-OFDM WiFi	10.1109/jiot.2020.2989426	yes	stage1_excluded	window	backward
+2020	WiRelax: Towards real-time respiratory biofeedback during meditation using WiFi	10.1016/j.adhoc.2020.102226	yes	stage1_excluded	window	backward
+2020	Generalizing from a Few Examples: A Survey on Few-shot Learning	10.1145/3386252	yes	stage1_excluded	window	backward
+2020	Secure collaborative few-shot learning	10.1016/j.knosys.2020.106157	yes	stage1_excluded	window	backward
+2015	Siamese Neural Networks for One-shot Image Recognition	W3091905774	yes	stage1_excluded	window	backward
+2020	Lightweight and Standalone IoT Based WiFi Sensing for Active Repositioning and Mobility	10.1109/wowmom49955.2020.00056	yes	stage1_excluded	window	backward
+2020	Human Activity Recognition Across Scenes and Categories Based on CSI	10.1109/tmc.2020.3041756	yes	stage1_excluded	window	backward
+2026	A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects	10.1109/comst.2026.3670854	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition	10.1145/3715130	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Machine Learning Techniques for Wi-Fi CSI-Based Recognition and Sensing: A Comprehensive Review	10.1109/jiot.2026.3657341	no	duplicate_hit	dup_of=S2-062	forward
+2025	Non-invasive biochemical sensing with AI-driven analytics: a comprehensive review of technologies, applications, and future directions	10.1039/d5ay01580d	yes	stage1_excluded	not_question	forward
+2024	Enhancing sentiment and intent analysis in public health via fine-tuned Large Language Models on tobacco and e-cigarette-related tweets	10.3389/fdata.2024.1501154	yes	stage1_excluded	not_question	forward
+2025	Optimized Identity Authentication via Channel State Information for Two-Factor User Verification in Information Systems	10.3390/s25082465	yes	included	all clauses pass (CSI two-factor authentication)	forward
+2025	VPrWS: Vision transformer-based prototypical network with cross-inductive bias distillation for cross-domain wireless human sensing	10.1016/j.adhoc.2025.104049	yes	stage1_excluded	not_question	forward
+2025	Reducing hubness to improve inductive few-shot learning	10.1016/j.neucom.2025.130879	yes	stage1_excluded	not_question	forward
+2025	Enhancing CSI-based gait recognition through multi-view feature extraction and few-sample adaptability	10.1016/j.eswa.2025.130344	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Self-supervised learning for aflatoxin B1 detection using masked spectra	10.1016/j.foodchem.2026.148342	yes	stage1_excluded	not_question	forward
+2026	Channel state information–based object detection: Techniques, performance trade-offs, and open challenges	10.1016/j.phycom.2026.103154	no	duplicate_hit	dup_of=S2-101	forward
+2024	Few-Shot Conditional Learning: Automatic and Reliable Device Classification for Medical Test Equipment	10.3390/jimaging10070167	yes	stage1_excluded	not_question	forward
+2024	Evaluation of Few-Shot Learning Algorithms, Training Methods, Backbones and Learning Task for Crack Detection in Manufacturing	10.1109/icmla61862.2024.00070	yes	stage1_excluded	not_question	forward
+2025	Cross-domain gesture activity recognition via dual-path prototypical network using Wi-Fi signals	10.1088/2631-8695/adcc81	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	CSI-Based Location-Independent human activity recognition using spatiotemporal feature alignment	10.1016/j.phycom.2025.102991	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A Cross-Domain Milk Freshness Detection Method Based on Transfer Learning	10.1109/jiot.2026.3663441	yes	stage1_excluded	not_question	forward
+2026	Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification	10.56578/ataiml050301	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Deep Learning Approaches to Profiling Organizational Threats in NextGen SOC	10.29322/ijsrp.14.10.2024.p15420	yes	stage1_excluded	not_question	forward
+2025	M.I.N.D.S – Minimal Instance Neural Data System	10.1109/iccsai64074.2025.11064651	yes	stage1_excluded	not_question	forward
+2024	A Complete Survey on Contemporary Methods, Emerging Paradigms and Hybrid Approaches for Few-Shot Learning	10.48550/arxiv.2402.03017	yes	stage1_excluded	not_question	forward
+2025	Towards Trustworthy Wi-Fi CSI-based Sensing: Systematic Evaluation of Adversarial Robustness	10.48550/arxiv.2511.20456	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Innovative AI Paradigms for Achieving Environmental Sustainability	10.1002/9781394384990.ch2	yes	stage1_excluded	not_question	forward
+2026	Harnessing Artificial Intelligence to Address Global Environmental Challenges	10.1002/9781394384990.ch1	yes	stage1_excluded	not_question	forward
+2026	Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices	10.1109/iscait69154.2026.11477250	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A Review of Recent Advances in Channel State Information Based Multi-User Sensing Using Deep Learning	10.1145/3797491.3797531	no	duplicate_hit	dup_of=S2-102	forward
+2026	Navigating human-robot interaction challenges in private and residential aged care homes	10.1016/b978-0-443-29266-8.00010-4	yes	stage1_excluded	not_question	forward
+2026	DUAL-Net: Joint Domain-Invariant and User-Adaptive Feature Learning for Gesture Recognition	10.3390/s26134182	yes	included	all clauses pass (Wi-Fi gesture recognition, dual-attention)	forward
+2026	Physics-Informed Wi-Fi Channel State Information Sensing for Device-Free Human Activity Recognition: A Survey	10.1109/access.2026.3736191	no	duplicate_hit	dup_of=S2-040	forward
+2026	CSI-Agent: LLM-Assisted Few-Shot Adaptation for Cross-Domain Wi-Fi CSI Sensing	10.48550/arxiv.2609.31990	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Cross-Environment WiFi CSI Gesture Recognition Using a Domain-Generalized Multi-Scale Attention Residual Network with Robust Feature Learning	10.21203/rs.3.rs-11571996/v1	no	duplicate_hit	dup_of=S2-179	forward
+2024	Efficient Electric Vehicle Fleet Management in Smart Cities: A Hybrid Deep Learning Approach for Charging Load Forecasting and Route Optimization	10.68159/k643824908	yes	stage1_excluded	not_question	forward
+2026	Confidence-aware multi-granularity feature fusion for few-shot image classification	10.1016/j.cviu.2026.105022	yes	stage1_excluded	not_question	forward

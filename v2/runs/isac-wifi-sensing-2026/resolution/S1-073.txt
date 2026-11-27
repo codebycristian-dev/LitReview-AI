@@ -1,0 +1,12 @@
+resolution attempt record for S1-073 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=IEEE Xplore year=2025 identifier=none on record
+record title: Advanced Learning Algorithms for ISAC Systems in 6G and Beyond: A Survey
+route 1: Crossref bibliographic title search -> failed (best title match 0.73 below 0.90 (Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G))
+route 2: OpenAlex works/doi:10.1109/comst.2025.3584333 -> abstract present
+title-search identification accepted: 10.1109/comst.2025.3584333
+resolved metadata: year=2025 venue=IEEE Communications Surveys & Tutorials doi=10.1109/comst.2025.3584333 type=not reported
+abstract (retrieved):
+Integrated sensing and communication (ISAC) allows the same hardware platform and resources to function sensing and communication simultaneously, which reduces the hardware size and addresses the spectrum congestion concerns. However, the sharing of the hardware and resources of the sensing and communication functions raises resource managements. Traditional optimization approaches are developed based on rigid mathematical models in ISAC systems. However, they face computation complexity and may not achieve the desired performance under the dynamics of the ISAC system environments. Machine learning with ability in learning features/patterns of data as well as approximating mathematical models has recently proposed to effectively solve the complicated ISAC problems. In this survey, we thus provide a comprehensive literature review on applications of learning algorithms for ISAC systems. Particularly, we review learning approaches proposed for emerging issues in ISAC systems, including beamforming designing/tracking, waveform design, spectrum allocation, time allocation, and power allocation, angle of arrival (AoA)/angle of departure (AoD) estimation, signal classification, and security issues. Moreover, we present applications of advanced learning methods for wireless sensing, which is considered to be an emerging sensing service of the next-generation networks. We conclude the survey with highlighting technical issues of learning algorithms and discussing future research directions.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

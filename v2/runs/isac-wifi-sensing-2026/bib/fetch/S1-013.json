@@ -1,0 +1,155 @@
+{
+ "study_id": "S1-013",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tvt.2023.3325332?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:02Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1109/tvt.2023.3325332",
+  "title": "Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System"
+ },
+ "extracted": {
+  "authors": [
+   "Xu, Kui",
+   "Xia, Xiaochen",
+   "Li, Chunguo",
+   "Wei, Chen",
+   "Xie, Wei",
+   "Shi, Yue"
+  ],
+  "title": "Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System",
+  "year": "2023",
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "volume": "73",
+  "issue": "3",
+  "pages": "3678-3689",
+  "doi": "10.1109/tvt.2023.3325332",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4387717798",
+   "doi": "https://doi.org/10.1109/tvt.2023.3325332",
+   "title": "Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System",
+   "display_name": "Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System",
+   "publication_year": 2023,
+   "type": "article",
+   "biblio": {
+    "volume": "73",
+    "issue": "3",
+    "first_page": "3678",
+    "last_page": "3689"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kui Xu"
+     },
+     "raw_author_name": "Kui Xu"
+    },
+    {
+     "author": {
+      "display_name": "Xiaochen Xia"
+     },
+     "raw_author_name": "Xiaochen Xia"
+    },
+    {
+     "author": {
+      "display_name": "Chunguo Li"
+     },
+     "raw_author_name": "Chunguo Li"
+    },
+    {
+     "author": {
+      "display_name": "Chen Wei"
+     },
+     "raw_author_name": "Chen Wei"
+    },
+    {
+     "author": {
+      "display_name": "Wei Xie"
+     },
+     "raw_author_name": "Wei Xie"
+    },
+    {
+     "author": {
+      "display_name": "Yue Shi"
+     },
+     "raw_author_name": "Yue Shi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Vehicular Technology",
+     "id": "https://openalex.org/S10936095"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4387717798",
+    "doi": "https://doi.org/10.1109/tvt.2023.3325332"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4387717798",
+  "doi": "https://doi.org/10.1109/tvt.2023.3325332",
+  "title": "Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System",
+  "display_name": "Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System",
+  "publication_year": 2023,
+  "type": "article",
+  "biblio": {
+   "volume": "73",
+   "issue": "3",
+   "first_page": "3678",
+   "last_page": "3689"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Kui Xu"
+    },
+    "raw_author_name": "Kui Xu"
+   },
+   {
+    "author": {
+     "display_name": "Xiaochen Xia"
+    },
+    "raw_author_name": "Xiaochen Xia"
+   },
+   {
+    "author": {
+     "display_name": "Chunguo Li"
+    },
+    "raw_author_name": "Chunguo Li"
+   },
+   {
+    "author": {
+     "display_name": "Chen Wei"
+    },
+    "raw_author_name": "Chen Wei"
+   },
+   {
+    "author": {
+     "display_name": "Wei Xie"
+    },
+    "raw_author_name": "Wei Xie"
+   },
+   {
+    "author": {
+     "display_name": "Yue Shi"
+    },
+    "raw_author_name": "Yue Shi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Vehicular Technology",
+    "id": "https://openalex.org/S10936095"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4387717798",
+   "doi": "https://doi.org/10.1109/tvt.2023.3325332"
+  }
+ }
+}

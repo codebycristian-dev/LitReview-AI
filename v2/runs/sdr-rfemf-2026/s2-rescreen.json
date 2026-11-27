@@ -1,0 +1,660 @@
+[
+ {
+  "study_id": "S0177",
+  "openalex_id": "W2887019724",
+  "doi": "https://doi.org/10.1109/comst.2019.2916177",
+  "query_id": "Q-S2-01",
+  "year": "2019",
+  "title": "Toward Massive Machine Type Communications in Ultra-Dense Cellular IoT Networks: Current Issues and Machine Learning-Assisted Solutions",
+  "abstract": "The ever-increasing number of resource-constrained machine-type communication (MTC) devices is leading to the critical challenge of fulfilling diverse communication requirements in dynamic and ultra-dense wireless environments. Among different application scenarios that the upcoming 5G and beyond cellular networks are expected to support, such as enhanced mobile broadband (eMBB), massive machine type communications (mMTCs), and ultra-reliable and low latency communications (URLLCs), the mMTC brings the unique technical challenge of supporting a huge number of MTC devices in cellular networks, which is the main focus of this paper. The related challenges include quality of service (QoS) provisioning, handling highly dynamic and sporadic MTC traffic, huge signalling overhead, and radio access network (RAN) congestion. In this regard, this paper aims to identify and analyze the involved technical issues, to review recent advances, to highlight potential solutions and to propose new research directions. First, starting with an overview of mMTC features and QoS provisioning issues, we present the key enablers for mMTC in cellular networks. Along with the highlights on the inefficiency of the legacy random access (RA) procedure in the mMTC scenario, we then present the key features and channel access mechanisms in the emerging cellular IoT standards, namely, LTE-M and narrowband IoT (NB-IoT). Subsequently, we present a framework for the performance analysis of transmission scheduling with the QoS support along with the issues involved in short data packet transmission. Next, we provide a detailed overview of the existing and emerging solutions toward addressing RAN congestion problem, and then identify potential advantages, challenges, and use cases for the applications of emerging machine learning (ML) techniques in ultra-dense cellular networks. Out of several ML techniques, we focus on the application of low-complexity Q-learning approach in the mMTC scenario along with the recent advances toward enhancing its learning performance and convergence. Finally, we discuss some open research challenges and promising future research directions.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0178",
+  "openalex_id": "W2964018828",
+  "doi": "https://doi.org/10.1109/comst.2020.2964534",
+  "query_id": "Q-S2-01",
+  "year": "2020",
+  "title": "Machine Learning for Resource Management in Cellular and IoT Networks: Potentials, Current Solutions, and Open Challenges",
+  "abstract": "Internet-of-Things (IoT) refers to a massively heterogeneous network formed through smart devices connected to the Internet. In the wake of disruptive IoT with a huge amount and variety of data, Machine Learning (ML) and Deep Learning (DL) mechanisms will play a pivotal role to bring intelligence to the IoT networks. Among other aspects, ML and DL can play an essential role in addressing the challenges of resource management in large-scale IoT networks. In this article, we conduct a systematic and in-depth survey of the ML- and DL-based resource management mechanisms in cellular wireless and IoT networks. We start with the challenges of resource management in cellular IoT and low-power IoT networks, review the traditional resource management mechanisms for IoT networks, and motivate the use of ML and DL techniques for resource management in these networks. Then, we provide a comprehensive survey of the existing ML- and DL-based resource management techniques in wireless IoT networks and the techniques specifically designed for HetNets, MIMO and D2D communications, and NOMA networks. To this end, we also identify the future research directions in using ML and DL for resource allocation and management in IoT networks.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0179",
+  "openalex_id": "W4402959556",
+  "doi": "https://doi.org/10.17694/bajece.1438843",
+  "query_id": "Q-S2-01",
+  "year": "2024",
+  "title": "Multi-Channel Cooperative Spectrum Sensing and Scheduling for Cognitive IoT Networks",
+  "abstract": "This paper presents a novel multi-channel cooperative spectrum sensing and scheduling (MC$_2$S$_3$) framework for spectrum and energy harvesting cognitive Internet of Things (IoT) networks. We address the challenge of maximizing network throughput by formulating a combinatorial problem that jointly optimizes the sensing scheduling of primary channels (PCs), the assignment of IoT devices for sensing scheduled PCs, and the clustering and allocation of IoT nodes to efficiently use discovered idle PCs; subject to spectrum utilization and collision avoidance constraints. Recognizing the inherent complexity of the underlying NP-hard mixed-integer non-linear programming (MINLP) problem, we propose a decomposition strategy that decouples the master problem into PC exploration and exploitation sub-problems. In the exploration phase, we derive closed-form solutions for optimal sensing durations and detection thresholds that satisfies spectrum utilization and collision avoidance constraints, which are then used to develop a priority metric to rank PCs. The proposed PC ranking informs a sequential PC scheduling and IoT sensing assignment approach that exploits a linear bottleneck assignment (LBA) strategy, proceeding until further scheduling does not enhance network utility. For the exploitation phase, we leverage a non-orthogonal multiple access (NOMA) strategy to multiplex multiple IoT nodes on a single PC, employing an iterative linear sum assignment (LSA) method for efficient allocation to maximize utilization of idle PCs. Numerical results validate the efficacy of our proposed methodologies, reaching an accuracy of approximately 99% in the order of milliseconds, significantly outperforming time complexity of brute-force benchmarks.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0180",
+  "openalex_id": "W3023935494",
+  "doi": "https://doi.org/10.3390/s20092533",
+  "query_id": "Q-S2-01",
+  "year": "2020",
+  "title": "Edge Machine Learning for AI-Enabled IoT Devices: A Review",
+  "abstract": "In a few years, the world will be populated by billions of connected devices that will be placed in our homes, cities, vehicles, and industries. Devices with limited resources will interact with the surrounding environment and users. Many of these devices will be based on machine learning models to decode meaning and behavior behind sensors' data, to implement accurate predictions and make decisions. The bottleneck will be the high level of connected things that could congest the network. Hence, the need to incorporate intelligence on end devices using machine learning algorithms. Deploying machine learning on such edge devices improves the network congestion by allowing computations to be performed close to the data sources. The aim of this work is to provide a review of the main techniques that guarantee the execution of machine learning models on hardware with low performances in the Internet of Things paradigm, paving the way to the Internet of Conscious Things. In this work, a detailed review on models, architecture, and requirements on solutions that implement edge machine learning on Internet of Things devices is presented, with the main goal to define the state of the art and envisioning development requirements. Furthermore, an example of edge machine learning implementation on a microcontroller will be provided, commonly regarded as the machine learning \"Hello World\".",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0181",
+  "openalex_id": "W4410784299",
+  "doi": "https://doi.org/10.3390/s25113341",
+  "query_id": "Q-S2-01",
+  "year": "2025",
+  "title": "Machine Learning-Based Security Solutions for IoT Networks: A Comprehensive Survey",
+  "abstract": "The Internet of Things (IoT) is revolutionizing industries by enabling seamless interconnectivity across domains such as healthcare, smart cities, the Industrial Internet of Things (IIoT), and the Internet of Vehicles (IoV). However, IoT security remains a significant challenge due to vulnerabilities related to data breaches, privacy concerns, cyber threats, and trust management issues. Addressing these risks requires advanced security mechanisms, with machine learning (ML) emerging as a powerful tool for anomaly detection, intrusion detection, and threat mitigation. This survey provides a comprehensive review of ML-driven IoT security solutions from 2020 to 2024, examining the effectiveness of supervised, unsupervised, and reinforcement learning approaches, as well as advanced techniques such as deep learning (DL), ensemble learning (EL), federated learning (FL), and transfer learning (TL). A systematic classification of ML techniques is presented based on their IoT security applications, along with a taxonomy of security threats and a critical evaluation of existing solutions in terms of scalability, computational efficiency, and privacy preservation. Additionally, this study identifies key limitations of current ML approaches, including high computational costs, adversarial vulnerabilities, and interpretability challenges, while outlining future research opportunities such as privacy-preserving ML, explainable AI, and edge-based security frameworks. By synthesizing insights from recent advancements, this paper provides a structured framework for developing robust, intelligent, and adaptive IoT security solutions. The findings aim to guide researchers and practitioners in designing next-generation cybersecurity models capable of effectively countering emerging threats in IoT ecosystems.",
+  "kw_hits": [
+   "sar"
+  ]
+ },
+ {
+  "study_id": "S0182",
+  "openalex_id": "W2885012953",
+  "doi": "https://doi.org/10.1109/comst.2020.2988293",
+  "query_id": "Q-S2-01",
+  "year": "2020",
+  "title": "A Survey of Machine and Deep Learning Methods for Internet of Things (IoT) Security",
+  "abstract": "The Internet of Things (IoT) integrates billions of smart devices that can communicate with one another with minimal human intervention. IoT is one of the fastest developing fields in the history of computing, with an estimated 50 billion devices by the end of 2020. However, the crosscutting nature of IoT systems and the multidisciplinary components involved in the deployment of such systems have introduced new security challenges. Implementing security measures, such as encryption, authentication, access control, network and application security for IoT devices and their inherent vulnerabilities is ineffective. Therefore, existing security methods should be enhanced to effectively secure the IoT ecosystem. Machine learning and deep learning (ML/DL) have advanced considerably over the last few years, and machine intelligence has transitioned from laboratory novelty to practical machinery in several important applications. Consequently, ML/DL methods are important in transforming the security of IoT systems from merely facilitating secure communication between devices to security-based intelligence systems. The goal of this work is to provide a comprehensive survey of ML methods and recent advances in DL methods that can be used to develop enhanced security methods for IoT systems. IoT security threats that are related to inherent or newly introduced threats are presented, and various potential IoT system attack surfaces and the possible threats related to each surface are discussed. We then thoroughly review ML/DL methods for IoT security and present the opportunities, advantages and shortcomings of each method. We discuss the opportunities and challenges involved in applying ML/DL to IoT security. These opportunities and challenges can serve as potential future research directions.",
+  "kw_hits": [
+   "human"
+  ]
+ },
+ {
+  "study_id": "S0183",
+  "openalex_id": "W3159028135",
+  "doi": "https://doi.org/10.3390/electronics10091012",
+  "query_id": "Q-S2-01",
+  "year": "2021",
+  "title": "Machine Learning in Wireless Sensor Networks for Smart Cities: A Survey",
+  "abstract": "Artificial intelligence (AI) and machine learning (ML) techniques have huge potential to efficiently manage the automated operation of the internet of things (IoT) nodes deployed in smart cities. In smart cities, the major IoT applications are smart traffic monitoring, smart waste management, smart buildings and patient healthcare monitoring. The small size IoT nodes based on low power Bluetooth (IEEE 802.15.1) standard and wireless sensor networks (WSN) (IEEE 802.15.4) standard are generally used for transmission of data to a remote location using gateways. The WSN based IoT (WSN-IoT) design problems include network coverage and connectivity issues, energy consumption, bandwidth requirement, network lifetime maximization, communication protocols and state of the art infrastructure. In this paper, the authors propose machine learning methods as an optimization tool for regular WSN-IoT nodes deployed in smart city applications. As per the author’s knowledge, this is the first in-depth literature survey of all ML techniques in the field of low power consumption WSN-IoT for smart cities. The results of this unique survey article show that the supervised learning algorithms have been most widely used (61%) as compared to reinforcement learning (27%) and unsupervised learning (12%) for smart city applications.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0184",
+  "openalex_id": "W2996845627",
+  "doi": "https://doi.org/10.1109/jiot.2020.2964162",
+  "query_id": "Q-S2-01",
+  "year": "2020",
+  "title": "Federated Learning With Cooperating Devices: A Consensus Approach for Massive IoT Networks",
+  "abstract": "Federated learning (FL) is emerging as a new paradigm to train machine learning (ML) models in distributed systems. Rather than sharing and disclosing the training data set with the server, the model parameters (e.g., neural networks' weights and biases) are optimized collectively by large populations of interconnected devices, acting as local learners. FL can be applied to power-constrained Internet of Things (IoT) devices with slow and sporadic connections. In addition, it does not need data to be exported to third parties, preserving privacy. Despite these benefits, a main limit of existing approaches is the centralized optimization which relies on a server for aggregation and fusion of local parameters; this has the drawback of a single point of failure and scaling issues for increasing network size. This article proposes a fully distributed (or serverless) learning approach: the proposed FL algorithms leverage the cooperation of devices that perform data operations inside the network by iterating local computations and mutual interactions via consensus-based methods. The approach lays the groundwork for integration of FL within 5G and beyond networks characterized by decentralized connectivity and computing, with intelligence distributed over the end devices. The proposed methodology is verified by the experimental data sets collected inside an Industrial IoT (IIoT) environment.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0185",
+  "openalex_id": "W4386601246",
+  "doi": "https://doi.org/10.3390/s23187791",
+  "query_id": "Q-S2-01",
+  "year": "2023",
+  "title": "Spectrum Sensing Method Based on Residual Dense Network and Attention",
+  "abstract": "To address the problems of gradient vanishing and limited feature extraction capability of traditional CNN spectrum sensing methods in deep network structures and to effectively avoid network degradation issues under deep network structures, this paper proposes a collaborative spectrum sensing method based on Residual Dense Network and attention mechanisms. This method involves stacking and normalizing the time-domain information of the signal, constructing a two-dimensional matrix, and mapping it to a grayscale image. The grayscale images are divided into training and testing sets, and the training set is used to train the neural network to extract deep features. Finally, the test set is fed into the well-trained neural network for spectrum sensing. Experimental results show that, under low signal-to-noise ratios, the proposed method demonstrates superior spectral sensing performance compared to traditional collaborative spectrum sensing methods.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0186",
+  "openalex_id": "W4390120226",
+  "doi": "https://doi.org/10.1109/access.2023.3346320",
+  "query_id": "Q-S2-01",
+  "year": "2023",
+  "title": "Machine Learning for Healthcare-IoT Security: A Review and Risk Mitigation",
+  "abstract": "This paper reviews the Internet of Things (IoT) in healthcare, also known as Healthcare-IoT (H-IoT), and its security and privacy challenges. Specifically, smartwatches, blood pressure sensors, and temperature sensors are discussed as IoT devices that pose vulnerabilities. Several risks may arise, such as data breaches, unauthorized access, and potential patient harm. This review explores data security challenges associated with machine learning and H-IoT. Additionally, it emphasizes the importance of monitoring healthcare IoT layers such as perception, network, cloud, and application layers. Detecting and responding to anomalies involve a wide range of cyber threats and attacks, as well as protocols such asWi-Fi 6, Narrowband Internet of Things (NB-IoT), Bluetooth, ZigBee, LoRa, and 5G New Radio (5G NR). Hence, to protect and mitigate H-IoT devices from the increasing cyber threat landscape, a robust authentication mechanism based on machine learning and deep learning techniques is required. Overall, this paper reviews the security and privacy challenges in healthcare IoT and discusses risk mitigation strategies for building cyber resilience in H-IoT.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0187",
+  "openalex_id": "W4281606901",
+  "doi": "https://doi.org/10.1155/2022/6229356",
+  "query_id": "Q-S2-01",
+  "year": "2022",
+  "title": "5G‐Telecommunication Allocation Network Using IoT Enabled Improved Machine Learning Technique",
+  "abstract": "Recent improvements in communication technology have undergone a significant shift over the last two decades, with state‐of‐the‐art communication equipment, standards, and protocols simplifying the lives of consumers everywhere. For more than a decade, advancements in communication technology have mostly focused on increasing the speed with which information can be delivered and retrieved from anywhere in the globe at any time of day or night, regardless of location. Four‐generation (4G) communication technologies, which have already been developed and implemented, are used to offer users with seamless access to multimedia content at transmission rates of 100 megabits per second (Mbps). It is becoming more vital to create new technologies in order to meet the growing need for faster speed as well as a variety of other advanced features. 5G networks have just recently been built as a result of extensive research and development. This has resulted in the gradual replacement of existing 4G services with new 5G networks, which are capable of transmitting multimedia content such as audio‐video and high definition images, among other things, at data transmission rates in the gigabyte range or higher (up to several gigabits per second). Further recent development, in addition to the Internet of Things (IoT), which was made possible by future communication technology, is the Internet of Things‐based social network. Aspects of this include the ability to connect and expanding Internet connectivity to all physical devices that consumers use to access common commercial and industrial services available on the Internet. In spite of this, with the advancement of existing high‐speed communication networks, the effective interaction of devices with their inputs and responses via the Internet may be made possible through 5G Internet of Things networks. This new generation of automation and communication systems has emerged as innovative platforms for the next generation of automation and communication systems to be developed further in the future. M2M data may be utilised to more efficiently distribute resources if machine learning (ML) and optimum cell clustering are applied to the situation. It is because of this heterogeneity that the ML is able to make the best use of the remaining resources of the M2M network in order to optimise efficiency. Over the last several years, the shortage of radio frequency spectrum has proven to be the most challenging hindrance to wireless communication. This has occurred from the large number of high‐frequency devices that need significant amounts of bandwidth allowance. Cognitive radio networks have been designed to meet this higher demand as a result of this increased demand.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0188",
+  "openalex_id": "W4293419783",
+  "doi": "https://doi.org/10.3390/electronics11172676",
+  "query_id": "Q-S2-01",
+  "year": "2022",
+  "title": "Machine Learning-Enabled Internet of Things (IoT): Data, Applications, and Industry Perspective",
+  "abstract": "Machine learning (ML) allows the Internet of Things (IoT) to gain hidden insights from the treasure trove of sensed data and be truly ubiquitous without explicitly looking for knowledge and data patterns. Without ML, IoT cannot withstand the future requirements of businesses, governments, and individual users. The primary goal of IoT is to perceive what is happening in our surroundings and allow automation of decision-making through intelligent methods, which will mimic the decisions made by humans. In this paper, we classify and discuss the literature on ML-enabled IoT from three perspectives: data, application, and industry. We elaborate with dozens of cutting-edge methods and applications through a review of around 300 published sources on how ML and IoT work together to play a crucial role in making our environments smarter. We also discuss emerging IoT trends, including the Internet of Behavior (IoB), pandemic management, connected autonomous vehicles, edge and fog computing, and lightweight deep learning. Further, we classify challenges to IoT in four classes: technological, individual, business, and society. This paper will help exploit IoT opportunities and challenges to make our societies more prosperous and sustainable.",
+  "kw_hits": [
+   "human"
+  ]
+ },
+ {
+  "study_id": "S0189",
+  "openalex_id": "W7130831543",
+  "doi": "https://doi.org/10.31449/inf.v50i7.11581",
+  "query_id": "Q-S2-01",
+  "year": "2026",
+  "title": "Federated EGSV-AACO for Decentralized Spectrum Sensing and Sharing in IoT Networks",
+  "abstract": "Wireless bandwidth is in greater demand than ever before due to the Internet of Things' (IoT) applications' rapid expansion in fields including smart cities, autonomous and Industry 4.0. Traditional fixed spectrum allocation approaches can lead to inefficient utilization and excessive interference levels, particularly in densely populated areas. The purpose of this evaluation is to create an intelligent, decentralized, and privacy-preserving framework for optimizing spectrum detection and sharing among IoT devices utilizing machine learning (ML) techniques. The Cognitive Radio Networks (CRNs) Dataset is gathered from the Kaggle source. The procedure consists of four sequential steps. Each IoT node uses Extreme Gradient Support Vector with Adaptive Ant Colony Optimization (EGSV-AACO) to monitor spectrum occupancy and identify idle bands. Each node builds a local spectrum access model based on temporal spectrum patterns. Model weights are delivered to a nearby edge server on a regular basis to avoid exposing raw data using Federated Averaging (FedAvg). The server aggregates the locally trained models to form a global model and redistributes it to all participating devices. This updated global model will drive real-time, collision-free spectrum allocation among IoT devices. A smart campus simulation using MATLAB shows that the proposed EGSV-AACO framework ensures access convergence, improves spectrum usage, and prevents raw data leakage. The developed model outperforms all baseline methods and achieved an accuracy of 97%, precision of 97.5%, recall of 96%, and an F1-score of 96.5%. Overall, this research introduces a novel Federated EGSV-AACO framework that significantly enhances decentralized, privacy-preserving, and intelligent spectrum sensing and sharing in IoT networks.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0190",
+  "openalex_id": "W4210899000",
+  "doi": "https://doi.org/10.32604/iasc.2022.021128",
+  "query_id": "Q-S2-01",
+  "year": "2022",
+  "title": "Non-Cooperative Learning Based Routing for 6G-IoT Cognitive Radio Network",
+  "abstract": "Cognitive Radio Network (CRN) has turn up to solve the issue of spectrum congestion occurred due to the wide spread usage of wireless applications for 6G based Internet of Things (IoT) network. The Secondary Users (SUs) are allowed to access dynamically the frequency channels owned by the Primary Users (PUs). In this paper, we focus the matter of contention of routing in multi hops setup by the SUs for a known destination in the presence of PUs. The traffic model for routing is generated on the basis of Poison Process of Markov Model. Every SU requires to reduce the end-to-end delay and packet loss of its transmission simultaneously to improve the data rate for the Quality of Service (QoS) of the Secondary Users. The issue of routing is formulated as stochastic learning process of non-cooperative games for the transformation of routing decisions of SUs. We propose a distributed non-cooperated reinforcement learning based solution for solving the issue of dynamic routing that can avert user interferences and channel interferences between the competing Sus in 6G-IoT network. The proposed solution combines and simulate the results to show the effectiveness and working of the proposed solution in decreasing the end-to-end delay, packet loss while meeting the average data rate requirement of QoS for SUs.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0191",
+  "openalex_id": "W4399425080",
+  "doi": "https://doi.org/10.36227/techrxiv.171778397.70965428/v1",
+  "query_id": "Q-S2-01",
+  "year": "2024",
+  "title": "Joint Supervised and Unsupervised Machine Learning for Spectrum Sensing",
+  "abstract": "As the Internet of Things (IoT) applications continue to experience exponential growth, the resulting congestion in frequency spectrum highlights the necessity for innovative spectrum monitoring techniques. Spectrum sensing plays a crucial role in cognitive radio systems by facilitating the efficient utilization of spectrum through the detection and utilization of unused frequency bands. This work presents a novel methodology for detecting radio frames from a noisy spectrum. We implement joint machine learning comprising a supervised Semantic Segmentation neural network and unsupervised Density-Based Spatial Clustering of Applications with Noise (DBSCAN) to detect IoT packets from the spectrogram images. The proposed method achieves 95.4% mean accuracy and 93% mean intersection-overunion (IoU) at low Signal-to-Noise Ratio (SNR) level. Moreover, the proposed method outperforms the traditional threshold detection methodologies as demonstrated by the Receiver Operating Characteristics (ROC).",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0192",
+  "openalex_id": "W2914703523",
+  "doi": "https://doi.org/10.1016/j.adhoc.2019.02.006",
+  "query_id": "Q-S2-01",
+  "year": "2019",
+  "title": "Distributed signal processing for dense 5G IoT platforms: Networking, synchronization, interference detection and radio sensing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0193",
+  "openalex_id": "W4388221189",
+  "doi": "https://doi.org/10.3390/electronics12214514",
+  "query_id": "Q-S2-01",
+  "year": "2023",
+  "title": "A Review of Research on Spectrum Sensing Based on Deep Learning",
+  "abstract": "In recent years, with the rapid development in wireless communication and 5G networks, the rapid growth in mobile users has been accompanied by an increasing demand for the electromagnetic spectrum. The birth of cognitive radio and its spectrum-sensing technology provides hope for solving the problem of low utilization of the wireless spectrum. Artificial intelligence (AI) has been widely discussed globally. Deep learning technology, known for its strong learning ability and adaptability, plays a significant role in this field. Moreover, integrating deep learning with wireless communication technology has become a prominent research direction in recent years. The research objective of this paper is to summarize the algorithm of cognitive radio spectrum-sensing technology combined with deep learning technology. To review the advantages of deep-learning-based spectrum-sensing algorithms, this paper first introduces the traditional spectrum-sensing methods. It summarizes and compares the advantages and disadvantages of each method. It then describes the application of deep learning algorithms in spectrum sensing and focuses on the typical deep-neural-network-based sensing methods. Then, the existing deep-learning-based cooperative spectrum-sensing methods are summarized. Finally, the deep learning spectrum-sensing methods are discussed, along with challenges in the field and future research directions.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0194",
+  "openalex_id": "W4410536404",
+  "doi": "https://doi.org/10.1201/9781003606062",
+  "query_id": "Q-S2-01",
+  "year": "2025",
+  "title": "Optimising IoT Networks: Energy-Efficient Resource Management through Machine Learning",
+  "abstract": "With a specific focus on energy efficiency, Optimizing IoT Networks examines the application of machine learning to enhance resource allocations in IoT networks.It discusses various algorithms, including neural networks and reinforcement learning, to optimise resource use and improve network performance. It addresses challenges such as the dynamic behaviour of IoT devices and the need for real-time decision-making. It discusses optimisation methods used alongside machine learning to enhance resource allocation efficiency. • Provides a foundational understanding of IoT network architecture and the importance of efficient resource allocation • Discusses complexities in resource allocation due to dynamic device behaviour and varying data traffic patterns • Covers key machine learning concepts and algorithms relevant to optimising resource allocation in IoT networks • Emphasises the significance of energy efficiency in IoT networks and its impact on resource allocation strategies • Explores algorithms such as clustering, regression, and reinforcement learning for effective resource allocation The book is designed for researchers, practitioners, and scholars in computer science and technology who are interested in or actively working on optimising IoT networks.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0195",
+  "openalex_id": "W7154987131",
+  "doi": "https://doi.org/10.11591/eei.v15i2.10795",
+  "query_id": "Q-S2-01",
+  "year": "2026",
+  "title": "Energy-efficient spectrum sensing using a novel adaptive hybrid learning for CR-IoT networks",
+  "abstract": "The rapid expansion of internet of things (IoT) networks has intensified spectrum scarcity due to the massive growth in wireless device connectivity. Cognitive radio sensor networks (CRSNs) offer a promising solution by enabling dynamic access to underutilized spectrum bands. However, existing spectrum sensing techniques in CRSNs often suffer from high energy consumption, low adaptability, and limited prediction accuracy posing challenges in energy-constrained environments. This paper proposes an energy-efficient spectrum sensing (EESS) framework using an adaptive hybrid learning model (AHLM) that integrates wavelet transform-based signal decomposition (WT-SD), deep reinforcement learning (DRL), entropy-based hierarchical clustering (EHC), and meta-learning-based transfer learning (ML-TLM). WT-SD extracts key spectral features, while DRL with policy-gradient optimization dynamically predicts spectrum availability. The EHC mechanism clusters sensor nodes to minimize redundant sensing, and ML-TLM enhances adaptability with minimal retraining. The proposed model achieves substantial improvements over traditional methods. Experimental results show a 36% reduction in sensing time, 60% lower energy consumption than energy detection (ED) methods, and an 18.3% increase in network lifetime. The model also achieves a probability of detection of 0.998 and accuracy of 98.1%. These results confirm that the proposed EESS-AHLM framework provides a scalable and intelligent solution for energy-aware spectrum sensing in next-generation cognitive radio (CR)-IoT environments.",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0196",
+  "openalex_id": "W3215198069",
+  "doi": "https://doi.org/10.1016/j.asoc.2021.108072",
+  "query_id": "Q-S2-01",
+  "year": "2021",
+  "title": "Cooperative relay spectrum sensing for cognitive radio network: Mutated MWOA-SNN approach",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0197",
+  "openalex_id": "10.26636/jtit.2020.137219",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2020",
+  "title": "Cooperative Spectrum Sensing in Cognitive Radio Networks: A Survey on Machine Learning-based Methods",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0198",
+  "openalex_id": "10.1007/s13204-021-02261-0",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2022",
+  "title": "Cooperative spectrum sensing in cognitive radio networks using machine learning techniques",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0200",
+  "openalex_id": "10.56975/jetir.v12i12.573715",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2025",
+  "title": "Cooperative Spectrum Sensing in Cognitive Radio Networks: Leveraging AI and Machine Learning for Enhanced Spectral Awareness",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0201",
+  "openalex_id": "10.1016/j.mlwa.2021.100052",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2021",
+  "title": "Machine learning-based malicious user detection for reliable cooperative radio spectrum sensing in Cognitive Radio-Internet of Things",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0202",
+  "openalex_id": "10.1007/s11277-023-10368-6",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2023",
+  "title": "Extreme Learning Machine Based Identification of Malicious Users for Secure Cooperative Spectrum Sensing in Cognitive Radio Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0203",
+  "openalex_id": "10.1109/lcomm.2020.2984430",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2020",
+  "title": "Cooperative Spectrum Sensing Meets Machine Learning: Deep Reinforcement Learning Approach",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0204",
+  "openalex_id": "10.1016/j.adhoc.2020.102390",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2021",
+  "title": "CR-IoTNet: Machine learning based joint spectrum sensing and allocation for cognitive radio enabled IoT cellular networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0205",
+  "openalex_id": "10.48084/etasr.6639",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2024",
+  "title": "Cooperative Spectrum Sensing Performance Assessment using Machine Learning in Cognitive Radio Sensor Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0206",
+  "openalex_id": "10.56042/jsir.v82i2.69927",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2023",
+  "title": "Machine Learning-Based Cooperative Spectrum Sensing in A Generalized α-κ-μ Fading Channel",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0207",
+  "openalex_id": "10.1109/access.2024.3484508",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2024",
+  "title": "Development of a Privacy-Preserved and Secure Cooperative Spectrum Sensing System in Cognitive Radio Networks Using ATSNRNN-Enabled FPPDES With Machine Learning",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0208",
+  "openalex_id": "10.62110/sciencein.jist.2024.v12.778",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2024",
+  "title": "Deep Learning approach for Co-operative Spectrum Sensing under Congested Cognitive IoT networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0209",
+  "openalex_id": "10.1155/2021/4356957",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2021",
+  "title": "High Spatial Resolution Remote Sensing Data Classification Method Based on Spectrum Sharing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0210",
+  "openalex_id": "10.1109/jcn.2019.000052",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2020",
+  "title": "Reinforcement learning enabled cooperative spectrum sensing in cognitive radio networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0211",
+  "openalex_id": "10.1504/ijcat.2023.10059643",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2023",
+  "title": "Unsupervised machine learning schemes for cooperative spectrum sensing in cognitive radio",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0212",
+  "openalex_id": "10.1088/1742-6596/1852/4/042094",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2021",
+  "title": "A Brief Review of Machine Learning Algorithms for Cooperative Spectrum Sensing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0213",
+  "openalex_id": "10.3390/s22218230",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2022",
+  "title": "Energy-Efficient Cooperative Spectrum Sensing Using Machine Learning Algorithm",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0214",
+  "openalex_id": "10.31838/wsniot/01.01.03",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2024",
+  "title": "Machine Learning Techniques for Anomaly Detection in Smart IoT Sensor Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0215",
+  "openalex_id": "10.1016/j.iot.2026.102127",
+  "doi": "",
+  "query_id": "Q-S2-02",
+  "year": "2026",
+  "title": "Adaptive thresholding for energy-efficient cooperative spectrum sensing over fading channels in massive CR-IoT networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0217",
+  "openalex_id": "arxiv:2312.11363",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2023",
+  "title": "Online Vertical Federated Learning for Cooperative Spectrum Sensing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0218",
+  "openalex_id": "arxiv:1905.01430",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2019",
+  "title": "When Attackers Meet AI: Learning-empowered Attacks in Cooperative Spectrum Sensing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0219",
+  "openalex_id": "arxiv:2208.03694",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2022",
+  "title": "Low-Latency Cooperative Spectrum Sensing via Truncated Vertical Federated Learning",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0220",
+  "openalex_id": "arxiv:1909.02730",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2019",
+  "title": "Deep Learning for Spectrum Sensing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0221",
+  "openalex_id": "arxiv:2402.08986",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2024",
+  "title": "Detecting Adversarial Spectrum Attacks via Distance to Decision Boundary Statistics",
+  "abstract": "",
+  "kw_hits": [
+   "sar"
+  ]
+ },
+ {
+  "study_id": "S0222",
+  "openalex_id": "arxiv:2402.16656",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2024",
+  "title": "Deep Learning-based Cooperative LiDAR Sensing for Improved Vehicle Positioning",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0223",
+  "openalex_id": "arxiv:2204.03027",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2022",
+  "title": "Federated Learning for Distributed Spectrum Sensing in NextG Communication Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0224",
+  "openalex_id": "arxiv:1509.01352",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2015",
+  "title": "Diffusion-KLMS Algorithm and its Performance Analysis for Non-Linear Distributed Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0225",
+  "openalex_id": "arxiv:2310.20403",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2023",
+  "title": "Multi-Base Station Cooperative Sensing with AI-Aided Tracking",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0226",
+  "openalex_id": "arxiv:2409.17546",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2024",
+  "title": "MASSFormer: Mobility-Aware Spectrum Sensing using Transformer-Driven Tiered Structure",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0227",
+  "openalex_id": "arxiv:2410.11400",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2024",
+  "title": "RSSI-Assisted CSI-Based Passenger Counting with Multiple Wi-Fi Receivers",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0228",
+  "openalex_id": "arxiv:2603.03595",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2026",
+  "title": "Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0229",
+  "openalex_id": "arxiv:2512.20739",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2025",
+  "title": "AI-Driven Green Cognitive Radio Networks for Sustainable 6G Communication",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0230",
+  "openalex_id": "arxiv:2609.23875",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2026",
+  "title": "VISTA: An Attention-Based Multi-Agent Reinforcement Learning Architecture for Space Situational Awareness Sensor Tasking",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0231",
+  "openalex_id": "arxiv:2201.05172",
+  "doi": "",
+  "query_id": "Q-S2-03",
+  "year": "2022",
+  "title": "Jamming Attacks on Federated Learning in Wireless Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0232",
+  "openalex_id": "ieee:9152043",
+  "doi": "",
+  "query_id": "Q-S2-04",
+  "year": "2020",
+  "title": "Scalable Learning-Based Heterogeneous Multi-Band Multi-User Cooperative Spectrum Sensing for Distributed IoT Systems",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0233",
+  "openalex_id": "ieee:10942312",
+  "doi": "",
+  "query_id": "Q-S2-04",
+  "year": "2025",
+  "title": "Cooperative Sensing Based on Coverage Prediction in Heterogeneous Spectrum Availability",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0234",
+  "openalex_id": "ieee:10363649",
+  "doi": "",
+  "query_id": "Q-S2-04",
+  "year": "2024",
+  "title": "MASSnet: Deep Learning-Based Multiple-Antenna Spectrum Sensing for Cognitive Radio-Enabled IoT",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0235",
+  "openalex_id": "ieee:8604101",
+  "doi": "",
+  "query_id": "Q-S2-04",
+  "year": "2019",
+  "title": "Deep Cooperative Sensing: Cooperative Spectrum Sensing Based on Convolutional Neural Networks",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0236",
+  "openalex_id": "ieee:8466022",
+  "doi": "",
+  "query_id": "Q-S2-04",
+  "year": "2018",
+  "title": "Mobile Collaborative Spectrum Sensing for Heterogeneous Networks: A Bayesian Machine Learning Approach",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0237",
+  "openalex_id": "ieee:10540819",
+  "doi": "",
+  "query_id": "Q-S2-04",
+  "year": "2024",
+  "title": "Cooperative Spectrum Sensing with Machine Learning Approaches in Cognitive Radio Networks for IoMT Applications",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0238",
+  "openalex_id": "mdpi:1424-8220/22/21/8230",
+  "doi": "",
+  "query_id": "Q-S2-05",
+  "year": "2022",
+  "title": "Energy-Efficient Cooperative Spectrum Sensing Using Machine Learning Algorithm",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0239",
+  "openalex_id": "mdpi:1424-8220/24/2/688",
+  "doi": "",
+  "query_id": "Q-S2-05",
+  "year": "2024",
+  "title": "Distributed Sequential Detection for Cooperative Spectrum Sensing in Cognitive Internet of Things",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0240",
+  "openalex_id": "mdpi:1424-8220/20/9/2525",
+  "doi": "",
+  "query_id": "Q-S2-05",
+  "year": "2020",
+  "title": "Enhanced Sensing and Sum-Rate Analysis in a Cognitive Radio-Based Internet of Things",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0241",
+  "openalex_id": "mdpi:2673-4001/7/1/20",
+  "doi": "",
+  "query_id": "Q-S2-05",
+  "year": "2025",
+  "title": "Spectrum Sensing in Cognitive Radio Internet of Things Networks: A Comparative Analysis of Machine and Deep Learning Techniques",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0242",
+  "openalex_id": "mdpi:1999-5903/16/1/14",
+  "doi": "",
+  "query_id": "Q-S2-05",
+  "year": "2023",
+  "title": "1-D Convolutional Neural Network-Based Models for Cooperative Spectrum Sensing",
+  "abstract": "",
+  "kw_hits": []
+ },
+ {
+  "study_id": "S0243",
+  "openalex_id": "mdpi:1424-8220/21/21/7146",
+  "doi": "",
+  "query_id": "Q-S2-05",
+  "year": "2021",
+  "title": "Deep Cooperative Spectrum Sensing Based on Residual Neural Network Using Feature Extraction and Random Forest Classifier",
+  "abstract": "",
+  "kw_hits": []
+ }
+]

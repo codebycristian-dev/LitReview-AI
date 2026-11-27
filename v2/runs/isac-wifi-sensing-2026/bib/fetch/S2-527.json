@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-527",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/radarconf2458775.2024.10549000?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:39Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/radarconf2458775.2024.10549000",
+  "title": "Deceptive Jamming in WLAN Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Yildirim, Hasan Can",
+   "Keskin, Musa Furkan",
+   "Wymeersch, Henk",
+   "Horlin, François"
+  ],
+  "title": "Deceptive Jamming in WLAN Sensing",
+  "year": "2024",
+  "venue": "IEEE Radar Conference (RadarConf)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/radarconf2458775.2024.10549000",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4399602461",
+   "doi": "https://doi.org/10.1109/radarconf2458775.2024.10549000",
+   "title": "Deceptive Jamming in WLAN Sensing",
+   "display_name": "Deceptive Jamming in WLAN Sensing",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Hasan Can Yildirim"
+     },
+     "raw_author_name": "Hasan Can Yildirim"
+    },
+    {
+     "author": {
+      "display_name": "Musa Furkan Keskin"
+     },
+     "raw_author_name": "Musa Furkan Keskin"
+    },
+    {
+     "author": {
+      "display_name": "Henk Wymeersch"
+     },
+     "raw_author_name": "Henk Wymeersch"
+    },
+    {
+     "author": {
+      "display_name": "François Horlin"
+     },
+     "raw_author_name": "François Horlin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Radar Conference (RadarConf)",
+     "id": "https://openalex.org/S4210215198"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4399602461",
+    "doi": "https://doi.org/10.1109/radarconf2458775.2024.10549000"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4399602461",
+  "doi": "https://doi.org/10.1109/radarconf2458775.2024.10549000",
+  "title": "Deceptive Jamming in WLAN Sensing",
+  "display_name": "Deceptive Jamming in WLAN Sensing",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Hasan Can Yildirim"
+    },
+    "raw_author_name": "Hasan Can Yildirim"
+   },
+   {
+    "author": {
+     "display_name": "Musa Furkan Keskin"
+    },
+    "raw_author_name": "Musa Furkan Keskin"
+   },
+   {
+    "author": {
+     "display_name": "Henk Wymeersch"
+    },
+    "raw_author_name": "Henk Wymeersch"
+   },
+   {
+    "author": {
+     "display_name": "François Horlin"
+    },
+    "raw_author_name": "François Horlin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Radar Conference (RadarConf)",
+    "id": "https://openalex.org/S4210215198"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399602461",
+   "doi": "https://doi.org/10.1109/radarconf2458775.2024.10549000"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+resolution attempt record for S2-008 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2026 identifier=10.1016/j.comcom.2026.108431
+record title: A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility
+route 1: Crossref works/10.1016/j.comcom.2026.108431 -> ok
+route 2: OpenAlex works/doi:10.1016/j.comcom.2026.108431 -> abstract present
+resolved metadata: year=2026 venue=Computer Communications doi=10.1016/j.comcom.2026.108431 type=journal-article
+abstract (retrieved):
+Wi-Fi sensing based on Channel State Information (CSI) has witnessed considerable research activity in recent years. However, a critical literature analysis reveals that only a limited amount of proposals are potentially reproducible, with many works lacking essential experimental details, publicly available datasets, or accessible analysis code. This may impede the research progress and the subsequent transition of promising findings into practical applications. The objective of this work is to identify CSI-based sensing proposals that are potentially reproducible based on the published information. Our goal is to provide a focused review of resources that can serve as a concrete starting point for researchers and practitioners seeking to experiment with and advance the field of Wi-Fi sensing. We perform a comprehensive analysis of publicly available datasets (encompassing both the collection methodologies and the environmental characteristics) and existing sensing models, accompanied by their code, pre-processing steps, and evaluation procedures. Finally, we discuss what are the minimum requirements for truly verifiable contributions in this field, and outline the best practices for creating and sharing reproducible CSI-based sensing datasets and models.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

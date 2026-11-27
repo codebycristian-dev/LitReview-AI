@@ -1,0 +1,5 @@
+source fetch record for S2-362 (from records.tsv: source=OpenAlex year=2025 identifier=10.1016/j.eswa.2025.130344)
+record title: Enhancing CSI-based gait recognition through multi-view feature extraction and few-sample adaptability
+OpenAlex works/doi:10.1016/j.eswa.2025.130344 -> ok (attempt 1)
+Crossref works/10.1016/j.eswa.2025.130344 -> ok (attempt 1)
+no abstract retrievable from OpenAlex, Crossref or arXiv for this identifier

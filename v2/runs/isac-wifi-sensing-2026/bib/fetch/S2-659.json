@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-659",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/medcomnet65822.2025.11103523?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:50Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/medcomnet65822.2025.11103523",
+  "title": "For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation"
+ },
+ "extracted": {
+  "authors": [
+   "Alghisi, Giovanni Angelo",
+   "Gringoli, Francesco",
+   "Cominelli, Marco",
+   "Raza, Shabbir",
+   "Cigno, Renato Lo"
+  ],
+  "title": "For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation",
+  "year": "2025",
+  "venue": "Mediterranean Communication and Computer Networking Conference (MedComNet)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/medcomnet65822.2025.11103523",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4413018077",
+   "doi": "https://doi.org/10.1109/medcomnet65822.2025.11103523",
+   "title": "For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation",
+   "display_name": "For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Giovanni Angelo Alghisi"
+     },
+     "raw_author_name": "Giovanni Angelo Alghisi"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Gringoli"
+     },
+     "raw_author_name": "Francesco Gringoli"
+    },
+    {
+     "author": {
+      "display_name": "Marco Cominelli"
+     },
+     "raw_author_name": "Marco Cominelli"
+    },
+    {
+     "author": {
+      "display_name": "Shabbir Raza"
+     },
+     "raw_author_name": "Shabbir Raza"
+    },
+    {
+     "author": {
+      "display_name": "Renato Lo Cigno"
+     },
+     "raw_author_name": "Renato Lo Cigno"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Mediterranean Communication and Computer Networking Conference (MedComNet)",
+     "id": "https://openalex.org/S7407087202"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4413018077",
+    "doi": "https://doi.org/10.1109/medcomnet65822.2025.11103523"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4413018077",
+  "doi": "https://doi.org/10.1109/medcomnet65822.2025.11103523",
+  "title": "For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation",
+  "display_name": "For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Giovanni Angelo Alghisi"
+    },
+    "raw_author_name": "Giovanni Angelo Alghisi"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Gringoli"
+    },
+    "raw_author_name": "Francesco Gringoli"
+   },
+   {
+    "author": {
+     "display_name": "Marco Cominelli"
+    },
+    "raw_author_name": "Marco Cominelli"
+   },
+   {
+    "author": {
+     "display_name": "Shabbir Raza"
+    },
+    "raw_author_name": "Shabbir Raza"
+   },
+   {
+    "author": {
+     "display_name": "Renato Lo Cigno"
+    },
+    "raw_author_name": "Renato Lo Cigno"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Mediterranean Communication and Computer Networking Conference (MedComNet)",
+    "id": "https://openalex.org/S7407087202"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413018077",
+   "doi": "https://doi.org/10.1109/medcomnet65822.2025.11103523"
+  }
+ }
+}

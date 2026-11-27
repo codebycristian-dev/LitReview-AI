@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-265",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2608.00642?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:19Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2608.00642",
+  "title": "WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features"
+ },
+ "extracted": {
+  "authors": [
+   "Fernandes, Alison M.",
+   "Monego, Hermes Irineu Del",
+   "Chang, Bruno S.",
+   "Munaretto, Anelise",
+   "Fontes, Hélder",
+   "Campos, Rui"
+  ],
+  "title": "WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2608.00642",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7172393577",
+   "doi": "https://doi.org/10.48550/arxiv.2608.00642",
+   "title": "WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features",
+   "display_name": "WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Alison M. Fernandes"
+     },
+     "raw_author_name": "Fernandes, Alison M."
+    },
+    {
+     "author": {
+      "display_name": "Hermes Irineu Del Monego"
+     },
+     "raw_author_name": "Del Monego, Hermes I."
+    },
+    {
+     "author": {
+      "display_name": "Bruno S. Chang"
+     },
+     "raw_author_name": "Chang, Bruno S."
+    },
+    {
+     "author": {
+      "display_name": "Anelise Munaretto"
+     },
+     "raw_author_name": "Munaretto, Anelise"
+    },
+    {
+     "author": {
+      "display_name": "Hélder Fontes"
+     },
+     "raw_author_name": "Fontes, Hélder M."
+    },
+    {
+     "author": {
+      "display_name": "Rui Campos"
+     },
+     "raw_author_name": "Campos, Rui L."
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7172393577",
+    "doi": "https://doi.org/10.48550/arxiv.2608.00642"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7172393577",
+  "doi": "https://doi.org/10.48550/arxiv.2608.00642",
+  "title": "WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features",
+  "display_name": "WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Alison M. Fernandes"
+    },
+    "raw_author_name": "Fernandes, Alison M."
+   },
+   {
+    "author": {
+     "display_name": "Hermes Irineu Del Monego"
+    },
+    "raw_author_name": "Del Monego, Hermes I."
+   },
+   {
+    "author": {
+     "display_name": "Bruno S. Chang"
+    },
+    "raw_author_name": "Chang, Bruno S."
+   },
+   {
+    "author": {
+     "display_name": "Anelise Munaretto"
+    },
+    "raw_author_name": "Munaretto, Anelise"
+   },
+   {
+    "author": {
+     "display_name": "Hélder Fontes"
+    },
+    "raw_author_name": "Fontes, Hélder M."
+   },
+   {
+    "author": {
+     "display_name": "Rui Campos"
+    },
+    "raw_author_name": "Campos, Rui L."
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7172393577",
+   "doi": "https://doi.org/10.48550/arxiv.2608.00642"
+  }
+ }
+}

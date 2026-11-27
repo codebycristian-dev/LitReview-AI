@@ -1,0 +1,6 @@
+source fetch record for S2-298 (from records.tsv: source=OpenAlex year=2026 identifier=10.1007/s12243-026-01207-3)
+record title: A transformer-based framework for device-free human activity recognition using Wi-Fi CSI
+OpenAlex works/doi:10.1007/s12243-026-01207-3 -> ok (attempt 1)
+resolved metadata: venue=Annals of Telecommunications year=2026 doi=https://doi.org/10.1007/s12243-026-01207-3 type=article
+abstract (retrieved):
+Abstract Human activity recognition (HAR) plays a pivotal role in ambient assisted living, particularly for monitoring the elderly and patients with chronic conditions. However, traditional approaches relying on wearable sensors or video cameras face significant challenges regarding user compliance and privacy intrusion. To mitigate these issues, this paper proposes a device-free sensing (DFS) ( https://github.com/mestrelan/MDA-CSI ) framework utilizing Wi-Fi channel state information (CSI), named . We introduce a robust Transformer-based architecture designed to capture long-range temporal dependencies in wireless signals. was validated using a comprehensive dataset from 86 volunteers, ensuring high generalization capabilities across diverse human motion patterns.

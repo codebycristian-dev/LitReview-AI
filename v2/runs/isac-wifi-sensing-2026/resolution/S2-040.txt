@@ -1,0 +1,11 @@
+resolution attempt record for S2-040 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Crossref year=2026 identifier=10.1109/access.2026.3736191
+record title: Physics-Informed Wi-Fi Channel State Information Sensing for Device-Free Human Activity Recognition: A Survey
+route 1: Crossref works/10.1109/access.2026.3736191 -> ok
+route 2: OpenAlex works/doi:10.1109/access.2026.3736191 -> abstract present
+resolved metadata: year=2026 venue=IEEE Access doi=10.1109/access.2026.3736191 type=journal-article
+abstract (retrieved):
+Wi-Fichannel state information (CSI) enables non-intrusive device-free human activity recognition (DFHAR) on commodity wireless infrastructure, yet the electromagnetic sensitivity that resolves sub-millimeter motion makes trained models fragile to environment, hardware, and user change. Prior surveys treat cross-domain adaptation, physics-informed modeling, self-supervised learning, and edge deployment largely in isolation and seldom explain how measurement inconsistency, information loss, and distributional shift interact as coupled failure modes. This survey synthesizes the Wi-Fi CSI DFHAR corpus through three lenses—physics-constrained learning, information-theoretic compression, and cross-domain adaptation—and interprets reported results under matched protocol attributes. Physics-informed residuals in the reviewed literature primarily act as training-time regularizers: they help mainly under scarce labels and a residual commensurate with the CSI grid, and become redundant or harmful when labels already fit the task or the operator is not identifiable from commodity measurements. A structured extraction schema and a dry-run/pilot/sustain commissioning playbook are offered as reporting templates for auditable wireless sensing deployments.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: stage 1 re-decided on the fetched abstract; the record reports Wi-Fi CSI-based sensing
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

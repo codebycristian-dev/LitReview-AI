@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-257",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/mswim67937.2025.11308743?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:18Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/mswim67937.2025.11308743",
+  "title": "Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning"
+ },
+ "extracted": {
+  "authors": [
+   "Torkamandi, Pegah",
+   "Hasanzadeh, Navid",
+   "Ott, Jörg",
+   "Valaee, Shahrokh"
+  ],
+  "title": "Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning",
+  "year": "2025",
+  "venue": "ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)",
+  "volume": "",
+  "issue": "",
+  "pages": "74-83",
+  "doi": "10.1109/mswim67937.2025.11308743",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7117578025",
+   "doi": "https://doi.org/10.1109/mswim67937.2025.11308743",
+   "title": "Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning",
+   "display_name": "Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "74",
+    "last_page": "83"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Pegah Torkamandi"
+     },
+     "raw_author_name": "Pegah Torkamandi"
+    },
+    {
+     "author": {
+      "display_name": "Navid Hasanzadeh"
+     },
+     "raw_author_name": "Navid Hasanzadeh"
+    },
+    {
+     "author": {
+      "display_name": "Jörg Ott"
+     },
+     "raw_author_name": "Jörg Ott"
+    },
+    {
+     "author": {
+      "display_name": "Shahrokh Valaee"
+     },
+     "raw_author_name": "Shahrokh Valaee"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)",
+     "id": "https://openalex.org/S7407087959"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7117578025",
+    "doi": "https://doi.org/10.1109/mswim67937.2025.11308743"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7117578025",
+  "doi": "https://doi.org/10.1109/mswim67937.2025.11308743",
+  "title": "Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning",
+  "display_name": "Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "74",
+   "last_page": "83"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Pegah Torkamandi"
+    },
+    "raw_author_name": "Pegah Torkamandi"
+   },
+   {
+    "author": {
+     "display_name": "Navid Hasanzadeh"
+    },
+    "raw_author_name": "Navid Hasanzadeh"
+   },
+   {
+    "author": {
+     "display_name": "Jörg Ott"
+    },
+    "raw_author_name": "Jörg Ott"
+   },
+   {
+    "author": {
+     "display_name": "Shahrokh Valaee"
+    },
+    "raw_author_name": "Shahrokh Valaee"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)",
+    "id": "https://openalex.org/S7407087959"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7117578025",
+   "doi": "https://doi.org/10.1109/mswim67937.2025.11308743"
+  }
+ }
+}

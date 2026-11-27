@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-174",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2608.31034?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:12Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2608.31034",
+  "title": "XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Guarino, Idio",
+   "Nascita, Alfredo",
+   "Ciuonzo, Domenico",
+   "Carra, Damiano",
+   "Pescapè, Antonio"
+  ],
+  "title": "XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition",
+  "year": "2026",
+  "venue": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/wimob70978.2026.11778038",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7204861930",
+   "doi": "https://doi.org/10.1109/wimob70978.2026.11778038",
+   "title": "XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition",
+   "display_name": "XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Idio Guarino"
+     },
+     "raw_author_name": "Idio Guarino"
+    },
+    {
+     "author": {
+      "display_name": "Alfredo Nascita"
+     },
+     "raw_author_name": "Alfredo Nascita"
+    },
+    {
+     "author": {
+      "display_name": "Domenico Ciuonzo"
+     },
+     "raw_author_name": "Domenico Ciuonzo"
+    },
+    {
+     "author": {
+      "display_name": "Damiano Carra"
+     },
+     "raw_author_name": "Damiano Carra"
+    },
+    {
+     "author": {
+      "display_name": "Antonio Pescapè"
+     },
+     "raw_author_name": "Antonio Pescapé"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",
+     "id": "https://openalex.org/S7407087695"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7204861930",
+    "doi": "https://doi.org/10.1109/wimob70978.2026.11778038"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7204861930",
+  "doi": "https://doi.org/10.1109/wimob70978.2026.11778038",
+  "title": "XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition",
+  "display_name": "XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Idio Guarino"
+    },
+    "raw_author_name": "Idio Guarino"
+   },
+   {
+    "author": {
+     "display_name": "Alfredo Nascita"
+    },
+    "raw_author_name": "Alfredo Nascita"
+   },
+   {
+    "author": {
+     "display_name": "Domenico Ciuonzo"
+    },
+    "raw_author_name": "Domenico Ciuonzo"
+   },
+   {
+    "author": {
+     "display_name": "Damiano Carra"
+    },
+    "raw_author_name": "Damiano Carra"
+   },
+   {
+    "author": {
+     "display_name": "Antonio Pescapè"
+    },
+    "raw_author_name": "Antonio Pescapé"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",
+    "id": "https://openalex.org/S7407087695"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7204861930",
+   "doi": "https://doi.org/10.1109/wimob70978.2026.11778038"
+  }
+ }
+}

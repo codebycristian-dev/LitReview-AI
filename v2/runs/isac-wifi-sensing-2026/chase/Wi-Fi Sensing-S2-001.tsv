@@ -1,0 +1,47 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	A Survey of Colormaps in Visualization	10.1109/tvcg.2015.2489649	yes	stage1_excluded	window	backward
+2007	Rainbow Color Map (Still) Considered Harmful	10.1109/mcg.2007.323435	yes	stage1_excluded	window	backward
+2015	Nonlinear Optimization-Based Device-Free Localization with Outlier Link Rejection	10.3390/s150408072	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2013	From RSSI to CSI: Indoor localization via channel response	10.1145/2543581.2543592	no	duplicate_hit	dup_of=S2-104	backward
+2013	Nuzzer: A Large-Scale Device-Free Passive Localization System for Wireless Environments	10.1109/tmc.2012.106	yes	stage1_excluded	window	backward
+2008	Visualizing Data using t-SNE	W2187089797	yes	stage1_excluded	window	backward
+2016	A Trained-once Crowd Counting Method Using Differential WiFi Channel State Information	10.1145/2935651.2935657	no	duplicate_hit	dup_of=S2-233	backward
+2017	The Good, the Bad, and the Ugly: A Theoretical Framework for the Assessment of Continuous Colormaps	10.1109/tvcg.2017.2743978	yes	stage1_excluded	window	backward
+2017	A Survey on Behavior Recognition Using WiFi Channel State Information	10.1109/mcom.2017.1700082	no	duplicate_hit	dup_of=S2-061	backward
+2018	End-to-End Learning From Spectrum Data: A Deep Learning Approach for Wireless Signal Identification in Spectrum Monitoring Applications	10.1109/access.2018.2818794	yes	stage1_excluded	window	backward
+2018	Device-Free People Counting in IoT Environments: New Insights, Results, and Open Challenges	10.1109/jiot.2018.2806990	yes	stage1_excluded	window	backward
+2019	Precise Power Delay Profiling with Commodity Wi-Fi	10.1109/tmc.2018.2860991	no	duplicate_hit	dup_of=S2-228	backward
+2019	FarSense: Pushing the Range Limit of WiFi-based Respiration Sensing with CSI Ratio of Two Antennas	10.1145/3351279	no	duplicate_hit	dup_of=S2-553	backward
+2019	People Counting by Dense WiFi MIMO Networks: Channel Features and Machine Learning Algorithms	10.3390/s19163450	yes	stage1_excluded	window	backward
+2019	Free Your CSI: A Channel State Information Extraction Platform For Modern Wi-Fi Chipsets	10.1145/3349623.3355477	no	duplicate_hit	dup_of=S2-346	backward
+2020	Human Activity Sensing with Wireless Signals: A Survey	10.3390/s20041210	yes	stage1_excluded	window	backward
+2019	DeepCount: Crowd Counting with Wi-Fi using Deep Learning	10.23919/jcin.2019.8917884	yes	stage1_excluded	window	backward
+2020	Que-Fi: A Wi-Fi Deep-Learning-Based Queuing People Counting	10.1109/jsyst.2020.2994062	yes	stage1_excluded	window	backward
+2021	Deep Learning for Radio-Based Human Sensing: Recent Advances and Future Directions	10.1109/comst.2021.3058333	yes	stage1_excluded	window	backward
+2021	Deep AI Enabled Ubiquitous Wireless Sensing: A Survey	10.1145/3436729	no	duplicate_hit	dup_of=S2-455	backward
+2021	Robust ML Model for Human Counting Using Ambient WiFi Traffic from Multiple Sources	10.1109/iccworkshops50388.2021.9473816	yes	stage1_excluded	window	backward
+2021	Locating and Counting Heads in Crowds With a Depth Prior	10.1109/tpami.2021.3124956	yes	stage1_excluded	window	backward
+2022	EfficientFi: Toward Large-Scale Lightweight WiFi Sensing via CSI Compression	10.1109/jiot.2021.3139958	no	duplicate_hit	dup_of=S2-212	backward
+2022	A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information	10.1109/jsen.2022.3144454	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	Impact of quality, type and volume of data used by deep learning models in the analysis of medical images	10.1016/j.imu.2022.100911	yes	stage1_excluded	not_question	backward
+2022	Machine Learning and Data Cleaning: Which Serves the Other?	10.1145/3506712	yes	stage1_excluded	not_question	backward
+2022	WiFi Sensing on the Edge: Signal Processing Techniques and Challenges for Real-World Systems	10.1109/comst.2022.3209144	no	duplicate_hit	dup_of=S2-221	backward
+2022	Revisiting crowd counting: State-of-the-art, trends, and future perspectives	10.1016/j.imavis.2022.104597	yes	stage1_excluded	not_question	backward
+2022	Optimised CNN for Human Counting Using Spectrograms of Probabilistic WiFi CSI	10.1109/globecom48099.2022.10001169	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2023	SenseFi: A library and benchmark on deep-learning-empowered WiFi human sensing	10.1016/j.patter.2023.100703	no	duplicate_hit	dup_of=S2-466	backward
+2023	Rainbow Colormaps Are Not All Bad	10.1109/mcg.2023.3246111	yes	stage1_excluded	not_question	backward
+2023	Proactive Service Caching in a MEC System by Using Spatio-Temporal Correlation among MEC Servers	10.3390/app132212509	yes	stage1_excluded	not_question	backward
+2024	Attention-Enhanced Deep Learning for Device-Free Through-the-Wall Presence Detection Using Indoor WiFi Systems	10.1109/jsen.2023.3346482	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	Respiration Signal Pattern Analysis for Doppler Radar Sensor with Passive Node and Its Application in Occupancy Sensing of a Stationary Subject	10.3390/bios15050273	yes	stage1_excluded	not_question	forward
+2025	KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier	10.3390/electronics14152965	no	duplicate_hit	dup_of=S2-568	forward
+2026	Channel state information–based object detection: Techniques, performance trade-offs, and open challenges	10.1016/j.phycom.2026.103154	no	duplicate_hit	dup_of=S2-101	forward
+2025	Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones	10.22266/ijies2025.0831.48	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Dual-Axis Transformer-GNN Framework for Touchless Finger Location Sensing by Using Wi-Fi Channel State Information	10.3390/electronics15030565	no	duplicate_hit	dup_of=S2-033	forward
+2025	AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities	10.1109/icc52391.2025.11161216	yes	included	all clauses pass (Wi-Fi/ISaC sensing, cold-storage temperature)	forward
+2025	Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification	10.18260/1-2--54648	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Real-Time Radio Environment Mapping for Multi-Class Occupancy Detection	10.1109/icscis69190.2026.11453402	yes	stage1_excluded	not_question	forward
+2026	Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information	10.1109/icmsci67830.2026.11469453	yes	included	all clauses pass (Wi-Fi CSI respiratory-rate sensing)	forward
+2026	Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices	10.1109/sensys-adjunct71932.2026.00034	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A Systematic Review of Sensor-Based Machine Learning Methods for Building Occupancy Estimation	10.1109/access.2026.3741999	yes	stage1_excluded	not_question	forward
+2026	STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation	10.1088/2631-8695/aeb9a8	yes	included	all clauses pass (Wi-Fi fingerprinting indoor positioning)	forward

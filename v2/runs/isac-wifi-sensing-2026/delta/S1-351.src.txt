@@ -1,0 +1,6 @@
+source fetch record for S1-351 (from records.tsv: source=OpenAlex year=2026 identifier=10.1007/s00034-026-03782-1)
+record title: Fractal MIMO Array Design for Improving DOA Estimation Performance in Static and Moving Scenes
+OpenAlex works/doi:10.1007/s00034-026-03782-1 -> ok (attempt 1)
+Crossref works/10.1007/s00034-026-03782-1 -> ok (attempt 1)
+abstract (retrieved):
+NOT RETRIEVED (no route returned an abstract)

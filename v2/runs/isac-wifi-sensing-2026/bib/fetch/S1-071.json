@@ -1,0 +1,651 @@
+{
+ "study_id": "S1-071",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=A+Tutorial+on+MIMO-OFDM+ISAC%3A+From+Far-Field+to+Near-Field&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:23:58Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "",
+  "title": "A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field"
+ },
+ "extracted": {
+  "authors": [
+   "Dai, Qianglong",
+   "Zeng, Yong",
+   "Wang, Huizhi",
+   "You, Changsheng",
+   "Zhou, Chao",
+   "Cheng, Hongqiang",
+   "Xu, Xiaoli",
+   "Jin, Shi",
+   "Lee Swindlehurst, A.",
+   "Eldar, Yonina C.",
+   "Schober, Robert",
+   "Zhang, Rui",
+   "You, Xiaohu"
+  ],
+  "title": "A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field",
+  "year": "2026",
+  "venue": "IEEE Communications Surveys & Tutorials",
+  "volume": "28",
+  "issue": "",
+  "pages": "4319-4358",
+  "doi": "10.1109/comst.2025.3650568",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1109/comst.2025.3650568",
+   "title": [
+    "A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Qianglong",
+     "family": "Dai",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3670-0434",
+     "authenticated-orcid": false,
+     "given": "Yong",
+     "family": "Zeng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6998-1896",
+     "authenticated-orcid": false,
+     "given": "Huizhi",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3245-9361",
+     "authenticated-orcid": false,
+     "given": "Changsheng",
+     "family": "You",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical Engineering and Computer Science, University of California, Irvine, CA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-9745-3005",
+     "authenticated-orcid": false,
+     "given": "Chao",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic and Electrical Engineering, Southern University of Science and Technology, Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0004-2131-2940",
+     "authenticated-orcid": false,
+     "given": "Hongqiang",
+     "family": "Cheng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic and Electrical Engineering, Southern University of Science and Technology, Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2891-4800",
+     "authenticated-orcid": false,
+     "given": "Xiaoli",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shi",
+     "family": "Jin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0521-3107",
+     "authenticated-orcid": false,
+     "given": "A.",
+     "family": "Lee Swindlehurst",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical Engineering and Computer Science, University of California, Irvine, CA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4358-5304",
+     "authenticated-orcid": false,
+     "given": "Yonina C.",
+     "family": "Eldar",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Faculty of Electrical and Computer Engineering, Northeastern University, Boston, MA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6420-4884",
+     "authenticated-orcid": false,
+     "given": "Robert",
+     "family": "Schober",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Institute for Digital Communications, Friedrich-Alexander-Universit&#x00E4;t Erlangen-N&#x00FC;rnberg (FAU), Erlangen, Germany"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8729-8393",
+     "authenticated-orcid": false,
+     "given": "Rui",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, National University of Singapore, Cluny Road, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0809-8511",
+     "authenticated-orcid": false,
+     "given": "Xiaohu",
+     "family": "You",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Surveys &amp; Tutorials"
+   ],
+   "event": null,
+   "volume": "28",
+   "issue": null,
+   "page": "4319-4358",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/comst.2025.3650568",
+   "title": [
+    "A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Qianglong",
+     "family": "Dai",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3670-0434",
+     "authenticated-orcid": false,
+     "given": "Yong",
+     "family": "Zeng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6998-1896",
+     "authenticated-orcid": false,
+     "given": "Huizhi",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3245-9361",
+     "authenticated-orcid": false,
+     "given": "Changsheng",
+     "family": "You",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical Engineering and Computer Science, University of California, Irvine, CA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-9745-3005",
+     "authenticated-orcid": false,
+     "given": "Chao",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic and Electrical Engineering, Southern University of Science and Technology, Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0004-2131-2940",
+     "authenticated-orcid": false,
+     "given": "Hongqiang",
+     "family": "Cheng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic and Electrical Engineering, Southern University of Science and Technology, Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2891-4800",
+     "authenticated-orcid": false,
+     "given": "Xiaoli",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shi",
+     "family": "Jin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0521-3107",
+     "authenticated-orcid": false,
+     "given": "A.",
+     "family": "Lee Swindlehurst",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical Engineering and Computer Science, University of California, Irvine, CA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4358-5304",
+     "authenticated-orcid": false,
+     "given": "Yonina C.",
+     "family": "Eldar",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Faculty of Electrical and Computer Engineering, Northeastern University, Boston, MA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6420-4884",
+     "authenticated-orcid": false,
+     "given": "Robert",
+     "family": "Schober",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Institute for Digital Communications, Friedrich-Alexander-Universit&#x00E4;t Erlangen-N&#x00FC;rnberg (FAU), Erlangen, Germany"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8729-8393",
+     "authenticated-orcid": false,
+     "given": "Rui",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, National University of Singapore, Cluny Road, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0809-8511",
+     "authenticated-orcid": false,
+     "given": "Xiaohu",
+     "family": "You",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Surveys &amp; Tutorials"
+   ],
+   "event": null,
+   "volume": "28",
+   "issue": null,
+   "page": "4319-4358",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1109/comst.2025.3650568",
+    "title": [
+     "A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/globecom59602.2025.11432370",
+    "title": [
+     "Near-Field Sparse MIMO Bistatic OFDM-ISAC for Low-Altitude UAV Swarm"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       8
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/globecom59602.2025.11432734",
+    "title": [
+     "High-Accuracy Joint Range-Angle Estimation for Both Near-Field and Far-Field Targets in OFDM ISAC"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       8
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.3390/s25165050",
+    "title": [
+     "Near-Field Channel Parameter Estimation and Localization for mmWave Massive MIMO-OFDM ISAC Systems via Tensor Analysis"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       14
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.7716/aem.v15i3.3306",
+    "title": [
+     "Multi-pass Cooperative Near-Field and Far-Field ISAC Energy Efficiency Optimization"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       13
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

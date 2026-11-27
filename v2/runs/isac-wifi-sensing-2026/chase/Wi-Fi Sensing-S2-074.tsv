@@ -1,0 +1,37 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	WiDeo: fine-grained device-free motion tracing using RF backscatter	W1534848476	yes	stage1_excluded	window	backward
+2015	SpotFi: Decimeter Level Localization Using WiFi	10.1145/2785956.2787487	no	duplicate_hit	dup_of=S1-320	backward
+2015	Keystroke Recognition Using WiFi Signals	10.1145/2789168.2790109	yes	stage1_excluded	window	backward
+2014	Accurate indoor localization with zero start-up cost	10.1145/2639108.2639142	yes	stage1_excluded	window	backward
+2013	Pilot: Passive Device-Free Indoor Localization Using Channel State Information	10.1109/icdcs.2013.49	no	duplicate_hit	dup_of=S2-144	backward
+2012	FIMD: Fine-grained Device-free Motion Detection	10.1109/icpads.2012.40	yes	stage1_excluded	window	backward
+2014	PADS: Passive detection of moving targets with dynamic speed using PHY layer information	10.1109/padsw.2014.7097784	yes	stage1_excluded	window	backward
+1997	Long Short-Term Memory	10.1162/neco.1997.9.8.1735	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2015	Occupancy Estimation Using Only WiFi Power Measurements	10.1109/jsac.2015.2430272	yes	stage1_excluded	window	backward
+2012	RASID: A robust WLAN device-free passive motion detection system	10.1109/percom.2012.6199865	yes	stage1_excluded	window	backward
+2013	Whole-home gesture recognition using wireless signals	10.1145/2500423.2500436	yes	stage1_excluded	window	backward
+2008	Securing wireless sensor networks: a survey	10.1109/comst.2008.4625802	yes	stage1_excluded	window	backward
+2010	Radio Tomographic Imaging with Wireless Networks	10.1109/tmc.2009.174	yes	stage1_excluded	window	backward
+2011	Noise reduction for variance-based device-free localization and tracking	10.1109/sahcn.2011.5984895	yes	stage1_excluded	window	backward
+2014	Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation	10.3115/v1/d14-1179	yes	stage1_excluded	window	backward
+2007	Challenges: device-free passive localization for wireless environments	10.1145/1287853.1287880	no	duplicate_hit	dup_of=S2-123	backward
+2014	E-eyes: device-free location-oriented activity identification using fine-grained WiFi signatures	10.1145/2639108.2639143	yes	stage1_excluded	window	backward
+2015	EkhoNet: High-Speed Ultra Low-Power Backscatter for Next Generation Sensors	10.1145/2817761.2817766	yes	stage1_excluded	window	backward
+2016	WiFinger: leveraging commodity WiFi for fine-grained finger gesture recognition	10.1145/2942358.2942393	no	duplicate_hit	dup_of=S2-234	backward
+2016	WiFi-ID: Human Identification Using WiFi Signal	10.1109/dcoss.2016.30	yes	stage1_excluded	window	backward
+2016	FreeSense: Indoor Human Identification with Wi-Fi Signals	10.1109/glocom.2016.7841847	yes	stage1_excluded	window	backward
+2017	TensorBeat: Tensor Decomposition for Monitoring Multiperson Breathing Beats with Commodity WiFi	10.1145/3078855	yes	stage1_excluded	window	backward
+2017	Comparison of the Device Lifetime in Wireless Networks for the Internet of Things	10.1109/access.2017.2688279	yes	stage1_excluded	window	backward
+2017	Widar: Decimeter-Level Passive Tracking via Velocity Monitoring with Commodity Wi-Fi	10.1145/3084041.3084067	yes	stage1_excluded	window	backward
+2026	A Multitask 1D Convolutional Neural Network for Joint Occupancy, Movement, and Heart Rate Extraction via Wi-Fi Channel State Information	10.20944/preprints202604.0624.v1	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments	10.1109/icassp55912.2026.11464773	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Real-Time Thermal Anomaly Detection Via Commodity WiFi Sensing For Autonomous IoT Systems	10.1109/icassp55912.2026.11462343	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments	10.48550/arxiv.2606.07347	no	duplicate_hit	dup_of=S2-025	forward
+2026	Poster Abstract: Privacy-Generalisation Trade-Offs in Federated Learning for Cross-Room Wi-Fi Sensing	10.1109/sensys-adjunct71932.2026.00076	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices	10.1109/sensys-adjunct71932.2026.00041	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	АПАРАТНО-ПРОГРАМНА АРХІТЕКТУРА СИСТЕМ АВТОМАТИЗОВАНОГО КЕРУВАННЯ НА БАЗІ НЕКОНВЕНЦІЙНИХ СЕНСОРНИХ ДАНИХ	10.62731/mcnd-18.09.2026.008	no	duplicate_hit	dup_of=S2-118	forward
+2026	ПОРІВНЯЛЬНИЙ АНАЛІЗ ЛЕГКОВАЖНИХ КЛАСИФІКАТОРІВ ДЛЯ ОБРОБКИ ПРОСТОРОВО-ЧАСОВИХ ОЗНАК CSI-СИГНАЛІВ	10.62731/mcnd-18.09.2026.010	yes	stage1_excluded	language	forward
+2026	Wide-range-tunable galloping energy harvester via an external double-leaf door-like spoiler	10.1016/j.ijmecsci.2026.112216	yes	stage1_excluded	not_question	forward
+2026	Feasibility and Deployment Analysis of Wi-Fi-Based Human Activity Recognition on a Memory-Constrained Microcontroller	10.1109/access.2026.3742666	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A wind-speed-adaptive piezoelectric wind energy harvester by introducing a self-folding double-leaf spoiler for passive vibration regulation	10.1016/j.nanoen.2026.112574	yes	stage1_excluded	not_question	forward

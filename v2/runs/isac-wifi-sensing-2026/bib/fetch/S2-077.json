@@ -1,0 +1,325 @@
+{
+ "study_id": "S2-077",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Leveraging+Off-the-Shelf+WiFi+for+Contactless+Activity+Monitoring&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:06Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring"
+ },
+ "extracted": {
+  "authors": [
+   "Zhu, Zixuan",
+   "Liu, Wei",
+   "Zhang, Hao",
+   "Lu, Jinhu"
+  ],
+  "title": "Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring",
+  "year": "2024",
+  "venue": "Electronics",
+  "volume": "13",
+  "issue": "17",
+  "pages": "3351",
+  "doi": "10.3390/electronics13173351",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.3390/electronics13173351",
+   "title": [
+    "Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Zixuan",
+     "family": "Zhu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Management Science and Engineering, Anhui University of Finance & Economics, Bengbu 233030, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2476-6321",
+     "authenticated-orcid": false,
+     "given": "Wei",
+     "family": "Liu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Management Science and Engineering, Anhui University of Finance & Economics, Bengbu 233030, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Hao",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "State Grid Shanghai Information & Telecommunication Company, Shanghai 200072, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4589-9948",
+     "authenticated-orcid": false,
+     "given": "Jinhu",
+     "family": "Lu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Technology, Donghua University, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      23
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      23
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics"
+   ],
+   "event": null,
+   "volume": "13",
+   "issue": "17",
+   "page": "3351",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/electronics13173351",
+   "title": [
+    "Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Zixuan",
+     "family": "Zhu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Management Science and Engineering, Anhui University of Finance & Economics, Bengbu 233030, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2476-6321",
+     "authenticated-orcid": false,
+     "given": "Wei",
+     "family": "Liu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Management Science and Engineering, Anhui University of Finance & Economics, Bengbu 233030, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Hao",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "State Grid Shanghai Information & Telecommunication Company, Shanghai 200072, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4589-9948",
+     "authenticated-orcid": false,
+     "given": "Jinhu",
+     "family": "Lu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Technology, Donghua University, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      23
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      23
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics"
+   ],
+   "event": null,
+   "volume": "13",
+   "issue": "17",
+   "page": "3351",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.3390/electronics13173351",
+    "title": [
+     "Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       23
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/tmc.2015.2504935",
+    "title": [
+     "Contactless Respiration Monitoring Via Off-the-Shelf WiFi Devices"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       10,
+       1
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/icc.2019.8761602",
+    "title": [
+     "A Contactless and Fine-Grained Sleep Monitoring System Leveraging WiFi Channel Response"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       5
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/b978-0-12-822281-2.00020-2",
+    "title": [
+     "WiFi CSI-based vital signs monitoring"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.1145/2746285.2746303",
+    "title": [
+     "Tracking Vital Signs During Sleep Leveraging Off-the-shelf WiFi"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       22
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

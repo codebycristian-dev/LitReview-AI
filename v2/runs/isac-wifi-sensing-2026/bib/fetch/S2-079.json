@@ -1,0 +1,336 @@
+{
+ "study_id": "S2-079",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Review+of+few-shot+learning+application+in+CSI+human+sensing&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:06Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "Review of few-shot learning application in CSI human sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Zhengjie",
+   "Li, Jianhang",
+   "Wang, Wenchao",
+   "Dong, Zhaolei",
+   "Zhang, Qingwei",
+   "Guo, Yinjing"
+  ],
+  "title": "Review of few-shot learning application in CSI human sensing",
+  "year": "2024",
+  "venue": "Artificial Intelligence Review",
+  "volume": "57",
+  "issue": "8",
+  "pages": "",
+  "doi": "10.1007/s10462-024-10812-4",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1007/s10462-024-10812-4",
+   "title": [
+    "Review of few-shot learning application in CSI human sensing"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Zhengjie",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jianhang",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Wenchao",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zhaolei",
+     "family": "Dong",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Qingwei",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yinjing",
+     "family": "Guo",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      5
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "Artificial Intelligence Review"
+   ],
+   "event": null,
+   "volume": "57",
+   "issue": "8",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Review of few-shot learning application in CSI human sensing",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1007/s10462-024-10812-4",
+   "title": [
+    "Review of few-shot learning application in CSI human sensing"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Zhengjie",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jianhang",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Wenchao",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zhaolei",
+     "family": "Dong",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Qingwei",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yinjing",
+     "family": "Guo",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      5
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "Artificial Intelligence Review"
+   ],
+   "event": null,
+   "volume": "57",
+   "issue": "8",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1007/s10462-024-10812-4",
+    "title": [
+     "Review of few-shot learning application in CSI human sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       5
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/cacml55074.2022.00074",
+    "title": [
+     "Few-shot Learning for Human Activity Recognition Based on CSI"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       3
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.32388/bvd1fq",
+    "title": [
+     "Review of: \"Automated human cell classification in sparse datasets using few-shot learning\""
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       11
+      ]
+     ]
+    },
+    "type": "peer-review"
+   },
+   {
+    "DOI": "10.1109/tgrs.2024.3519772/v1/review2",
+    "title": [
+     "Review for \"Embedding Generalized Semantic Knowledge Into Few-Shot Remote Sensing Segmentation\""
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       11
+      ]
+     ]
+    },
+    "type": "peer-review"
+   },
+   {
+    "DOI": "10.1109/wowmom54355.2022.00027",
+    "title": [
+     "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       6
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

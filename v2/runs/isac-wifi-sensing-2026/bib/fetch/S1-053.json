@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-053",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2312.10345",
+ "fetched_at": "2026-11-18T16:23:13Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "2312.10345",
+  "title": "Multi-Target Two-way Integrated Sensing and Communications with Full Duplex MIMO Radios"
+ },
+ "extracted": {
+  "authors": [
+   "Talha, Muhammad",
+   "Smida, Besma",
+   "Islam, Md Atiqul",
+   "Alexandropoulos, George C."
+  ],
+  "title": "Multi-Target Two-way Integrated Sensing and Communications with Full Duplex MIMO Radios",
+  "year": "2023",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2312.10345",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2312.10345v1</id>\n    <title>Multi-Target Two-way Integrated Sensing and Communications with Full Duplex MIMO Radios</title>\n    <updated>2023-12-16T06:27:04Z</updated>\n    <link href=\"https://arxiv.org/abs/2312.10345v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2312.10345v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>In this paper, we propose a multiple input multiple output (MIMO) Full-Duplex Integrated Sensing and Communication System consisting of multiple targets, a single downlink, and a single uplink user. We employed signal-to-interference plus noise ratio (SINR) as the performance metric for radar, downlink, and uplink communication. We use a communication-centric approach in which communication waveform is used for both communication and sensing of the environment. We develop a sensing algorithm capable of estimating the direction of arrival (DoA), range, and velocity of each target. We also propose a joint optimization framework for designing A/D transmit and receive beamformers to improve radar, downlink, and uplink SINRs while minimizing self-interference (SI) leakage. We also propose a null space projection (NSP) based approach to improve the uplink rate. Our simulation results, considering orthogonal frequency division multiplexing (OFDM) waveform, show accurate radar parameter estimation with improved downlink and uplink rate.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-12-16T06:27:04Z</published>\n    <arxiv:comment>7 pages, 6 figures</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Muhammad Talha</name>\n    </author>\n    <author>\n      <name>Besma Smida</name>\n    </author>\n    <author>\n      <name>Md Atiqul Islam</name>\n    </author>\n    <author>\n      <name>George C. Alexandropoulos</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2312.10345v1</id>\n    <title>Multi-Target Two-way Integrated Sensing and Communications with Full Duplex MIMO Radios</title>\n    <updated>2023-12-16T06:27:04Z</updated>\n    <link href=\"https://arxiv.org/abs/2312.10345v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2312.10345v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>In this paper, we propose a multiple input multiple output (MIMO) Full-Duplex Integrated Sensing and Communication System consisting of multiple targets, a single downlink, and a single uplink user. We employed signal-to-interference plus noise ratio (SINR) as the performance metric for radar, downlink, and uplink communication. We use a communication-centric approach in which communication waveform is used for both communication and sensing of the environment. We develop a sensing algorithm capable of estimating the direction of arrival (DoA), range, and velocity of each target. We also propose a joint optimization framework for designing A/D transmit and receive beamformers to improve radar, downlink, and uplink SINRs while minimizing self-interference (SI) leakage. We also propose a null space projection (NSP) based approach to improve the uplink rate. Our simulation results, considering orthogonal frequency division multiplexing (OFDM) waveform, show accurate radar parameter estimation with improved downlink and uplink rate.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-12-16T06:27:04Z</published>\n    <arxiv:comment>7 pages, 6 figures</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Muhammad Talha</name>\n    </author>\n    <author>\n      <name>Besma Smida</name>\n    </author>\n    <author>\n      <name>Md Atiqul Islam</name>\n    </author>\n    <author>\n      <name>George C. Alexandropoulos</name>\n    </author>\n  </entry>"
+ }
+}

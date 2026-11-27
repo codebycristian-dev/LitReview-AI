@@ -1,0 +1,12 @@
+resolution attempt record for S2-065 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE Xplore year=2023 identifier=none on record
+record title: Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks
+route 1: Crossref bibliographic title search -> ok
+route 2: OpenAlex works/doi:10.1109/mcom.001.2200806 -> abstract present
+title-search identification accepted: 10.1109/mcom.001.2200806
+resolved metadata: year=2023 venue=IEEE Communications Magazine doi=10.1109/mcom.001.2200806 type=journal-article
+abstract (retrieved):
+As Wi-Fi becomes ubiquitous in public and private spaces, it becomes natural to leverage its intrinsic ability to sense the surrounding environment to implement groundbreaking wireless sensing applications such as human presence detection, activity recognition, and object tracking. For this reason, the IEEE 802.11bf Task Group is defining the appropriate modifications to existing Wi-Fi standards to enhance sensing capabilities through 802.11-compliant devices. However, the new standard is expected to leave the specific sensing algorithms open to implementation. To fill this gap, this article explores the practical implications of integrating sensing into Wi-Fi networks. We provide an overview of the physical and medium access control layers sensing enablers, together with the application layer perspective. We analyze the impact of communication parameters on sensing performance and detail the main research challenges. To make our evaluation replicable, we pledge to release all of our dataset and code to the community. The dataset and code are available at https://github.com/francescamen/SHARPax.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

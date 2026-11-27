@@ -1,0 +1,699 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3Bzu2C4J8ZwYlL0QVcftk6KNk4s</id>
+  <title>arXiv Query: search_query=all:"integrated sensing and communication" AND all:"direction of arrival"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T04:06:08Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22integrated+sensing+and+communication%22+AND+all:%22direction+of+arrival%22&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>37</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2405.09778v2</id>
+    <title>Beam Pattern Modulation Embedded Hybrid Transceiver Optimization for Integrated Sensing and Communication</title>
+    <updated>2025-02-19T04:15:37Z</updated>
+    <link href="https://arxiv.org/abs/2405.09778v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.09778v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrated sensing and communication (ISAC) emerges as a promising technology for B5G/6G, particularly in the millimeter-wave (mmWave) band. However, the widely utilized hybrid architecture in mmWave systems compromises multiplexing gain due to the constraints of limited radio frequency chains. Moreover, additional sensing functionalities exacerbate the impairment of spectrum efficiency (SE). In this paper, we present an optimized beam pattern modulation-embedded ISAC (BPM-ISAC) transceiver design, which spares one RF chain for sensing and the others for communication. To compensate for the reduced SE, index modulation across communication beams is applied. We formulate an optimization problem aimed at minimizing the mean squared error (MSE) of the sensing beampattern, subject to a symbol MSE constraint. This problem is then solved by sequentially optimizing the analog and digital parts. Both the multi-aperture structure (MAS) and the multi-beam structure (MBS) are considered for the design of the analog part. We conduct theoretical analysis on the asymptotic pairwise error probability (APEP) and the Cramér-Rao bound (CRB) of direction of arrival (DoA) estimation. Numerical simulations validate the overall enhanced ISAC performance over existing alternatives.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-16T02:46:44Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Boxun Liu</name>
+    </author>
+    <author>
+      <name>Shijian Gao</name>
+    </author>
+    <author>
+      <name>Zonghui Yang</name>
+    </author>
+    <author>
+      <name>Xiang Cheng</name>
+    </author>
+    <author>
+      <name>Liuqing Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.05240v1</id>
+    <title>Integrated Sensing and Communication with Millimeter Wave Full Duplex Hybrid Beamforming</title>
+    <updated>2022-01-13T23:02:02Z</updated>
+    <link href="https://arxiv.org/abs/2201.05240v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.05240v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrated Sensing and Communication (ISAC) has attracted substantial attraction in recent years for spectral efficiency improvement, enabling hardware and spectrum sharing for simultaneous sensing and signaling operations. In-band Full Duplex (FD) is being considered as a key enabling technology for ISAC applications due to its simultaneous transmission and reception capability. In this paper, we present an FD-based ISAC system operating at millimeter Wave (mmWave) frequencies, where a massive Multiple-Input Multiple-Output (MIMO) Base Station (BS) node employing hybrid Analog and Digital (A/D) beamforming is communicating with a DownLink (DL) multi-antenna user and the same waveform is utilized at the BS receiver for sensing the radar targets in its coverage environment. We develop a sensing algorithm that is capable of estimating Direction of Arrival (DoA), range, and relative velocity of the radar targets. A joint optimization framework for designing the A/D transmit and receive beamformers as well as the Self-Interference (SI) cancellation is presented with the objective to maximize the achievable DL rate and the accuracy of the radar target sensing performance. Our simulation results, considering fifth Generation (5G) Orthogonal Frequency Division Multiplexing (OFDM) waveforms, verify our approach's high precision in estimating DoA, range, and velocity of multiple radar targets, while maximizing the DL communication rate.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-13T23:02:02Z</published>
+    <arxiv:comment>6 pages, 4 figures, Submitted for publication in the Proceedings of IEEE ICC 2022, Seoul, South Korea</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Md Atiqul Islam</name>
+    </author>
+    <author>
+      <name>George C. Alexandropoulos</name>
+    </author>
+    <author>
+      <name>Besma Smida</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.18878v3</id>
+    <title>Integrated Sensing and Communication System Based on Radio Frequency Resonance Beam</title>
+    <updated>2026-09-20T02:24:31Z</updated>
+    <link href="https://arxiv.org/abs/2501.18878v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.18878v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To address the complex beam control in traditional multiple-input multiple-output (MIMO) systems, researchers have proposed adaptive beam alignment using retro-directive antenna (RDA) arrays. This approach creates echo resonance between the base station (BS) and user equipment (UE), significantly reducing computational load. However, conventional resonant beam systems (RBS) suffer from echo interference due to the shared uplink and downlink frequency. Therefore, this paper proposes an innovative resonance beam-based integrated sensing and communication (RB-ISAC) system designed for efficient passive sensing and bidirectional communication. In this system, the UE operates passively, with both the BS and UE utilizing a phase conjugation and frequency conversion structure to decouple uplink and downlink carrier frequencies, ensuring continuous electromagnetic wave oscillation between the two ends. Effective compensation for signal propagation loss enables resonance after multiple oscillations. At this point, the beam's field forms a low-diffraction-loss, highly focused pattern, automatically aligning the transmitter and receiver. This enables high-precision passive positioning alongside robust uplink and downlink communication. Simulation results demonstrate the proposed system achieves resonance within multiple iterations, supporting uplink and downlink communication up to 5 m, and enabling passive direction of arrival (DOA) estimation with an error under 2$^\circ$ .</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T04:16:30Z</published>
+    <arxiv:comment>This version has raised numerous concerns from the reviewers and requires substantial revision</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Yixuan Guo</name>
+    </author>
+    <author>
+      <name>Shuaifan Xia</name>
+    </author>
+    <author>
+      <name>Mingliang Xiong</name>
+    </author>
+    <author>
+      <name>Qingwen Liu</name>
+    </author>
+    <author>
+      <name>Wen Fang</name>
+    </author>
+    <author>
+      <name>Qingwei Jiang</name>
+    </author>
+    <author>
+      <name>Gang Yan</name>
+    </author>
+    <author>
+      <name>Jiangchuan Mu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.17641v1</id>
+    <title>Toward Quantum-Enhanced ISAC: Active-RIS-Aided Integrated Sensing and Communication with Rydberg Atomic Receivers</title>
+    <updated>2026-06-16T08:00:07Z</updated>
+    <link href="https://arxiv.org/abs/2606.17641v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.17641v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate an active-RIS (ARIS)-aided integrated sensing and communication (ISAC) system with Rydberg Atomic REceiver (RARE). Leveraging the magnitude-only and real-domain observation structure of RARE, we first derive a unified ISAC model, along with a closed-form Cramer-Rao bound (CRB) for direction-of-arrival (DoA) estimation. Based on this formulation, we propose a joint design of the {base station (BS)} beamforming and ARIS reflection coefficients to minimize the CRB under RARE-specific signal-to-interference-noise-ratio (SINR) and ARIS power constraints. To tackle the resulting highly non-convex problem, we develop an alternating optimization (AO) framework that combines semidefinite relaxation (SDR) for beamforming and a majorization-minimization (MM)-based approach for ARIS design. Numerical results demonstrate that the proposed RARE-aware framework significantly outperforms conventional RF-based designs and achieves performance close to the radar-only benchmark, highlighting the potential of RARE for quantum-enhanced ISAC with ARIS.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-16T08:00:07Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Hong-Bae Jeon</name>
+    </author>
+    <author>
+      <name>Hyung-Joo Moon</name>
+    </author>
+    <author>
+      <name>Yonghwi Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.11626v4</id>
+    <title>A RIS-Based Vehicle DOA Estimation Method With Integrated Sensing and Communication System</title>
+    <updated>2023-11-02T06:58:21Z</updated>
+    <link href="https://arxiv.org/abs/2204.11626v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.11626v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the development of intelligent transportation, growing attention has been received to integrated sensing and communication (ISAC) systems. In this paper, we formulate a novel passive sensing technique to obtain information on the vehicle's direction of arrival (DOA) using reconfigurable intelligent surfaces (RIS). A novel estimation method is proposed in the scenario with a receiver using only one full-functional channel, where multiple measurements for the DOA estimation are achieved by controlling the reflection matrix (measurement matrix) in the RIS. Moreover, different from the existing estimation methods, we also consider the interference signals introduced by wireless communication in the ISAC system. Then, we propose a novel atomic norm-based method to remove the interference signals and reconstruct the sparse signal. Additionally, a novel Hankel-based multiple signal classification (MUSIC) method is formulated to obtain the DOA information after the interference removal. To reduce the interference signals more efficiently and improve the performance of the sparse reconstruction, we optimize the measurement matrix to improve the signal-to-interference-plus-noise ratio (SINR). Finally, the theoretical Cram'{e}r-Rao lower bound (CRLB) is derived for the ISAC system on the vehicle DOA estimation. Simulation results show that the proposed method can achieve better performance in the DOA estimation, and the corresponding CRLB with different distributions of the sensing nodes are shown. The code for the proposed method is available online https://github.com/chenpengseu/PassiveDOA-ISAC-RIS.git.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-25T12:49:28Z</published>
+    <arxiv:comment>12 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Zhimin Chen</name>
+    </author>
+    <author>
+      <name>Peng Chen</name>
+    </author>
+    <author>
+      <name>Ziyu Guo</name>
+    </author>
+    <author>
+      <name>Yudong Zhang</name>
+    </author>
+    <author>
+      <name>Xianbin Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.10345v1</id>
+    <title>Multi-Target Two-way Integrated Sensing and Communications with Full Duplex MIMO Radios</title>
+    <updated>2023-12-16T06:27:04Z</updated>
+    <link href="https://arxiv.org/abs/2312.10345v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.10345v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose a multiple input multiple output (MIMO) Full-Duplex Integrated Sensing and Communication System consisting of multiple targets, a single downlink, and a single uplink user. We employed signal-to-interference plus noise ratio (SINR) as the performance metric for radar, downlink, and uplink communication. We use a communication-centric approach in which communication waveform is used for both communication and sensing of the environment. We develop a sensing algorithm capable of estimating the direction of arrival (DoA), range, and velocity of each target. We also propose a joint optimization framework for designing A/D transmit and receive beamformers to improve radar, downlink, and uplink SINRs while minimizing self-interference (SI) leakage. We also propose a null space projection (NSP) based approach to improve the uplink rate. Our simulation results, considering orthogonal frequency division multiplexing (OFDM) waveform, show accurate radar parameter estimation with improved downlink and uplink rate.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-16T06:27:04Z</published>
+    <arxiv:comment>7 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Muhammad Talha</name>
+    </author>
+    <author>
+      <name>Besma Smida</name>
+    </author>
+    <author>
+      <name>Md Atiqul Islam</name>
+    </author>
+    <author>
+      <name>George C. Alexandropoulos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01036v2</id>
+    <title>Generative AI for Integrated Sensing and Communication: Insights from the Physical Layer Perspective</title>
+    <updated>2023-10-29T04:59:51Z</updated>
+    <link href="https://arxiv.org/abs/2310.01036v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01036v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As generative artificial intelligence (GAI) models continue to evolve, their generative capabilities are increasingly enhanced and being used extensively in content generation. Beyond this, GAI also excels in data modeling and analysis, benefitting wireless communication systems. In this article, we investigate applications of GAI in the physical layer and analyze its support for integrated sensing and communications (ISAC) systems. Specifically, we first provide an overview of GAI and ISAC, touching on GAI's potential support across multiple layers of ISAC. We then concentrate on the physical layer, investigating GAI's applications from various perspectives thoroughly, such as channel estimation, and demonstrate the value of these GAI-enhanced physical layer technologies for ISAC systems. In the case study, the proposed diffusion model-based method effectively estimates the signal direction of arrival under the near-field condition based on the uniform linear array, when antenna spacing surpassing half the wavelength. With a mean square error of 1.03 degrees, it confirms GAI's support for the physical layer in near-field sensing and communications.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-02T09:27:27Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Jiacheng Wang</name>
+    </author>
+    <author>
+      <name>Hongyang Du</name>
+    </author>
+    <author>
+      <name>Dusit Niyato</name>
+    </author>
+    <author>
+      <name>Jiawen Kang</name>
+    </author>
+    <author>
+      <name>Shuguang Cui</name>
+    </author>
+    <author>
+      <name>Xuemin Shen</name>
+    </author>
+    <author>
+      <name>Ping Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22532v1</id>
+    <title>Multi-Target Integrated Sensing and Communications in Massive MIMO Systems</title>
+    <updated>2024-10-29T20:54:13Z</updated>
+    <link href="https://arxiv.org/abs/2410.22532v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22532v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrated sensing and communications (ISAC) allows networks to perform sensing alongside data transmission. While most ISAC studies focus on single-target, multi-user scenarios, multi-target sensing is scarcely researched. This letter examines the monostatic sensing performance of a multi-target massive MIMO system, aiming to minimize the sum of Cramér-Rao lower bounds (CRLBs) for target direction-of-arrival estimates while meeting user equipment (UE) rate requirements. We propose several precoding schemes, comparing sensing performance and complexity, and find that sensing-focused precoding with power allocation for communication achieves near-optimal performance with 20 times less complexity than joint precoding. Additionally, time-sharing between communication and sensing outperforms simple time division, highlighting the benefits of resource-sharing for ISAC.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T20:54:13Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Ozan Alp Topal</name>
+    </author>
+    <author>
+      <name>Özlem Tuğfe Demir</name>
+    </author>
+    <author>
+      <name>Emil Björnson</name>
+    </author>
+    <author>
+      <name>Cicek Cavdar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.01331v1</id>
+    <title>Performance Trade-off of Integrated Sensing and Communications for Multi-User Backscatter Systems</title>
+    <updated>2024-06-03T13:57:01Z</updated>
+    <link href="https://arxiv.org/abs/2406.01331v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.01331v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the performance trade-off in a multi-user backscatter communication (BackCom) system for integrated sensing and communications (ISAC), where the multi-antenna ISAC transmitter sends excitation signals to power multiple single-antenna passive backscatter devices (BD), and the multi-antenna ISAC receiver performs joint sensing (localization) and communication tasks based on the backscattered signals from all BDs. Specifically, the localization performance is measured by the Cramér-Rao bound (CRB) on the transmission delay and direction of arrival (DoA) of the backscattered signals, whose closed-form expression is obtained by deriving the corresponding Fisher information matrix (FIM), and the communication performance is characterized by the sum transmission rate of all BDs. Then, to characterize the trade-off between the localization and communication performances, the CRB minimization problem with the communication rate constraint is formulated, and is shown to be non-convex in general. By exploiting the hidden convexity, we propose an approach that combines fractional programming (FP) and Schur complement techniques to transform the original problem into an equivalent convex form. Finally, numerical results reveal the trade-off between the CRB and sum transmission rate achieved by our proposed method.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-03T13:57:01Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Yuanming Tian</name>
+    </author>
+    <author>
+      <name>Dan Wang</name>
+    </author>
+    <author>
+      <name>Chuan Huang</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.10748v3</id>
+    <title>STARS Enabled Integrated Sensing and Communications</title>
+    <updated>2023-02-24T01:39:37Z</updated>
+    <link href="https://arxiv.org/abs/2207.10748v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.10748v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A simultaneously transmitting and reflecting intelligent surface (STARS) enabled integrated sensing and communications (ISAC) framework is proposed, where the whole space is divided by STARS into a sensing space and a communication space. A novel sensing-at-STARS structure, where dedicated sensors are installed at the STARS, is proposed to address the significant path loss and clutter interference for sensing. The Cramer-Rao bound (CRB) of the 2-dimension (2D) direction-of-arrivals (DOAs) estimation of the sensing target is derived, which is then minimized subject to the minimum communication requirement. A novel approach is proposed to transform the complicated CRB minimization problem into a trackable modified Fisher information matrix (FIM) optimization problem. Both independent and coupled phase-shift models of STARS are investigated: 1) For the independent phase-shift model, to address the coupling of ISAC waveform and STARS coefficient in the modified FIM, an efficient double-loop iterative algorithm based on the penalty dual decomposition (PDD) framework is conceived; 2) For the coupled phase-shift model, based on the PDD framework, a low complexity alternating optimization algorithm is proposed to tackle coupled phase-shift constants by alternatively optimizing amplitude and phase-shift coefficients in closed-form. Finally, the numerical results demonstrate that: 1) STARS significantly outperforms the conventional RIS in CRB under the communication constraints; 2) The coupled phase-shift model achieves comparable performance to the independent one for low communication requirements or sufficient STARS elements; 3) It is more efficient to increase the number of passive elements of STARS rather than the active elements of the sensor; 4) High sensing accuracy can be achieved by STARS using the practical 2D maximum likelihood estimator compared with the conventional RIS.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-21T20:47:53Z</published>
+    <arxiv:comment>16 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Zhaolin Wang</name>
+    </author>
+    <author>
+      <name>Xidong Mu</name>
+    </author>
+    <author>
+      <name>Yuanwei Liu</name>
+    </author>
+    <arxiv:doi>10.1109/TWC.2023.3245297</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TWC.2023.3245297" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.02242v2</id>
+    <title>Multi-IRS-Enabled Integrated Sensing and Communications</title>
+    <updated>2023-12-18T03:14:03Z</updated>
+    <link href="https://arxiv.org/abs/2307.02242v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02242v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies a multi-intelligent-reflecting-surface-(IRS)-enabled integrated sensing and communications (ISAC) system, in which multiple IRSs are installed to help the base station (BS) provide ISAC services at separate line-of-sight (LoS) blocked areas. We focus on the scenario with semi-passive uniform linear array (ULA) IRSs for sensing, in which each IRS is integrated with dedicated sensors for processing echo signals, and each IRS simultaneously serves one sensing target and multiple communication users (CUs) in its coverage area. In particular, we suppose that the BS sends combined information and dedicated sensing signals for ISAC. Two cases with point and extended targets are considered, in which each IRS aims to estimate the direction-of-arrival (DoA) of the corresponding target and the complete target response matrix, respectively. Under this setup, we first derive the closed-form Cram{é}r-Rao bounds (CRBs) for parameters estimation under the two target models. For the point target case, the CRB for DoA estimation is shown to be inversely proportional to the cubic of the number of sensors at each IRS, while for the extended target case, the CRB for target response matrix estimation is proportional to the number of IRS sensors. Next, we consider two different types of CU receivers that can and cannot cancel the interference from dedicated sensing signals prior to information decoding. To achieve fair and optimized sensing performance, we minimize the maximum CRB at all IRSs for the two target cases, via jointly optimizing the transmit beamformers at the BS and the reflective beamformers at the multiple IRSs, subject to the minimum signal-to-interference-plus-noise ratio (SINR) constraints at individual CUs, the maximum transmit power constraint at the BS, and the unit-modulus constraints at the multiple IRSs.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-05T12:35:14Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Yuan Fang</name>
+    </author>
+    <author>
+      <name>Siyao Zhang</name>
+    </author>
+    <author>
+      <name>Xinmin Li</name>
+    </author>
+    <author>
+      <name>Xianghao Yu</name>
+    </author>
+    <author>
+      <name>Jie Xu</name>
+    </author>
+    <author>
+      <name>Shuguang Cui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.17493v1</id>
+    <title>Cramér-Rao Bound Minimization for IRS-Enabled Multiuser Integrated Sensing and Communications</title>
+    <updated>2023-06-30T09:07:43Z</updated>
+    <link href="https://arxiv.org/abs/2306.17493v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.17493v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates an intelligent reflecting surface (IRS) enabled multiuser integrated sensing and communications (ISAC) system, which consists of one multi-antenna base station (BS), one IRS, multiple single-antenna communication users (CUs), and one target at the non-line-of-sight (NLoS) region of the BS. The IRS is deployed to not only assist the communication from the BS to the CUs, but also enable the BS's NLoS target sensing based on the echo signals from the BS-IRS-target-IRS-BS link. We consider two types of targets, namely the extended and point targets, for which the BS aims to estimate the complete target response matrix and the target direction-of-arrival (DoA) with respect to the IRS, respectively. To provide full degrees of freedom for sensing, we consider that the BS sends dedicated sensing signals in addition to the communication signals. Accordingly, we model two types of CU receivers, namely Type-I and Type-II CU receivers, which do not have and have the capability of canceling the interference from the sensing signals, respectively. Under each setup, we jointly optimize the transmit beamforming at the BS and the reflective beamforming at the IRS to minimize the Cramér-Rao bound (CRB) for target estimation, subject to the minimum signal-to-interference-plus-noise ratio (SINR) constraints at the CUs and the maximum transmit power constraint at the BS. We present efficient algorithms to solve the highly non-convex SINR-constrained CRB minimization problems, by using the techniques of alternating optimization, semi-definite relaxation, and successive convex approximation. Numerical results show that the proposed design achieves lower estimation CRB than other benchmark schemes, and the sensing signal interference cancellation at Type-II CU receivers is beneficial when the number of CUs is greater than one.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-30T09:07:43Z</published>
+    <arxiv:comment>30 pages, 7 figures. arXiv admin note: substantial text overlap with arXiv:2210.16592</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Xianxin Song</name>
+    </author>
+    <author>
+      <name>Xiaoqi Qin</name>
+    </author>
+    <author>
+      <name>Jie Xu</name>
+    </author>
+    <author>
+      <name>Rui Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.15955v1</id>
+    <title>A Novel Geometric Solution for Moving Target Localization through Multistatic Sensing in the ISAC System</title>
+    <updated>2024-01-29T08:39:56Z</updated>
+    <link href="https://arxiv.org/abs/2401.15955v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.15955v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a novel geometric solution for tracking a moving target through multistatic sensing. In contrast to existing two-step weighted least square (2SWLS) methods which use the bistatic range (BR) and bistatic range rate (BRR) measurements, the proposed method incorporates an additional direction of arrival (DOA) measurement of the target obtained from a communication receiver in an integrated sensing and communication (ISAC) system. Unlike the existing 2SWLS methods that require at least three transmitter-receiver (TX-RX) pairs to operate, the proposed algorithm can conduct location estimation with a single TX-RX pair and velocity estimation with two TX-RX pairs. Simulations reveal that the proposed method exhibits superior performance compared to existing 2SWLS methods, particularly when dealing with moderate levels of noise in DOA measurements.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-29T08:39:56Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>S. Zhuge</name>
+    </author>
+    <author>
+      <name>Y. Ma</name>
+    </author>
+    <author>
+      <name>Z. Lin</name>
+    </author>
+    <author>
+      <name>Y. Zeng</name>
+    </author>
+    <arxiv:doi>10.1109/VTC2024-Spring62846.2024.10683032</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/VTC2024-Spring62846.2024.10683032" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.15144v3</id>
+    <title>Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays</title>
+    <updated>2025-03-20T09:20:09Z</updated>
+    <link href="https://arxiv.org/abs/2411.15144v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.15144v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Direction of arrival (DoA) estimation is a common sensing problem in radar, sonar, audio, and wireless communication systems. It has gained renewed importance with the advent of the integrated sensing and communication paradigm. To fully exploit the potential of such sensing systems, it is crucial to take into account potential hardware impairments that can negatively impact the obtained performance. This study introduces a joint DoA estimation and hardware impairment learning scheme following a model-based approach. Specifically, a differentiable version of the multiple signal classification (MUSIC) algorithm is derived, allowing efficient learning of the considered impairments. The proposed approach supports both supervised and unsupervised learning strategies, showcasing its practical potential. Simulation results indicate that the proposed method successfully learns significant inaccuracies in both antenna locations and complex gains. Additionally, the proposed method outperforms the classical MUSIC algorithm in the DoA estimation task.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-06T09:14:26Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Baptiste Chatelier</name>
+      <arxiv:affiliation>INSA Rennes, IETR, MERCE-France</arxiv:affiliation>
+    </author>
+    <author>
+      <name>José Miguel Mateos-Ramos</name>
+      <arxiv:affiliation>MERCE-France</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vincent Corlay</name>
+      <arxiv:affiliation>MERCE-France</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christian Häger</name>
+      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthieu Crussière</name>
+      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Henk Wymeersch</name>
+      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Luc Le Magoarou</name>
+      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.09263v1</id>
+    <title>Model-based learning for DoA estimation and array calibration via continuous sparse recovery</title>
+    <updated>2026-11-06T10:21:08Z</updated>
+    <link href="https://arxiv.org/abs/2611.09263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.09263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Direction of arrival (DoA) estimation, a classical signal processing problem, has experienced renewed interest with the advent of integrated sensing and communication (ISAC). While decades of research have yielded highly accurate DoA estimators, hardware impairments have frequently been neglected, despite degrading both DoA estimation accuracy and downstream communication performance in ISAC systems. This work introduces a joint array calibration and DoA estimation method based on the simultaneous orthogonal matching pursuit (SOMP) algorithm, following the model-based machine learning paradigm. The proposed method enables the calibration of antenna arrays subject to severe gain-phase and antenna location impairments through projected gradient descent (PGD), with either supervised or unsupervised objectives. Additionally, DoA estimation is enhanced by extending SOMP to continuous dictionaries via PGD refinement steps. Simulation results demonstrate that the proposed method enables efficient hardware impairment compensation, even without labeled samples, while outperforming conventional sparse recovery and subspace-based DoA estimation baselines.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-06T10:21:08Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Baptiste Chatelier</name>
+      <arxiv:affiliation>IETR, INSA Rennes</arxiv:affiliation>
+    </author>
+    <author>
+      <name>José Miguel Mateos-Ramos</name>
+      <arxiv:affiliation>MERCE-France</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vincent Corlay</name>
+      <arxiv:affiliation>MERCE-France</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthieu Crussière</name>
+      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christian Häger</name>
+      <arxiv:affiliation>BGU</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Henk Wymeersch</name>
+      <arxiv:affiliation>BGU</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nir Shlezinger</name>
+      <arxiv:affiliation>BGU</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Luc Le Magoarou</name>
+      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.10231v3</id>
+    <title>SDOA-Net: An Efficient Deep Learning-Based DOA Estimation Network for Imperfect Array</title>
+    <updated>2024-03-20T06:55:35Z</updated>
+    <link href="https://arxiv.org/abs/2203.10231v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.10231v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The estimation of direction of arrival (DOA) is a crucial issue in conventional radar, wireless communication, and integrated sensing and communication (ISAC) systems. However, low-cost systems often suffer from imperfect factors, such as antenna position perturbations, mutual coupling effect, inconsistent gains/phases, and non-linear amplifier effect, which can significantly degrade the performance of DOA estimation. This paper proposes a DOA estimation method named super-resolution DOA network (SDOA-Net) based on deep learning (DL) to characterize the realistic array more accurately. Unlike existing DL-based DOA methods, SDOA-Net uses sampled received signals instead of covariance matrices as input to extract data features. Furthermore, SDOA-Net produces a vector that is independent of the DOA of the targets but can be used to estimate their spatial spectrum. Consequently, the same training network can be applied to any number of targets, reducing the complexity of implementation. The proposed SDOA-Net with a low-dimension network structure also converges faster than existing DL-based methods. The simulation results demonstrate that SDOA-Net outperforms existing DOA estimation methods for imperfect arrays. The SDOA-Net code is available online at https://github.com/chenpengseu/SDOA-Net.git.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-19T03:20:04Z</published>
+    <arxiv:comment>11 pages, 15 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Instrumentation and Measurement, 2024</arxiv:journal_ref>
+    <author>
+      <name>Peng Chen</name>
+    </author>
+    <author>
+      <name>Zhimin Chen</name>
+    </author>
+    <author>
+      <name>Liang Liu</name>
+    </author>
+    <author>
+      <name>Yun Chen</name>
+    </author>
+    <author>
+      <name>Xianbin Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.08108v1</id>
+    <title>Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC</title>
+    <updated>2026-07-09T04:48:17Z</updated>
+    <link href="https://arxiv.org/abs/2607.08108v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08108v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reconfigurable antenna arrays can provide enhanced spatial Degrees of Freedom (DoFs) for Integrated Sensing And Communication (ISAC) systems, enabling high-resolution Direction of Arrival (DoA) estimation. In highly dynamic scenarios, however, DoA estimation must be performed within short coherence intervals, which often restricts processing to a single snapshot. Conventional subspace methods then suffer from rank deficiency, while Hankel-based spatial smoothing incurs high computational cost when the array size is large. This paper proposes a low-complexity gridless Truncated Hankel NewtonMUSIC framework for single-snapshot DoA estimation. The proposed method constructs a truncated Hankel matrix with a fixed row dimension to recover an effective signal subspace while reducing the cost of correlation construction and subspace decomposition. When the truncation length is independent of the array size, the dominant complexity scales linearly with the number of antenna ports. To reduce grid-induced quantization errors, coarse grid estimates are further refined by a secondorder Newton update in the continuous angular domain. Simulation results show that the proposed method achieves DoA estimation accuracy close to square Hankel Newton-MUSIC while substantially reducing runtime. For large arrays, it provides more than two orders of magnitude runtime reduction compared with conventional square Hankel MUSIC, making it suitable for realtime sensing in reconfigurable antenna-enabled ISAC systems.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-09T04:48:17Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Ruoxiao Cao</name>
+    </author>
+    <author>
+      <name>Wentao Yu</name>
+    </author>
+    <author>
+      <name>Yi Gong</name>
+    </author>
+    <author>
+      <name>Khaled B. Letaief</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.23302v1</id>
+    <title>Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach</title>
+    <updated>2025-09-27T13:27:17Z</updated>
+    <link href="https://arxiv.org/abs/2509.23302v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.23302v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the beampattern design problem for mono-static multi-user (MU) multi-point-target integrated sensing and communication (ISAC) systems, where a dual-function multiple-input multiple-output (DF-MIMO) base station (BS) performs downlink communication and radar sensing simultaneously. In ISAC systems, sensing and communication inherently compete for resources. As communication demand increases, the beam pattern is reshaped, which might degrade the direction of arrival (DoA) sensing accuracy, measured in terms of mean-squared error (MSE) and lower-bounded by the Cramer-Rao lower bound (CRLB). Since conventional joint formulations of the sensing-based problem often overlook this trade-off, our work addresses it by decomposing the sensing-based problem into two subproblems (SPs). This decomposition enables a more effective exploitation of the beam pattern's physical properties, which we refer to as the Sensing-Guided Communication Dual-Function (SGCDF) beam pattern design. We further develop a low-complexity extension using the Riemannian Manifold Optimization (RMO) and convex closed-set projection. Simulation results confirm that the proposed method improves multi-target estimation accuracy, compared to traditional joint optimization strategies, by preserving the beam pattern, while the low-complexity version offers an excellent performance-complexity tradeoff, maintaining high accuracy with significantly reduced computational cost.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-27T13:27:17Z</published>
+    <arxiv:comment>13 pages; 7 figures; tables; 3 tables; manuscript submitted to IEEE journal</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Wilson de Souza Junior</name>
+    </author>
+    <author>
+      <name>Taufik Abrao</name>
+    </author>
+    <author>
+      <name>Amine Mezghani</name>
+    </author>
+    <author>
+      <name>Ekram Hossain</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.21494v1</id>
+    <title>Location Privacy for ISAC Systems: Rate, Sensing, and Privacy Tradeoff</title>
+    <updated>2026-11-16T17:59:06Z</updated>
+    <link href="https://arxiv.org/abs/2611.21494v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.21494v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we design a beamformer for transmitter location privacy in an integrated sensing and communication (ISAC) system, where the transmitter communicates with a receiver while sensing a point target. We adopt the direction-of-arrival obfuscation power ratio (DoA-OPR), the ratio of the received power in a prescribed fake direction to that in the actual direction, as the location privacy metric. To design the beamformer, we formulate an achievable rate maximization problem subject to constraints on total transmit power, target sensing, location privacy, and the number of data streams. The resulting problem is nonconvex and is addressed through an eigenmode-selection and power-allocation framework. To reduce the computational complexity of the solution, we develop strategies that eliminate infeasible candidate solutions. Furthermore, we propose a fake angle selection technique in which the transmit power for target sensing aids location privacy. Numerical results illustrate the achievable rate-sensing-privacy tradeoff and show that the proposed fake angle selection technique performs better than the random fake angle selection technique.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-16T17:59:06Z</published>
+    <arxiv:comment>submitted to ICC 2027</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Umair Ali Khan</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+    <author>
+      <name>Holger Claussen</name>
+    </author>
+    <author>
+      <name>Mark F. Flanagan</name>
+    </author>
+    <author>
+      <name>Chinmoy Kundu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.01694v1</id>
+    <title>Direct Covariance-to-Beamformer Mapping for Low-Latency Hybrid ISAC Beamforming with Subsequent DoA Estimation</title>
+    <updated>2026-11-01T08:28:56Z</updated>
+    <link href="https://arxiv.org/abs/2611.01694v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01694v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrated sensing and communication (ISAC) systems typically employ a two-stage beamforming pipeline, in which target directions are first estimated from the received covariance matrix and then used to compute the beamforming weights by solving non-convex optimization problems. Although effective, this approach introduces processing latency that can limit beam adaptation in dynamic environments. This letter proposes a beamforming deep neural network (BFDNN) for direct covariance-to-beamformer learning in ISAC systems. BFDNN is a compact regression network that maps covariance-matrix features directly to the hybrid beamforming weights produced by a hybrid ISAC beamformer, eliminating the direction-of-arrival (DoA) estimation stage during inference. Compared with MUSIC, classification-DNN, and regression-DNN based beamforming pipelines, BFDNN generates comparable beam patterns and higher effective spectral efficiencies while reducing the beamforming prediction latency by 25-30 times on the evaluated platform, demonstrating the potential of direct covariance-to-beamformer learning for low-latency ISAC beam updates. Moreover, the target directions can be inferred indirectly from the generated radiation pattern, yielding DoA accuracy competitive with that of dedicated learning-based methods in the evaluated scenario.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-01T08:28:56Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Anjali K. S.</name>
+    </author>
+    <author>
+      <name>Manoj Kumar Panda</name>
+    </author>
+    <author>
+      <name>Chandramani Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.12923v2</id>
+    <title>DOA Estimation-Oriented Joint Array Partitioning and Beamforming Designs for ISAC Systems</title>
+    <updated>2025-02-13T23:13:23Z</updated>
+    <link href="https://arxiv.org/abs/2410.12923v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.12923v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrated sensing and communication has been identified as an enabling technology for forthcoming wireless networks. In an effort to achieve an improved performance trade-off between multiuser communications and radar sensing, this paper considers a dynamically-partitioned antenna array architecture for monostatic ISAC systems, in which each element of the array at the base station can function as either a transmit or receive antenna. To fully exploit the available spatial degrees of freedom for both communication and sensing functions, we jointly design the partitioning of the array between transmit and receive antennas together with the transmit beamforming in order to minimize the direction-of-arrival (DOA) estimation error, while satisfying constraints on the communication signal-to-interference-plus-noise ratio and the transmit power budget. An alternating algorithm based on Dinkelbach's transform, the alternative direction method of multipliers, and majorization-minimization is developed to solve the resulting complicated optimization problem. To reduce the computational complexity, we also present a heuristic three-step strategy that optimizes the transmit beamforming after determining the antenna partitioning. Simulation results confirm the effectiveness of the proposed algorithms in significantly reducing the DOA estimation error.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-16T18:10:33Z</published>
+    <arxiv:comment>accepted by IEEE TWC</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Rang Liu</name>
+    </author>
+    <author>
+      <name>Ming Li</name>
+    </author>
+    <author>
+      <name>Qian Liu</name>
+    </author>
+    <author>
+      <name>A. Lee Swindlehurst</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.16822v1</id>
+    <title>A Compact Reconfigurable Antenna for Single-RF-Chain Passive Multi-Target DOA Estimation</title>
+    <updated>2026-07-18T13:50:47Z</updated>
+    <link href="https://arxiv.org/abs/2607.16822v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.16822v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work proposes a compact and hardware-efficient frequency- and radiation-pattern-reconfigurable antenna (FPRA) for passive multi-target direction-of-arrival (DOA) estimation using a single receive RF chain. The antenna consists of a sectorized circular patch loaded with 16 PIN diodes. By switching the diode states, the current-concentration boundary on the patch is shifted, enabling reconfiguration of both the operating frequency and radiation pattern. With a single receive RF chain, the proposed antenna achieves beam scanning from -40 degrees to 40 degrees and provides multiple operating frequencies across the S- and C-bands. Based on these reconfigurable observation states, radiation-pattern switching is used to emulate the spatial sampling of a conventional antenna array, while multi-frequency observations introduce phase diversity to reduce the correlation among echoes from multiple passive targets illuminated by the same transmitter. Experimental results demonstrate that the combined virtual spatial sampling and frequency diversity enable passive multi-target DOA estimation without a conventional antenna array or multiple receive RF chains. The proposed FPRA offers a compact and hardware-efficient sensing solution for future integrated sensing and communication (ISAC) systems.</summary>
+    <category term="physics.app-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-18T13:50:47Z</published>
+    <arxiv:comment>10 pages, 15figures</arxiv:comment>
+    <arxiv:primary_category term="physics.app-ph"/>
+    <author>
+      <name>Ruihua Ma</name>
+    </author>
+    <author>
+      <name>Erik Ralf Algarp</name>
+    </author>
+    <author>
+      <name>Xiaoping Li</name>
+    </author>
+    <author>
+      <name>He Huang</name>
+    </author>
+    <author>
+      <name>Fang Ding</name>
+    </author>
+    <author>
+      <name>Amir Mohsen Ahmadi Najafabadi</name>
+    </author>
+    <author>
+      <name>Anja K. Skrivervik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.07600v1</id>
+    <title>System Concept and Demonstration of Bistatic MIMO-OFDM-based ISAC</title>
+    <updated>2025-04-10T09:54:15Z</updated>
+    <link href="https://arxiv.org/abs/2504.07600v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.07600v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In future sixth-generation (6G) mobile networks, radar sensing is expected to be offered as an additional service to its original purpose of communication. Merging these two functions results in integrated sensing and communication (ISAC) systems. In this context, bistatic ISAC appears as a possibility to exploit the distributed nature of cellular networks while avoiding highly demanding hardware requirements such as full-duplex operation. Recent studies have introduced strategies to perform required synchronization and data exchange between nodes for bistatic ISAC operation, based on orthogonal frequency-division multiplexing (OFDM), however, only for single-input single-output architectures. In this article, a system concept for a bistatic multiple-input multiple-output (MIMO)-OFDM-based ISAC system with beamforming at both transmitter and receiver is proposed, and a distribution synchronization concept to ensure coherence among the different receive channels for direction-of-arrival estimation is presented. After a discussion on the ISAC processing chain, including relevant aspects for practical deployments such as transmitter digital pre-distortion and receiver calibration, a 4x8 MIMO measurement setup at 27.5 GHz and results are presented to validate the proposed system and distribution synchronization concepts.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-10T09:54:15Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Lucas Giroto de Oliveira</name>
+    </author>
+    <author>
+      <name>Xueyun Long</name>
+    </author>
+    <author>
+      <name>Christian Karle</name>
+    </author>
+    <author>
+      <name>Umut Utku Erdem</name>
+    </author>
+    <author>
+      <name>Taewon Jeong</name>
+    </author>
+    <author>
+      <name>Elizabeth Bekker</name>
+    </author>
+    <author>
+      <name>Yueheng Li</name>
+    </author>
+    <author>
+      <name>Thomas Zwick</name>
+    </author>
+    <author>
+      <name>Benjamin Nuss</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.02893v2</id>
+    <title>Gridless Full-Space DOA Estimation for STAR-RIS-Assisted Wireless Systems</title>
+    <updated>2026-06-09T11:08:23Z</updated>
+    <link href="https://arxiv.org/abs/2602.02893v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02893v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneously transmitting and reflecting reconfigurable intelligent surfaces (STAR-RIS) enable full-space ($0^\circ$--$360^\circ$) signal coverage, making them a compelling platform for integrated sensing and communication in next-generation wireless networks. In this paper, we investigate gridless direction-of-arrival (DOA) estimation across the full spatial domain in STAR-RIS-assisted systems operating with a single RF sensing chain. We show that the coupled reflection-transmission mechanism of STAR-RIS induces a multichannel finite-rate-of-innovation (FRI) structure in the received signal, which enables casting DOA estimation as a structured low-rank recovery problem without angular grid discretization. Building on this observation, we develop a proximal gradient descent algorithm with alternating projections onto a block-Hankel matrix set, enabling robust angle retrieval from limited measurements. Two practically relevant STAR-RIS configurations are addressed: element-wise uniform and nonuniform energy-splitting designs, each handled through a dedicated lifting strategy that preserves the underlying algebraic structure. A Ziv-Zakai bound is derived for the coupled full-space sensing model as a performance benchmark across the full SNR range. Numerical results show that the proposed methods consistently outperform grid-based baselines, achieving sub-degree accuracy within $\pm 60^\circ$ of boresight at comparable or lower computational cost.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-02T22:58:27Z</published>
+    <arxiv:comment>13 pages, 7 figures, journal paper</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Ziming Liu</name>
+    </author>
+    <author>
+      <name>Tao Chen</name>
+    </author>
+    <author>
+      <name>Muran Guo</name>
+    </author>
+    <author>
+      <name>Francesco Verde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.13870v1</id>
+    <title>Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective</title>
+    <updated>2025-03-18T03:40:17Z</updated>
+    <link href="https://arxiv.org/abs/2503.13870v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.13870v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrated sensing and communication (ISAC) has emerged as a promising paradigm for next-generation (6G) wireless networks, unifying radar sensing and communication on a shared hardware platform. This paper proposes a dynamic array partitioning framework for monostatic ISAC systems to fully exploit available spatial degrees of freedom (DoFs) and reconfigurable antenna topologies, enhancing sensing performance in complex scenarios. We first establish a theoretical foundation for our work by deriving Bayesian Cramér-Rao bounds (BCRBs) under prior distribution constraints for heterogeneous target models, encompassing both point-like and extended targets. Building on this, we formulate a joint optimization framework for transmit beamforming and dynamic array partitioning to minimize the derived BCRBs for direction-of-arrival (DOA) estimation. The optimization problem incorporates practical constraints, including multi-user communication signal-to-interference-plus-noise ratio (SINR) requirements, transmit power budgets, and array partitioning feasibility conditions. To address the non-convexity of the problem, we develop an efficient alternating optimization algorithm combining the alternating direction method of multipliers (ADMM) with semi-definite relaxation (SDR). We also design novel maximum a posteriori (MAP) DOA estimation algorithms specifically adapted to the statistical characteristics of each target model. Extensive simulations illustrate the superiority of the proposed dynamic partitioning strategy over conventional fixed-array architectures across diverse system configurations.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-18T03:40:17Z</published>
+    <arxiv:comment>13 pages, 10 figures, submitted to IEEE journal</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Rang Liu</name>
+    </author>
+    <author>
+      <name>Ming Li</name>
+    </author>
+    <author>
+      <name>A. Lee Swindlehurst</name>
+    </author>
+  </entry>
+</feed>

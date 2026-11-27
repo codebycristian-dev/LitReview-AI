@@ -1,0 +1,103 @@
+{
+ "study_id": "S1-310",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1016/j.sigpro.2026.110736?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:05Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1016/j.sigpro.2026.110736",
+  "title": "A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Fang",
+   "Chen, Yong"
+  ],
+  "title": "A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots",
+  "year": "2026",
+  "venue": "Signal Processing",
+  "volume": "249",
+  "issue": "",
+  "pages": "110736-110736",
+  "doi": "10.1016/j.sigpro.2026.110736",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7162850426",
+   "doi": "https://doi.org/10.1016/j.sigpro.2026.110736",
+   "title": "A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots",
+   "display_name": "A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "249",
+    "issue": null,
+    "first_page": "110736",
+    "last_page": "110736"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Fang Wang"
+     },
+     "raw_author_name": "Fang Wang"
+    },
+    {
+     "author": {
+      "display_name": "Yong Chen"
+     },
+     "raw_author_name": "Yong Chen"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Signal Processing",
+     "id": "https://openalex.org/S154637859"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7162850426",
+    "doi": "https://doi.org/10.1016/j.sigpro.2026.110736"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7162850426",
+  "doi": "https://doi.org/10.1016/j.sigpro.2026.110736",
+  "title": "A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots",
+  "display_name": "A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "249",
+   "issue": null,
+   "first_page": "110736",
+   "last_page": "110736"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Fang Wang"
+    },
+    "raw_author_name": "Fang Wang"
+   },
+   {
+    "author": {
+     "display_name": "Yong Chen"
+    },
+    "raw_author_name": "Yong Chen"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Signal Processing",
+    "id": "https://openalex.org/S154637859"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7162850426",
+   "doi": "https://doi.org/10.1016/j.sigpro.2026.110736"
+  }
+ }
+}

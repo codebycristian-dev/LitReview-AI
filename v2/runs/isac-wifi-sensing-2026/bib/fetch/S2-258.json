@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-258",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/iccbdai66607.2025.11388599?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:18Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/iccbdai66607.2025.11388599",
+  "title": "Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Zuo, Yiping",
+   "Jiang, Shixu",
+   "Dai, Chen",
+   "Hu, Bintao",
+   "Cao, Haotong",
+   "Fan, Weibei",
+   "Ranaweera, Pasika Sashmal"
+  ],
+  "title": "Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition",
+  "year": "2025",
+  "venue": "International Conference on Computer, Big Data and Artificial Intelligence (ICCBD+AI)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/iccbdai66607.2025.11388599",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7130314652",
+   "doi": "https://doi.org/10.1109/iccbdai66607.2025.11388599",
+   "title": "Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition",
+   "display_name": "Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yiping Zuo"
+     },
+     "raw_author_name": "Yiping Zuo"
+    },
+    {
+     "author": {
+      "display_name": "Shixu Jiang"
+     },
+     "raw_author_name": "Shixu Jiang"
+    },
+    {
+     "author": {
+      "display_name": "Chen Dai"
+     },
+     "raw_author_name": "Chen Dai"
+    },
+    {
+     "author": {
+      "display_name": "Bintao Hu"
+     },
+     "raw_author_name": "Bintao Hu"
+    },
+    {
+     "author": {
+      "display_name": "Haotong Cao"
+     },
+     "raw_author_name": "Haotong Cao"
+    },
+    {
+     "author": {
+      "display_name": "Weibei Fan"
+     },
+     "raw_author_name": "Weibei Fan"
+    },
+    {
+     "author": {
+      "display_name": "Pasika Sashmal Ranaweera"
+     },
+     "raw_author_name": "Pasika Ranaweera"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Computer, Big Data and Artificial Intelligence (ICCBD+AI)",
+     "id": "https://openalex.org/S7407096230"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7130314652",
+    "doi": "https://doi.org/10.1109/iccbdai66607.2025.11388599"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7130314652",
+  "doi": "https://doi.org/10.1109/iccbdai66607.2025.11388599",
+  "title": "Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition",
+  "display_name": "Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yiping Zuo"
+    },
+    "raw_author_name": "Yiping Zuo"
+   },
+   {
+    "author": {
+     "display_name": "Shixu Jiang"
+    },
+    "raw_author_name": "Shixu Jiang"
+   },
+   {
+    "author": {
+     "display_name": "Chen Dai"
+    },
+    "raw_author_name": "Chen Dai"
+   },
+   {
+    "author": {
+     "display_name": "Bintao Hu"
+    },
+    "raw_author_name": "Bintao Hu"
+   },
+   {
+    "author": {
+     "display_name": "Haotong Cao"
+    },
+    "raw_author_name": "Haotong Cao"
+   },
+   {
+    "author": {
+     "display_name": "Weibei Fan"
+    },
+    "raw_author_name": "Weibei Fan"
+   },
+   {
+    "author": {
+     "display_name": "Pasika Sashmal Ranaweera"
+    },
+    "raw_author_name": "Pasika Ranaweera"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Computer, Big Data and Artificial Intelligence (ICCBD+AI)",
+    "id": "https://openalex.org/S7407096230"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7130314652",
+   "doi": "https://doi.org/10.1109/iccbdai66607.2025.11388599"
+  }
+ }
+}

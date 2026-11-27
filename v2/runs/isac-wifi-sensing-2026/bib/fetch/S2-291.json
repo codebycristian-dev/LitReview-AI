@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-291",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/iccworkshops63917.2026.11586719?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:19Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/iccworkshops63917.2026.11586719",
+  "title": "WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware"
+ },
+ "extracted": {
+  "authors": [
+   "Sanson, Jessica B.",
+   "Shah, Rahul C.",
+   "Zhu, Yazhou",
+   "Rosales, Rafael",
+   "Frascolla, Valerio"
+  ],
+  "title": "WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware",
+  "year": "2026",
+  "venue": "IEEE International Conference on Communications workshops",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/iccworkshops63917.2026.11586719",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7168416762",
+   "doi": "https://doi.org/10.1109/iccworkshops63917.2026.11586719",
+   "title": "WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware",
+   "display_name": "WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jessica B. Sanson"
+     },
+     "raw_author_name": "Jessica Sanson"
+    },
+    {
+     "author": {
+      "display_name": "Rahul C. Shah"
+     },
+     "raw_author_name": "Rahul C. Shah"
+    },
+    {
+     "author": {
+      "display_name": "Yazhou Zhu"
+     },
+     "raw_author_name": "Yazhou Zhu"
+    },
+    {
+     "author": {
+      "display_name": "Rafael Rosales"
+     },
+     "raw_author_name": "Rafael Rosales"
+    },
+    {
+     "author": {
+      "display_name": "Valerio Frascolla"
+     },
+     "raw_author_name": "Valerio Frascolla"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Communications workshops",
+     "id": "https://openalex.org/S4393918252"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7168416762",
+    "doi": "https://doi.org/10.1109/iccworkshops63917.2026.11586719"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7168416762",
+  "doi": "https://doi.org/10.1109/iccworkshops63917.2026.11586719",
+  "title": "WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware",
+  "display_name": "WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jessica B. Sanson"
+    },
+    "raw_author_name": "Jessica Sanson"
+   },
+   {
+    "author": {
+     "display_name": "Rahul C. Shah"
+    },
+    "raw_author_name": "Rahul C. Shah"
+   },
+   {
+    "author": {
+     "display_name": "Yazhou Zhu"
+    },
+    "raw_author_name": "Yazhou Zhu"
+   },
+   {
+    "author": {
+     "display_name": "Rafael Rosales"
+    },
+    "raw_author_name": "Rafael Rosales"
+   },
+   {
+    "author": {
+     "display_name": "Valerio Frascolla"
+    },
+    "raw_author_name": "Valerio Frascolla"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Communications workshops",
+    "id": "https://openalex.org/S4393918252"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7168416762",
+   "doi": "https://doi.org/10.1109/iccworkshops63917.2026.11586719"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "study_id": "S1-003",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tvt.2025.3541834?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:00Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/tvt.2025.3541834",
+  "title": "Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals"
+ },
+ "extracted": {
+  "authors": [
+   "Su, Tianshu",
+   "Zhang, Zhi",
+   "Chu, Jianhong",
+   "Zhao, Ruizhe",
+   "Huang, Yuzhen"
+  ],
+  "title": "Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals",
+  "year": "2025",
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "volume": "74",
+  "issue": "6",
+  "pages": "9430-9444",
+  "doi": "10.1109/tvt.2025.3541834",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4407458096",
+   "doi": "https://doi.org/10.1109/tvt.2025.3541834",
+   "title": "Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals",
+   "display_name": "Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "74",
+    "issue": "6",
+    "first_page": "9430",
+    "last_page": "9444"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Tianshu Su"
+     },
+     "raw_author_name": "Tianshu Su"
+    },
+    {
+     "author": {
+      "display_name": "Zhi Zhang"
+     },
+     "raw_author_name": "Zhi Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Jianhong Chu"
+     },
+     "raw_author_name": "Jianhong Chu"
+    },
+    {
+     "author": {
+      "display_name": "Ruizhe Zhao"
+     },
+     "raw_author_name": "Ruizhe Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Yuzhen Huang"
+     },
+     "raw_author_name": "Yuzhen Huang"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Vehicular Technology",
+     "id": "https://openalex.org/S10936095"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4407458096",
+    "doi": "https://doi.org/10.1109/tvt.2025.3541834"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4407458096",
+  "doi": "https://doi.org/10.1109/tvt.2025.3541834",
+  "title": "Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals",
+  "display_name": "Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "74",
+   "issue": "6",
+   "first_page": "9430",
+   "last_page": "9444"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Tianshu Su"
+    },
+    "raw_author_name": "Tianshu Su"
+   },
+   {
+    "author": {
+     "display_name": "Zhi Zhang"
+    },
+    "raw_author_name": "Zhi Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Jianhong Chu"
+    },
+    "raw_author_name": "Jianhong Chu"
+   },
+   {
+    "author": {
+     "display_name": "Ruizhe Zhao"
+    },
+    "raw_author_name": "Ruizhe Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Yuzhen Huang"
+    },
+    "raw_author_name": "Yuzhen Huang"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Vehicular Technology",
+    "id": "https://openalex.org/S10936095"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4407458096",
+   "doi": "https://doi.org/10.1109/tvt.2025.3541834"
+  }
+ }
+}

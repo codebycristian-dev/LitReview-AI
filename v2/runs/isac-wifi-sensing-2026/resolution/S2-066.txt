@@ -1,0 +1,12 @@
+resolution attempt record for S2-066 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE Xplore year=2024 identifier=none on record
+record title: ISAC-Fi: Full-Fledged Monostatic Sensing Over Wi-Fi Communication
+route 1: Crossref bibliographic title search -> ok
+route 2: OpenAlex works/doi:10.1109/jsas.2024.3443248 -> abstract present
+title-search identification accepted: 10.1109/jsas.2024.3443248
+resolved metadata: year=2024 venue=IEEE Journal of Selected Areas in Sensors doi=10.1109/jsas.2024.3443248 type=journal-article
+abstract (retrieved):
+Although Wi-Fi communications have been exploited for sensing purpose for over a decade, thebistaticormultistaticnature of Wi-Fi still poses multiple challenges, hampering real-life deployment ofintegrated sensing and communication(ISAC) within the Wi-Fi framework. In this article, we aim to redesign Wi-Fi so thatmonostaticsensing (mimicking radar) can be achieved over the multistatic communication infrastructure. Specifically, we propose, design, and implement ISAC-Fi as an ISAC-ready Wi-Fi prototype. We first present a novel self-interference cancellation scheme, in order to extract reflected (radio frequency) signals for sensing purpose in the face of transmissions. We then subtly revise the existing Wi-Fi framework so as to seamlessly operate monostatic sensing under the Wi-Fi communication standard. Finally, we offer two ISAC-Fi designs: 1) a Universal Software Radio Peripheral (USRP)-based design emulates a totally redesigned ISAC-Fi device and 2) another plug-and-play design allows for backward compatibility by attaching an extra module to an arbitrary Wi-Fi device. We perform extensive experiments to validate the efficacy of ISAC-Fi and also to demonstrate its superiority over existing Wi-Fi sensing proposals.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

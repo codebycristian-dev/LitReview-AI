@@ -1,0 +1,104 @@
+src	sub	year	title	disp
+IEEE Xplore	1	2025	G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks	dup
+IEEE Xplore	1	n/r	ISAC Receiver Design: Joint DoA and Data Estimation	dup
+IEEE Xplore	1	2025	Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for ISAC	P
+IEEE Xplore	1	2026	A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field	P
+IEEE Xplore	1	2024	Generative-AI physical-layer ISAC case study	X:not_question
+IEEE Xplore	1	2025	Advanced Learning Algorithms for ISAC Systems in 6G and Beyond: A Survey	P
+IEEE Xplore	1	2024	Wideband Near-Field ISAC With Sparse Transceiver Design	P
+IEEE Xplore	1	n/r	Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC	dup
+IEEE Xplore	1	n/r	Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems	P
+IEEE Xplore	1	2025	Sensing Performance Enhancement for RIS Empowered ISAC	X:not_question
+IEEE Xplore	2	2026	Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition	P
+IEEE Xplore	2	n/r	A Survey on Behavior Recognition Using WiFi Channel State Information	U
+IEEE Xplore	2	n/r	Machine Learning Techniques for Wi-Fi CSI-based Recognition and Sensing: A Review	P
+IEEE Xplore	2	2022	Wi-Fi sensing concepts, principles and deployment	P
+IEEE Xplore	2	2019	On Tracking the Physicality of Wi-Fi: A Subspace Approach	X:window
+IEEE Xplore	2	2023	Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks	P
+IEEE Xplore	2	2024	ISAC-Fi: Full-Fledged Monostatic Sensing Over Wi-Fi Communication	P
+IEEE Xplore	2	2022	CSI based Device Free Wireless Sensing for IoT Devices Employing TinyML	P
+IEEE Xplore	2	2022	EfficientFi: edge/cloud CSI compression and sensing	P
+IEEE Xplore	2	2024	ViT architectures for WiFi CSI-based human activity recognition	P
+MDPI	1	2025	Unsupervised Beamforming for ISAC Systems Under Imperfect CSI	X:not_question
+MDPI	1	2025	Mutual Information-Oriented ISAC Beamforming Design	X:not_question
+MDPI	1	2024	A Roadmap for NF-ISAC in 6G: Overview and Tutorial	P
+MDPI	1	2026	Convex Optimization-Based Three-Slot Framework for OFDM ISAC	X:not_question
+MDPI	1	2025	Near-Field Channel Parameter Estimation and Localization for mmWave MIMO-OFDM ISAC	P
+MDPI	1	2026	RIS-UAV Cooperative ISAC Technology for 6G	X:not_question
+MDPI	1	n/r	Underwater Acoustic Integrated Sensing and Communication	X:not_question
+MDPI	1	2022	DOA Estimation in B5G/6G: Trends and Challenges	P
+MDPI	1	2025	High-Precision DOA Estimation Method for UAV Platform	P
+MDPI	1	2026	Multi-Target Sensing for UAV System-Enabled ISAC Network	X:not_question
+MDPI	2	2019	CSI from Pure Communication to Sense and Track Human Motion: A Survey	X:window
+MDPI	2	2024	Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years	P
+MDPI	2	2023	A Comparison of Machine Learning Algorithms for Wi-Fi Sensing Using CSI Data	P
+MDPI	2	2025	Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices	P
+MDPI	2	2025	A Survey on Green Wireless Sensing: WiFi CSI and Lightweight Learning	P
+MDPI	2	2023	High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks	P
+MDPI	2	2024	Enhanced Human Activity Recognition Using Wi-Fi Sensing: Phase and Amplitude with Attention	P
+MDPI	2	2024	Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring	P
+MDPI	2	2023	A Comprehensive Survey on Wi-Fi Sensing for Human Identity Recognition	P
+MDPI	2	2018	Indoor Motion Detection Using Wi-Fi Channel State Information	X:window
+Springer Nature	1	2023	Robust DOA estimation and tracking for ISAC massive MIMO-OFDM	P
+Springer Nature	1	2023	Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication	P
+Springer Nature	1	n/r	FD-ISAC Processing	X:publication_type
+Springer Nature	1	2023	ISAC system assisted by RIS with sparse active elements	P
+Springer Nature	1	2026	Multiple target localization for wideband massive MIMO Bi-static ISAC system	X:not_question
+Springer Nature	1	n/r	ISAC Models (book chapter)	X:publication_type
+Springer Nature	1	2026	RL-aided cognitive ISAC: robust detection and sensing	X:not_question
+Springer Nature	1	2023	Information and sensing beamforming optimization for multi-user multi-target MIMO ISAC	X:not_question
+Springer Nature	1	2024	Intelligent integrated sensing and communication: a survey	P
+Springer Nature	1	2025	Resolution-aware beam scanning for joint detection and communication	P
+Springer Nature	2	2024	Review of few-shot learning application in CSI human sensing	P
+Springer Nature	2	n/r	Understanding of Channel State Information	X:publication_type
+Springer Nature	2	n/r	Understanding of Channel State Information (duplicate token)	dup
+Springer Nature	2	n/r	Survey of WiFi and acoustic sensing (PDF record)	P
+Springer Nature	2	2020	Device free human activity and fall recognition using WiFi CSI	X:window
+Springer Nature	2	n/r	Wi-Fi Indoor Localization Based on Channel State Information (reference entry)	X:publication_type
+Springer Nature	2	2018	Leveraging MIMO-OFDM radio signals for device-free occupancy inference	X:window
+Springer Nature	2	2023	CSI-based human behavior segmentation and recognition using commodity Wi-Fi	P
+Springer Nature	2	2018	FreeSense: human-behavior understanding using Wi-Fi signals	X:window
+Springer Nature	2	n/r	Human Activity Recognition Using Wi-Fi CSI (book chapter)	X:publication_type
+Wiley/IET	1	2026	Over-the-Air Beam-Sweeping ISAC in 5G-NR FR1: Multi-Receiver Angle Estimation	P
+Wiley/IET	1	2026	Parameter Estimation Using MUSIC for Joint Sensing and Communication System	P
+Wiley/IET	1	n/r	Optimal Beamforming for Multi-Functional Integrated Sensing, Communication, and Powering	X:not_question
+Wiley/IET	1	n/r	A RIS-Based Single-Channel Direction-of-Arrival Estimation	P
+Wiley/IET	1	n/r	Subspace leakage reduced sparse Fibonacci-like planar array for AoA and AoD	U
+Wiley/IET	1	2025	Phase Change Material-Driven Tunable Metasurface for THz Sensing and Communication	X:not_question
+Wiley/IET	1	2017	Compressive sensing-based coprime array direction-of-arrival estimation	X:window
+Wiley/IET	1	2021	Direction of arrival estimation in multipath environments using deep learning	X:window
+Wiley/IET	1	n/r	Three-dimensional millimetre-wave beam tracking based on smartphone sensors and DoA/ToA	X:window
+Wiley/IET	1	2019	Patch and monopole antennas in linear coprime arrays for DoA estimation	X:window
+Wiley/IET	2	2020	Wi-Fi sensing: applications and challenges	X:window
+Wiley/IET	2	2018	WiFi-based passive sensing system for human presence and activity classification	X:window
+Wiley/IET	2	n/r	Indoor passive localisation based on reliable CSI extraction	U
+Wiley/IET	2	2024	CSI based physical layer authentication for Wi-Fi sensing systems using deep learning	P
+Wiley/IET	2	2019	CSI based efficient database construction for indoor localisation	X:window
+Wiley/IET	2	n/r	Iterative classification strategy for multi-resolution wireless sensing of passive targets	U
+Wiley/IET	2	n/r	A Framework for Human Activity Recognition Based on WiFi CSI	U
+Wiley/IET	2	n/r	CSI-Based Passive Localization with Amplitude and Phase Information	U
+Wiley/IET	2	2020	Survey on WiFi-based indoor positioning techniques	X:window
+Wiley/IET	2	2024	Comparing reference-free WiFi radar sensing approaches for monitoring people and drones	P
+ACM DL	2	2024	Wireless sensing applications with Wi-Fi CSI, preprocessing and detection algorithms: a survey	dup
+ACM DL	2	2023	Cross-Domain WiFi Sensing with Channel State Information: A Survey	P
+ACM DL	2	2019	WiFi Sensing with Channel State Information: A Survey	X:window
+ACM DL	2	2026	A survey on CSI-based Wi-Fi sensing datasets and models: reproducibility	dup
+ACM DL	2	n/r	Optimal Preprocessing of WiFi CSI for Sensing Applications	P
+ACM DL	2	2026	Channel state information-based object detection: techniques and open challenges	P
+ACM DL	2	n/r	A Review of Recent Advances in CSI Based Multi-User Sensing Using Deep Learning	P
+ACM DL	2	2025	An Overview on IEEE 802.11bf: WLAN Sensing	P
+ACM DL	2	n/r	From RSSI to CSI: Indoor localization via channel response	X:window
+ACM DL	2	2019	WiFi Sensing with Channel State Information: A Survey (second record)	dup
+ITU-R	1	2023	IMT-2030 usage scenarios	X:not_question
+ITU-R	1	2023	M.2160 Framework and overall objectives of IMT for 2030 and beyond	X:not_question
+ITU-R	1	2022	Report ITU-R M.2516 Future technology trends of terrestrial IMT	X:not_question
+ITU-R	1	n/r	IMT-2030 framework (ITU-D hosted deck)	X:publication_type
+ITU-R	1	n/r	ITU-T Work Programme item isn=23853 (M.2160 capabilities)	X:publication_type
+ITU-R	1	2024	PowerPoint presentation IMT-2030 Recommendation M.2160	X:publication_type
+IEEE-SA 802.11bf	2	n/r	IEEE 802.11bf WLAN sensing amendment standards page	P
+IEEE-SA 802.11bf	2	n/r	IEEE-SA standards-site upload PDF (draft submission)	X:publication_type
+IEEE-SA 802.11bf	2	n/r	IEEE-SA standards-site upload PDF (draft submission) 2	X:publication_type
+IEEE-SA 802.11bf	2	n/r	IEEE-SA standards-site upload PDF (draft submission) 3	X:publication_type
+IEEE-SA 802.11bf	2	n/r	IEEE-SA standards-site upload PDF (draft submission) 4	X:publication_type
+IEEE-SA 802.11bf	2	n/r	IEEE-SA standards-site upload PDF (draft submission) 5	X:publication_type
+IEEE-SA 802.11bf	2	n/r	IEEE-SA standards-site upload PDF (draft submission) 6	X:publication_type

@@ -1,0 +1,332 @@
+{
+ "study_id": "S2-073",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Tools+and+Methods+for+Achieving+Wi-Fi+Sensing+in+Embedded+Devices&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:04Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "",
+  "title": "Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices"
+ },
+ "extracted": {
+  "authors": [
+   "Armenta-Garcia, Jesus A.",
+   "Gonzalez-Navarro, Felix F.",
+   "Caro-Gutierrez, Jesus",
+   "Garcia-Reyes, Conrado I."
+  ],
+  "title": "Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices",
+  "year": "2025",
+  "venue": "Sensors",
+  "volume": "25",
+  "issue": "19",
+  "pages": "6220",
+  "doi": "10.3390/s25196220",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.3390/s25196220",
+   "title": [
+    "Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3348-7906",
+     "authenticated-orcid": false,
+     "given": "Jesus A.",
+     "family": "Armenta-Garcia",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9627-676X",
+     "authenticated-orcid": false,
+     "given": "Felix F.",
+     "family": "Gonzalez-Navarro",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2467-5937",
+     "authenticated-orcid": false,
+     "given": "Jesus",
+     "family": "Caro-Gutierrez",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0002-2714-4445",
+     "authenticated-orcid": false,
+     "given": "Conrado I.",
+     "family": "Garcia-Reyes",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      8
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "25",
+   "issue": "19",
+   "page": "6220",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/s25196220",
+   "title": [
+    "Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3348-7906",
+     "authenticated-orcid": false,
+     "given": "Jesus A.",
+     "family": "Armenta-Garcia",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9627-676X",
+     "authenticated-orcid": false,
+     "given": "Felix F.",
+     "family": "Gonzalez-Navarro",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2467-5937",
+     "authenticated-orcid": false,
+     "given": "Jesus",
+     "family": "Caro-Gutierrez",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0002-2714-4445",
+     "authenticated-orcid": false,
+     "given": "Conrado I.",
+     "family": "Garcia-Reyes",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Engineering Institute, Universidad Autonoma de Baja California, Calle de la Normal S/N Col. Insurgentes Este, Mexicali 21100, Mexico"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      8
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "25",
+   "issue": "19",
+   "page": "6220",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.3390/s25196220",
+    "title": [
+     "Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       8
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/sensys-adjunct71932.2026.00041",
+    "title": [
+     "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       12
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/meco52532.2021.9460147",
+    "title": [
+     "Unmanned Aerial Vehicle Swarm Uses Wi-Fi to Search for Stranded People in Remote Areas Embedded devices as active scanners in search for Wi-Fi-enabled mobile phones"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       7
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/c2016-0-01169-5",
+    "title": [
+     "Compressed Sensing in Li-Fi and Wi-Fi Networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "edited-book"
+   },
+   {
+    "DOI": "10.5220/0013110600003890",
+    "title": [
+     "Cooperative Evacuation Guidance Methods in Large-Scale Disaster Situations Based on Wi-Fi Sensing Data"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-611",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.18260/1-2--54648?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:45Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.18260/1-2--54648",
+  "title": "Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification"
+ },
+ "extracted": {
+  "authors": [
+   "Lubina, Benjamin",
+   "Sundaram, Ramakrishnan"
+  ],
+  "title": "Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification",
+  "year": "2025",
+  "venue": "ASEE North Central Section Conference",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.18260/1-2--54648",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4409945929",
+   "doi": "https://doi.org/10.18260/1-2--54648",
+   "title": "Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification",
+   "display_name": "Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Benjamin Lubina"
+     },
+     "raw_author_name": "Benjamin Lubina"
+    },
+    {
+     "author": {
+      "display_name": "Ramakrishnan Sundaram"
+     },
+     "raw_author_name": "Ramakrishnan Sundaram"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ASEE North Central Section Conference",
+     "id": "https://openalex.org/S7407087506"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4409945929",
+    "doi": "https://doi.org/10.18260/1-2--54648"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4409945929",
+  "doi": "https://doi.org/10.18260/1-2--54648",
+  "title": "Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification",
+  "display_name": "Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Benjamin Lubina"
+    },
+    "raw_author_name": "Benjamin Lubina"
+   },
+   {
+    "author": {
+     "display_name": "Ramakrishnan Sundaram"
+    },
+    "raw_author_name": "Ramakrishnan Sundaram"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ASEE North Central Section Conference",
+    "id": "https://openalex.org/S7407087506"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4409945929",
+   "doi": "https://doi.org/10.18260/1-2--54648"
+  }
+ }
+}

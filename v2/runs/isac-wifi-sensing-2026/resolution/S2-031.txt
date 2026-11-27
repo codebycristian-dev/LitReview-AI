@@ -1,0 +1,10 @@
+resolution attempt record for S2-031 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Crossref year=2026 identifier=10.3390/s26185961
+record title: Learning Motion-Induced Channel Dynamics with Multiresolution Multiplex Graphs for Wi-Fi CSI-Based Human Activity Sensing
+route 1: Crossref works/10.3390/s26185961 -> ok
+resolved metadata: year=2026 venue=Sensors doi=10.3390/s26185961 type=journal-article
+abstract (retrieved):
+Wi-Fi channel state information (CSI) supports human activity recognition from motion-induced changes in indoor propagation, yet device, environment, and user changes perturb both channel responses and subcarrier relations. We present a model that aligns valid subcarriers across inputs and combines CSI response features with a multiresolution graph. Temporal decomposition produces residual components at multiple resolutions and a smooth component. The graph propagates information along positive and negative relations between subcarriers within each resolution and uses signal energy to guide propagation across resolutions. A gate incorporates the graph representation into the response classifier. A controlled multipath study further tests the physical interpretation of signed amplitude correlations. Experiments on CSI-Bench yield weighted-F1 scores of 95.96%, 50.16%, 44.08%, and 52.19% on the four protocols, with a cross-domain mean of 48.81%, exceeding the strongest of ten locally reevaluated baselines by 4.84 points.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

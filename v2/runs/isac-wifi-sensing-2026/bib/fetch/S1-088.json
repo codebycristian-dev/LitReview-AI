@@ -1,0 +1,315 @@
+{
+ "study_id": "S1-088",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Nonorthogonal+waveform+assisted+DOA+estimation+for+joint+MIMO+sensing+and+communication&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:01Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "",
+  "title": "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication"
+ },
+ "extracted": {
+  "authors": [
+   "Lin, Luning",
+   "Zheng, Hang",
+   "Zhou, Chengwei",
+   "He, Shibo",
+   "Shi, Zhiguo"
+  ],
+  "title": "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication",
+  "year": "2023",
+  "venue": "EURASIP Journal on Advances in Signal Processing",
+  "volume": "2023",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1186/s13634-023-00976-6",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1186/s13634-023-00976-6",
+   "title": [
+    "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Luning",
+     "family": "Lin",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Hang",
+     "family": "Zheng",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9437-2379",
+     "authenticated-orcid": false,
+     "given": "Chengwei",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Shibo",
+     "family": "He",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Zhiguo",
+     "family": "Shi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      8
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "EURASIP Journal on Advances in Signal Processing"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1186/s13634-023-00976-6",
+   "title": [
+    "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Luning",
+     "family": "Lin",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Hang",
+     "family": "Zheng",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9437-2379",
+     "authenticated-orcid": false,
+     "given": "Chengwei",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Shibo",
+     "family": "He",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Zhiguo",
+     "family": "Shi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      8
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "EURASIP Journal on Advances in Signal Processing"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.21203/rs.3.rs-1939389/v1",
+    "title": [
+     "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       8,
+       17
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1186/s13634-023-00976-6",
+    "title": [
+     "Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       2,
+       8
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/ieeeconf56349.2022.10052043",
+    "title": [
+     "DOA Estimation for Joint Sensing and Communication with Nonorthogonal Waveform"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       10,
+       31
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/j.phycom.2025.102631",
+    "title": [
+     "Joint estimation of DOD and DOA for bistatic MIMO assisted by Intelligent Reflecting Surface"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       6
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/wddc.2009.4800334",
+    "title": [
+     "Waveform-agile sensing for range and DoA estimation in MIMO radars"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2009,
+       2
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

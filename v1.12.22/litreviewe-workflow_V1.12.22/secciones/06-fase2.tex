@@ -1,0 +1,297 @@
+\section{Fase 2: extracción y síntesis}\label{sec:fase2}
+
+\subsection{El registro DELTA}
+
+Cada paper incluido recibe exactamente un registro, y ese registro es la única extracción por paper de la revisión, aparte
+de los registros de ubicación usados cuando \id{max_papers} opera (\S4.4). Es la forma interna desde la que se construyen
+el árbol, la tabla de papers y la síntesis. DELTA es un esquema propio de la especificación y no tiene relación con el
+estándar taxonómico TDWG (\lin{238}).
+
+{\small
+\begin{longtable}{@{}P{0.14\linewidth}P{0.775\linewidth}@{}}
+\toprule
+Campo & Contenido\\
+\midrule
+\endhead
+\midrule
+\textbf{D} --- dominio & Área de aplicación, sistema, población o contexto operativo.\\
+\textbf{E} --- evidencia & Diseño de validación: analítico, simulación, banco de pruebas o experimento, campo o empírico,
+o mixto.\\
+\textbf{L} --- lente & El subtópico del alcance, más el problema específico abordado.\\
+\textbf{T} --- técnica & El método o la familia de modelos usados.\\
+\textbf{A} --- valoración & Los resultados y métricas reportados, más un hallazgo clave en una frase.\\
+\bottomrule
+\end{longtable}
+}
+
+Cada registro lleva además las limitaciones del paper, su estado de acceso (I5) y una apreciación metodológica descriptiva
+E--T--A (\S5.1.1). Si SI-01 está habilitado, las afirmaciones se gobiernan por \S5.1.2, pero sigue habiendo exactamente un
+registro DELTA final por paper incluido (\lin{248}).
+
+Los campos pueden tomar varios valores: los sinónimos se normalizan y el mapeo se declara una vez, como nota bajo el
+árbol. Se usa \id{Not reported} cuando el paper se leyó en la parte que contendría el valor y no lo da; \id{Not accessed}
+cuando el estado de acceso (I5) no permite leer esa parte --- y en ese caso el estado de acceso del paper baja en
+consecuencia ---; y \id{Not applicable} solo cuando el campo genuinamente no aplica (\lin{250}).
+
+\subsection{Apreciación metodológica derivada de DELTA (obligatoria, no excluyente)}
+
+\textbf{Propósito y momento} (\lin{254}). Se aprecia el soporte metodológico y la transparencia de reporte de los estudios
+\emph{incluidos}, después del cribado de elegibilidad y de la selección por \id{max_papers} (\S4.4), dentro del mismo
+registro DELTA de la Fase 2. La apreciación no decide elegibilidad, no aplica cortes de calidad, no selecciona bajo el tope
+y no altera los conteos terminales del cribado (I3). Es una ayuda descriptiva calibrada para la síntesis; no es un
+instrumento formal de riesgo de sesgo, ni una medida validada de fiabilidad, ni verificación independiente de la fuente.
+
+Los juicios se derivan \textbf{solo} de los campos E, T y A: D caracteriza la aplicabilidad de dominio y L ancla la
+elegibilidad de alcance, y ninguno de los dos es un puntaje de calidad. Cada criterio se evalúa contra la afirmación y el
+tipo del propio paper: un trabajo teórico, una encuesta o una simulación no se penalizan por no tener un estudio de campo
+(\lin{256}).
+
+{\small
+\begin{longtable}{@{}P{0.145\linewidth}P{0.325\linewidth}P{0.45\linewidth}@{}}
+\toprule
+Dimensión & Criterio & Pregunta de anclaje\\
+\midrule
+\endhead
+\midrule
+\textbf{E} --- adecuación de la evidencia & Ajuste entre el diseño de validación y la fuerza de las afirmaciones & ¿El
+análisis, simulación, banco de pruebas, evidencia de campo o método de síntesis inspeccionado sustenta la afirmación que
+realmente se hace?\\
+\textbf{T} --- transparencia de la técnica & Reproducibilidad y claridad del método & ¿Se reportan supuestos, pasos,
+ajustes del modelo, conjuntos de datos o protocolos y derivaciones de forma suficiente para entender y escrutar la
+técnica?\\
+\textbf{A} --- adecuación de la valoración & Métricas, comparaciones, incertidumbre y limitaciones proporcionales a las
+afirmaciones & ¿Los resultados y comparaciones reportados sustentan la conclusión declarada, con incertidumbres materiales
+y limitaciones divulgadas o claramente identificables?\\
+\bottomrule
+\end{longtable}
+}
+
+\textbf{Juicios por dimensión} (\lin{264}). Se registra uno de \id{Adequate}, \id{Limited}, \id{Inadequate},
+\id{Not reported}, \id{Not accessed} o \id{Not applicable}, más un racional breve anclado en la fuente y un localizador de
+evidencia accesible (sección, página o URL cuando exista). \id{Adequate} significa que la evidencia accesible aborda
+sustantivamente el criterio para la afirmación y el tipo de estudio; \id{Limited}, que una debilidad material restringe la
+interpretación sin demostrar un desajuste decisivo; \id{Inadequate} exige evidencia afirmativa de que el diseño, el método
+o la valoración no pueden sustentar una afirmación material; \id{Not reported} significa que la porción inspeccionada no da
+información sobre el criterio; \id{Not accessed}, que la porción relevante no estaba disponible; y \id{Not applicable}
+requiere una explicación específica del tipo de estudio. \textbf{La ausencia de dato nunca se codifica como
+\id{Inadequate}.} Si un juicio no puede sostenerse, se usa la etiqueta de ausencia correspondiente en lugar de adivinar; no
+se infiere detalle metodológico ausente desde metadatos ni desde un resumen.
+
+\textbf{Agregación y uso} (\lin{266}). No se calcula un puntaje numérico agregado de calidad, no se ordenan estudios por
+juicio E--T--A y no se aplica un criterio de aprobado o suspendido. Se conserva el vector
+$(\text{E}_{\text{apreciaci\'on}},\text{T}_{\text{apreciaci\'on}},\text{A}_{\text{apreciaci\'on}})$ y las limitaciones del paper, y se usa para
+calificar la fuerza y la incertidumbre de las afirmaciones de síntesis (\S5.2), considerando el diseño del estudio y el
+acceso a la evidencia. Los hallazgos en conflicto se reportan sea cual sea el nivel de apreciación. Un juicio
+\id{Adequate} no es certificado de corrección factual ni de bajo riesgo de sesgo. Para afirmaciones sobre la ventana, I5
+sigue exigiendo citas a evidencia incluida, y se distingue el resultado reportado de la interpretación propia.
+
+\textbf{Frontera de verificación} (\lin{268}). El estado de trabajo guarda las tres etiquetas, los racionales y los
+localizadores como parte del registro DELTA incluido. G3 comprueba su presencia y consistencia con el estado de acceso, y
+G4 comprueba su uso permitido en la síntesis; ninguna de las dos verifica la verdad científica de los juicios. Un validador
+opcional solo chequea propiedades mecánicas y no puede certificar la corrección de la apreciación. La tabla de papers
+lleva el vector de apreciación y un racional breve (\S7); no existen conteos separados de exclusión por calidad.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig06-delta-eta}
+\caption{Relación entre el registro DELTA y la apreciación E--T--A. La apreciación consume solo E, T y A y no puede
+retroalimentar la elegibilidad.}
+\label{fig:delta}
+\end{figure}
+
+\subsection{SI-01: evaluación semántica opcional de afirmación y evidencia}
+
+\textbf{Propósito y frontera} (\lin{272}). Cuando hay un evaluador capaz y un registro de fuentes disponible, SI-01 evalúa
+si la \emph{interpretación} de una cita textual sostiene un campo DELTA propuesto u otra afirmación sustantiva. La
+coincidencia exacta de span establece procedencia; \textbf{no} establece implicación lógica ni corrección científica. SI-01
+es soporte de ejecución opcional, \textbf{no} una fase adicional, ni una condición de elegibilidad, ni un umbral de
+calidad, ni un revisor independiente. El alcance aprobado, I1--I6, las decisiones de inclusión y los requisitos G0--G5 no
+cambian cuando SI-01 no está disponible.
+
+\textbf{Contrato de entrada} (\lin{274}). Toda evaluación debe referenciar un documento fuente almacenado, un hash inmutable
+del contenido, el ID del estudio, el campo, la afirmación propuesta, la cita textual exacta y sus offsets o localizador, el
+estado de accesibilidad y la identidad y versión del evaluador. El evaluador recibe la afirmación, la cita, el contexto
+circundante accesible y el localizador. No debe inventar material no leído, ni rellenar valores \id{Not accessed} con
+conjeturas, ni convertir evidencia de solo resumen en conocimiento de texto completo. Las evaluaciones se guardan separadas
+de las aserciones originales y de las decisiones históricas, y el registro de fuentes se usa solo con contenido realmente
+adquirido o explícitamente suministrado.
+
+\textbf{Estados de soporte} (\lin{276}). Una afirmación propuesta recibe \id{SUPPORTED}, \id{PARTIALLY_SUPPORTED},
+\id{CONTRADICTED}, \id{INSUFFICIENT} o \id{NOT_ASSESSED}, con racional registrado y localizador. \id{PARTIALLY_SUPPORTED}
+exige un reemplazo explícito, más estrecho y anclado en evidencia. Las evaluaciones inconsistentes, obsoletas o en
+conflicto se hacen visibles y bloquean el uso desatendido hasta resolverse; ninguna se descarta en silencio.
+\id{NOT_ASSESSED} e \id{INSUFFICIENT} nunca autorizan aserciones sustantivas positivas.
+
+\textbf{Aceptación} (\lin{278}). En una vía etiquetada específicamente \id{MODEL_ASSESSED}, solo las afirmaciones
+\id{SUPPORTED} y las \id{PARTIALLY_SUPPORTED} aceptadas y debidamente calificadas pueden alimentar DELTA y la síntesis.
+Las \id{CONTRADICTED} se rechazan o se reformulan; las insuficientes y no evaluadas quedan sin resolver. Un registro DELTA
+completo sigue obedeciendo la semántica de ausencia de \S5.1 y las restricciones de acceso. La vía humana explícita
+\id{REVIEWED} es separada: una evaluación del modelo no puede fijar estado de revisión humana ni de verificación
+independiente. Ni las afirmaciones aceptadas por el modelo ni un registro SI-01 completo elevan mecánicamente
+\id{completion_status}, la validez científica de G3--G5, \id{source_claim_check} a chequeo independiente, ni
+\id{scientific_interpretation_check} a revisión independiente.
+
+\textbf{Dos nociones distintas de contradicción} (\lin{280}). Una cosa es que el evaluador marque una afirmación propuesta
+como \id{CONTRADICTED} frente a su cita textual, y otra, independiente, que distintos pasajes o distintos estudios incluidos
+reporten hallazgos contradictorios entre sí. En el segundo caso se conservan ambos hallazgos documentados y se califica la
+narrativa: contrastar contra una sola cita de apoyo no basta para una síntesis entre estudios. Antes de usar cualquier
+evaluación se comparan los hashes de afirmación y documento con el registro actual; todo cambio invalida el uso hasta la
+reevaluación. Las afirmaciones sin contexto obtenible quedan restringidas a lo que se accedió.
+
+\textbf{Verificación y alternativas} (\lin{282}). Se registra \id{semantic_assessment: not_run | model_assessed |
+human_assessed}, por separado de \id{structural_verification}, \id{source_claim_check} y
+\id{scientific_interpretation_check}. Sin evaluador disponible se ejecuta el procedimiento manual anclado en evidencia ya
+existente o se marcan los juicios como no evaluados; nunca se tratan coincidencias exactas de cita como aprobaciones
+semánticas. Las afirmaciones científicas críticas para publicación siguen sujetas a chequeo experto independiente cuando
+esté disponible.
+
+\subsection{Síntesis}
+
+El árbol taxonómico (\S5.3) es el mapa de la síntesis. A partir del árbol y de los registros DELTA se identifican
+(\lin{286}--\lin{291}): tendencias a lo largo de la ventana, declarando la base de cada una; hallazgos contradictorios,
+presentando ambos lados; la fuerza de la evidencia bajo cada nodo, usando las anotaciones de diseño de evidencia y la
+apreciación E--T--A de \S5.1.1, sin equiparar evidencia solo de simulación con calidad intrínsecamente pobre --- los papers
+no dibujados en el árbol exigen apreciación a nivel de tabla, no ser tratados como débiles ---; y brechas de evidencia,
+calificadas según hasta dónde llegó la búsqueda.
+
+Los conteos crudos de publicaciones no son evidencia de importancia ni de efectividad. Las afirmaciones sobre trabajos
+influyentes exigen una fuente de datos de citas declarada en el protocolo. La diversidad metodológica es una observación,
+no un criterio de aprobado o suspendido (\lin{293}).
+
+\subsection{Árbol taxonómico}
+
+El árbol es la vista taxonómica principal y ordena los campos \textbf{L} y \textbf{T} de los registros DELTA en una
+jerarquía de cuatro niveles (\lin{297}--\lin{304}):
+
+{\small
+\begin{longtable}{@{}P{0.12\linewidth}P{0.295\linewidth}P{0.505\linewidth}@{}}
+\toprule
+Nivel & Contenido & Regla\\
+\midrule
+\endhead
+\midrule
+0 Raíz & El tópico de la revisión & Tomado de la pregunta aprobada.\\
+1 Rama & Un nodo por subtópico del alcance & Exactamente los subtópicos aprobados, en el orden del usuario (I1).\\
+2 Categoría & Una familia funcional de métodos (por ejemplo \emph{métodos de detección}, \emph{modelado estocástico de
+ocupación}, \emph{plataformas y entornos de ejecución}) & Nombrada por función; las hermanas no se solapan; derivada de la
+evidencia y de las familias aprobadas, o solo de la evidencia cuando no se aprobó ninguna (\S3). Nunca se inventa para
+rellenar.\\
+3 Hoja & Una técnica, modelo o artefacto concreto & Lleva $\geq 1$ cita o un marcador; el calificador opcional entre
+paréntesis tiene como máximo 8 palabras y debe estar sostenido por una fuente citada.\\
+\bottomrule
+\end{longtable}
+}
+
+\textbf{Tiers de cita.} Toda cita del árbol lleva exactamente una etiqueta (\lin{306}--\lin{313}):
+
+{\small
+\begin{longtable}{@{}P{0.09\linewidth}P{0.125\linewidth}P{0.705\linewidth}@{}}
+\toprule
+Etiqueta & Tier & Regla de admisión\\
+\midrule
+\endhead
+\midrule
+\texttt{[E]} & Evidencia & Paper incluido (\S4.4). Es el único tier que sostiene afirmaciones sobre la ventana.\\
+\texttt{[A]} & Ancla & Trabajo fundacional o seminal, normalmente fuera de la ventana, que define la hoja. Se halla por
+cita hacia atrás desde papers incluidos o revisiones panorámicas (surveys) del conjunto, o por búsqueda dirigida de un trabajo nombrado; se
+verifica (\S4.3) y hay como máximo \id{anchors_per_leaf} por hoja.\\
+\texttt{[X]} & Adyacente & Trabajo verificado que cae fuera de las familias de métodos aprobadas (o, sin familias, fuera de
+los subtópicos) o fuera de la elegibilidad, mostrado solo en modo \id{landscape} para situar el alcance en contexto. Viene
+solo de registros excluidos en texto completo (\S4.4), de listas de referencias de papers incluidos y de revisiones panorámicas (surveys) del
+conjunto, o de búsqueda dirigida de un trabajo nombrado; no se corre una búsqueda separada para él (I1). Hay como máximo
+\id{context_per_branch} por rama de nivel 1. Su nombre de categoría debe explicitar la adyacencia. Un trabajo cubierto por
+una exclusión declarada puede ser \texttt{[X]} solo si esa exclusión está marcada \id{context}; su categoría se nombra
+entonces \texttt{<topic> (excluded: context only)}.\\
+\texttt{[G]} & Literatura gris & Material técnico de proveedor, agencia u otro origen no académico que no fue admitido como
+paper incluido. Se verifica (\S4.3). Puede acompañar a \texttt{[A]} o \texttt{[X]} pero nunca cuenta como \texttt{[E]}.\\
+\bottomrule
+\end{longtable}
+}
+
+\textbf{Precedencia} (\lin{315}): un paper incluido es siempre \texttt{[E]}, sea lo que sea además (trabajo seminal,
+informe técnico, documento de proveedor o agencia). \texttt{[A]}, \texttt{[X]} y \texttt{[G]} se aplican solo a trabajos
+que no fueron incluidos. \textbf{Retracción} (\lin{317}): un trabajo registrado \id{retracted} (\S4.3) no es admisible en
+ningún tier, incluido \texttt{[X]} por registros excluidos por retracción. \textbf{Exclusiones ocultas} (\lin{319}): ningún
+trabajo cubierto por una exclusión \id{hide} aparece en ningún tier, ni en la narrativa, ni en la tabla de papers, ni en el
+BibTeX; la exclusión misma sí se lista en la sección Protocolo.
+
+\textbf{Modos} (\lin{321}--\lin{324}): \id{evidence} conserva solo citas \texttt{[E]} y marcadores; \id{landscape} añade
+\texttt{[A]}, \texttt{[X]} y \texttt{[G]}.
+
+\textbf{Marcadores} (\lin{326}--\lin{332}). En ambos modos, una categoría u hoja sin cita \texttt{[E]} termina con
+exactamente un marcador, elegido en este orden: (1) \marker{eligible evidence not selected (cap)}, cuando tenía registros
+elegibles y ninguno se seleccionó bajo un \id{max_papers} vinculante (\S4.4); (2) \marker{not assessed (incomplete
+coverage)}, cuando su rama de nivel 1 tiene alguna celda de cobertura o parada de subtópico registrada como incompleta
+(\S3.1, G1; \S4.2); (3) en otro caso, el marcador de brecha, \marker{no included evidence (bounded search)}. Los marcadores
+hacen visibles las brechas en el propio árbol. El marcador de brecha solo afirma que nada se incluyó; los motivos
+(exclusiones por elegibilidad, registros no resueltos y selección por tope) se registran en el estado de trabajo, no en la
+salida.
+
+\textbf{Anotación de diseño de evidencia} (\lin{334}). Cada cita \texttt{[E]} va seguida del campo E de su registro DELTA,
+entre llaves: \texttt{\{analytic\}}, \texttt{\{sim\}}, \texttt{\{testbed\}}, \texttt{\{field\}} o \texttt{\{mixed\}}.
+Cuando el campo E tiene varios valores, se unen con \texttt{+}, por ejemplo \texttt{\{sim+testbed\}}. Se usa
+\texttt{\{mixed\}} solo cuando el paper no separa sus diseños de validación. Un paper cuyo campo E sea \id{Not reported},
+\id{Not accessed} o \id{Not applicable} (por ejemplo una encuesta) no se dibuja como hoja y no lleva anotación, de modo que
+el árbol nunca muestra \texttt{\{unknown\}} ni \texttt{\{n/a\}}; esos papers se listan en la nota de no dibujados y la tabla
+de papers lleva la distinción. Los demás tiers no llevan anotación.
+
+\textbf{Renderizado} (\lin{336}). El árbol se renderiza como texto con caracteres de dibujo de cajas dentro de un bloque de
+código \texttt{text}. Las citas dentro del árbol usan la forma corta \texttt{[Author Year]} seguida de la etiqueta de tier,
+y toda forma corta mapea a una clave BibTeX. Un paper puede aparecer bajo más de una hoja. Bajo el bloque se añade una nota
+de una línea con el mapeo de sinónimos (\S5.1) y, después, una nota de no dibujados que lista, por forma corta y agrupados
+por motivo (no aplica; no reportado o no accedido), todos los papers incluidos que no se dibujan. Una hoja o categoría cuyos
+papers incluidos son todos no dibujados se omite del árbol, y una rama que queda sin categoría dibujada termina con
+\marker{included studies not drawn (see note)}; una categoría sin registro incluido conserva su marcador.
+
+El bloque siguiente reproduce el ejemplo de renderizado de la fuente (\lin{338}--\lin{353}) con su estructura exacta:
+
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={}]
+<Review topic>
+├── <Subtopic 1>
+│   ├── <Category>
+│   │   ├── <Technique> (<qualifier>) [Author 2024][E]{field}
+│   │   ├── <Technique> [Author 2023][E]{sim+testbed}
+│   │   ├── <Technique> [Author 2022][E]{testbed}
+│   │   └── <Technique> [Author 2009][A]  — no included evidence (bounded search)
+│   ├── <Adjacent category: context>  — no included evidence (bounded search)
+│   │   └── <Technique> [Author 2005][X]  — no included evidence (bounded search)
+│   └── <Topic> (excluded: context only)  — no included evidence (bounded search)
+│       └── <Technique> [Author 2017][X]  — no included evidence (bounded search)
+└── <Subtopic 2>
+    └── <Category>  — no included evidence (bounded search)
+        └── <Technique> [Vendor][G]  — no included evidence (bounded search)
+\end{Verbatim}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig05-arbol}
+\caption{Anatomía del árbol: niveles con sus reglas, tiers con sus límites y prioridad fija de marcadores. Los incluidos
+no dibujados se enumeran en la nota de no dibujados y permanecen en la tabla de papers y en la narrativa; no se presentan
+como ausencia de evidencia.}
+\label{fig:arbol}
+\end{figure}
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+un único registro DELTA por paper incluido y campos D, E, L, T, A & \S5.1, \lin{238}--\lin{248} & Fig.~\ref{fig:delta}\\
+semántica de \id{Not reported}, \id{Not accessed} y \id{Not applicable}; mapeo de sinónimos & \S5.1, \lin{250} & ---\\
+apreciación obligatoria, posterior a elegibilidad y no excluyente & \S5.1.1, \lin{254} & Fig.~\ref{fig:delta}\\
+dimensiones E, T, A y exclusión de D y L como puntajes & \S5.1.1, \lin{256}--\lin{262} & ---\\
+seis etiquetas por dimensión; ausencia de dato nunca es \id{Inadequate} & \S5.1.1, \lin{264} & ---\\
+sin puntaje agregado ni ranking; vector conservado & \S5.1.1, \lin{266} & ---\\
+G3 y G4 comprueban presencia y uso, no verdad científica & \S5.1.1, \lin{268} & Fig.~\ref{fig:completitud}\\
+SI-01 opcional: contrato de entrada, estados de soporte y aceptación & \S5.1.2, \lin{272}--\lin{278} & ---\\
+contradicción de una afirmación frente a contradicción entre estudios; hashes y obsolescencia & \S5.1.2, \lin{280} & ---\\
+\id{MODEL_ASSESSED} no se convierte en \id{REVIEWED} ni en verificación independiente & \S5.1.2, \lin{278}--\lin{282} & ---\\
+síntesis sobre el árbol: tendencias, contradicciones, fuerza y brechas & \S5.2, \lin{286}--\lin{293} & ---\\
+cuatro niveles del árbol y reglas de cada uno & \S5.3, \lin{297}--\lin{304} & Fig.~\ref{fig:arbol}\\
+cuatro tiers con reglas de admisión y topes por rama u hoja & \S5.3, \lin{306}--\lin{313} & Fig.~\ref{fig:arbol}\\
+precedencia de tiers, retracción y exclusiones ocultas & \S5.3, \lin{315}--\lin{319} & Fig.~\ref{fig:arbol}\\
+marcadores en orden fijo y nota de no dibujados & \S5.3, \lin{326}--\lin{342} & Fig.~\ref{fig:arbol}\\
+anotación de diseño de evidencia y ausencia de \texttt{\{unknown\}} y \texttt{\{n/a\}} & \S5.3, \lin{334} & ---\\
+\\\bottomrule\end{longtable}}

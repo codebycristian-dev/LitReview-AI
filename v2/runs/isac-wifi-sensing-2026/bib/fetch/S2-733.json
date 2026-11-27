@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-733",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tccn.2026.3660764?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:58Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/tccn.2026.3660764",
+  "title": "WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Xingcan",
+   "Li, Chenglin",
+   "Meng, Wei",
+   "Xiao, Wendong"
+  ],
+  "title": "WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion",
+  "year": "2026",
+  "venue": "IEEE Transactions on Cognitive Communications and Networking",
+  "volume": "12",
+  "issue": "",
+  "pages": "6237-6246",
+  "doi": "10.1109/tccn.2026.3660764",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7127395682",
+   "doi": "https://doi.org/10.1109/tccn.2026.3660764",
+   "title": "WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion",
+   "display_name": "WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": null,
+    "first_page": "6237",
+    "last_page": "6246"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Xingcan Chen"
+     },
+     "raw_author_name": "Xingcan Chen"
+    },
+    {
+     "author": {
+      "display_name": "Chenglin Li"
+     },
+     "raw_author_name": "Chenglin Li"
+    },
+    {
+     "author": {
+      "display_name": "Wei Meng"
+     },
+     "raw_author_name": "Wei Meng"
+    },
+    {
+     "author": {
+      "display_name": "Wendong Xiao"
+     },
+     "raw_author_name": "Wendong Xiao"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Cognitive Communications and Networking",
+     "id": "https://openalex.org/S2484188435"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7127395682",
+    "doi": "https://doi.org/10.1109/tccn.2026.3660764"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7127395682",
+  "doi": "https://doi.org/10.1109/tccn.2026.3660764",
+  "title": "WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion",
+  "display_name": "WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": null,
+   "first_page": "6237",
+   "last_page": "6246"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Xingcan Chen"
+    },
+    "raw_author_name": "Xingcan Chen"
+   },
+   {
+    "author": {
+     "display_name": "Chenglin Li"
+    },
+    "raw_author_name": "Chenglin Li"
+   },
+   {
+    "author": {
+     "display_name": "Wei Meng"
+    },
+    "raw_author_name": "Wei Meng"
+   },
+   {
+    "author": {
+     "display_name": "Wendong Xiao"
+    },
+    "raw_author_name": "Wendong Xiao"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Cognitive Communications and Networking",
+    "id": "https://openalex.org/S2484188435"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7127395682",
+   "doi": "https://doi.org/10.1109/tccn.2026.3660764"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+resolution attempt record for S2-061 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE Xplore year=not reported identifier=none on record
+record title: A Survey on Behavior Recognition Using WiFi Channel State Information
+route 1: Crossref bibliographic title search -> ok
+resolved metadata: year=2017 venue=IEEE Communications Magazine doi=10.1109/mcom.2017.1700082 type=journal-article
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=stage1_excluded clause=window access_status=METADATA_ONLY
+decision basis: resolved Crossref year 2017, outside the frozen 2022-2026 window

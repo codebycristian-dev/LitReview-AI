@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-022",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2502.12421?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:12Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.48550/arxiv.2502.12421",
+  "title": "Wi-Chat: Large Language Model Powered Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Haopeng, Zhang,",
+   "Yili, Ren,",
+   "Yuan, Haohan",
+   "Zhang, Jingzhe",
+   "Shen, Yitong"
+  ],
+  "title": "Wi-Chat: Large Language Model Powered Wi-Fi Sensing",
+  "year": "2025",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2502.12421",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4407759365",
+   "doi": "https://doi.org/10.48550/arxiv.2502.12421",
+   "title": "Wi-Chat: Large Language Model Powered Wi-Fi Sensing",
+   "display_name": "Wi-Chat: Large Language Model Powered Wi-Fi Sensing",
+   "publication_year": 2025,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zhang, Haopeng"
+     },
+     "raw_author_name": "Zhang, Haopeng"
+    },
+    {
+     "author": {
+      "display_name": "Ren, Yili"
+     },
+     "raw_author_name": "Ren, Yili"
+    },
+    {
+     "author": {
+      "display_name": "Haohan Yuan"
+     },
+     "raw_author_name": "Yuan, Haohan"
+    },
+    {
+     "author": {
+      "display_name": "Jingzhe Zhang"
+     },
+     "raw_author_name": "Zhang, Jingzhe"
+    },
+    {
+     "author": {
+      "display_name": "Yitong Shen"
+     },
+     "raw_author_name": "Shen, Yitong"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4407759365",
+    "doi": "https://doi.org/10.48550/arxiv.2502.12421"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4407759365",
+  "doi": "https://doi.org/10.48550/arxiv.2502.12421",
+  "title": "Wi-Chat: Large Language Model Powered Wi-Fi Sensing",
+  "display_name": "Wi-Chat: Large Language Model Powered Wi-Fi Sensing",
+  "publication_year": 2025,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zhang, Haopeng"
+    },
+    "raw_author_name": "Zhang, Haopeng"
+   },
+   {
+    "author": {
+     "display_name": "Ren, Yili"
+    },
+    "raw_author_name": "Ren, Yili"
+   },
+   {
+    "author": {
+     "display_name": "Haohan Yuan"
+    },
+    "raw_author_name": "Yuan, Haohan"
+   },
+   {
+    "author": {
+     "display_name": "Jingzhe Zhang"
+    },
+    "raw_author_name": "Zhang, Jingzhe"
+   },
+   {
+    "author": {
+     "display_name": "Yitong Shen"
+    },
+    "raw_author_name": "Shen, Yitong"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4407759365",
+   "doi": "https://doi.org/10.48550/arxiv.2502.12421"
+  }
+ }
+}

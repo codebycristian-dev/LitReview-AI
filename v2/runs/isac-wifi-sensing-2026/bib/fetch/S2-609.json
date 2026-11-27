@@ -1,0 +1,74 @@
+{
+ "study_id": "S2-609",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.22266/ijies2025.0831.48?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:44Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.22266/ijies2025.0831.48",
+  "title": "Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones"
+ },
+ "extracted": {
+  "authors": [],
+  "title": "Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones",
+  "year": "2025",
+  "venue": "International journal of intelligent engineering and systems",
+  "volume": "18",
+  "issue": "7",
+  "pages": "757-775",
+  "doi": "10.22266/ijies2025.0831.48",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4413066570",
+   "doi": "https://doi.org/10.22266/ijies2025.0831.48",
+   "title": "Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones",
+   "display_name": "Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "18",
+    "issue": "7",
+    "first_page": "757",
+    "last_page": "775"
+   },
+   "authorships": [],
+   "primary_location": {
+    "source": {
+     "display_name": "International journal of intelligent engineering and systems",
+     "id": "https://openalex.org/S2764379787"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4413066570",
+    "doi": "https://doi.org/10.22266/ijies2025.0831.48"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4413066570",
+  "doi": "https://doi.org/10.22266/ijies2025.0831.48",
+  "title": "Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones",
+  "display_name": "Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "18",
+   "issue": "7",
+   "first_page": "757",
+   "last_page": "775"
+  },
+  "authorships": [],
+  "primary_location": {
+   "source": {
+    "display_name": "International journal of intelligent engineering and systems",
+    "id": "https://openalex.org/S2764379787"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413066570",
+   "doi": "https://doi.org/10.22266/ijies2025.0831.48"
+  }
+ }
+}

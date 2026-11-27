@@ -1,0 +1,92 @@
+file	study_id	doi	routed_publisher	evidence
+S0002.pdf	S0002	https://doi.org/10.1109/ojcoms.2022.3222537	IEEE Open Journal of the Communications Society	fetch failed: HTTP 404
+S0007.pdf	S0007	https://doi.org/10.1016/j.prime.2024.100508	e-Prime - Advances in Electrical Engineering Electronics and Energy	OpenAlex records no open-access copy
+S0008.pdf	S0008	https://doi.org/10.3390/ijerph20126085	International Journal of Environmental Research and Public Health	fetch failed: HTTP 403
+S0009.pdf	S0009	https://doi.org/10.1145/3551661.3561361		fetch failed: HTTP 403
+S0010.pdf	S0010	https://doi.org/10.3390/electronics12245003	Electronics	fetch failed: HTTP 403
+S0011.pdf	S0011	https://doi.org/10.1016/j.inffus.2023.102106	Nottingham Trent University's Institutional Repository (Nottingham Trent Repository)	fetch failed: HTTP 403
+S0025.pdf	S0025	https://doi.org/10.3390/electronics11172670	Electronics	fetch failed: HTTP 403
+S0029.pdf	S0029	https://doi.org/10.1088/1757-899x/1254/1/012009	IOP Conference Series Materials Science and Engineering	no OpenAlex record by id or DOI; status unchecked
+S0031.pdf	S0031	https://doi.org/10.3390/s25092920	Sensors	OpenAlex records no open-access copy
+S0034.pdf	S0034	https://doi.org/10.12688/openreseurope.18285.2	Open Research Europe	OpenAlex records no open-access copy
+S0039.pdf	S0039	https://doi.org/10.1088/1757-899x/1254/1/012014	IOP Conference Series Materials Science and Engineering	no OpenAlex record by id or DOI; status unchecked
+S0048.pdf	S0048	https://doi.org/10.3390/app15137302	Applied Sciences	fetch failed: HTTP 403
+S0059.pdf	S0059	https://doi.org/10.1109/ojcoms.2022.3200423	IEEE Open Journal of the Communications Society	fetch failed: HTTP 404
+S0071.pdf	S0071	https://doi.org/10.20944/preprints202503.1714.v2	Preprints.org	fetch failed: HTTP 403
+S0074.pdf	S0074	https://doi.org/10.3390/app15126602	Applied Sciences	fetch failed: HTTP 403
+S0083.pdf	S0083	https://doi.org/10.3390/app15137471	Applied Sciences	fetch failed: HTTP 403
+S0087.pdf	S0087	https://doi.org/10.1109/ojcoms.2023.3260991	IEEE Open Journal of the Communications Society	fetch failed: HTTP 404
+S0090.pdf	S0090	https://doi.org/10.3390/electronics15091941	Electronics	fetch failed: HTTP 403
+S0101.pdf	S0101	ieee:9465022	ieee	no OpenAlex record by id or DOI; status unchecked
+S0102.pdf	S0102	ieee:8724739	ieee	no OpenAlex record by id or DOI; status unchecked
+S0103.pdf	S0103	ieee:9769373	ieee	no OpenAlex record by id or DOI; status unchecked
+S0104.pdf	S0104	ieee:10129117	ieee	no OpenAlex record by id or DOI; status unchecked
+S0105.pdf	S0105	ieee:9102269	ieee	no OpenAlex record by id or DOI; status unchecked
+S0106.pdf	S0106	ieee:9682753	ieee	no OpenAlex record by id or DOI; status unchecked
+S0107.pdf	S0107	ieee:9785441	ieee	no OpenAlex record by id or DOI; status unchecked
+S0110.pdf	S0110	mdpi:1424-8220/23/6/3312	mdpi	fetch failed: HTTP 403
+S0113.pdf	S0113	mdpi:1424-8220/26/2/533	mdpi	fetch failed: HTTP 403
+S0114.pdf	S0114	mdpi:1424-8220/24/23/7849	mdpi	fetch failed: HTTP 403
+S0115.pdf	S0115	mdpi:1424-8220/22/5/1715	mdpi	fetch failed: HTTP 403
+S0117.pdf	S0117	frontiers:fpubh.2021.777798	frontiers	no derivable URL: title search matched W3216131579 without an open pdf
+S0125.pdf	S0125	itu:R-REP-SM.2452-1-2022	itu	no derivable URL: openalex title search returned no record
+S0126.pdf	S0126	itu:R-REP-SM.2452-2019	itu	no derivable URL: openalex title search returned no record
+S0131.pdf	S0131	etsi:eg_202_373	etsi	no derivable URL: openalex title search returned no record
+S0133.pdf	S0133	etsi:tr_101_870	etsi	no derivable URL: openalex title search returned no record
+S0157.pdf	S0157	10.1109/tim.2023.3335523	10.1109/tim.2023.3335523	no OpenAlex record by id or DOI; status unchecked
+S0159.pdf	S0159	10.3390/microwave2040015	10.3390/microwave2040015	no OpenAlex record by id or DOI; status unchecked
+S0160.pdf	S0160	10.1590/2179-10742023v22i3274047	10.1590/2179-10742023v22i3274047	no OpenAlex record by id or DOI; status unchecked
+S0161.pdf	S0161	10.35445/alishlah.v14i2.1459	10.35445/alishlah.v14i2.1459	no OpenAlex record by id or DOI; status unchecked
+S0163.pdf	S0163	10.2528/pierl21111106	10.2528/pierl21111106	no OpenAlex record by id or DOI; status unchecked
+S0165.pdf	S0165	10.1109/access.2025.3611877	10.1109/access.2025.3611877	no OpenAlex record by id or DOI; status unchecked
+S0166.pdf	S0166	10.68302/std2026.vol1.156	10.68302/std2026.vol1.156	no OpenAlex record by id or DOI; status unchecked
+S0167.pdf	S0167	10.2478/kbo-2024-0099	10.2478/kbo-2024-0099	no OpenAlex record by id or DOI; status unchecked
+S0168.pdf	S0168	10.1002/ecj.70015	10.1002/ecj.70015	no OpenAlex record by id or DOI; status unchecked
+S0174.pdf	S0174	10.3390/electronics12132920	10.3390/electronics12132920	no OpenAlex record by id or DOI; status unchecked
+S0175.pdf	S0175	10.1590/2179-10742021v20i4254767	10.1590/2179-10742021v20i4254767	no OpenAlex record by id or DOI; status unchecked
+S0245.pdf	S0245	https://doi.org/10.3390/app142311161	Applied Sciences	fetch failed: HTTP 403
+S0248.pdf	S0248	https://doi.org/10.3390/s25051301	Sensors	fetch failed: HTTP 403
+S0250.pdf	S0250	https://doi.org/10.3390/s24113561	Sensors	fetch failed: HTTP 403
+S0251.pdf	S0251	https://doi.org/10.3390/app16031418	Applied Sciences	fetch failed: HTTP 403
+S0252.pdf	S0252	https://doi.org/10.1002/bem.70020	Bioelectromagnetics	fetch failed: HTTP 403
+S0254.pdf	S0254	https://doi.org/10.20944/preprints202401.2045.v1	Preprints.org	fetch failed: HTTP 403
+S0256.pdf	S0256	https://doi.org/10.1109/tmlcn.2026.3714431	IEEE Transactions on Machine Learning in Communications and Networking	OpenAlex records no open-access copy
+S0260.pdf	S0260	https://doi.org/10.3390/app131910621	Applied Sciences	fetch failed: HTTP 403
+S0261.pdf	S0261	https://doi.org/10.3390/electronics14234766	Electronics	fetch failed: HTTP 403
+S0275.pdf	S0275	10.1016/j.envres.2022.113577	10.1016/j.envres.2022.113577	no OpenAlex record by id or DOI; status unchecked
+S0277.pdf	S0277	10.15199/48.2025.12.16	10.15199/48.2025.12.16	no OpenAlex record by id or DOI; status unchecked
+S0278.pdf	S0278	10.7759/cureus.117957	10.7759/cureus.117957	no OpenAlex record by id or DOI; status unchecked
+S0279.pdf	S0279	10.1016/j.envres.2026.125886	10.1016/j.envres.2026.125886	no OpenAlex record by id or DOI; status unchecked
+S0280.pdf	S0280	10.1088/1742-6596/1248/1/012075	10.1088/1742-6596/1248/1/012075	no OpenAlex record by id or DOI; status unchecked
+S0281.pdf	S0281	10.1109/access.2025.3555388	10.1109/access.2025.3555388	no OpenAlex record by id or DOI; status unchecked
+S0282.pdf	S0282	10.1002/bem.70030	10.1002/bem.70030	no OpenAlex record by id or DOI; status unchecked
+S0293.pdf	S0293	10.1109/access.2020.3033800	10.1109/access.2020.3033800	no OpenAlex record by id or DOI; status unchecked
+S0296.pdf	S0296	arxiv:2605.03207	arxiv	no derivable URL: openalex title search returned no record
+S0316.pdf	S0316	ieee:9769645	ieee	no OpenAlex record by id or DOI; status unchecked
+S0317.pdf	S0317	ieee:11527354	ieee	no OpenAlex record by id or DOI; status unchecked
+S0318.pdf	S0318	ieee:10135100	ieee	no OpenAlex record by id or DOI; status unchecked
+S0319.pdf	S0319	ieee:9580794	ieee	no OpenAlex record by id or DOI; status unchecked
+S0320.pdf	S0320	mdpi:1660-4601/17/15/5339	mdpi	fetch failed: HTTP 403
+S0321.pdf	S0321	mdpi:1660-4601/17/6/1898	mdpi	fetch failed: HTTP 403
+S0322.pdf	S0322	mdpi:1424-8220/25/5/1301	mdpi	fetch failed: HTTP 403
+S0325.pdf	S0325	itu:T-REC-K.113-2025	itu	no derivable URL: openalex title search returned no record
+S0326.pdf	S0326	itu:T-REC-K.61-2025	itu	no derivable URL: openalex title search returned no record
+S0327.pdf	S0327	itu:T-REC-K.156-2024	itu	no derivable URL: openalex title search returned no record
+S0333.pdf	S0333	https://doi.org/10.37745/ejcsit.2013/vol12n24164	European Journal of Computer Science and Information Technology	OpenAlex records no open-access copy
+S0335.pdf	S0335	https://doi.org/10.1109/lawp.2025.3583189		OpenAlex records no open-access copy
+S0336.pdf	S0336	https://doi.org/10.3390/computers14090373	Computers	fetch failed: HTTP 403
+S0337.pdf	S0337	https://doi.org/10.1109/access.2025.3566641	IEEE Access	OpenAlex records no open-access copy
+S0338.pdf	S0338	https://doi.org/10.1007/s10825-026-02632-2		OpenAlex records no open-access copy
+S0340.pdf	S0340	https://doi.org/10.1109/access.2023.3265723	IEEE Access	fetch failed: HTTP 404
+S0343.pdf	S0343	https://doi.org/10.1109/access.2024.3398992	IEEE Access	OpenAlex records no open-access copy
+S0344.pdf	S0344	https://doi.org/10.23919/ursigass49373.2020.9232237		OpenAlex records no open-access copy
+S0345.pdf	S0345	https://doi.org/10.23919/eucap63536.2025.10999319		OpenAlex records no open-access copy
+S0347.pdf	S0347	https://doi.org/10.1007/s11517-020-02198-6		OpenAlex records no open-access copy
+S0348.pdf	S0348	https://doi.org/10.1109/jiot.2024.3394041		OpenAlex records no open-access copy
+S0349.pdf	S0349	https://doi.org/10.1109/access.2025.3583944	IEEE Access	OpenAlex records no open-access copy
+S0353.pdf	S0353	https://doi.org/10.1109/access.2025.3564650	IEEE Access	OpenAlex records no open-access copy
+S0361.pdf	S0361	https://doi.org/10.21956/openreseurope.21367.r52577	Open Research Europe	OpenAlex records no open-access copy
+S0363.pdf	S0363	https://doi.org/10.1109/comcas52219.2021.9629063	cr	OpenAlex records no open-access copy
+S0365.pdf	S0365	https://doi.org/10.1109/emceurope51680.2022.9901294	cr	OpenAlex records no open-access copy
+S0371.pdf	S0371	https://doi.org/10.1109/mipro65660.2025.11131722	cr	OpenAlex records no open-access copy
+S0375.pdf	S0375	https://doi.org/10.1109/piers-spring46901.2019.9017397	cr	OpenAlex records no open-access copy

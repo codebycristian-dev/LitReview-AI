@@ -1,0 +1,41 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2013	Pilot: Passive Device-Free Indoor Localization Using Channel State Information	10.1109/icdcs.2013.49	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	yes	stage1_excluded	window	backward
+2015	Understanding and Modeling of WiFi Signal Based Human Activity Recognition	10.1145/2789168.2790093	yes	stage1_excluded	window	backward
+2012	CSI-Based Indoor Localization	10.1109/tpds.2012.214	yes	stage1_excluded	window	backward
+2013	See through walls with WiFi!	10.1145/2486001.2486039	yes	stage1_excluded	window	backward
+2013	From RSSI to CSI: Indoor localization via channel response	10.1145/2543581.2543592	no	duplicate_hit	dup_of=S2-104	backward
+2015	DeepFi: Deep learning for indoor fingerprinting using channel state information	10.1109/wcnc.2015.7127718	yes	stage1_excluded	window	backward
+2016	Device-Free Radio Vision for Assisted Living: Leveraging wireless channel quality information for human sensing	10.1109/msp.2015.2496324	yes	stage1_excluded	window	backward
+2016	RT-Fall: A Real-Time and Contactless Fall Detection System with Commodity WiFi Devices	10.1109/tmc.2016.2557795	yes	stage1_excluded	window	backward
+2016	Smokey: Ubiquitous smoking detection with commercial WiFi infrastructures	10.1109/infocom.2016.7524399	yes	stage1_excluded	window	backward
+2016	WiDir: walking direction estimation using wireless signals	10.1145/2971648.2971658	yes	stage1_excluded	window	backward
+2016	WiFinger: talk to your smart devices with finger-grained gesture	10.1145/2971648.2971738	yes	stage1_excluded	window	backward
+2017	Device-Free Human Activity Recognition Using Commercial WiFi Devices	10.1109/jsac.2017.2679658	yes	stage1_excluded	window	backward
+2017	Position and Orientation Agnostic Gesture Recognition Using WiFi	10.1145/3081333.3081340	yes	stage1_excluded	window	backward
+2017	Device-Free WiFi Human Sensing: From Pattern-Based to Model-Based Approaches	10.1109/mcom.2017.1700143	yes	stage1_excluded	window	backward
+2017	Wi-Fi Radar: Recognizing Human Behavior with Commodity Wi-Fi	10.1109/mcom.2017.1700170	yes	stage1_excluded	window	backward
+2017	A Survey on Behavior Recognition Using WiFi Channel State Information	10.1109/mcom.2017.1700082	no	duplicate_hit	dup_of=S2-061	backward
+2017	Device-Free Presence Detection and Localization With SVM and CSI Fingerprinting	10.1109/jsen.2017.2762428	yes	stage1_excluded	window	backward
+2018	FallDeFi: Ubiquitous Fall Detection using Commodity Wi-Fi Devices	10.1145/3161183	yes	stage1_excluded	window	backward
+2017	FreeCount: Device-Free Crowd Counting with Commodity WiFi	10.1109/glocom.2017.8255034	yes	stage1_excluded	window	backward
+2018	Device-Free Wireless Sensing: Challenges, Opportunities, and Applications	10.1109/mnet.2017.1700133	yes	stage1_excluded	window	backward
+2018	SignFi: Sign Language Recognition Using WiFi	10.1145/3191755	yes	stage1_excluded	window	backward
+2026	DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3	10.23939/ictee2026.01.086	yes	included	all clauses pass (CSI/RSSI-based Wi-Fi ranging)	forward
+2026	Classroom-HAR: A Study on Generalization in Wi-Fi CSI Sensing Using Deep Learning	10.1109/access.2026.3693596	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM	10.1109/main71116.2026.11622374	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing	10.48550/arxiv.2604.16572	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Human Walking Sensing and Pose Estimation in the 6 GHz Band Using Amplitude and Phase CSI	10.48550/arxiv.2606.10048	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition	10.1177/18761364261470009	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments	10.48550/arxiv.2606.07347	no	duplicate_hit	dup_of=S2-025	forward
+2026	A large-scale Wi-Fi channel state information dataset for contactless human speech recognition	10.1016/j.dib.2026.113066	yes	stage1_excluded	publication_type:data-paper	forward
+2026	Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks	10.21203/rs.3.rs-10243613/v1	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Commodity Wi-Fi Sensing for Managed Multi-Access-Point WLANs: A Scopus-Based Systematic Evidence Map and Deployment Synthesis	10.21203/rs.3.rs-9581516/v2	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Inside the Channel: A Stochastic Analysis of the CSI for Wi-Fi Sensing	10.1109/jiot.2026.3725869	no	duplicate_hit	dup_of=S2-021	forward
+2026	Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks	10.18494/sam6415	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition	10.48550/arxiv.2608.31034	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A systematic review of AI powered adaptive smart home security using multimodal sensor fusion edge intelligence and privacy preserving architectures	10.1007/s44163-026-02157-4	yes	stage1_excluded	not_question	forward
+2026	OctoSense: Building a Unified Ecosystem for Open-Source Wireless Sensing	10.48550/arxiv.2610.12405	yes	stage1_excluded	not_question	forward
+2026	LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes	10.3390/s26216674	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	5G Sensing for Human Pose Estimation with PRS-based CSI: An Experimental Demonstration	10.48550/arxiv.2610.37435	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Cross-Environment WiFi CSI Gesture Recognition Using a Domain-Generalized Multi-Scale Attention Residual Network with Robust Feature Learning	10.21203/rs.3.rs-11571996/v1	yes	included	all clauses pass (Wi-Fi sensing subject)	forward

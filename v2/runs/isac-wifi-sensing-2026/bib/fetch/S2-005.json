@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-005",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.26418/elkha.v15i2.70830?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:08Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.26418/elkha.v15i2.70830",
+  "title": "Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey"
+ },
+ "extracted": {
+  "authors": [
+   "Suroso, Dwi Joko",
+   "Adiyatma, Farid Yuli Martin",
+   "Cherntanomwong, Panarat"
+  ],
+  "title": "Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey",
+  "year": "2023",
+  "venue": "ELKHA",
+  "volume": "15",
+  "issue": "2",
+  "pages": "152-152",
+  "doi": "10.26418/elkha.v15i2.70830",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4387881043",
+   "doi": "https://doi.org/10.26418/elkha.v15i2.70830",
+   "title": "Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey",
+   "display_name": "Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey",
+   "publication_year": 2023,
+   "type": "article",
+   "biblio": {
+    "volume": "15",
+    "issue": "2",
+    "first_page": "152",
+    "last_page": "152"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Dwi Joko Suroso"
+     },
+     "raw_author_name": "Dwi Joko Suroso"
+    },
+    {
+     "author": {
+      "display_name": "Farid Yuli Martin Adiyatma"
+     },
+     "raw_author_name": "Farid Yuli Martin Adiyatma"
+    },
+    {
+     "author": {
+      "display_name": "Panarat Cherntanomwong"
+     },
+     "raw_author_name": "Panarat Cherntanomwong"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ELKHA",
+     "id": "https://openalex.org/S4210224787"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4387881043",
+    "doi": "https://doi.org/10.26418/elkha.v15i2.70830"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4387881043",
+  "doi": "https://doi.org/10.26418/elkha.v15i2.70830",
+  "title": "Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey",
+  "display_name": "Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey",
+  "publication_year": 2023,
+  "type": "article",
+  "biblio": {
+   "volume": "15",
+   "issue": "2",
+   "first_page": "152",
+   "last_page": "152"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Dwi Joko Suroso"
+    },
+    "raw_author_name": "Dwi Joko Suroso"
+   },
+   {
+    "author": {
+     "display_name": "Farid Yuli Martin Adiyatma"
+    },
+    "raw_author_name": "Farid Yuli Martin Adiyatma"
+   },
+   {
+    "author": {
+     "display_name": "Panarat Cherntanomwong"
+    },
+    "raw_author_name": "Panarat Cherntanomwong"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ELKHA",
+    "id": "https://openalex.org/S4210224787"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4387881043",
+   "doi": "https://doi.org/10.26418/elkha.v15i2.70830"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+resolution attempt record for S2-105 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE-SA 802.11bf year=not reported identifier=none on record
+record title: IEEE 802.11bf WLAN sensing amendment standards page
+route 1: Crossref bibliographic title search -> failed (best title match 0.32 below 0.90 (IEEE Standard for Local and Metropolitan Area Networks:Overview and Architecture Amendment))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: IEEE-SA 802.11bf standards page; no identifier and no accepted Crossref match, and a standards page carries no abstract
+unresolved_impact: potentially_consequential

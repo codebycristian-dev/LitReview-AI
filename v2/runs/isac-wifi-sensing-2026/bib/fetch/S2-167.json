@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-167",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2604.16572?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:10Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2604.16572",
+  "title": "From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Bayik, Kemal",
+   "Ajayi, Olayinka",
+   "Roggen, Daniel",
+   "Birch, Philip M."
+  ],
+  "title": "From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2604.16572",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7155055515",
+   "doi": "https://doi.org/10.48550/arxiv.2604.16572",
+   "title": "From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing",
+   "display_name": "From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kemal Bayik"
+     },
+     "raw_author_name": "Bayik, Kemal"
+    },
+    {
+     "author": {
+      "display_name": "Olayinka Ajayi"
+     },
+     "raw_author_name": "Ajayi, Olayinka"
+    },
+    {
+     "author": {
+      "display_name": "Daniel Roggen"
+     },
+     "raw_author_name": "Roggen, Daniel"
+    },
+    {
+     "author": {
+      "display_name": "Philip M. Birch"
+     },
+     "raw_author_name": "Birch, Philip"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7155055515",
+    "doi": "https://doi.org/10.48550/arxiv.2604.16572"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7155055515",
+  "doi": "https://doi.org/10.48550/arxiv.2604.16572",
+  "title": "From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing",
+  "display_name": "From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Kemal Bayik"
+    },
+    "raw_author_name": "Bayik, Kemal"
+   },
+   {
+    "author": {
+     "display_name": "Olayinka Ajayi"
+    },
+    "raw_author_name": "Ajayi, Olayinka"
+   },
+   {
+    "author": {
+     "display_name": "Daniel Roggen"
+    },
+    "raw_author_name": "Roggen, Daniel"
+   },
+   {
+    "author": {
+     "display_name": "Philip M. Birch"
+    },
+    "raw_author_name": "Birch, Philip"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7155055515",
+   "doi": "https://doi.org/10.48550/arxiv.2604.16572"
+  }
+ }
+}

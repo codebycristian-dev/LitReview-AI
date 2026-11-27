@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-613",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icmsci67830.2026.11469453?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:45Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/icmsci67830.2026.11469453",
+  "title": "Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Manikandan, S. K.",
+   "Angeline, M. Nisha",
+   "Suganya, V.",
+   "Chandrasekaran, Gokul"
+  ],
+  "title": "Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information",
+  "year": "2026",
+  "venue": "International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI)",
+  "volume": "",
+  "issue": "",
+  "pages": "1225-1232",
+  "doi": "10.1109/icmsci67830.2026.11469453",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7154082778",
+   "doi": "https://doi.org/10.1109/icmsci67830.2026.11469453",
+   "title": "Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information",
+   "display_name": "Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1225",
+    "last_page": "1232"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "S. K. Manikandan"
+     },
+     "raw_author_name": "S K Manikandan"
+    },
+    {
+     "author": {
+      "display_name": "M. Nisha Angeline"
+     },
+     "raw_author_name": "M Nisha Angeline"
+    },
+    {
+     "author": {
+      "display_name": "V. Suganya"
+     },
+     "raw_author_name": "V Suganya"
+    },
+    {
+     "author": {
+      "display_name": "Gokul Chandrasekaran"
+     },
+     "raw_author_name": "Gokul Chandrasekaran"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI)",
+     "id": "https://openalex.org/S7407096098"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7154082778",
+    "doi": "https://doi.org/10.1109/icmsci67830.2026.11469453"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7154082778",
+  "doi": "https://doi.org/10.1109/icmsci67830.2026.11469453",
+  "title": "Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information",
+  "display_name": "Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1225",
+   "last_page": "1232"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "S. K. Manikandan"
+    },
+    "raw_author_name": "S K Manikandan"
+   },
+   {
+    "author": {
+     "display_name": "M. Nisha Angeline"
+    },
+    "raw_author_name": "M Nisha Angeline"
+   },
+   {
+    "author": {
+     "display_name": "V. Suganya"
+    },
+    "raw_author_name": "V Suganya"
+   },
+   {
+    "author": {
+     "display_name": "Gokul Chandrasekaran"
+    },
+    "raw_author_name": "Gokul Chandrasekaran"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI)",
+    "id": "https://openalex.org/S7407096098"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7154082778",
+   "doi": "https://doi.org/10.1109/icmsci67830.2026.11469453"
+  }
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "study_id": "S1-098",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Parameter+Estimation+Using+MUSIC+for+Joint+Sensing+and+Communication+System&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:02Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "",
+  "title": "Parameter Estimation Using MUSIC for Joint Sensing and Communication System"
+ },
+ "extracted": {
+  "authors": [
+   "Tharaniya, R.",
+   "Ananthi, G."
+  ],
+  "title": "Parameter Estimation Using Multiple Signal Classification Algorithm for Joint Sensing and Communication System",
+  "year": "2025",
+  "venue": "International Journal of Communication Systems",
+  "volume": "39",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1002/dac.70315",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.80",
+  "raw": {
+   "DOI": "10.1002/dac.70315",
+   "title": [
+    "Parameter Estimation Using Multiple Signal Classification Algorithm for Joint Sensing and Communication System"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0008-4055-1348",
+     "authenticated-orcid": false,
+     "given": "R.",
+     "family": "Tharaniya",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Electronics &amp; Communication Engineering Thiagarajar College of Engineering  Madurai India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "G.",
+     "family": "Ananthi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronics &amp; Communication Engineering Thiagarajar College of Engineering  Madurai India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      3
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      10
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Communication Systems"
+   ],
+   "event": null,
+   "volume": "39",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Parameter Estimation Using MUSIC for Joint Sensing and Communication System",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1002/dac.70315",
+   "title": [
+    "Parameter Estimation Using Multiple Signal Classification Algorithm for Joint Sensing and Communication System"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0008-4055-1348",
+     "authenticated-orcid": false,
+     "given": "R.",
+     "family": "Tharaniya",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Electronics &amp; Communication Engineering Thiagarajar College of Engineering  Madurai India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "G.",
+     "family": "Ananthi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronics &amp; Communication Engineering Thiagarajar College of Engineering  Madurai India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      3
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      10
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Communication Systems"
+   ],
+   "event": null,
+   "volume": "39",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.805,
+  "candidates": [
+   {
+    "DOI": "10.1002/dac.70449",
+    "title": [
+     "Correction to “Parameter Estimation Using Multiple Signal Classification Algorithm for Joint Sensing and Communication System”"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       6
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1002/dac.70315",
+    "title": [
+     "Parameter Estimation Using Multiple Signal Classification Algorithm for Joint Sensing and Communication System"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       3
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/icc51166.2024.10622551",
+    "title": [
+     "Joint Parameter Estimation and Signal Detection for Integrated Sensing and Backscatter Communication"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       9
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/icc59461.2026.11587801",
+    "title": [
+     "Jamming Elimination and Parameter Estimation for Integrated Sensing and Communication System"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       24
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1002/9781119982944.ch3",
+    "title": [
+     "Efficient Parameter Estimation"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       11,
+       18
+      ]
+     ]
+    },
+    "type": "other"
+   }
+  ]
+ }
+}

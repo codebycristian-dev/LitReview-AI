@@ -1,0 +1,47 @@
+\section{Límites de fidelidad y puntos no especificados}\label{ap:limites}
+
+\subsection*{Qué no es este documento}
+
+No es una ejecución, ni una plantilla de estado, ni un esquema de datos, ni un motor, ni una asignación de roles. No fija
+plazos ni fechas de corrida, no declara protocolo aprobado y no reporta búsquedas, estudios ni verificación científica. Su
+función es explicar, con trazabilidad al snapshot, el flujo que la fuente define.
+
+\subsection*{Tensiones aparentes que la fuente ya resuelve}
+
+Se listan aquí porque una lectura rápida puede confundirlas con contradicciones; en todos los casos la fuente decide:
+
+\begin{itemize}
+  \item \textbf{Diversidad editorial.} No queda al arbitrio de la corrida: la gobiernan los perfiles de \S3.2 y la regla de
+        \S4.1. En \id{extended} la compuerta se aplica con al menos cinco estudios incluidos salvo exención expresa; en
+        \id{standard} la distribución es un diagnóstico, salvo que el protocolo la haga vinculante (\lin{126}--\lin{129},
+        \lin{147}).
+  \item \textbf{Reparación de un estado inválido.} Es \textbf{una sola vez}, solo recomputando valores o retirando elementos
+        no sostenidos, nunca añadiendo contenido; si persiste, no se entrega contenido de revisión (\lin{97}).
+  \item \textbf{Incierto y excluido.} Son estados distintos: el no resuelto no se cuenta como incluido y no se convierte en
+        exclusión (I2, \lin{30}).
+  \item \textbf{Tope de papers.} No es una exclusión: los elegibles no seleccionados no aparecen en ningún tier y se
+        cuentan en el estado (\lin{201}).
+  \item \textbf{Límite de profundidad de cribado.} \id{no_yield_limit} no prueba ausencia ni satisface la saturación del
+        subtópico (\lin{161}).
+  \item \textbf{\id{PROTOCOL_MET}.} No certifica exhaustividad, corrección de hallazgos ni verificación factual (\lin{97},
+        \lin{382}).
+  \item \textbf{Validador y SI-01.} Ambos son opcionales y ninguno certifica ciencia; el validador solo comprueba
+        propiedades mecánicas (\lin{117}, \lin{272}).
+\end{itemize}
+
+\subsection*{Detalles que la fuente no especifica}
+
+En los siguientes puntos la fuente no fija una regla. Este documento no la inventa: quien ejecute el flujo debe decidirlos
+dentro de sus propias herramientas y, si afectan al protocolo, someterlos a aprobación bajo \S4.5.
+
+\begin{itemize}
+  \item La unidad de \id{section_char_cap} (por ejemplo, si cuenta espacios) no se define (\lin{53}, \lin{367}).
+  \item No se precisa si la misma cadena de consulta ejecutada en dos fuentes distintas cuenta como una o como dos consultas
+        distintas frente al \id{query_budget}, que se define por subtópico ``en todas las fuentes'' (\lin{159}).
+  \item El tamaño de la ``muestra pequeña y diversa'' de calibración del cribado no se fija numéricamente (\lin{189}); solo
+        se prohíbe usar un umbral numérico arbitrario de acuerdo.
+  \item El formato del bloque estructurado cuando el estado vive en la conversación (\id{state: context}) no se prescribe
+        (\lin{91}).
+  \item Del validador se conserva el nombre histórico \texttt{r44\_validator.py} y la exigencia de que reporte qué
+        chequeos ejecutó; no se fija su versión ni su interfaz de línea de comandos (\lin{18}, \lin{117}).
+\end{itemize}

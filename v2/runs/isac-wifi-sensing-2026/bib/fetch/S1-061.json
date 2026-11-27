@@ -1,0 +1,38 @@
+{
+ "study_id": "S1-061",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2411.15144",
+ "fetched_at": "2026-11-18T16:23:35Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "2411.15144",
+  "title": "Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays"
+ },
+ "extracted": {
+  "authors": [
+   "Chatelier, Baptiste",
+   "Mateos-Ramos, José Miguel",
+   "Corlay, Vincent",
+   "Häger, Christian",
+   "Crussière, Matthieu",
+   "Wymeersch, Henk",
+   "Magoarou, Luc Le"
+  ],
+  "title": "Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2411.15144",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2411.15144v3</id>\n    <title>Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays</title>\n    <updated>2025-03-20T09:20:09Z</updated>\n    <link href=\"https://arxiv.org/abs/2411.15144v3\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2411.15144v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Direction of arrival (DoA) estimation is a common sensing problem in radar, sonar, audio, and wireless communication systems. It has gained renewed importance with the advent of the integrated sensing and communication paradigm. To fully exploit the potential of such sensing systems, it is crucial to take into account potential hardware impairments that can negatively impact the obtained performance. This study introduces a joint DoA estimation and hardware impairment learning scheme following a model-based approach. Specifically, a differentiable version of the multiple signal classification (MUSIC) algorithm is derived, allowing efficient learning of the considered impairments. The proposed approach supports both supervised and unsupervised learning strategies, showcasing its practical potential. Simulation results indicate that the proposed method successfully learns significant inaccuracies in both antenna locations and complex gains. Additionally, the proposed method outperforms the classical MUSIC algorithm in the DoA estimation task.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-11-06T09:14:26Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Baptiste Chatelier</name>\n      <arxiv:affiliation>INSA Rennes, IETR, MERCE-France</arxiv:affiliation>\n    </author>\n    <author>\n      <name>José Miguel Mateos-Ramos</name>\n      <arxiv:affiliation>MERCE-France</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Vincent Corlay</name>\n      <arxiv:affiliation>MERCE-France</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Christian Häger</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Matthieu Crussière</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Henk Wymeersch</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Luc Le Magoarou</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2411.15144v3</id>\n    <title>Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays</title>\n    <updated>2025-03-20T09:20:09Z</updated>\n    <link href=\"https://arxiv.org/abs/2411.15144v3\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2411.15144v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Direction of arrival (DoA) estimation is a common sensing problem in radar, sonar, audio, and wireless communication systems. It has gained renewed importance with the advent of the integrated sensing and communication paradigm. To fully exploit the potential of such sensing systems, it is crucial to take into account potential hardware impairments that can negatively impact the obtained performance. This study introduces a joint DoA estimation and hardware impairment learning scheme following a model-based approach. Specifically, a differentiable version of the multiple signal classification (MUSIC) algorithm is derived, allowing efficient learning of the considered impairments. The proposed approach supports both supervised and unsupervised learning strategies, showcasing its practical potential. Simulation results indicate that the proposed method successfully learns significant inaccuracies in both antenna locations and complex gains. Additionally, the proposed method outperforms the classical MUSIC algorithm in the DoA estimation task.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-11-06T09:14:26Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Baptiste Chatelier</name>\n      <arxiv:affiliation>INSA Rennes, IETR, MERCE-France</arxiv:affiliation>\n    </author>\n    <author>\n      <name>José Miguel Mateos-Ramos</name>\n      <arxiv:affiliation>MERCE-France</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Vincent Corlay</name>\n      <arxiv:affiliation>MERCE-France</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Christian Häger</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Matthieu Crussière</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Henk Wymeersch</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n    <author>\n      <name>Luc Le Magoarou</name>\n      <arxiv:affiliation>INSA Rennes, IETR</arxiv:affiliation>\n    </author>\n  </entry>"
+ }
+}

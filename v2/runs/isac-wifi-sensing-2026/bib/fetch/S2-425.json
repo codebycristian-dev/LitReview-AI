@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-425",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icip51287.2024.10647775?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:30Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/icip51287.2024.10647775",
+  "title": "Through-Wall Imaging Based On WiFi Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Strohmayer, Julian",
+   "Sterzinger, Rafael",
+   "Stippel, Christian",
+   "Kampel, Martin"
+  ],
+  "title": "Through-Wall Imaging Based On WiFi Channel State Information",
+  "year": "2024",
+  "venue": "Proceedings - International Conference on Image Processing",
+  "volume": "",
+  "issue": "",
+  "pages": "4000-4006",
+  "doi": "10.1109/icip51287.2024.10647775",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4402917074",
+   "doi": "https://doi.org/10.1109/icip51287.2024.10647775",
+   "title": "Through-Wall Imaging Based On WiFi Channel State Information",
+   "display_name": "Through-Wall Imaging Based On WiFi Channel State Information",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "4000",
+    "last_page": "4006"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Julian Strohmayer"
+     },
+     "raw_author_name": "Julian Strohmayer"
+    },
+    {
+     "author": {
+      "display_name": "Rafael Sterzinger"
+     },
+     "raw_author_name": "Rafael Sterzinger"
+    },
+    {
+     "author": {
+      "display_name": "Christian Stippel"
+     },
+     "raw_author_name": "Christian Stippel"
+    },
+    {
+     "author": {
+      "display_name": "Martin Kampel"
+     },
+     "raw_author_name": "Martin Kampel"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Proceedings - International Conference on Image Processing",
+     "id": "https://openalex.org/S4210223844"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4402917074",
+    "doi": "https://doi.org/10.1109/icip51287.2024.10647775"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4402917074",
+  "doi": "https://doi.org/10.1109/icip51287.2024.10647775",
+  "title": "Through-Wall Imaging Based On WiFi Channel State Information",
+  "display_name": "Through-Wall Imaging Based On WiFi Channel State Information",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "4000",
+   "last_page": "4006"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Julian Strohmayer"
+    },
+    "raw_author_name": "Julian Strohmayer"
+   },
+   {
+    "author": {
+     "display_name": "Rafael Sterzinger"
+    },
+    "raw_author_name": "Rafael Sterzinger"
+   },
+   {
+    "author": {
+     "display_name": "Christian Stippel"
+    },
+    "raw_author_name": "Christian Stippel"
+   },
+   {
+    "author": {
+     "display_name": "Martin Kampel"
+    },
+    "raw_author_name": "Martin Kampel"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Proceedings - International Conference on Image Processing",
+    "id": "https://openalex.org/S4210223844"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4402917074",
+   "doi": "https://doi.org/10.1109/icip51287.2024.10647775"
+  }
+ }
+}

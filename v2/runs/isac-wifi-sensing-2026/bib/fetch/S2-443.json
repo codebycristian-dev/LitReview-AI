@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-443",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1038/s44459-026-00053-y?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:33Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1038/s44459-026-00053-y",
+  "title": "Rethinking RSSI for WiFi sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Zhili",
+   "Zhang, J Junyi",
+   "Wu, Kai",
+   "Guo, Y. Jay"
+  ],
+  "title": "Rethinking RSSI for WiFi sensing",
+  "year": "2026",
+  "venue": "npj Wireless Technology",
+  "volume": "2",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1038/s44459-026-00053-y",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7167230992",
+   "doi": "https://doi.org/10.1038/s44459-026-00053-y",
+   "title": "Rethinking RSSI for WiFi sensing",
+   "display_name": "Rethinking RSSI for WiFi sensing",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "2",
+    "issue": "1",
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zhili Wang"
+     },
+     "raw_author_name": "Zhongqin Wang"
+    },
+    {
+     "author": {
+      "display_name": "J Junyi Zhang"
+     },
+     "raw_author_name": "J. Andrew Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Kai Wu"
+     },
+     "raw_author_name": "Kai Wu"
+    },
+    {
+     "author": {
+      "display_name": "Y. Jay Guo"
+     },
+     "raw_author_name": "Y. Jay Guo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "npj Wireless Technology",
+     "id": "https://openalex.org/S5407053436"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7167230992",
+    "doi": "https://doi.org/10.1038/s44459-026-00053-y"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7167230992",
+  "doi": "https://doi.org/10.1038/s44459-026-00053-y",
+  "title": "Rethinking RSSI for WiFi sensing",
+  "display_name": "Rethinking RSSI for WiFi sensing",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "2",
+   "issue": "1",
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zhili Wang"
+    },
+    "raw_author_name": "Zhongqin Wang"
+   },
+   {
+    "author": {
+     "display_name": "J Junyi Zhang"
+    },
+    "raw_author_name": "J. Andrew Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Kai Wu"
+    },
+    "raw_author_name": "Kai Wu"
+   },
+   {
+    "author": {
+     "display_name": "Y. Jay Guo"
+    },
+    "raw_author_name": "Y. Jay Guo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "npj Wireless Technology",
+    "id": "https://openalex.org/S5407053436"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7167230992",
+   "doi": "https://doi.org/10.1038/s44459-026-00053-y"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+resolution attempt record for S1-061 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=arXiv year=2024 identifier=2411.15144
+record title: Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays
+route 1: arXiv API id_list=2411.15144 -> ok
+resolved metadata: year=2024 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+Direction of arrival (DoA) estimation is a common sensing problem in radar, sonar, audio, and wireless communication systems. It has gained renewed importance with the advent of the integrated sensing and communication paradigm. To fully exploit the potential of such sensing systems, it is crucial to take into account potential hardware impairments that can negatively impact the obtained performance. This study introduces a joint DoA estimation and hardware impairment learning scheme following a model-based approach. Specifically, a differentiable version of the multiple signal classification (MUSIC) algorithm is derived, allowing efficient learning of the considered impairments. The proposed approach supports both supervised and unsupervised learning strategies, showcasing its practical potential. Simulation results indicate that the proposed method successfully learns significant inaccuracies in both antenna locations and complex gains. Additionally, the proposed method outperforms the classical MUSIC algorithm in the DoA estimation task.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

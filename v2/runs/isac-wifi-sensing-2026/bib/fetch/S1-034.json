@@ -1,0 +1,103 @@
+{
+ "study_id": "S1-034",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/meditcom64437.2025.11104486?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:06Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/meditcom64437.2025.11104486",
+  "title": "A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks"
+ },
+ "extracted": {
+  "authors": [
+   "Equi, Julia",
+   "Fodor, Gábor"
+  ],
+  "title": "A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks",
+  "year": "2025",
+  "venue": "IEEE International Mediterranean Conference on Communications and Networking (MeditCom)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/meditcom64437.2025.11104486",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4413886594",
+   "doi": "https://doi.org/10.1109/meditcom64437.2025.11104486",
+   "title": "A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks",
+   "display_name": "A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Julia Equi"
+     },
+     "raw_author_name": "Julia Equi"
+    },
+    {
+     "author": {
+      "display_name": "Gábor Fodor"
+     },
+     "raw_author_name": "Gábor Fodor"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Mediterranean Conference on Communications and Networking (MeditCom)",
+     "id": "https://openalex.org/S7407088078"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4413886594",
+    "doi": "https://doi.org/10.1109/meditcom64437.2025.11104486"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4413886594",
+  "doi": "https://doi.org/10.1109/meditcom64437.2025.11104486",
+  "title": "A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks",
+  "display_name": "A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Julia Equi"
+    },
+    "raw_author_name": "Julia Equi"
+   },
+   {
+    "author": {
+     "display_name": "Gábor Fodor"
+    },
+    "raw_author_name": "Gábor Fodor"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Mediterranean Conference on Communications and Networking (MeditCom)",
+    "id": "https://openalex.org/S7407088078"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413886594",
+   "doi": "https://doi.org/10.1109/meditcom64437.2025.11104486"
+  }
+ }
+}

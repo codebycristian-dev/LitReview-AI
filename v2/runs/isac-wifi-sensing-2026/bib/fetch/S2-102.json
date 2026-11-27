@@ -1,0 +1,274 @@
+{
+ "study_id": "S2-102",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=A+Review+of+Recent+Advances+in+CSI+Based+Multi-User+Sensing+Using+Deep+Learning&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:09Z",
+ "records_tsv": {
+  "year": "",
+  "identifier": "",
+  "title": "A Review of Recent Advances in CSI Based Multi-User Sensing Using Deep Learning"
+ },
+ "extracted": {
+  "authors": [
+   "Sh. Ahmad, Omar",
+   "Younis, Sedki"
+  ],
+  "title": "A Review of Recent Advances in Channel State Information Based Multi-User Sensing Using Deep Learning",
+  "year": "2026",
+  "venue": "Proceedings of the 2026 2nd International Conference on Computing and Emerging Sciences",
+  "volume": "",
+  "issue": "",
+  "pages": "175-180",
+  "doi": "10.1145/3797491.3797531",
+  "arxiv_id": "",
+  "record_type": "proceedings-article",
+  "note": "title search accepted, title agreement 0.87",
+  "raw": {
+   "DOI": "10.1145/3797491.3797531",
+   "title": [
+    "A Review of Recent Advances in Channel State Information Based Multi-User Sensing Using Deep Learning"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0000-3844-2179",
+     "authenticated-orcid": false,
+     "given": "Omar",
+     "family": "Sh. Ahmad",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Cyber Security Techniques Engineering Department, Northern Technical University, Mosul, Iraq"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2917-5747",
+     "authenticated-orcid": false,
+     "given": "Sedki",
+     "family": "Younis",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer and Information Engineering Department, Ninevah University, Mosul, Iraq"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      4
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      4
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2026 2nd International Conference on Computing and Emerging Sciences"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "175-180",
+   "type": "proceedings-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "A Review of Recent Advances in CSI Based Multi-User Sensing Using Deep Learning",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1145/3797491.3797531",
+   "title": [
+    "A Review of Recent Advances in Channel State Information Based Multi-User Sensing Using Deep Learning"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0000-3844-2179",
+     "authenticated-orcid": false,
+     "given": "Omar",
+     "family": "Sh. Ahmad",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Cyber Security Techniques Engineering Department, Northern Technical University, Mosul, Iraq"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2917-5747",
+     "authenticated-orcid": false,
+     "given": "Sedki",
+     "family": "Younis",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer and Information Engineering Department, Ninevah University, Mosul, Iraq"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      4
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      4
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2026 2nd International Conference on Computing and Emerging Sciences"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "175-180",
+   "type": "proceedings-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.868,
+  "candidates": [
+   {
+    "DOI": "10.1145/3797491.3797531",
+    "title": [
+     "A Review of Recent Advances in Channel State Information Based Multi-User Sensing Using Deep Learning"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       4
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.5220/0014538800005024",
+    "title": [
+     "Multi-Label Remote Sensing Image Scene Classification Using Deep Learning: A Review"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.2174/0126662558275210231121044758",
+    "title": [
+     "Review of Deep Learning Algorithms for Urban Remote Sensing Using\nUnmanned Aerial Vehicles (UAVs)"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       2
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1142/9789811218842_0009",
+    "title": [
+     "Recent Advances of Manifold-based Graph Convolutional Networks for Remote Sensing Images Recognition"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       4
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.3390/app11041884",
+    "title": [
+     "Dynamic Cooperative Spectrum Sensing Based on Deep Multi-User Reinforcement Learning"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       20
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "study_id": "S2-044",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2506.12052",
+ "fetched_at": "2026-11-18T16:24:17Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "2506.12052",
+  "title": "A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook"
+ },
+ "extracted": {
+  "authors": [
+   "Radwan, Ahmed Y.",
+   "Yildirim, Mustafa",
+   "Hasanzadeh, Navid",
+   "Tabassum, Hina",
+   "Valaee, Shahrokh"
+  ],
+  "title": "A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook",
+  "year": "2025",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1109/COMST.2025.3586212",
+  "arxiv_id": "2506.12052",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2506.12052v1</id>\n    <title>A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook</title>\n    <updated>2025-05-29T13:59:24Z</updated>\n    <link href=\"https://arxiv.org/abs/2506.12052v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2506.12052v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi technology has evolved from simple communication routers to sensing devices. Wi-Fi sensing leverages conventional Wi-Fi transmissions to extract and analyze channel state information (CSI) for applications like proximity detection, occupancy detection, activity recognition, and health monitoring. By leveraging existing infrastructure, Wi-Fi sensing offers a privacy-preserving, non-intrusive, and cost-effective solution which, unlike cameras, is not sensitive to lighting conditions. Beginning with a comprehensive review of the Wi-Fi standardization activities, this tutorial-cum-survey first introduces fundamental concepts related to Wi-Fi CSI, outlines the CSI measurement methods, and examines the impact of mobile objects on CSI. The mechanics of a simplified testbed for CSI extraction are also described. Then, we present a qualitative comparison of the existing Wi-Fi sensing datasets, their specifications, and pin-point their shortcomings. Next, a variety of preprocessing techniques are discussed that are beneficial for feature extraction and explainability of machine learning (ML) algorithms. We then provide a qualitative review of recent ML approaches in the domain of Wi-Fi sensing and present the significance of self-supervised learning (SSL) in that context. Specifically, the mechanics of contrastive and non-contrastive learning solutions is elaborated in detail and a quantitative comparative analysis is presented in terms of classification accuracy. Finally, the article concludes by highlighting emerging technologies that can be leveraged to enhance the performance of Wi-Fi sensing and opportunities for further research in this domain</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-05-29T13:59:24Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ahmed Y. Radwan</name>\n    </author>\n    <author>\n      <name>Mustafa Yildirim</name>\n    </author>\n    <author>\n      <name>Navid Hasanzadeh</name>\n    </author>\n    <author>\n      <name>Hina Tabassum</name>\n    </author>\n    <author>\n      <name>Shahrokh Valaee</name>\n    </author>\n    <arxiv:doi>10.1109/COMST.2025.3586212</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/COMST.2025.3586212\" title=\"doi\"/>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2506.12052v1</id>\n    <title>A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook</title>\n    <updated>2025-05-29T13:59:24Z</updated>\n    <link href=\"https://arxiv.org/abs/2506.12052v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2506.12052v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi technology has evolved from simple communication routers to sensing devices. Wi-Fi sensing leverages conventional Wi-Fi transmissions to extract and analyze channel state information (CSI) for applications like proximity detection, occupancy detection, activity recognition, and health monitoring. By leveraging existing infrastructure, Wi-Fi sensing offers a privacy-preserving, non-intrusive, and cost-effective solution which, unlike cameras, is not sensitive to lighting conditions. Beginning with a comprehensive review of the Wi-Fi standardization activities, this tutorial-cum-survey first introduces fundamental concepts related to Wi-Fi CSI, outlines the CSI measurement methods, and examines the impact of mobile objects on CSI. The mechanics of a simplified testbed for CSI extraction are also described. Then, we present a qualitative comparison of the existing Wi-Fi sensing datasets, their specifications, and pin-point their shortcomings. Next, a variety of preprocessing techniques are discussed that are beneficial for feature extraction and explainability of machine learning (ML) algorithms. We then provide a qualitative review of recent ML approaches in the domain of Wi-Fi sensing and present the significance of self-supervised learning (SSL) in that context. Specifically, the mechanics of contrastive and non-contrastive learning solutions is elaborated in detail and a quantitative comparative analysis is presented in terms of classification accuracy. Finally, the article concludes by highlighting emerging technologies that can be leveraged to enhance the performance of Wi-Fi sensing and opportunities for further research in this domain</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-05-29T13:59:24Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ahmed Y. Radwan</name>\n    </author>\n    <author>\n      <name>Mustafa Yildirim</name>\n    </author>\n    <author>\n      <name>Navid Hasanzadeh</name>\n    </author>\n    <author>\n      <name>Hina Tabassum</name>\n    </author>\n    <author>\n      <name>Shahrokh Valaee</name>\n    </author>\n    <arxiv:doi>10.1109/COMST.2025.3586212</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/COMST.2025.3586212\" title=\"doi\"/>\n  </entry>"
+ }
+}

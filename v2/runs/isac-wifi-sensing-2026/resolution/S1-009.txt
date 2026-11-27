@@ -1,0 +1,11 @@
+resolution attempt record for S1-009 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/lcomm.2025.3562748
+record title: Secure Beamforming for RIS-Aided ISAC System With CRB Minimization
+route 1: Crossref works/10.1109/lcomm.2025.3562748 -> ok
+route 2: OpenAlex works/doi:10.1109/lcomm.2025.3562748 -> abstract present
+resolved metadata: year=2025 venue=IEEE Communications Letters doi=10.1109/lcomm.2025.3562748 type=journal-article
+abstract (retrieved):
+Since the security is an important issue in integrated sensing and communications (ISAC), especially when the targets also act as potential eavesdroppers, we investigate the secure beamforming design for the reconfigurable intelligent surface (RIS)-aided ISAC system. Aiming at minimizing the worst-case Cramér–Rao bound of the two-dimensional direction-of-arrival estimation of the eavesdropper, we consider the joint design of transmit beamforming and RIS phase shifts subject to the constraints of signal-to-interference-plus-noise ratio (SINR) of each user and the worst-case eavesdropping SINR. To solve this joint optimization problem, we propose an algorithm based on penalty dual decomposition. Numerical results demonstrate the effectiveness of the proposed algorithm.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

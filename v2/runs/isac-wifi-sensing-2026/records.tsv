@@ -1,0 +1,1089 @@
+id	subtopic	source	year	doi_or_arxiv_id	title	access_status	note
+S1-001	Arrival direction map (DoA)	OpenAlex	2025	10.1049/icp.2025.1026	ISAC-based UAV direction-of-arrival estimation	ABSTRACT_ONLY	
+S1-002	Arrival direction map (DoA)	OpenAlex	2024	10.1109/twc.2024.3516037	DOA Estimation-Oriented Joint Array Partitioning and Beamforming Designs for ISAC Systems	ABSTRACT_ONLY	
+S1-003	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tvt.2025.3541834	Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals	ABSTRACT_ONLY	
+S1-004	Arrival direction map (DoA)	OpenAlex	2025	10.1109/jiot.2025.3570553	IRS-Based DOA Estimation in C-RAN ISAC System	ABSTRACT_ONLY	
+S1-005	Arrival direction map (DoA)	OpenAlex	2024	10.1109/iwrfat61200.2024.10594515	Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar	ABSTRACT_ONLY	
+S1-006	Arrival direction map (DoA)	OpenAlex	2025	10.1109/ojvt.2025.3544148	ISAC Receiver Design: Joint DoA and Data Estimation in the Presence of Incomplete Signal Observations	ABSTRACT_ONLY	
+S1-007	Arrival direction map (DoA)	OpenAlex	2026	10.1109/csrswtc71154.2026.11669568	RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation	ABSTRACT_ONLY	
+S1-008	Arrival direction map (DoA)	OpenAlex	2026	10.1109/vtc2026-spring68026.2026.11757271	Joint DOA Estimation and Communication: Nonlinear-Resilient CE-OFDM for ISAC Systems	ABSTRACT_ONLY	
+S1-009	Arrival direction map (DoA)	OpenAlex	2025	10.1109/lcomm.2025.3562748	Secure Beamforming for RIS-Aided ISAC System With CRB Minimization	ABSTRACT_ONLY	
+S1-010	Arrival direction map (DoA)	OpenAlex	2023	10.1109/sds59856.2023.10329093	Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation	ABSTRACT_ONLY	
+S1-011	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2611.01694	Direct Covariance-to-Beamformer Mapping for Low-Latency Hybrid ISAC Beamforming with Subsequent DoA Estimation	ABSTRACT_ONLY	
+S1-012	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tcomm.2025.3535869	Joint Waveform and Beamforming Design in RIS-ISAC Systems: A Model-Driven Learning Approach	ABSTRACT_ONLY	
+S1-013	Arrival direction map (DoA)	OpenAlex	2023	10.1109/tvt.2023.3325332	Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System	ABSTRACT_ONLY	
+S1-014	Arrival direction map (DoA)	OpenAlex	2025	10.1109/trs.2025.3645386	System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC	ABSTRACT_ONLY	
+S1-015	Arrival direction map (DoA)	OpenAlex	2025	10.48550/arxiv.2510.08793	On Estimation of Angles of Arrival in Monostatic ISAC Without Instantaneous Transmit CSI	ABSTRACT_ONLY	
+S1-016	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tmc.2025.3637536	Sparse Bayesian Learning-Based Grating Lobe Suppression for DoA Estimation in Mobile ISAC Networks	ABSTRACT_ONLY	
+S1-017	Arrival direction map (DoA)	OpenAlex	2026	10.1109/iccc70295.2026.11680413	A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems	ABSTRACT_ONLY	
+S1-018	Arrival direction map (DoA)	OpenAlex	2024	10.1109/jsac.2024.3460061	Quantum-Enhanced DRL Optimization for DoA Estimation and Task Offloading in ISAC Systems	ABSTRACT_ONLY	
+S1-019	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tgcn.2026.3650899	Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network	ABSTRACT_ONLY	
+S1-020	Arrival direction map (DoA)	OpenAlex	2023	10.1109/globecom54140.2023.10437147	Joint Transmit/Receive Antenna Selection and Beamforming Design for ISAC Systems	ABSTRACT_ONLY	
+S1-021	Arrival direction map (DoA)	OpenAlex	2026	10.1371/journal.pone.0337050	Robust ISAC based framework for location estimation and target detection in 6G networks	ABSTRACT_ONLY	
+S1-022	Arrival direction map (DoA)	OpenAlex	2026	10.1109/vtc2026-spring68026.2026.11756750	Feedback-Free Jamming Cognition for ISAC	ABSTRACT_ONLY	
+S1-023	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3695639	Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression	ABSTRACT_ONLY	
+S1-024	Arrival direction map (DoA)	OpenAlex	2023	10.1109/tits.2023.3330172	A RIS-Based Vehicle DOA Estimation Method With Integrated Sensing and Communication System	ABSTRACT_ONLY	
+S1-025	Arrival direction map (DoA)	OpenAlex	2025	10.1109/iscas56072.2025.11043835	Kalman Filtering based Target Tracking for Multistatic Sensing in ISAC Systems	ABSTRACT_ONLY	
+S1-026	Arrival direction map (DoA)	Crossref	2022	10.36227/techrxiv.17698181	Accurate Direction-of-Arrival Estimation Method based on Space-Time Modulated Metasurface	ABSTRACT_ONLY	
+S1-027	Arrival direction map (DoA)	Crossref	2025	10.36227/techrxiv.176162264.43971815/v1	Direction-of-Arrival Estimation with Multibeam Leak-Wave Antennas	ABSTRACT_ONLY	
+S1-028	Arrival direction map (DoA)	Crossref	2024	10.36227/techrxiv.172565532.22590212/v1	On the Trade-off Between Angle of Arrival and Symbol Estimation in Bistatic ISAC Systems Using Unitary Signaling	ABSTRACT_ONLY	
+S1-029	Arrival direction map (DoA)	Crossref	2025	10.21203/rs.3.rs-7017947/v1	Learning-Based One-Bit Direction of Arrival Estimation with Mutual Coupling	ABSTRACT_ONLY	
+S1-030	Arrival direction map (DoA)	Crossref	2024	10.22541/au.171037547.78947037/v1	An improved multiple-signal-subspace eigenvalue-decomposition method for coherent-signal direction-of-arrival estimation	ABSTRACT_ONLY	
+S1-031	Arrival direction map (DoA)	Crossref	2024	10.2139/ssrn.4788142	Real-Valued 2-D Direction of Arrival Estimation via Sparse Representation	METADATA_ONLY	
+S1-032	Arrival direction map (DoA)	Crossref	2024	10.21437/interspeech.2024-2537	MSDET: Multitask Speaker Separation and Direction-of-Arrival Estimation Training	ABSTRACT_ONLY	
+S1-033	Arrival direction map (DoA)	Crossref	2026	10.1109/radarconf2663773.2026.11675525	Optimized Squintings for Amplitude Monopulse Direction-of-Arrival Estimation	ABSTRACT_ONLY	
+S1-034	Arrival direction map (DoA)	Crossref	2025	10.1109/meditcom64437.2025.11104486	A G-MUSIC Algorithm for Angle-of-Arrival Estimation in ISAC Networks	ABSTRACT_ONLY	
+S1-035	Arrival direction map (DoA)	Crossref	2023	10.2139/ssrn.4611062	A Modified Puma/Epuma for Direction-of-Arrival Estimation of Coherent Sources	METADATA_ONLY	
+S1-036	Arrival direction map (DoA)	Crossref	2022	10.21437/interspeech.2022-979	Small Footprint Neural Networks for Acoustic Direction of Arrival Estimation	METADATA_ONLY	
+S1-037	Arrival direction map (DoA)	Crossref	2022	10.1109/ieeeconf56349.2022.10052058	Data-Based Estimation of the Cramer-Rao Lower Bound for Direction-of-Arrival Estimation	ABSTRACT_ONLY	
+S1-038	Arrival direction map (DoA)	Crossref	2024	10.3384/9789180758307	Direction of Arrival Estimation for Wildlife Protection	ABSTRACT_ONLY	
+S1-039	Arrival direction map (DoA)	Crossref	2022	10.1016/j.apacoust.2022.108821	Direction-of-arrival estimation by asymmetric amplitude interpolation	METADATA_ONLY	
+S1-040	Arrival direction map (DoA)	Crossref	2023	10.1109/ieeeconf59524.2023.10477080	Multi-Signal Ambiguity in Direction-of-Arrival Estimation	ABSTRACT_ONLY	
+S1-041	Arrival direction map (DoA)	Crossref	2022	10.21203/rs.3.rs-554578/v1	Direction-of-Arrival Estimation in Non-Linear Array with Gain-Phase Error Compensation.	ABSTRACT_ONLY	
+S1-042	Arrival direction map (DoA)	Crossref	2025	10.1109/icoin63865.2025.10993167	Direction of Arrival Estimation Through Joint Phase-Time Arrays	ABSTRACT_ONLY	
+S1-043	Arrival direction map (DoA)	Crossref	2026	10.3390/info17040313	Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed	ABSTRACT_ONLY	
+S1-044	Arrival direction map (DoA)	Crossref	2025	10.2139/ssrn.5197644	Direction-of-Arrival Estimation of Coherent Sources with Leaky-Wave Antennas Using Spatially Filtered Interpolation	METADATA_ONLY	
+S1-045	Arrival direction map (DoA)	Crossref	2025	10.21437/interspeech.2025-647	Multi-Channel Acoustic Echo Cancellation Based on Direction-of-Arrival Estimation	ABSTRACT_ONLY	
+S1-046	Arrival direction map (DoA)	Crossref	2022	10.3390/s22145435	Two-Stage Nested Array Direction of Arrival Estimation for Mixed Signals	ABSTRACT_ONLY	
+S1-047	Arrival direction map (DoA)	Crossref	2024	10.1109/iwaenc61483.2024.10694500	Direction of Arrival Estimation on a Sphere	ABSTRACT_ONLY	
+S1-048	Arrival direction map (DoA)	arXiv	2024	2405.09778	Beam Pattern Modulation Embedded Hybrid Transceiver Optimization for Integrated Sensing and Communication	ABSTRACT_ONLY	
+S1-049	Arrival direction map (DoA)	arXiv	2022	2201.05240	Integrated Sensing and Communication with Millimeter Wave Full Duplex Hybrid Beamforming	ABSTRACT_ONLY	
+S1-050	Arrival direction map (DoA)	arXiv	2025	2501.18878	Integrated Sensing and Communication System Based on Radio Frequency Resonance Beam	ABSTRACT_ONLY	
+S1-051	Arrival direction map (DoA)	arXiv	2026	2606.17641	Toward Quantum-Enhanced ISAC: Active-RIS-Aided Integrated Sensing and Communication with Rydberg Atomic Receivers	ABSTRACT_ONLY	
+S1-052	Arrival direction map (DoA)	arXiv	2022	2204.11626	A RIS-Based Vehicle DOA Estimation Method With Integrated Sensing and Communication System	ABSTRACT_ONLY	dup_of=S1-024
+S1-053	Arrival direction map (DoA)	arXiv	2023	2312.10345	Multi-Target Two-way Integrated Sensing and Communications with Full Duplex MIMO Radios	ABSTRACT_ONLY	
+S1-054	Arrival direction map (DoA)	arXiv	2023	2310.01036	Generative AI for Integrated Sensing and Communication: Insights from the Physical Layer Perspective	ABSTRACT_ONLY	
+S1-055	Arrival direction map (DoA)	arXiv	2024	2410.22532	Multi-Target Integrated Sensing and Communications in Massive MIMO Systems	ABSTRACT_ONLY	
+S1-056	Arrival direction map (DoA)	arXiv	2024	2406.01331	Performance Trade-off of Integrated Sensing and Communications for Multi-User Backscatter Systems	ABSTRACT_ONLY	
+S1-057	Arrival direction map (DoA)	arXiv	2022	2207.10748	STARS Enabled Integrated Sensing and Communications	ABSTRACT_ONLY	
+S1-058	Arrival direction map (DoA)	arXiv	2023	2307.02242	Multi-IRS-Enabled Integrated Sensing and Communications	ABSTRACT_ONLY	
+S1-059	Arrival direction map (DoA)	arXiv	2023	2306.17493	Cramér-Rao Bound Minimization for IRS-Enabled Multiuser Integrated Sensing and Communications	ABSTRACT_ONLY	
+S1-060	Arrival direction map (DoA)	arXiv	2024	2401.15955	A Novel Geometric Solution for Moving Target Localization through Multistatic Sensing in the ISAC System	ABSTRACT_ONLY	
+S1-061	Arrival direction map (DoA)	arXiv	2024	2411.15144	Physically Parameterized Differentiable MUSIC for DoA Estimation with Uncalibrated Arrays	ABSTRACT_ONLY	
+S1-062	Arrival direction map (DoA)	arXiv	2026	2611.09263	Model-based learning for DoA estimation and array calibration via continuous sparse recovery	ABSTRACT_ONLY	
+S1-063	Arrival direction map (DoA)	arXiv	2022	2203.10231	SDOA-Net: An Efficient Deep Learning-Based DOA Estimation Network for Imperfect Array	ABSTRACT_ONLY	
+S1-064	Arrival direction map (DoA)	arXiv	2026	2607.08108	Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC	ABSTRACT_ONLY	
+S1-065	Arrival direction map (DoA)	arXiv	2025	2509.23302	Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach	ABSTRACT_ONLY	
+S1-066	Arrival direction map (DoA)	arXiv	2026	2611.21494	Location Privacy for ISAC Systems: Rate, Sensing, and Privacy Tradeoff	ABSTRACT_ONLY	
+S1-067	Arrival direction map (DoA)	arXiv	2026	2607.16822	A Compact Reconfigurable Antenna for Single-RF-Chain Passive Multi-Target DOA Estimation	ABSTRACT_ONLY	
+S1-068	Arrival direction map (DoA)	arXiv	2026	2602.02893	Gridless Full-Space DOA Estimation for STAR-RIS-Assisted Wireless Systems	ABSTRACT_ONLY	
+S1-069	Arrival direction map (DoA)	arXiv	2025	2503.13870	Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective	ABSTRACT_ONLY	
+S2-001	Wi-Fi Sensing	OpenAlex	2024	10.3390/app14177850	Channel State Information (CSI) Amplitude Coloring Scheme for Enhancing Accuracy of an Indoor Occupancy Detection System Using Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-002	Wi-Fi Sensing	OpenAlex	2023	10.1109/percom56429.2023.10099368	Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations	ABSTRACT_ONLY	
+S2-003	Wi-Fi Sensing	OpenAlex	2024	10.1016/j.comcom.2024.06.011	Wireless sensing applications with Wi-Fi Channel State Information, preprocessing techniques, and detection algorithms: A survey	METADATA_ONLY	
+S2-004	Wi-Fi Sensing	OpenAlex	2023	10.1145/3570361.3613290	MUSE-Fi: Contactless MUti-person SEnsing Exploiting Near-field Wi-Fi Channel Variation	ABSTRACT_ONLY	
+S2-005	Wi-Fi Sensing	OpenAlex	2023	10.26418/elkha.v15i2.70830	Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey	ABSTRACT_ONLY	
+S2-006	Wi-Fi Sensing	OpenAlex	2025	10.48550/arxiv.2506.16957	Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point	ABSTRACT_ONLY	
+S2-007	Wi-Fi Sensing	OpenAlex	2023	10.3390/electronics12183935	A Comparison of Machine Learning Algorithms for Wi-Fi Sensing Using CSI Data	ABSTRACT_ONLY	
+S2-008	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.comcom.2026.108431	A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility	ABSTRACT_ONLY	
+S2-009	Wi-Fi Sensing	OpenAlex	2023	10.1109/mcom.005.2200720	A CSI Dataset for Wireless Human Sensing on 80 MHz Wi-Fi Channels	ABSTRACT_ONLY	
+S2-010	Wi-Fi Sensing	OpenAlex	2022	10.1109/jiot.2022.3223525	RSSI–CSI Measurement and Variation Mitigation With Commodity Wi-Fi Device	ABSTRACT_ONLY	
+S2-011	Wi-Fi Sensing	OpenAlex	2022	10.1109/jiot.2022.3228820	AutoFi: Toward Automatic Wi-Fi Human Sensing via Geometric Self-Supervised Learning	ABSTRACT_ONLY	
+S2-012	Wi-Fi Sensing	OpenAlex	2023	10.1109/jiot.2023.3275545	A Robust CSI-Based Wi-Fi Passive Sensing Method Using Attention Mechanism Deep Learning	ABSTRACT_ONLY	
+S2-013	Wi-Fi Sensing	OpenAlex	2025	10.1109/dcoss-iot65416.2025.00083	Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data	ABSTRACT_ONLY	
+S2-014	Wi-Fi Sensing	OpenAlex	2022	10.1109/wowmom54355.2022.00027	ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning	ABSTRACT_ONLY	
+S2-015	Wi-Fi Sensing	OpenAlex	2022	10.48550/arxiv.2201.03005	Using Wi-Fi Signal as Sensing Medium: Passive Radar, Channel State Information and Followups	ABSTRACT_ONLY	
+S2-016	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2605.14171	CSI-JEPA: Towards Foundation Representations for Ubiquitous Wi-Fi Sensing with Minimal Supervision	ABSTRACT_ONLY	
+S2-017	Wi-Fi Sensing	OpenAlex	2025	10.1109/globecom59602.2025.11431712	Extracting Range-Doppler Information of Moving Targets from Wi-Fi Channel State Information	ABSTRACT_ONLY	
+S2-018	Wi-Fi Sensing	OpenAlex	2025	10.1109/icassp49660.2025.10890551	WiSenseNet: A Unified Foundation Model for Diverse Wi-Fi Sensing Tasks Using Channel State Information	ABSTRACT_ONLY	
+S2-019	Wi-Fi Sensing	OpenAlex	2024	10.4018/ijsi.358456	Estimating Operating States of Numerical Control Milling Machines Using Wi-Fi Sensing and Channel State Information	ABSTRACT_ONLY	
+S2-020	Wi-Fi Sensing	OpenAlex	2025	10.1587/nolta.16.506	Pre-processing of CSI signal for Wi-Fi sensing-based motion detection	ABSTRACT_ONLY	
+S2-021	Wi-Fi Sensing	OpenAlex	2026	10.1109/jiot.2026.3725869	Inside the Channel: A Stochastic Analysis of the CSI for Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-022	Wi-Fi Sensing	OpenAlex	2025	10.48550/arxiv.2502.12421	Wi-Chat: Large Language Model Powered Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-023	Wi-Fi Sensing	OpenAlex	2024	10.1109/tencon61640.2024.10903007	Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments	ABSTRACT_ONLY	
+S2-024	Wi-Fi Sensing	OpenAlex	2022	10.1109/jiot.2022.3190826	Multi-Band Wi-Fi Sensing With Matched Feature Granularity	ABSTRACT_ONLY	
+S2-025	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2606.07347	CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments	ABSTRACT_ONLY	
+S2-026	Wi-Fi Sensing	Crossref	2024	10.1007/s42979-024-03422-y	Enhancing Performance in Physical Activity Monitoring: Leveraging Wi-Fi Channel State Information (CSI)	METADATA_ONLY	
+S2-027	Wi-Fi Sensing	Crossref	2025	10.47820/recima21.v6i11.6992	IDENTIFICAÇÃO DE MOVIMENTAÇÕES HUMANAS UTILIZANDO WI-FI COM CHANNEL STATE INFORMATION	ABSTRACT_ONLY	
+S2-028	Wi-Fi Sensing	Crossref	2026	10.20944/preprints202601.2295.v1	Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling	ABSTRACT_ONLY	
+S2-029	Wi-Fi Sensing	Crossref	2026	10.21203/rs.3.rs-8690669/v1	Joint Contactless Temperature, Humidity, and Occupancy Sensing via Wi-Fi Channel State Information on ESP32 Nodes	ABSTRACT_ONLY	
+S2-030	Wi-Fi Sensing	Crossref	2026	10.1109/ccge67142.2026.11581578	RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)	ABSTRACT_ONLY	
+S2-031	Wi-Fi Sensing	Crossref	2026	10.3390/s26185961	Learning Motion-Induced Channel Dynamics with Multiresolution Multiplex Graphs for Wi-Fi CSI-Based Human Activity Sensing	ABSTRACT_ONLY	
+S2-032	Wi-Fi Sensing	Crossref	2024	10.1109/icict64387.2024.10839707	Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection	ABSTRACT_ONLY	
+S2-033	Wi-Fi Sensing	Crossref	2026	10.3390/electronics15030565	Dual-Axis Transformer-GNN Framework for Touchless Finger Location Sensing by Using Wi-Fi Channel State Information	ABSTRACT_ONLY	
+S2-034	Wi-Fi Sensing	Crossref	2026	10.21203/rs.3.rs-8690571/v1	Contactless Indoor Temperature Sensing via Wi-Fi Channel State Information: A Machine Learning Approach with Real-Time ESP32 Deployment	ABSTRACT_ONLY	
+S2-035	Wi-Fi Sensing	Crossref	2026	10.21203/rs.3.rs-11269658/v1	An Artificial Intelligence-Driven Framework for Real-Time CHPD Using Wi-Fi Channel State Information	ABSTRACT_ONLY	
+S2-036	Wi-Fi Sensing	Crossref	2023	10.3390/ijerph20064998	Feasibility Analysis of Using Channel State Information (CSI) Acquired from Wi-Fi Routers for Construction Worker Fall Detection	ABSTRACT_ONLY	
+S2-037	Wi-Fi Sensing	Crossref	2026	10.23919/wons68803.2026.11501829	Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-038	Wi-Fi Sensing	Crossref	2025	10.18494/sam5740	EnSta-Fi: Ensemble Stacking-based Human Activity Recognition by Leveraging Channel State Information Amplitude in Wi-Fi Sensing	METADATA_ONLY	
+S2-039	Wi-Fi Sensing	Crossref	2022	10.23919/eucap53622.2022.9769508	Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing	ABSTRACT_ONLY	
+S2-040	Wi-Fi Sensing	Crossref	2026	10.1109/access.2026.3736191	Physics-Informed Wi-Fi Channel State Information Sensing for Device-Free Human Activity Recognition: A Survey	ABSTRACT_ONLY	
+S2-041	Wi-Fi Sensing	Crossref	2026	10.1016/j.dib.2026.113303	CSI-GaitCov: A Wi-Fi channel state information dataset for gait-based person identification across walking-direction and backpack-carrying covariates	ABSTRACT_ONLY	
+S2-042	Wi-Fi Sensing	Crossref	2025	10.36227/techrxiv.175289343.31461067/v1	EcoPrecise: Lightweight Wi-Fi CSI Feedback via Product Quantization VAE	ABSTRACT_ONLY	
+S2-043	Wi-Fi Sensing	Crossref	2024	10.1007/978-981-99-1650-4_3-1	Wi-Fi Indoor Localization Based on Channel State Information	METADATA_ONLY	
+S2-044	Wi-Fi Sensing	arXiv	2025	2506.12052	A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook	ABSTRACT_ONLY	
+S2-045	Wi-Fi Sensing	arXiv	2021	2112.14006	Multi-Band Wi-Fi Sensing with Matched Feature Granularity	ABSTRACT_ONLY	
+S2-046	Wi-Fi Sensing	arXiv	2023	2310.06328	ARC-Fi: Exploiting Antenna Spatial Diversity for Label-Efficient Domain Generalization in Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-047	Wi-Fi Sensing	arXiv	2024	2407.12537	Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot	ABSTRACT_ONLY	
+S2-048	Wi-Fi Sensing	arXiv	2026	2608.08381	DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-049	Wi-Fi Sensing	arXiv	2024	2406.05671	Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection	ABSTRACT_ONLY	
+S2-050	Wi-Fi Sensing	arXiv	2026	2610.32660	WiMoT: Replay-Free Continual Wi-Fi Sensing via Moment Transport	ABSTRACT_ONLY	
+S2-051	Wi-Fi Sensing	arXiv	2025	2512.22143	FuseFi: Combining Irregularly Sampled CSI from Diverse Communication Packets and Frequency Bands for Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-052	Wi-Fi Sensing	arXiv	2026	2610.22581	VesperCSI: A High-Performance and Extensible CSI Acquisition Framework for Edge Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-053	Wi-Fi Sensing	arXiv	2022	2203.02014	FewSense, Towards a Scalable and Cross-Domain Wi-Fi Sensing System Using Few-Shot Learning	ABSTRACT_ONLY	
+S2-054	Wi-Fi Sensing	arXiv	2026	2601.15838	TinySense+: Entropy-Aware CSI Compression for Scalable and Adaptive Wi-Fi Sensing	ABSTRACT_ONLY	
+S2-055	Wi-Fi Sensing	arXiv	2025	2504.09924	Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information	ABSTRACT_ONLY	
+S2-056	Wi-Fi Sensing	arXiv	2019	1911.04900	Wi-Fi Passive Person Re-Identification based on Channel State Information	ABSTRACT_ONLY	
+S2-057	Wi-Fi Sensing	arXiv	2026	2605.26836	Same Signal, Different Story: Demystifying Receiver Effects in Wi-Fi Channel State Information	ABSTRACT_ONLY	
+S2-058	Wi-Fi Sensing	arXiv	2024	2407.06154	Enhancing Robotic Arm Activity Recognition with Vision Transformers and Wavelet-Transformed Channel State Information	ABSTRACT_ONLY	
+S2-059	Wi-Fi Sensing	arXiv	2025	2510.24744	PulseFi: A Low Cost Robust Machine Learning System for Accurate Cardiopulmonary and Apnea Monitoring Using Channel State Information	ABSTRACT_ONLY	
+S1-070	Arrival direction map (DoA)	IEEE Xplore	2025		Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for ISAC	ABSTRACT_ONLY	
+S1-071	Arrival direction map (DoA)	IEEE Xplore	2026		A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field	ABSTRACT_ONLY	
+S1-072	Arrival direction map (DoA)	IEEE Xplore	2024		Generative-AI physical-layer ISAC case study	ABSTRACT_ONLY	
+S1-073	Arrival direction map (DoA)	IEEE Xplore	2025		Advanced Learning Algorithms for ISAC Systems in 6G and Beyond: A Survey	ABSTRACT_ONLY	
+S1-074	Arrival direction map (DoA)	IEEE Xplore	2024		Wideband Near-Field ISAC With Sparse Transceiver Design	ABSTRACT_ONLY	
+S1-075	Arrival direction map (DoA)	IEEE Xplore			Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems	ABSTRACT_ONLY	
+S1-076	Arrival direction map (DoA)	IEEE Xplore	2025		Sensing Performance Enhancement for RIS Empowered ISAC	ABSTRACT_ONLY	
+S2-060	Wi-Fi Sensing	IEEE Xplore	2026		Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition	ABSTRACT_ONLY	
+S2-061	Wi-Fi Sensing	IEEE Xplore			A Survey on Behavior Recognition Using WiFi Channel State Information	METADATA_ONLY	
+S2-062	Wi-Fi Sensing	IEEE Xplore			Machine Learning Techniques for Wi-Fi CSI-based Recognition and Sensing: A Review	ABSTRACT_ONLY	
+S2-063	Wi-Fi Sensing	IEEE Xplore	2022		Wi-Fi sensing concepts, principles and deployment	METADATA_ONLY	
+S2-064	Wi-Fi Sensing	IEEE Xplore	2019		On Tracking the Physicality of Wi-Fi: A Subspace Approach	ABSTRACT_ONLY	
+S2-065	Wi-Fi Sensing	IEEE Xplore	2023		Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks	ABSTRACT_ONLY	
+S2-066	Wi-Fi Sensing	IEEE Xplore	2024		ISAC-Fi: Full-Fledged Monostatic Sensing Over Wi-Fi Communication	ABSTRACT_ONLY	
+S2-067	Wi-Fi Sensing	IEEE Xplore	2022		CSI based Device Free Wireless Sensing for IoT Devices Employing TinyML	ABSTRACT_ONLY	
+S2-068	Wi-Fi Sensing	IEEE Xplore	2022		EfficientFi: edge/cloud CSI compression and sensing	METADATA_ONLY	
+S2-069	Wi-Fi Sensing	IEEE Xplore	2024		ViT architectures for WiFi CSI-based human activity recognition	METADATA_ONLY	
+S1-077	Arrival direction map (DoA)	MDPI	2025		Unsupervised Beamforming for ISAC Systems Under Imperfect CSI	ABSTRACT_ONLY	
+S1-078	Arrival direction map (DoA)	MDPI	2025		Mutual Information-Oriented ISAC Beamforming Design	ABSTRACT_ONLY	
+S1-079	Arrival direction map (DoA)	MDPI	2024		A Roadmap for NF-ISAC in 6G: Overview and Tutorial	ABSTRACT_ONLY	
+S1-080	Arrival direction map (DoA)	MDPI	2026		Convex Optimization-Based Three-Slot Framework for OFDM ISAC	ABSTRACT_ONLY	
+S1-081	Arrival direction map (DoA)	MDPI	2025		Near-Field Channel Parameter Estimation and Localization for mmWave MIMO-OFDM ISAC	ABSTRACT_ONLY	
+S1-082	Arrival direction map (DoA)	MDPI	2026		RIS-UAV Cooperative ISAC Technology for 6G	ABSTRACT_ONLY	
+S1-083	Arrival direction map (DoA)	MDPI			Underwater Acoustic Integrated Sensing and Communication	METADATA_ONLY	
+S1-084	Arrival direction map (DoA)	MDPI	2022		DOA Estimation in B5G/6G: Trends and Challenges	ABSTRACT_ONLY	
+S1-085	Arrival direction map (DoA)	MDPI	2025		High-Precision DOA Estimation Method for UAV Platform	ABSTRACT_ONLY	
+S1-086	Arrival direction map (DoA)	MDPI	2026		Multi-Target Sensing for UAV System-Enabled ISAC Network	ABSTRACT_ONLY	
+S2-070	Wi-Fi Sensing	MDPI	2019		CSI from Pure Communication to Sense and Track Human Motion: A Survey	ABSTRACT_ONLY	
+S2-071	Wi-Fi Sensing	MDPI	2024		Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years	ABSTRACT_ONLY	
+S2-072	Wi-Fi Sensing	MDPI	2023		A Comparison of Machine Learning Algorithms for Wi-Fi Sensing Using CSI Data	ABSTRACT_ONLY	dup_of=S2-007
+S2-073	Wi-Fi Sensing	MDPI	2025		Tools and Methods for Achieving Wi-Fi Sensing in Embedded Devices	ABSTRACT_ONLY	
+S2-074	Wi-Fi Sensing	MDPI	2025		A Survey on Green Wireless Sensing: WiFi CSI and Lightweight Learning	ABSTRACT_ONLY	
+S2-075	Wi-Fi Sensing	MDPI	2023		High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks	ABSTRACT_ONLY	
+S2-076	Wi-Fi Sensing	MDPI	2024		Enhanced Human Activity Recognition Using Wi-Fi Sensing: Phase and Amplitude with Attention	ABSTRACT_ONLY	
+S2-077	Wi-Fi Sensing	MDPI	2024		Leveraging Off-the-Shelf WiFi for Contactless Activity Monitoring	ABSTRACT_ONLY	
+S2-078	Wi-Fi Sensing	MDPI	2018		Indoor Motion Detection Using Wi-Fi Channel State Information	ABSTRACT_ONLY	
+S1-087	Arrival direction map (DoA)	Springer Nature	2023		Robust DOA estimation and tracking for ISAC massive MIMO-OFDM	METADATA_ONLY	
+S1-088	Arrival direction map (DoA)	Springer Nature	2023		Nonorthogonal waveform assisted DOA estimation for joint MIMO sensing and communication	ABSTRACT_ONLY	
+S1-089	Arrival direction map (DoA)	Springer Nature			FD-ISAC Processing	METADATA_ONLY	
+S1-090	Arrival direction map (DoA)	Springer Nature	2023		ISAC system assisted by RIS with sparse active elements	ABSTRACT_ONLY	
+S1-091	Arrival direction map (DoA)	Springer Nature	2026		Multiple target localization for wideband massive MIMO Bi-static ISAC system	ABSTRACT_ONLY	
+S1-092	Arrival direction map (DoA)	Springer Nature			ISAC Models (book chapter)	METADATA_ONLY	
+S1-093	Arrival direction map (DoA)	Springer Nature	2026		RL-aided cognitive ISAC: robust detection and sensing	ABSTRACT_ONLY	
+S1-094	Arrival direction map (DoA)	Springer Nature	2023		Information and sensing beamforming optimization for multi-user multi-target MIMO ISAC	ABSTRACT_ONLY	
+S1-095	Arrival direction map (DoA)	Springer Nature	2024		Intelligent integrated sensing and communication: a survey	METADATA_ONLY	
+S1-096	Arrival direction map (DoA)	Springer Nature	2025		Resolution-aware beam scanning for joint detection and communication	METADATA_ONLY	
+S2-079	Wi-Fi Sensing	Springer Nature	2024		Review of few-shot learning application in CSI human sensing	ABSTRACT_ONLY	
+S2-080	Wi-Fi Sensing	Springer Nature			Understanding of Channel State Information	METADATA_ONLY	
+S2-081	Wi-Fi Sensing	Springer Nature			Survey of WiFi and acoustic sensing (PDF record)	METADATA_ONLY	
+S2-082	Wi-Fi Sensing	Springer Nature	2020		Device free human activity and fall recognition using WiFi CSI	ABSTRACT_ONLY	
+S2-083	Wi-Fi Sensing	Springer Nature			Wi-Fi Indoor Localization Based on Channel State Information (reference entry)	METADATA_ONLY	
+S2-084	Wi-Fi Sensing	Springer Nature	2018		Leveraging MIMO-OFDM radio signals for device-free occupancy inference	ABSTRACT_ONLY	
+S2-085	Wi-Fi Sensing	Springer Nature	2023		CSI-based human behavior segmentation and recognition using commodity Wi-Fi	ABSTRACT_ONLY	
+S2-086	Wi-Fi Sensing	Springer Nature	2018		FreeSense: human-behavior understanding using Wi-Fi signals	ABSTRACT_ONLY	
+S2-087	Wi-Fi Sensing	Springer Nature			Human Activity Recognition Using Wi-Fi CSI (book chapter)	METADATA_ONLY	
+S1-097	Arrival direction map (DoA)	Wiley/IET	2026		Over-the-Air Beam-Sweeping ISAC in 5G-NR FR1: Multi-Receiver Angle Estimation	ABSTRACT_ONLY	
+S1-098	Arrival direction map (DoA)	Wiley/IET	2026		Parameter Estimation Using MUSIC for Joint Sensing and Communication System	ABSTRACT_ONLY	
+S1-099	Arrival direction map (DoA)	Wiley/IET			Optimal Beamforming for Multi-Functional Integrated Sensing, Communication, and Powering	METADATA_ONLY	
+S1-100	Arrival direction map (DoA)	Wiley/IET			A RIS-Based Single-Channel Direction-of-Arrival Estimation	ABSTRACT_ONLY	
+S1-101	Arrival direction map (DoA)	Wiley/IET			Subspace leakage reduced sparse Fibonacci-like planar array for AoA and AoD	METADATA_ONLY	
+S1-102	Arrival direction map (DoA)	Wiley/IET	2025		Phase Change Material-Driven Tunable Metasurface for THz Sensing and Communication	ABSTRACT_ONLY	
+S1-103	Arrival direction map (DoA)	Wiley/IET	2017		Compressive sensing-based coprime array direction-of-arrival estimation	ABSTRACT_ONLY	
+S1-104	Arrival direction map (DoA)	Wiley/IET	2021		Direction of arrival estimation in multipath environments using deep learning	ABSTRACT_ONLY	
+S1-105	Arrival direction map (DoA)	Wiley/IET			Three-dimensional millimetre-wave beam tracking based on smartphone sensors and DoA/ToA	METADATA_ONLY	
+S1-106	Arrival direction map (DoA)	Wiley/IET	2019		Patch and monopole antennas in linear coprime arrays for DoA estimation	ABSTRACT_ONLY	
+S2-088	Wi-Fi Sensing	Wiley/IET	2020		Wi-Fi sensing: applications and challenges	ABSTRACT_ONLY	
+S2-089	Wi-Fi Sensing	Wiley/IET	2018		WiFi-based passive sensing system for human presence and activity classification	ABSTRACT_ONLY	
+S2-090	Wi-Fi Sensing	Wiley/IET			Indoor passive localisation based on reliable CSI extraction	METADATA_ONLY	
+S2-091	Wi-Fi Sensing	Wiley/IET	2024		CSI based physical layer authentication for Wi-Fi sensing systems using deep learning	ABSTRACT_ONLY	
+S2-092	Wi-Fi Sensing	Wiley/IET	2019		CSI based efficient database construction for indoor localisation	ABSTRACT_ONLY	
+S2-093	Wi-Fi Sensing	Wiley/IET			Iterative classification strategy for multi-resolution wireless sensing of passive targets	METADATA_ONLY	
+S2-094	Wi-Fi Sensing	Wiley/IET			A Framework for Human Activity Recognition Based on WiFi CSI	METADATA_ONLY	
+S2-095	Wi-Fi Sensing	Wiley/IET			CSI-Based Passive Localization with Amplitude and Phase Information	ABSTRACT_ONLY	
+S2-096	Wi-Fi Sensing	Wiley/IET	2020		Survey on WiFi-based indoor positioning techniques	ABSTRACT_ONLY	
+S2-097	Wi-Fi Sensing	Wiley/IET	2024		Comparing reference-free WiFi radar sensing approaches for monitoring people and drones	ABSTRACT_ONLY	
+S2-098	Wi-Fi Sensing	ACM DL	2023		Cross-Domain WiFi Sensing with Channel State Information: A Survey	ABSTRACT_ONLY	
+S2-099	Wi-Fi Sensing	ACM DL	2019		WiFi Sensing with Channel State Information: A Survey	ABSTRACT_ONLY	
+S2-100	Wi-Fi Sensing	ACM DL			Optimal Preprocessing of WiFi CSI for Sensing Applications	ABSTRACT_ONLY	
+S2-101	Wi-Fi Sensing	ACM DL	2026		Channel state information-based object detection: techniques and open challenges	METADATA_ONLY	
+S2-102	Wi-Fi Sensing	ACM DL			A Review of Recent Advances in CSI Based Multi-User Sensing Using Deep Learning	ABSTRACT_ONLY	
+S2-103	Wi-Fi Sensing	ACM DL	2025		An Overview on IEEE 802.11bf: WLAN Sensing	ABSTRACT_ONLY	
+S2-104	Wi-Fi Sensing	ACM DL			From RSSI to CSI: Indoor localization via channel response	METADATA_ONLY	
+S1-107	Arrival direction map (DoA)	ITU-R	2023		IMT-2030 usage scenarios	ABSTRACT_ONLY	
+S1-108	Arrival direction map (DoA)	ITU-R	2023		M.2160 Framework and overall objectives of IMT for 2030 and beyond	ABSTRACT_ONLY	
+S1-109	Arrival direction map (DoA)	ITU-R	2022		Report ITU-R M.2516 Future technology trends of terrestrial IMT	ABSTRACT_ONLY	
+S1-110	Arrival direction map (DoA)	ITU-R			IMT-2030 framework (ITU-D hosted deck)	METADATA_ONLY	
+S1-111	Arrival direction map (DoA)	ITU-R			ITU-T Work Programme item isn=23853 (M.2160 capabilities)	METADATA_ONLY	
+S1-112	Arrival direction map (DoA)	ITU-R	2024		PowerPoint presentation IMT-2030 Recommendation M.2160	ABSTRACT_ONLY	
+S2-105	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE 802.11bf WLAN sensing amendment standards page	METADATA_ONLY	
+S2-106	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE-SA standards-site upload PDF (draft submission)	METADATA_ONLY	
+S2-107	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE-SA standards-site upload PDF (draft submission) 2	METADATA_ONLY	
+S2-108	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE-SA standards-site upload PDF (draft submission) 3	METADATA_ONLY	
+S2-109	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE-SA standards-site upload PDF (draft submission) 4	METADATA_ONLY	
+S2-110	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE-SA standards-site upload PDF (draft submission) 5	METADATA_ONLY	
+S2-111	Wi-Fi Sensing	IEEE-SA 802.11bf			IEEE-SA standards-site upload PDF (draft submission) 6	METADATA_ONLY	
+S2-112	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S2-113	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S2-114	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S2-115	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S2-116	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S2-117	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S2-118	Wi-Fi Sensing	IEEE-SA 802.11bf				METADATA_ONLY	
+S1-113	Arrival direction map (DoA)	OpenAlex	2015	10.1109/irs.2015.7226309	Passive localization of noncircular sources in the near-field	METADATA_ONLY	chase=S1-071/backward
+S1-114	Arrival direction map (DoA)	OpenAlex	2015	10.1109/taes.2014.130753	Stepped OFDM radar technique to resolve range and doppler simultaneously	METADATA_ONLY	chase=S1-071/backward
+S1-115	Arrival direction map (DoA)	OpenAlex	2004	10.1109/nrc.2004.1316398	MIMO radar: an idea whose time has come	METADATA_ONLY	chase=S1-071/backward
+S1-116	Arrival direction map (DoA)	OpenAlex	2003	10.1109/iscas.1988.15483	A continuously variable digital delay element	METADATA_ONLY	chase=S1-071/backward
+S1-117	Arrival direction map (DoA)	OpenAlex	2007	10.1109/lsp.2006.888390	Near-Field Source Localization via Symmetric Subarrays	METADATA_ONLY	chase=S1-071/backward
+S1-118	Arrival direction map (DoA)	OpenAlex	2005	10.1109/tsp.2005.855100	A weighted linear prediction method for near-field source localization	METADATA_ONLY	chase=S1-071/backward
+S1-119	Arrival direction map (DoA)	OpenAlex	1991	10.1109/8.86917	Near-field multiple source localization by passive sensor array	METADATA_ONLY	chase=S1-071/backward
+S1-120	Arrival direction map (DoA)	OpenAlex	1990	10.1117/12.55606	ESPRIT--Estimation of Signal Parameters via Rotational Invariance Techniques	METADATA_ONLY	chase=S1-071/backward
+S1-121	Arrival direction map (DoA)	OpenAlex	1978	10.1145/800133.804339	Parallelism in random access machines	METADATA_ONLY	chase=S1-071/backward
+S1-122	Arrival direction map (DoA)	OpenAlex	2011	10.1109/tsp.2011.2180902	Efficient Application of MUSIC Algorithm Under the Coexistence of Far-Field and Near-Field Sources	METADATA_ONLY	chase=S1-071/backward
+S1-123	Arrival direction map (DoA)	OpenAlex	1996	10.1109/78.506612	An adaptive filtering approach to spectral estimation and SAR imaging	METADATA_ONLY	chase=S1-071/backward
+S1-124	Arrival direction map (DoA)	OpenAlex	2015	10.1109/jproc.2015.2396000	Reconfigurable Antennas: Design and Applications	METADATA_ONLY	chase=S1-071/backward
+S1-125	Arrival direction map (DoA)	OpenAlex	2009	10.1049/iet-rsn:20080097	Efficient direct position determination of orthogonal frequency division multiplexing signals	METADATA_ONLY	chase=S1-071/backward
+S1-126	Arrival direction map (DoA)	OpenAlex	1969	10.1109/proc.1969.7278	High-resolution frequency-wavenumber spectrum analysis	METADATA_ONLY	chase=S1-071/backward
+S1-127	Arrival direction map (DoA)	OpenAlex	2013	10.1109/mgrs.2013.2248301	A tutorial on synthetic aperture radar	METADATA_ONLY	chase=S1-071/backward
+S1-128	Arrival direction map (DoA)	OpenAlex	2013	10.1049/iet-map.2012.0450	Joint wireless communication and radar sensing systems – state of the art and future prospects	METADATA_ONLY	chase=S1-071/backward
+S1-129	Arrival direction map (DoA)	OpenAlex	1972	10.1145/800152.804898	Time-bounded random access machines	METADATA_ONLY	chase=S1-071/backward
+S1-130	Arrival direction map (DoA)	OpenAlex	1963	10.1109/tset.1963.4337601	A Method for Calculating Error Probabilities in a Radar Communication System	METADATA_ONLY	chase=S1-071/backward
+S1-131	Arrival direction map (DoA)	OpenAlex	2010	10.1109/tsp.2010.2049264	Nested Arrays: A Novel Approach to Array Processing With Enhanced Degrees of Freedom	METADATA_ONLY	chase=S1-071/backward
+S1-132	Arrival direction map (DoA)	OpenAlex	1998	10.1109/78.655425	Joint angle and delay estimation using shift-invariance techniques	METADATA_ONLY	chase=S1-071/backward
+S1-133	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tcomm.2026.3690382	Pinching-Antenna-Assisted Sensing: A Bayesian Cramér–Rao Bound Perspective	METADATA_ONLY	chase=S1-071/forward
+S1-134	Arrival direction map (DoA)	OpenAlex	2026	10.1109/comst.2026.3672602	A Unified Multicarrier Waveform Framework for Next-Generation Wireless Networks: Principles, Performance, and Challenges	METADATA_ONLY	chase=S1-071/forward
+S1-135	Arrival direction map (DoA)	OpenAlex	2026	10.1109/icc59461.2026.11588054	Normalized Ambiguity Function Characteristics of OFDM, OTFS, AFDM, and CP-AFDM for ISAC	METADATA_ONLY	chase=S1-071/forward
+S1-136	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jproc.2026.3675476	Clutter-Aware Integrated Sensing and Communication: Models, Methods, and Future Directions	METADATA_ONLY	chase=S1-071/forward
+S1-137	Arrival direction map (DoA)	OpenAlex	2025	10.1109/mnet.2025.3598827	Near-Field ISAC for THz Wireless Systems	METADATA_ONLY	chase=S1-071/forward
+S1-138	Arrival direction map (DoA)	OpenAlex	2025	10.1109/twc.2025.3643458	Ray Antenna Array Achieves Uniform Angular Resolution Cost-Effectively for Low-Altitude UAV Swarm ISAC	ABSTRACT_ONLY	chase=S1-071/forward
+S1-139	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3678277	You May Use the Same Channel Knowledge Map for Environment-Aware NLoS Sensing and Communication	METADATA_ONLY	chase=S1-071/forward
+S1-140	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jiot.2026.3689485	CKM-Enabled Joint Spatial--Doppler Domain Clutter Suppression for Low-Altitude UAV ISAC	METADATA_ONLY	chase=S1-071/forward
+S1-141	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3690730	Near-Field Physical Layer Security: Robust Beamforming Under Location Uncertainty	METADATA_ONLY	chase=S1-071/forward
+S1-142	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tvt.2026.3686565	Digital and Hybrid Precoding and RF Chain Selection Designs for Energy-Efficient Multi-User MIMO-OFDM ISAC Systems	METADATA_ONLY	chase=S1-071/forward
+S1-143	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jiot.2026.3710751	OpenISAC: An Open-Source Real-Time Experimentation Platform for OFDM-ISAC	METADATA_ONLY	chase=S1-071/forward
+S1-144	Arrival direction map (DoA)	OpenAlex	2025	10.1109/twc.2025.3629739	Accelerated LDM-Enabled Digital Twin of Channel for Massive MIMO Statistical CSI Generation	METADATA_ONLY	chase=S1-071/forward
+S1-145	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tvt.2026.3659943	Bi-Static ISAC Beamforming Design in Multi-User MIMO Systems	METADATA_ONLY	chase=S1-071/forward
+S1-146	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3666905	Sum Rate Maximization for Beyond Diagonal STAR-RIS Assisted Near-Field ISAC Systems	METADATA_ONLY	chase=S1-071/forward
+S1-147	Arrival direction map (DoA)	OpenAlex	2026	10.1631/eng.itee.2026.0030	Low-Altitude UAV Swarm ISAC: New Opportunities and Challenges	METADATA_ONLY	chase=S1-071/forward
+S1-148	Arrival direction map (DoA)	OpenAlex	2026	10.1109/wcnc65185.2026.11555540	Channel Knowledge Map-Enabled NLoS ISAC Localization	METADATA_ONLY	chase=S1-071/forward
+S1-149	Arrival direction map (DoA)	OpenAlex	2026	10.1109/wcnc65185.2026.11555234	CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation	ABSTRACT_ONLY	chase=S1-071/forward
+S1-150	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3701912	Near-Field Target Localization: Effect of Hardware Impairments	METADATA_ONLY	chase=S1-071/forward
+S1-151	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tcomm.2026.3717011	Holographic Surface Enabled Integrated Sensing and Communications	METADATA_ONLY	chase=S1-071/forward
+S1-152	Arrival direction map (DoA)	OpenAlex	2025	10.1109/lwc.2025.3623243	Ambiguity Function-Based Filter Designs for OFDM ISAC Systems	METADATA_ONLY	chase=S1-071/forward
+S1-153	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tcomm.2026.3726729	Node Optimization for Multi-Node Robust Integrated Sensing and Communications Networks	METADATA_ONLY	chase=S1-071/forward
+S1-154	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2601.09057	Hybrid Mono- and Bi-static OFDM-ISAC via BS-UE Cooperation: Closed-Form CRLB and Coverage Analysis	METADATA_ONLY	chase=S1-071/forward
+S1-155	Arrival direction map (DoA)	OpenAlex	2025	10.48550/arxiv.2508.06428	Full-Dimensional Beamforming for Multi-User MIMO-OFDM ISAC for Low-Altitude UAV with Zero Sensing Resource Allocation	METADATA_ONLY	chase=S1-071/forward
+S1-156	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2603.17620	3D Spherical Directly-Connected Antenna Array for Low-Altitude UAV Swarm ISAC	METADATA_ONLY	chase=S1-071/forward
+S1-157	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2602.20045	Joint Communication and Sensing Security in MIMO-OFDM ISAC Systems via Artificial Noise and Ghosts	METADATA_ONLY	chase=S1-071/forward
+S1-158	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2607.00234	Pinching Antennas-Assisted Sensing: A Ziv-Zakai Bound (ZZB) Perspective	METADATA_ONLY	chase=S1-071/forward
+S1-159	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2608.09910	Wavenumber-Domain Virtual Arrays for Holographic Near-Field Localization	METADATA_ONLY	chase=S1-071/forward
+S1-160	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2601.21550	Near-Field Positioning for XL-MIMO Uniform Circular Arrays: An Attention-Enhanced Deep Learning Approach	METADATA_ONLY	chase=S1-071/forward
+S1-161	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2602.18076	Extremely Large Antenna Spacing Method for Enhanced Wideband Near-Field Sensing	METADATA_ONLY	chase=S1-071/forward
+S1-162	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2604.02680	MIMO OFDM-Enabled ISAC for Low-Altitude Non-Cooperative UAV Surveillance: A Survey	METADATA_ONLY	chase=S1-071/forward
+S1-163	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2607.14938	Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference	METADATA_ONLY	chase=S1-071/forward
+S1-164	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2607.18766	Low-Altitude UAV-Assisted Bistatic ISAC: Closed-form 3D CRLB and Coverage Analysis	METADATA_ONLY	chase=S1-071/forward
+S1-165	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2609.34737	Movable-Antenna-Empowered ISAC: 3D Ambiguity Function Analysis, Waveform Design and Antenna Position Optimization	METADATA_ONLY	chase=S1-071/forward
+S1-166	Arrival direction map (DoA)	OpenAlex	2025	10.1109/icccworkshops67136.2025.11147212	Near-Field Range Estimation with Joint Spatial-Delay Processing for XL-MIMO OFDM ISAC	METADATA_ONLY	chase=S1-071/forward
+S1-167	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tvt.2026.3659100	UAV-Assisted Dynamic Distributed Antenna System for Integrated Sensing and Communication	METADATA_ONLY	chase=S1-071/forward
+S1-168	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2603.13580	Extended Target Sensing in MIMO-OFDM ISAC Systems: Modeling, Optimization and Estimation	ABSTRACT_ONLY	chase=S1-071/forward
+S1-169	Arrival direction map (DoA)	OpenAlex	2026	10.25073/2588-1086/vnucsce.7077	Ray-Tracing Channel Models for Near-Field Communication	METADATA_ONLY	chase=S1-071/forward
+S1-170	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3702759	Sparse XL-MIMO Bi-Static Near-Field ISAC for Low-Altitude UAV Swarm	METADATA_ONLY	chase=S1-071/forward
+S1-171	Arrival direction map (DoA)	OpenAlex	2026	10.1109/global6g69473.2026.11567015	Robust Beamforming Design for Near-Field Multi-User Communications	METADATA_ONLY	chase=S1-071/forward
+S1-172	Arrival direction map (DoA)	OpenAlex	2026	10.1109/icc59461.2026.11587128	Robust Beamforming for Near-Field Physical Layer Security under Location Uncertainty	METADATA_ONLY	chase=S1-071/forward
+S1-173	Arrival direction map (DoA)	OpenAlex	2026	10.3390/electronics15143123	Feature Purification Using Extreme Learning Machine for RIS-ISAC Channel Estimation	METADATA_ONLY	chase=S1-071/forward
+S1-174	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2607.17862	Massive MIMO-OFDM ISAC for Sparse ISAR Imaging: Joint Power and Subcarrier Allocation	METADATA_ONLY	chase=S1-071/forward
+S1-175	Arrival direction map (DoA)	OpenAlex	2026	10.1109/icetci68937.2026.11610698	AI-Driven Channel State Prediction and Dynamic Resource Allocation Method for 5G-A Sensor-Sensing Integration	METADATA_ONLY	chase=S1-071/forward
+S1-176	Arrival direction map (DoA)	OpenAlex	2026	10.1109/acc6g70208.2026.11605752	Location-based Near-field Beamforming under Spatially Non-stationary Channels	METADATA_ONLY	chase=S1-071/forward
+S1-177	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2607.20200	Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective	ABSTRACT_ONLY	chase=S1-071/forward
+S1-178	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2607.25810	Beam Selection for Delay-Doppler Visibility in Multi-Target MIMO-OFDM Sensing	METADATA_ONLY	chase=S1-071/forward
+S1-179	Arrival direction map (DoA)	OpenAlex	2026	10.1109/ojcoms.2026.3719069	Joint AFDM Waveform and Beamforming Design for Resilient Cognitive ICAJ Systems	METADATA_ONLY	chase=S1-071/forward
+S1-180	Arrival direction map (DoA)	OpenAlex	2026	10.1109/icufn69619.2026.11628705	Integrated Sensing and Communications in 6G: A Review of Recent Advances and Challenges	METADATA_ONLY	chase=S1-071/forward
+S1-181	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2608.09383	Movable Antenna Enhanced Wireless Sensing via Steering Vector Correlation and CRB Optimization	METADATA_ONLY	chase=S1-071/forward
+S1-182	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2608.15283	ISAC in 3GPP: Evolution Toward 6G	METADATA_ONLY	chase=S1-071/forward
+S1-183	Arrival direction map (DoA)	OpenAlex	2014		Successive Convex Approximation: Analysis and Applications	METADATA_ONLY	chase=S1-073/backward
+S1-184	Arrival direction map (DoA)	OpenAlex	2014	10.48550/arxiv.1409.2574	Deep Unfolding: Model-Based Inspiration of Novel Deep Architectures	METADATA_ONLY	chase=S1-073/backward
+S1-185	Arrival direction map (DoA)	OpenAlex	2011	10.1007/s10994-011-5268-1	Robustness and generalization	METADATA_ONLY	chase=S1-073/backward
+S1-186	Arrival direction map (DoA)	OpenAlex	2015	10.1109/iccsp.2015.7322593	MUSIC and improved MUSIC algorithm to estimate direction of arrival	METADATA_ONLY	chase=S1-073/backward
+S1-187	Arrival direction map (DoA)	OpenAlex	2012	10.1016/j.crma.2012.03.014	Multiple-gradient descent algorithm (MGDA) for multiobjective optimization	METADATA_ONLY	chase=S1-073/backward
+S1-188	Arrival direction map (DoA)	OpenAlex	1997	10.1049/cp:19971783	Extending MUSIC to single snapshot and on line direction finding applications	METADATA_ONLY	chase=S1-073/backward
+S1-189	Arrival direction map (DoA)	OpenAlex	1991	10.1002/aic.690370209	Nonlinear principal component analysis using autoassociative neural networks	METADATA_ONLY	chase=S1-073/backward
+S1-190	Arrival direction map (DoA)	OpenAlex	2004	10.1109/tsp.2004.831921	An Accurate Algebraic Solution for Moving Source Location Using TDOA and FDOA Measurements	METADATA_ONLY	chase=S1-073/backward
+S1-191	Arrival direction map (DoA)	OpenAlex	2009	10.1109/tsp.2009.2014277	High-Resolution Radar via Compressed Sensing	METADATA_ONLY	chase=S1-073/backward
+S1-192	Arrival direction map (DoA)	OpenAlex	2015	10.1038/nature14236	Human-level control through deep reinforcement learning	METADATA_ONLY	chase=S1-073/backward
+S1-193	Arrival direction map (DoA)	OpenAlex	2013	10.1109/tpami.2013.50	Representation Learning: A Review and New Perspectives	METADATA_ONLY	chase=S1-073/backward
+S1-194	Arrival direction map (DoA)	OpenAlex	2015	10.48550/arxiv.1509.02971	Continuous control with deep reinforcement learning	METADATA_ONLY	chase=S1-073/backward
+S1-195	Arrival direction map (DoA)	OpenAlex	2015	10.48550/arxiv.1511.06581	Dueling Network Architectures for Deep Reinforcement Learning	METADATA_ONLY	chase=S1-073/backward
+S1-196	Arrival direction map (DoA)	OpenAlex	2015	10.1109/tsp.2015.2483485	Inner Bounds on Performance of Radar and Communications Co-Existence	METADATA_ONLY	chase=S1-073/backward
+S1-197	Arrival direction map (DoA)	OpenAlex	2015	10.1109/comst.2015.2464084	Wi-Fi Fingerprint-Based Indoor Positioning: Recent Advances and Comparisons	METADATA_ONLY	chase=S1-073/backward
+S1-198	Arrival direction map (DoA)	OpenAlex	2016	10.1109/tvt.2016.2545523	CSI-Based Fingerprinting for Indoor Localization: A Deep Learning Approach	METADATA_ONLY	chase=S1-073/backward
+S1-199	Arrival direction map (DoA)	OpenAlex	2016	10.48550/arxiv.1606.04474	Learning to learn by gradient descent by gradient descent	METADATA_ONLY	chase=S1-073/backward
+S1-200	Arrival direction map (DoA)	OpenAlex	2015		Heuristic and Meta-Heuristic Algorithms and Their Relevance to the Real World: A Survey	METADATA_ONLY	chase=S1-073/backward
+S1-201	Arrival direction map (DoA)	OpenAlex	2016	10.1109/tie.2016.2608897	Distributed Hybrid Particle/FIR Filtering for Mitigating NLOS Effects in TOA-Based Localization Using Wireless Sensor Networks	METADATA_ONLY	chase=S1-073/backward
+S1-202	Arrival direction map (DoA)	OpenAlex	2016	10.1016/j.jfds.2017.05.001	An overview on data representation learning: From traditional feature learning to recent deep learning	METADATA_ONLY	chase=S1-073/backward
+S1-203	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tnse.2026.3666665	The Role of ISAC in 6G Networks: Enabling Next-Generation Wireless Systems	METADATA_ONLY	chase=S1-073/forward
+S1-204	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3668992	Flexible Intelligent Metasurfaces in High-Mobility MIMO Integrated Sensing and Communications	METADATA_ONLY	chase=S1-073/forward
+S1-205	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jiot.2026.3674358	Integration of TinyML and LargeML: A Survey of 6G and Beyond	METADATA_ONLY	chase=S1-073/forward
+S1-206	Arrival direction map (DoA)	OpenAlex	2026	10.1109/comst.2026.3668458	Integrated Radio Sensing Capabilities for 6G Networks: AI/ML Perspective	METADATA_ONLY	chase=S1-073/forward
+S1-207	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tnse.2025.3645894	Robust Multi-Agent Reinforcement Learning for Physical Layer Security Communication in RIS-Assisted UAV-Enabled ISAC Networks	METADATA_ONLY	chase=S1-073/forward
+S1-208	Arrival direction map (DoA)	OpenAlex	2026	10.1109/ojcoms.2026.3655070	RIS-Enabled Joint Communications and Sensing in 6G NTNs: Opportunities and Challenges	METADATA_ONLY	chase=S1-073/forward
+S1-209	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tnse.2026.3663391	FD-RAN Empowered Multiple Base Stations Cooperative ISAC for Low-Altitude Networks	METADATA_ONLY	chase=S1-073/forward
+S1-210	Arrival direction map (DoA)	OpenAlex	2026	10.1109/access.2026.3671825	A Comprehensive Survey on 6G and Beyond for Climate Action: Toward Sustainable Connectivity	METADATA_ONLY	chase=S1-073/forward
+S1-211	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3682880	Doubly-Dispersive Continuous MIMO Systems: Channel Modeling and Beamforming Design	METADATA_ONLY	chase=S1-073/forward
+S1-212	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tmlcn.2026.3754388	SynthSoM-Twin: A Framework to Generate Multi-Modal Sensing-Communication Digital-Twin Dataset for Sim2Real Transfer	METADATA_ONLY	chase=S1-073/forward
+S1-213	Arrival direction map (DoA)	OpenAlex	2026	10.1016/j.osn.2026.100854	Optical integrated sensing and communication: Fundamentals, applications, challenges and future aspects	METADATA_ONLY	chase=S1-073/forward
+S1-214	Arrival direction map (DoA)	OpenAlex	2025	10.1109/ismsit67332.2025.11267980	Integrated Sensing and Communication for 6G: A Review of 3GPP Standardization, OFDM-based Waveform, and Signal Processing Advances	METADATA_ONLY	chase=S1-073/forward
+S1-215	Arrival direction map (DoA)	OpenAlex	2025	10.3390/s25206285	A Circular Fitting Clutter Suppression Algorithm Based on ISAC for Low Altitude UAVs	METADATA_ONLY	chase=S1-073/forward
+S1-216	Arrival direction map (DoA)	OpenAlex	2025	10.1109/twc.2025.3638787	Sensing-Error-Aware UAV Scheduling Based on Generative Diffusion-Driven MADRL for ISAC-Enabled Multi-UAV Systems	METADATA_ONLY	chase=S1-073/forward
+S1-217	Arrival direction map (DoA)	OpenAlex	2026	10.1109/access.2026.3654676	Visual Question Answering for Intelligent Communication Systems: A Systematic Review	METADATA_ONLY	chase=S1-073/forward
+S1-218	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jiot.2026.3693228	Toward 6G Networks: A Survey on Integrated Sensing and Communication in Cell-Free Massive MIMO	METADATA_ONLY	chase=S1-073/forward
+S1-219	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tvt.2026.3694488	AI-Native Resource Orchestration for Collaborative Sensing, Communication and Computing in UAV-Enabled Space–Air Networks	METADATA_ONLY	chase=S1-073/forward
+S1-220	Arrival direction map (DoA)	OpenAlex	2026	10.1007/s10462-026-11610-w	Advancing integrated sensing and communications with RL/DRL in 6 G networks: a survey	METADATA_ONLY	chase=S1-073/forward
+S1-221	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tcomm.2026.3704192	Generative AI for Wireless Communication and Sensing: Toward Unified Foundation Models	METADATA_ONLY	chase=S1-073/forward
+S1-222	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tccn.2026.3676024	Semi-Supervised Open-Set Through-Wall User Identification via MIMO Radar Respiratory Signals	METADATA_ONLY	chase=S1-073/forward
+S1-223	Arrival direction map (DoA)	OpenAlex	2005	10.1017/cbo9780511841224	Wireless Communications	METADATA_ONLY	chase=S1-079/backward
+S1-224	Arrival direction map (DoA)	OpenAlex	2006	10.1109/tsp.2006.872578	Transmit beamforming for physical-layer multicasting	METADATA_ONLY	chase=S1-079/backward
+S1-225	Arrival direction map (DoA)	OpenAlex	2005	10.1017/cbo9780511807213	Fundamentals of Wireless Communication	METADATA_ONLY	chase=S1-079/backward
+S1-226	Arrival direction map (DoA)	OpenAlex	2013	10.1109/tsp.2013.2288086	MIMO Radar Waveform Design With Constant Modulus and Similarity Constraints	METADATA_ONLY	chase=S1-079/backward
+S1-227	Arrival direction map (DoA)	OpenAlex	2006	10.1126/science.1120034	Environmental Monitoring by Wireless Communication Networks	METADATA_ONLY	chase=S1-079/backward
+S1-228	Arrival direction map (DoA)	OpenAlex	2012	10.1109/tits.2011.2178839	An Intelligent V2I-Based Traffic Management System	METADATA_ONLY	chase=S1-079/backward
+S1-229	Arrival direction map (DoA)	OpenAlex	2014	10.1109/mwc.2014.6882305	TeraNets: ultra-broadband communication networks in the terahertz band	METADATA_ONLY	chase=S1-079/backward
+S1-230	Arrival direction map (DoA)	OpenAlex	2007	10.1109/tsp.2007.894398	On Probing Signal Design For MIMO Radar	METADATA_ONLY	chase=S1-079/backward
+S1-231	Arrival direction map (DoA)	OpenAlex	2007	10.1109/rfid.2007.346165	An Overview of Near Field UHF RFID	METADATA_ONLY	chase=S1-079/backward
+S1-232	Arrival direction map (DoA)	OpenAlex	2015	10.1109/mcom.2015.7355569	Reliable and efficient autonomous driving: the need for heterogeneous vehicular networks	METADATA_ONLY	chase=S1-079/backward
+S1-233	Arrival direction map (DoA)	OpenAlex	2017	10.1109/twc.2017.2655515	Cell-Free Massive MIMO Versus Small Cells	METADATA_ONLY	chase=S1-079/backward
+S1-234	Arrival direction map (DoA)	OpenAlex	2004	10.1017/cbo9780511804441	Convex Optimization	METADATA_ONLY	chase=S1-079/backward
+S1-235	Arrival direction map (DoA)	OpenAlex	2016	10.1109/mwsym.2016.7540221	Near-field power transfer and backscattering communication to miniature RFID tag in 65 nm CMOS technology	METADATA_ONLY	chase=S1-079/backward
+S1-236	Arrival direction map (DoA)	OpenAlex	2017	10.1109/tgcn.2017.2770215	On the Total Energy Efficiency of Cell-Free Massive MIMO	METADATA_ONLY	chase=S1-079/backward
+S1-237	Arrival direction map (DoA)	OpenAlex	2017	10.1109/twc.2017.2698449	Precoding and Power Optimization in Cell-Free Massive MIMO Systems	METADATA_ONLY	chase=S1-079/backward
+S1-238	Arrival direction map (DoA)	OpenAlex	2017	10.1109/map.2017.2706648	Fraunhofer and Fresnel Distances: Unified derivation for aperture antennas	METADATA_ONLY	chase=S1-079/backward
+S1-239	Arrival direction map (DoA)	OpenAlex	2017	10.3390/en10071022	Opportunities and Challenges for Near-Field Wireless Power Transfer: A Review	METADATA_ONLY	chase=S1-079/backward
+S1-240	Arrival direction map (DoA)	OpenAlex	2017	10.1109/comst.2017.2785181	Survey of Cellular Mobile Radio Localization Methods: From 1G to 5G	METADATA_ONLY	chase=S1-079/backward
+S1-241	Arrival direction map (DoA)	OpenAlex	2018	10.1109/tsp.2018.2812748	Fractional Programming for Communication Systems—Part II: Uplink Scheduling via Matching	METADATA_ONLY	chase=S1-079/backward
+S1-242	Arrival direction map (DoA)	OpenAlex	2018	10.1109/mmm.2018.2844029	Tag Size Matters: Miniaturized RFID Tags to Connect Smart Objects to the Internet	METADATA_ONLY	chase=S1-079/backward
+S1-243	Arrival direction map (DoA)	OpenAlex	2024	10.1109/tcomm.2024.3487801	A Riemannian Manifold Approach to Constrained Resource Allocation in ISAC	METADATA_ONLY	chase=S1-079/forward
+S1-244	Arrival direction map (DoA)	OpenAlex	2025	10.1109/ojcoms.2025.3527860	Transmit Power-Efficient Beamforming Design for Integrated Sensing and Backscatter Communication	METADATA_ONLY	chase=S1-079/forward
+S1-245	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tvt.2025.3536330	Optimization of Rate-Splitting Multiple Access With Integrated Sensing and Backscatter Communication	METADATA_ONLY	chase=S1-079/forward
+S1-246	Arrival direction map (DoA)	OpenAlex	2025	10.1109/twc.2025.3553438	Downlink Beamforming for Cell-Free ISAC: A Fast Complex Oblique Manifold Approach	METADATA_ONLY	chase=S1-079/forward
+S1-247	Arrival direction map (DoA)	OpenAlex	2025	10.3390/signals6040051	Convergence of Integrated Sensing and Communication (ISAC) and Digital-Twin Technologies in Healthcare Systems: A Comprehensive Review	METADATA_ONLY	chase=S1-079/forward
+S1-248	Arrival direction map (DoA)	OpenAlex	2025	10.1109/jproc.2026.3686148	Cell-Free Integrated Sensing and Communication: Principles, Advances, and Future Directions	METADATA_ONLY	chase=S1-079/forward
+S1-249	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tcomm.2025.3583637	Cell-Free Full-Duplex Communication—An Overview	METADATA_ONLY	chase=S1-079/forward
+S1-250	Arrival direction map (DoA)	OpenAlex	2025	10.1561/1300000079	Cell-free Integrated Sensing and Communication	METADATA_ONLY	chase=S1-079/forward
+S1-251	Arrival direction map (DoA)	OpenAlex	2025	10.1109/lcomm.2025.3537457	Low-Complexity Multi-Target Detection in ELAA ISAC	METADATA_ONLY	chase=S1-079/forward
+S1-252	Arrival direction map (DoA)	OpenAlex	2025	10.3390/en18143682	Energy-Efficient Near-Field Integrated Sensing and Communication: A Comprehensive Review	METADATA_ONLY	chase=S1-079/forward
+S1-253	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tccn.2025.3605330	Wideband Cognitive Radio for Joint Communication and Sensing: Optimization of Subcarrier Allocation and Beamforming	METADATA_ONLY	chase=S1-079/forward
+S1-254	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tvt.2025.3620098	Mixed Near- and Far-Field Integrated Sensing and Communications With Multiple Targets and Users	METADATA_ONLY	chase=S1-079/forward
+S1-255	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3669615	Rate-Splitting Multiple Access for Secure Near-Field Integrated Sensing and Communication	METADATA_ONLY	chase=S1-079/forward
+S1-256	Arrival direction map (DoA)	OpenAlex	2025	10.1109/lwc.2025.3623872	Low-Complexity Beamforming for NF Secure ISAC	METADATA_ONLY	chase=S1-079/forward
+S1-257	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tccn.2026.3676023	Beamforming Design for Beyond Diagonal STAR-RIS-Assisted Near-Field ISAC Systems: A Power Minimization Approach	METADATA_ONLY	chase=S1-079/forward
+S1-258	Arrival direction map (DoA)	OpenAlex	2025	10.1109/lwc.2025.3567563	Low-Complexity CRB Minimization for ISAC With a Generalized Target Response Matrix	METADATA_ONLY	chase=S1-079/forward
+S1-259	Arrival direction map (DoA)	OpenAlex	2025	10.3390/s25030948	Emerging Topics in Joint Radio-Based Positioning, Sensing, and Communications	METADATA_ONLY	chase=S1-079/forward
+S1-260	Arrival direction map (DoA)	OpenAlex	2025	10.3390/e27060616	Advances in New Physical Layer Technologies for Next-Generation Wireless Communications	METADATA_ONLY	chase=S1-079/forward
+S1-261	Arrival direction map (DoA)	OpenAlex	2025	10.48550/arxiv.2506.16198	MASC: Integrated Sensing and Communications for the Martian Internet of Space	METADATA_ONLY	chase=S1-079/forward
+S1-262	Arrival direction map (DoA)	OpenAlex	2025	10.1117/12.3061685	A novel environment reconstruction method based on distributed NLOS signals	METADATA_ONLY	chase=S1-079/forward
+S1-263	Arrival direction map (DoA)	OpenAlex	1967	10.1287/mnsc.13.7.492	On Nonlinear Fractional Programming	METADATA_ONLY	chase=S1-002/backward
+S1-264	Arrival direction map (DoA)	OpenAlex	2014	10.1109/jsac.2014.2330193	In-Band Full-Duplex Wireless: Challenges and Opportunities	METADATA_ONLY	chase=S1-002/backward
+S1-265	Arrival direction map (DoA)	OpenAlex	2004	10.1109/mcom.2004.1341263	Antenna selection in MIMO systems	METADATA_ONLY	chase=S1-002/backward
+S1-266	Arrival direction map (DoA)	OpenAlex	2014	10.1109/tcomm.2014.011414.130498	Energy Efficiency of Large-Scale Multiple Antenna Systems with Transmit Antenna Selection	METADATA_ONLY	chase=S1-002/backward
+S1-267	Arrival direction map (DoA)	OpenAlex	2001	10.1109/6668.969936	RF MEMS switches and switch circuits	METADATA_ONLY	chase=S1-002/backward
+S1-268	Arrival direction map (DoA)	OpenAlex	2011	10.1109/jproc.2011.2131110	Waveform Design and Signal Processing Aspects for Fusion of Wireless Communications and Radar Sensing	METADATA_ONLY	chase=S1-002/backward
+S1-269	Arrival direction map (DoA)	OpenAlex	2010	10.1007/978-3-642-12598-0_9	Local Convergence of Sequential Convex Programming for Nonconvex Optimization	METADATA_ONLY	chase=S1-002/backward
+S1-270	Arrival direction map (DoA)	OpenAlex	2016	10.1109/tsp.2016.2601299	Majorization-Minimization Algorithms in Signal Processing, Communications, and Machine Learning	METADATA_ONLY	chase=S1-002/backward
+S1-271	Arrival direction map (DoA)	OpenAlex	2017	10.1109/tsp.2017.2760279	Analysis and Design of Optimum Sparse Array Configurations for Adaptive Beamforming	METADATA_ONLY	chase=S1-002/backward
+S1-272	Arrival direction map (DoA)	OpenAlex	2017	10.1109/tsp.2017.2786220	Massive MIMO Antenna Selection: Switching Architectures, Capacity Bounds, and Optimal Antenna Selection Algorithms	METADATA_ONLY	chase=S1-002/backward
+S1-273	Arrival direction map (DoA)	OpenAlex	2018	10.1109/mvt.2018.2792198	A 5G-Enabling Technology: Benefits, Feasibility, and Limitations of In-Band Full-Duplex mMIMO	METADATA_ONLY	chase=S1-002/backward
+S1-274	Arrival direction map (DoA)	OpenAlex	2018	10.1109/taes.2018.2866038	Dual-Function MIMO Radar Communications System Design Via Sparse Array Optimization	METADATA_ONLY	chase=S1-002/backward
+S1-275	Arrival direction map (DoA)	OpenAlex	2018	10.1109/twc.2018.2803045	MU-MIMO Communications With MIMO Radar: From Co-Existence to Joint Transmission	METADATA_ONLY	chase=S1-002/backward
+S1-276	Arrival direction map (DoA)	OpenAlex	2019	10.1109/tmtt.2019.2930510	Full-Duplex OFDM Radar With LTE and 5G NR Waveforms: Challenges, Solutions, and Measurements	METADATA_ONLY	chase=S1-002/backward
+S1-277	Arrival direction map (DoA)	OpenAlex	2020	10.1109/tcomm.2020.2973976	Joint Radar and Communication Design: Applications, State-of-the-Art, and the Road Ahead	METADATA_ONLY	chase=S1-002/backward
+S1-278	Arrival direction map (DoA)	OpenAlex	2020	10.1109/tsp.2020.3004739	Joint Transmit Beamforming for Multiuser MIMO Communications and MIMO Radar	METADATA_ONLY	chase=S1-002/backward
+S1-279	Arrival direction map (DoA)	OpenAlex	2021	10.1109/jstsp.2021.3113120	An Overview of Signal Processing Techniques for Joint Communication and Radar Sensing	METADATA_ONLY	chase=S1-002/backward
+S1-280	Arrival direction map (DoA)	OpenAlex	2021	10.1109/mwc.001.2000234	Integrated Linear and Nonlinear Digital Cancellation for Full Duplex Communication	METADATA_ONLY	chase=S1-002/backward
+S1-281	Arrival direction map (DoA)	OpenAlex	2021	10.1109/tsp.2021.3064183	Adaptive Sparse Array Beamformer Design by Regularized Complementary Antenna Switching	METADATA_ONLY	chase=S1-002/backward
+S1-282	Arrival direction map (DoA)	OpenAlex	2022	10.1109/comst.2022.3149272	A Survey on Fundamental Limits of Integrated Sensing and Communication	METADATA_ONLY	chase=S1-002/backward
+S1-283	Arrival direction map (DoA)	OpenAlex	2025	10.1109/lcomm.2025.3619778	Integrated Sensing and Communications for Pinching-Antenna Systems (PASS)	METADATA_ONLY	chase=S1-002/forward
+S1-284	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tcomm.2025.3592593	REMAA: Reconfigurable Pixel Antenna-Based Electronic Movable-Antenna Arrays for Multiuser Communications	METADATA_ONLY	chase=S1-002/forward
+S1-285	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tsp.2025.3638774	Sensing-Oriented Adaptive Resource Allocation Designs for OFDM-ISAC Systems	METADATA_ONLY	chase=S1-002/forward
+S1-286	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3725064	Tri-Timescale Beamforming Design for Tri-Hybrid Architectures With Reconfigurable Antennas	METADATA_ONLY	chase=S1-002/forward
+S1-287	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3653252	Integrated Polarimetric Sensing and Communication With Polarization-Reconfigurable Arrays	METADATA_ONLY	chase=S1-002/forward
+S1-288	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jproc.2026.3670886	Reconfigurable Integrated Sensing and Communications (RISAC): Sparse MIMO and Hybrid Beamforming in Far and Near Fields	METADATA_ONLY	chase=S1-002/forward
+S1-289	Arrival direction map (DoA)	OpenAlex	2025	10.1109/twc.2025.3643392	Joint Design for IRS-Assisted Integrated Radar and Communication Systems: Multi-Target Detection and Multi-User Interference Management	METADATA_ONLY	chase=S1-002/forward
+S1-290	Arrival direction map (DoA)	OpenAlex	2026	10.1109/mwc.2025.3646980	Multi-Domain Optimization Framework for ISAC: From Electromagnetic Shaping to Network Cooperation	METADATA_ONLY	chase=S1-002/forward
+S1-291	Arrival direction map (DoA)	OpenAlex	2025	10.18280/mmep.120714	Sparse Bayesian Least Squares Regression Model for Direction of Arrival Estimation in Massive MIMO Networks	ABSTRACT_ONLY	chase=S1-002/forward
+S1-292	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tmc.2026.3682695	DQN-Enabled Joint Pinching Antenna Array Partitioning and Beamforming for Secure ISAC Systems	METADATA_ONLY	chase=S1-002/forward
+S1-293	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3749595	LLM-enabled Antenna Partitioning and Beamforming Optimization for Segmented Pinching Antenna assisted ISAC Systems	METADATA_ONLY	chase=S1-002/forward
+S1-294	Arrival direction map (DoA)	OpenAlex	2025	10.1109/globecom59602.2025.11431844	Tri-hybrid Beamforming Design with Reconfigurable Antennas	METADATA_ONLY	chase=S1-002/forward
+S1-295	Arrival direction map (DoA)	OpenAlex	2025	10.1109/twc.2025.3589272	Real-Time Wireless Sensing and Positioning Through Reconfigurable Intelligent Surfaces	METADATA_ONLY	chase=S1-002/forward
+S1-296	Arrival direction map (DoA)	OpenAlex	2025	10.1109/globecom59602.2025.11432226	Target Detection in OFDM-ISAC Systems: A Multipath Exploitation Approach	METADATA_ONLY	chase=S1-002/forward
+S1-297	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tsp.2026.3698941	CRB-Optimal Arrays and Waveforms in Active Sensing: Role of Redundancy and Spatial Covariance of Array Geometry	ABSTRACT_ONLY	chase=S1-002/forward
+S1-298	Arrival direction map (DoA)	OpenAlex	2025	10.3390/electronics14163174	Accelerating Broadband DOA Estimation: A Real-Valued and Coherent Sparse Bayesian Approach for 5G Sensing	ABSTRACT_ONLY	chase=S1-002/forward
+S1-299	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jiot.2026.3654686	Covert Transmission for H 2 AD MIMO-Based ISAC Systems With Deep Reinforcement Learning	METADATA_ONLY	chase=S1-002/forward
+S1-300	Arrival direction map (DoA)	OpenAlex	2026	10.1109/jiot.2026.3661267	DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver	ABSTRACT_ONLY	chase=S1-002/forward
+S1-301	Arrival direction map (DoA)	OpenAlex	2026	10.1109/lsp.2026.3678166	Efficient Full-Space DOA Estimation for STAR-RIS via ADMM	ABSTRACT_ONLY	chase=S1-002/forward
+S1-302	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tsp.2026.3684115	Sparse Parameter Estimation for MIMO ISAC Systems in Colored Noise	ABSTRACT_ONLY	chase=S1-002/forward
+S1-303	Arrival direction map (DoA)	OpenAlex	2024	10.48550/arxiv.2411.05531	CRC-Assisted Channel Codes for Integrated Passive Sensing and Communications	METADATA_ONLY	chase=S1-002/forward
+S1-304	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2603.03940	Joint Gaussian Beam Pattern and Its Optimization for Positioning-Assisted Systems	METADATA_ONLY	chase=S1-002/forward
+S1-305	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2604.10256	Graph-Enhanced LLM for SWAN-ISAC	METADATA_ONLY	chase=S1-002/forward
+S1-306	Arrival direction map (DoA)	OpenAlex	2025	10.1109/radarconf2559087.2025.11204990	RIS-Aided Integrated Radar and Communication Design for Multi-Target Detection and Multi-User Interference Management	METADATA_ONLY	chase=S1-002/forward
+S1-307	Arrival direction map (DoA)	OpenAlex	2025	10.48550/arxiv.2511.13336	Sensing-enabled Secure Rotatable Array System Enhanced by Multi-Layer Transmitting RIS	METADATA_ONLY	chase=S1-002/forward
+S1-308	Arrival direction map (DoA)	OpenAlex	2026	10.1016/j.dcan.2026.03.013	Absolute calibration in massive MIMO systems: analysis of errors and SNR requirements	METADATA_ONLY	chase=S1-002/forward
+S1-309	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2604.27571	Harnessing the Freedom of Non-Uniformity in Monostatic ISAC with Antenna Flexibility	METADATA_ONLY	chase=S1-002/forward
+S1-310	Arrival direction map (DoA)	OpenAlex	2026	10.1016/j.sigpro.2026.110736	A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots	METADATA_ONLY	chase=S1-002/forward
+S1-311	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tccn.2026.3706061	CI 2 SAC: CRC-Assisted Channel Codes for Iterative Integrated Sensing and Communications	METADATA_ONLY	chase=S1-002/forward
+S1-312	Arrival direction map (DoA)	OpenAlex	2026	10.1109/iccworkshops63917.2026.11586475	CRA-Enabled Secure ISAC Systems with Joint EM-BB Precoding	METADATA_ONLY	chase=S1-002/forward
+S1-313	Arrival direction map (DoA)	OpenAlex	2026	10.1109/twc.2026.3737917	Energy-Efficient Target-Aware Hybrid Beamforming for THz Near-Field ISAC With Sparse Connectivity	METADATA_ONLY	chase=S1-002/forward
+S1-314	Arrival direction map (DoA)	OpenAlex	2026	10.1109/ecis69634.2026.11604486	Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning	ABSTRACT_ONLY	chase=S1-002/forward
+S1-315	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2609.01979	ISAC with Co-Prime Arrays: Virtual-Aperture Sensing and uplink downlink communications	ABSTRACT_ONLY	chase=S1-002/forward
+S1-316	Arrival direction map (DoA)	OpenAlex	2026	10.3390/s26196221	Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems	ABSTRACT_ONLY	chase=S1-002/forward
+S1-317	Arrival direction map (DoA)	OpenAlex	2026	10.48550/arxiv.2610.12934	Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors	ABSTRACT_ONLY	chase=S1-002/forward
+S1-318	Arrival direction map (DoA)	OpenAlex	2026	10.2528/pierc26080402	Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions	METADATA_ONLY	chase=S1-002/forward
+S1-319	Arrival direction map (DoA)	OpenAlex	2008	10.1002/9780470391488	MIMO Radar Signal Processing	METADATA_ONLY	chase=S1-003/backward
+S1-320	Arrival direction map (DoA)	OpenAlex	2015	10.1145/2785956.2787487	SpotFi: Decimeter Level Localization Using WiFi	METADATA_ONLY	chase=S1-003/backward
+S1-321	Arrival direction map (DoA)	OpenAlex	2013	10.1007/s11277-013-1361-z	Joint TOA/AOA Positioning Scheme with IP-OFDM Systems	METADATA_ONLY	chase=S1-003/backward
+S1-322	Arrival direction map (DoA)	OpenAlex	2012	10.1109/tsp.2012.2222387	OFDM Radar Space-Time Adaptive Processing by Exploiting Spatio-Temporal Sparsity	METADATA_ONLY	chase=S1-003/backward
+S1-323	Arrival direction map (DoA)	OpenAlex	2008	10.1109/tvt.2008.2004555	OFDM and Its Wireless Applications: A Survey	METADATA_ONLY	chase=S1-003/backward
+S1-324	Arrival direction map (DoA)	OpenAlex	2011	10.1109/tsp.2010.2103064	Sparsity-Based Multi-Target Tracking Using OFDM Radar	METADATA_ONLY	chase=S1-003/backward
+S1-325	Arrival direction map (DoA)	OpenAlex	1998	10.1109/78.661335	Estimation of multipath parameters in wireless communications	METADATA_ONLY	chase=S1-003/backward
+S1-326	Arrival direction map (DoA)	OpenAlex	2015	10.1109/tsp.2015.2422680	Joint Range and Angle Estimation Using MIMO Radar With Frequency Diverse Array	METADATA_ONLY	chase=S1-003/backward
+S1-327	Arrival direction map (DoA)	OpenAlex	2016	10.1109/access.2016.2530979	Multifunctional Transceiver for Future Radar Sensing and Radio Communicating Data-Fusion Platform	METADATA_ONLY	chase=S1-003/backward
+S1-328	Arrival direction map (DoA)	OpenAlex	2016	10.1016/j.dsp.2016.07.021	Synthetic aperture processing for passive co-prime linear sensor arrays	METADATA_ONLY	chase=S1-003/backward
+S1-329	Arrival direction map (DoA)	OpenAlex	2017	10.1109/lcomm.2017.2769678	Joint 2-D DOA and TOA Estimation for Multipath OFDM Signals Based on Three Antennas	METADATA_ONLY	chase=S1-003/backward
+S1-330	Arrival direction map (DoA)	OpenAlex	2018	10.23919/eurad.2018.8546582	Comparison of DoA Algorithms for MIMO OFDM Radar	METADATA_ONLY	chase=S1-003/backward
+S1-331	Arrival direction map (DoA)	OpenAlex	2019	10.1109/tmtt.2019.2921321	Systematic Phase Correction for Direction-of-Arrival Estimation in Spectrally Interleaved OFDM MIMO Radar	METADATA_ONLY	chase=S1-003/backward
+S1-332	Arrival direction map (DoA)	OpenAlex	2019	10.1109/lsp.2019.2936292	Low-Complexity Joint 2-D DOA and TOA Estimation for Multipath OFDM Signals	METADATA_ONLY	chase=S1-003/backward
+S1-333	Arrival direction map (DoA)	OpenAlex	2019	10.1109/mnet.001.1900287	A Vision of 6G Wireless Systems: Applications, Trends, Technologies, and Open Research Problems	METADATA_ONLY	chase=S1-003/backward
+S1-334	Arrival direction map (DoA)	OpenAlex	2020	10.1155/2020/3952175	A Novel Method for DOA and Time Delay Joint Estimation in Multipath OFDM Environment	METADATA_ONLY	chase=S1-003/backward
+S1-335	Arrival direction map (DoA)	OpenAlex	2015	10.7498/aps.64.078403	Joint for time of arrival and direction of arrival estimation algorithm based on the subspace of extended hadamard product	METADATA_ONLY	chase=S1-003/backward
+S1-336	Arrival direction map (DoA)	OpenAlex	2020	10.23919/jcc.2020.03.010	Multiple emitters localization by UAV with nested linear array: System scheme and 2D-DOA estimation algorithm	METADATA_ONLY	chase=S1-003/backward
+S1-337	Arrival direction map (DoA)	OpenAlex	2020	10.1109/tvt.2020.2999640	Super Resolution DOA Based on Relative Motion for FMCW Automotive Radar	METADATA_ONLY	chase=S1-003/backward
+S1-338	Arrival direction map (DoA)	OpenAlex	2020	10.1155/2020/7342385	Low-Complexity-Based RD-MUSIC with Extrapolation for Joint TOA and DOA at Automotive FMCW Radar Systems	METADATA_ONLY	chase=S1-003/backward
+S1-339	Arrival direction map (DoA)	OpenAlex	2025	10.3390/s25134140	Off-Grid Sparse Bayesian Learning for Channel Estimation and Localization in RIS-Assisted MIMO-OFDM Under NLoS	METADATA_ONLY	chase=S1-003/forward
+S1-340	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tcomm.2025.3604317	Uninformed-to-Informed Estimation: A Ping-Pong Positioning Method for Multi-User Wideband mmWave Systems	METADATA_ONLY	chase=S1-003/forward
+S1-341	Arrival direction map (DoA)	OpenAlex	2025	10.1109/trs.2025.3649396	Joint Convex Estimation of Target Position and Association Using TOA-Based Positioning Strategy	METADATA_ONLY	chase=S1-003/forward
+S1-342	Arrival direction map (DoA)	OpenAlex	2025	10.1109/tnse.2025.3637289	A Lightweight SparkLink-Based Framework for Indoor Vehicle Sensing via Channel-Spliced Estimation and Compact RF Architecture	METADATA_ONLY	chase=S1-003/forward
+S1-343	Arrival direction map (DoA)	OpenAlex	2026	10.1109/msp.2026.3680073	The IEEE Signal Processing Society’s Leading Role in Developing Standards for Computational Imaging and Sensing: Part II [SP Applications]	METADATA_ONLY	chase=S1-003/forward
+S1-344	Arrival direction map (DoA)	OpenAlex	2025	10.1007/s11235-025-01354-3	An unbiased DOA estimation algorithm in the phased array radar Regime	METADATA_ONLY	chase=S1-003/forward
+S1-345	Arrival direction map (DoA)	OpenAlex	2025	10.48550/arxiv.2509.16700	Vehicular Multistatic OTFS-ISAC: A Geometry-Aware Deployment and Kalman-Based Tracking	METADATA_ONLY	chase=S1-003/forward
+S1-346	Arrival direction map (DoA)	OpenAlex	2025	10.1109/iai68403.2025.11277233	Optimal Design of Orthogonal Phase-Coded Waveforms for MIMO Radar Based on an Improved Genetic Algorithm	METADATA_ONLY	chase=S1-003/forward
+S1-347	Arrival direction map (DoA)	OpenAlex	2026		Optimally Deployed Multistatic OTFS-ISAC DesignWith Kalman-Based Tracking of Targets	METADATA_ONLY	chase=S1-003/forward
+S1-348	Arrival direction map (DoA)	OpenAlex	2026	10.1109/icassp55912.2026.11462937	Parametric Modeling and Localization of Spatially Distributed Targets in OFDM-MIMO Radar Systems	METADATA_ONLY	chase=S1-003/forward
+S1-349	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tvt.2026.3690814	A Gradual-Trust-Mechanism-Directed TOA Localization Under Impulsive Noise Environment	METADATA_ONLY	chase=S1-003/forward
+S1-350	Arrival direction map (DoA)	OpenAlex	2026	10.1109/tvt.2026.3698636	Three-Dimensional Decoupled Atomic Norm Minimization for NLoS Target Localization in RIS-Aided FDA-MIMO Radar Systems	METADATA_ONLY	chase=S1-003/forward
+S1-351	Arrival direction map (DoA)	OpenAlex	2026	10.1007/s00034-026-03782-1	Fractal MIMO Array Design for Improving DOA Estimation Performance in Static and Moving Scenes	METADATA_ONLY	chase=S1-003/forward
+S2-119	Wi-Fi Sensing	OpenAlex	2015		Multi-person localization via RF body reflections	METADATA_ONLY	chase=S2-005/backward
+S2-120	Wi-Fi Sensing	OpenAlex	2005	10.1145/1067170.1067193	The Horus WLAN location determination system	METADATA_ONLY	chase=S2-005/backward
+S2-121	Wi-Fi Sensing	OpenAlex	2015	10.1109/tvt.2015.2397437	A Time-Reversal Paradigm for Indoor Positioning System	METADATA_ONLY	chase=S2-005/backward
+S2-122	Wi-Fi Sensing	OpenAlex	2015	10.1109/mcom.2015.7060497	WiFi-based indoor positioning	METADATA_ONLY	chase=S2-005/backward
+S2-123	Wi-Fi Sensing	OpenAlex	2007	10.1145/1287853.1287880	Challenges: device-free passive localization for wireless environments	METADATA_ONLY	chase=S2-005/backward
+S2-124	Wi-Fi Sensing	OpenAlex	2016	10.1109/jiot.2016.2628713	Achieving Centimeter Accuracy Indoor Localization on WiFi Platforms: An Multi-Antenna Approach	METADATA_ONLY	chase=S2-005/backward
+S2-125	Wi-Fi Sensing	OpenAlex	2016	10.1109/jiot.2016.2628701	Achieving Centimeter Accuracy Indoor Localization on WiFi Platforms: A Frequency Hopping Approach	METADATA_ONLY	chase=S2-005/backward
+S2-126	Wi-Fi Sensing	OpenAlex	2016	10.1109/comst.2016.2632427	Recent Advances in Indoor Localization: A Survey on Theoretical Approaches and Applications	METADATA_ONLY	chase=S2-005/backward
+S2-127	Wi-Fi Sensing	OpenAlex	2017	10.1109/tsmc.2017.2679725	Passive Indoor Localization Based on CSI and Naive Bayes Classification	METADATA_ONLY	chase=S2-005/backward
+S2-128	Wi-Fi Sensing	OpenAlex	2018	10.1109/access.2018.2812887	Smart Home Based on WiFi Sensing: A Survey	METADATA_ONLY	chase=S2-005/backward
+S2-129	Wi-Fi Sensing	OpenAlex	2018	10.1109/tvt.2018.2810307	Accurate Location Tracking From CSI-Based Passive Device-Free Probabilistic Fingerprinting	METADATA_ONLY	chase=S2-005/backward
+S2-130	Wi-Fi Sensing	OpenAlex	2019	10.1109/jiot.2019.2940368	Recurrent Neural Networks for Accurate RSSI Indoor Localization	METADATA_ONLY	chase=S2-005/backward
+S2-131	Wi-Fi Sensing	OpenAlex	2019	10.1186/s13638-019-1371-y	A novel CSI-based fingerprinting for localization with a single AP	METADATA_ONLY	chase=S2-005/backward
+S2-132	Wi-Fi Sensing	OpenAlex	2019	10.1109/comst.2019.2911558	A Survey of Indoor Localization Systems and Technologies	METADATA_ONLY	chase=S2-005/backward
+S2-133	Wi-Fi Sensing	OpenAlex	2018	10.1109/mcom.2018.1700144	Wi-Fi CSI-Based Behavior Recognition: From Signals and Actions to Activities	METADATA_ONLY	chase=S2-005/backward
+S2-134	Wi-Fi Sensing	OpenAlex	2019	10.1109/ipin.2019.8911774	Survey on CSI-based Indoor Positioning Systems and Recent Advances	METADATA_ONLY	chase=S2-005/backward
+S2-135	Wi-Fi Sensing	OpenAlex	2020	10.1016/j.jnca.2020.102591	An evaluation method of channel state information fingerprinting for single gateway indoor localization	METADATA_ONLY	chase=S2-005/backward
+S2-136	Wi-Fi Sensing	OpenAlex	2020	10.1049/iet-spr.2020.0028	Survey of CSI fingerprinting‐based indoor positioning and mobility tracking systems	METADATA_ONLY	chase=S2-005/backward
+S2-137	Wi-Fi Sensing	OpenAlex	2020	10.1109/access.2020.3017730	Channel State Information Based Indoor Localization Error Bound Leveraging Pedestrian Random Motion	METADATA_ONLY	chase=S2-005/backward
+S2-138	Wi-Fi Sensing	OpenAlex	2020	10.3390/app11010279	Review of Indoor Positioning: Radio Wave Technology	METADATA_ONLY	chase=S2-005/backward
+S2-139	Wi-Fi Sensing	OpenAlex	2024	10.1038/s41598-024-64824-9	A comprehensive algorithm for vertical positioning in multi-building environments as an advancement in indoor floor-level detection	METADATA_ONLY	chase=S2-005/forward
+S2-140	Wi-Fi Sensing	OpenAlex	2025	10.1109/ipin66788.2025.11213350	Passive Channel Charting: Locating Passive Targets using a UWB Mesh	METADATA_ONLY	chase=S2-005/forward
+S2-141	Wi-Fi Sensing	OpenAlex	2024	10.26418/elkha.v16i1.76663	Application of Photovoltaic Panels as Producers of Electrical Energy With IoT Technology Based on Programmable Logic Controller	METADATA_ONLY	chase=S2-005/forward
+S2-142	Wi-Fi Sensing	OpenAlex	2024	10.26418/elkha.v16i2.78357	Design of Level Sensor Prototype for Fuel Tank in Base Transceiver Station Facilities	METADATA_ONLY	chase=S2-005/forward
+S2-143	Wi-Fi Sensing	OpenAlex	2026		Використання технології Wi-Fi 6 у системах Інтернету речей для підвищення продуктивності та енергоефективності пристроїв	METADATA_ONLY	chase=S2-005/forward
+S2-144	Wi-Fi Sensing	OpenAlex	2013	10.1109/icdcs.2013.49	Pilot: Passive Device-Free Indoor Localization Using Channel State Information	METADATA_ONLY	chase=S2-008/backward
+S2-145	Wi-Fi Sensing	OpenAlex	2011	10.1145/1925861.1925870	Tool release: gathering 802.11n traces with channel state information	METADATA_ONLY	chase=S2-008/backward
+S2-146	Wi-Fi Sensing	OpenAlex	2015	10.1145/2789168.2790093	Understanding and Modeling of WiFi Signal Based Human Activity Recognition	METADATA_ONLY	chase=S2-008/backward
+S2-147	Wi-Fi Sensing	OpenAlex	2012	10.1109/tpds.2012.214	CSI-Based Indoor Localization	METADATA_ONLY	chase=S2-008/backward
+S2-148	Wi-Fi Sensing	OpenAlex	2013	10.1145/2486001.2486039	See through walls with WiFi!	METADATA_ONLY	chase=S2-008/backward
+S2-149	Wi-Fi Sensing	OpenAlex	2015	10.1109/wcnc.2015.7127718	DeepFi: Deep learning for indoor fingerprinting using channel state information	METADATA_ONLY	chase=S2-008/backward
+S2-150	Wi-Fi Sensing	OpenAlex	2016	10.1109/msp.2015.2496324	Device-Free Radio Vision for Assisted Living: Leveraging wireless channel quality information for human sensing	METADATA_ONLY	chase=S2-008/backward
+S2-151	Wi-Fi Sensing	OpenAlex	2016	10.1109/tmc.2016.2557795	RT-Fall: A Real-Time and Contactless Fall Detection System with Commodity WiFi Devices	METADATA_ONLY	chase=S2-008/backward
+S2-152	Wi-Fi Sensing	OpenAlex	2016	10.1109/infocom.2016.7524399	Smokey: Ubiquitous smoking detection with commercial WiFi infrastructures	METADATA_ONLY	chase=S2-008/backward
+S2-153	Wi-Fi Sensing	OpenAlex	2016	10.1145/2971648.2971658	WiDir: walking direction estimation using wireless signals	METADATA_ONLY	chase=S2-008/backward
+S2-154	Wi-Fi Sensing	OpenAlex	2016	10.1145/2971648.2971738	WiFinger: talk to your smart devices with finger-grained gesture	METADATA_ONLY	chase=S2-008/backward
+S2-155	Wi-Fi Sensing	OpenAlex	2017	10.1109/jsac.2017.2679658	Device-Free Human Activity Recognition Using Commercial WiFi Devices	METADATA_ONLY	chase=S2-008/backward
+S2-156	Wi-Fi Sensing	OpenAlex	2017	10.1145/3081333.3081340	Position and Orientation Agnostic Gesture Recognition Using WiFi	METADATA_ONLY	chase=S2-008/backward
+S2-157	Wi-Fi Sensing	OpenAlex	2017	10.1109/mcom.2017.1700143	Device-Free WiFi Human Sensing: From Pattern-Based to Model-Based Approaches	METADATA_ONLY	chase=S2-008/backward
+S2-158	Wi-Fi Sensing	OpenAlex	2017	10.1109/mcom.2017.1700170	Wi-Fi Radar: Recognizing Human Behavior with Commodity Wi-Fi	METADATA_ONLY	chase=S2-008/backward
+S2-159	Wi-Fi Sensing	OpenAlex	2017	10.1109/jsen.2017.2762428	Device-Free Presence Detection and Localization With SVM and CSI Fingerprinting	METADATA_ONLY	chase=S2-008/backward
+S2-160	Wi-Fi Sensing	OpenAlex	2018	10.1145/3161183	FallDeFi: Ubiquitous Fall Detection using Commodity Wi-Fi Devices	METADATA_ONLY	chase=S2-008/backward
+S2-161	Wi-Fi Sensing	OpenAlex	2017	10.1109/glocom.2017.8255034	FreeCount: Device-Free Crowd Counting with Commodity WiFi	METADATA_ONLY	chase=S2-008/backward
+S2-162	Wi-Fi Sensing	OpenAlex	2018	10.1109/mnet.2017.1700133	Device-Free Wireless Sensing: Challenges, Opportunities, and Applications	METADATA_ONLY	chase=S2-008/backward
+S2-163	Wi-Fi Sensing	OpenAlex	2018	10.1145/3191755	SignFi: Sign Language Recognition Using WiFi	METADATA_ONLY	chase=S2-008/backward
+S2-164	Wi-Fi Sensing	OpenAlex	2026	10.23939/ictee2026.01.086	DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3	ABSTRACT_ONLY	chase=S2-008/forward
+S2-165	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3693596	Classroom-HAR: A Study on Generalization in Wi-Fi CSI Sensing Using Deep Learning	ABSTRACT_ONLY	chase=S2-008/forward
+S2-166	Wi-Fi Sensing	OpenAlex	2026	10.1109/main71116.2026.11622374	Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM	ABSTRACT_ONLY	chase=S2-008/forward
+S2-167	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2604.16572	From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing	ABSTRACT_ONLY	chase=S2-008/forward
+S2-168	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2606.10048	Human Walking Sensing and Pose Estimation in the 6 GHz Band Using Amplitude and Phase CSI	ABSTRACT_ONLY	chase=S2-008/forward
+S2-169	Wi-Fi Sensing	OpenAlex	2026	10.1177/18761364261470009	Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition	ABSTRACT_ONLY	chase=S2-008/forward
+S2-170	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.dib.2026.113066	A large-scale Wi-Fi channel state information dataset for contactless human speech recognition	METADATA_ONLY	chase=S2-008/forward
+S2-171	Wi-Fi Sensing	OpenAlex	2026	10.21203/rs.3.rs-10243613/v1	Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks	ABSTRACT_ONLY	chase=S2-008/forward
+S2-172	Wi-Fi Sensing	OpenAlex	2026	10.21203/rs.3.rs-9581516/v2	Commodity Wi-Fi Sensing for Managed Multi-Access-Point WLANs: A Scopus-Based Systematic Evidence Map and Deployment Synthesis	ABSTRACT_ONLY	chase=S2-008/forward
+S2-173	Wi-Fi Sensing	OpenAlex	2026	10.18494/sam6415	Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks	ABSTRACT_ONLY	chase=S2-008/forward
+S2-174	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2608.31034	XAI2CSI: Interpreting CSI with eXplainable AI for Human Activity Recognition	ABSTRACT_ONLY	chase=S2-008/forward
+S2-175	Wi-Fi Sensing	OpenAlex	2026	10.1007/s44163-026-02157-4	A systematic review of AI powered adaptive smart home security using multimodal sensor fusion edge intelligence and privacy preserving architectures	METADATA_ONLY	chase=S2-008/forward
+S2-176	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2610.12405	OctoSense: Building a Unified Ecosystem for Open-Source Wireless Sensing	METADATA_ONLY	chase=S2-008/forward
+S2-177	Wi-Fi Sensing	OpenAlex	2026	10.3390/s26216674	LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes	ABSTRACT_ONLY	chase=S2-008/forward
+S2-178	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2610.37435	5G Sensing for Human Pose Estimation with PRS-based CSI: An Experimental Demonstration	ABSTRACT_ONLY	chase=S2-008/forward
+S2-179	Wi-Fi Sensing	OpenAlex	2026	10.21203/rs.3.rs-11571996/v1	Cross-Environment WiFi CSI Gesture Recognition Using a Domain-Generalized Multi-Scale Attention Residual Network with Robust Feature Learning	ABSTRACT_ONLY	chase=S2-008/forward
+S2-180	Wi-Fi Sensing	OpenAlex	2000	10.48550/arxiv.physics/0004057	The information bottleneck method	METADATA_ONLY	chase=S2-040/backward
+S2-181	Wi-Fi Sensing	OpenAlex	2014	10.1109/tmtt.2014.2318021	Dyadic Green's Function of a Nonspherical Model of the Human Torso	METADATA_ONLY	chase=S2-040/backward
+S2-182	Wi-Fi Sensing	OpenAlex	1996	10.1088/0031-9155/41/11/001	The dielectric properties of biological tissues: I. Literature survey	METADATA_ONLY	chase=S2-040/backward
+S2-183	Wi-Fi Sensing	OpenAlex	2009	10.1007/s10994-009-5152-4	A theory of learning from different domains	METADATA_ONLY	chase=S2-040/backward
+S2-184	Wi-Fi Sensing	OpenAlex	2008	10.1109/msp.2007.914731	An Introduction To Compressive Sampling	METADATA_ONLY	chase=S2-040/backward
+S2-185	Wi-Fi Sensing	OpenAlex	2010	10.1016/j.pmcj.2010.11.005	Cross-domain activity recognition via transfer learning	METADATA_ONLY	chase=S2-040/backward
+S2-186	Wi-Fi Sensing	OpenAlex	1987	10.1109/jsac.1987.1146527	A Statistical Model for Indoor Multipath Propagation	METADATA_ONLY	chase=S2-040/backward
+S2-187	Wi-Fi Sensing	OpenAlex	2005	10.1002/047174882x	Elements of Information Theory	METADATA_ONLY	chase=S2-040/backward
+S2-188	Wi-Fi Sensing	OpenAlex	2018	10.1145/3241539.3241570	CrossSense: Towards Cross-Site and Large-Scale WiFi Sensing	METADATA_ONLY	chase=S2-040/backward
+S2-189	Wi-Fi Sensing	OpenAlex	2018	10.1109/tmc.2018.2878233	WiFi CSI Based Passive Human Activity Recognition Using Attention Based BLSTM	METADATA_ONLY	chase=S2-040/backward
+S2-190	Wi-Fi Sensing	OpenAlex	2018	10.1016/j.jcp.2018.10.045	Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations	METADATA_ONLY	chase=S2-040/backward
+S2-191	Wi-Fi Sensing	OpenAlex	2018	10.1137/17m1144763	Looking Back on Inverse Scattering Theory	METADATA_ONLY	chase=S2-040/backward
+S2-192	Wi-Fi Sensing	OpenAlex	2019	10.1109/access.2019.2947024	Wiar: A Public Dataset for Wifi-Based Activity Recognition	METADATA_ONLY	chase=S2-040/backward
+S2-193	Wi-Fi Sensing	OpenAlex	2020	10.1364/oe.384875	Physics-informed neural networks for inverse problems in nano-optics and metamaterials	METADATA_ONLY	chase=S2-040/backward
+S2-194	Wi-Fi Sensing	OpenAlex	2016	10.5555/2946645.2946704	Domain-adversarial training of neural networks	METADATA_ONLY	chase=S2-040/backward
+S2-195	Wi-Fi Sensing	OpenAlex	2020	10.1007/s00779-019-01360-8	Deep transfer learning for gesture recognition with WiFi signals	METADATA_ONLY	chase=S2-040/backward
+S2-196	Wi-Fi Sensing	OpenAlex	2020	10.1109/twc.2020.3043502	Distributed Deep Convolutional Compression for Massive MIMO CSI Feedback	METADATA_ONLY	chase=S2-040/backward
+S2-197	Wi-Fi Sensing	OpenAlex	2023	10.1109/jiot.2023.3256520	CentiTrack: Toward Centimeter-Level Passive Gesture Tracking With Commodity WiFi	ABSTRACT_ONLY	chase=S2-040/backward
+S2-198	Wi-Fi Sensing	OpenAlex	2020	10.1145/3408308.3427983	Robust and Practical WiFi Human Sensing Using On-device Learning with a Domain Adaptive Model	METADATA_ONLY	chase=S2-040/backward
+S2-199	Wi-Fi Sensing	OpenAlex	2021	10.1609/aaai.v35i9.16992	DPM: A Novel Training Method for Physics-Informed Neural Networks in Extrapolation	METADATA_ONLY	chase=S2-040/backward
+S2-200	Wi-Fi Sensing	OpenAlex	2021	10.1136/bmj.n71	The PRISMA 2020 statement: an updated guideline for reporting systematic reviews	METADATA_ONLY	chase=S2-040/backward
+S2-201	Wi-Fi Sensing	OpenAlex	2021	10.1109/tmc.2021.3063135	Understanding WiFi Signal Frequency Features for Position-Independent Gesture Sensing	METADATA_ONLY	chase=S2-040/backward
+S2-202	Wi-Fi Sensing	OpenAlex	2021	10.1109/jiot.2021.3064890	Context-Aware Wireless-Based Cross-Domain Gesture Recognition	METADATA_ONLY	chase=S2-040/backward
+S2-203	Wi-Fi Sensing	OpenAlex	2021	10.48550/arxiv.2103.14918	IEEE 802.11bf: Toward Ubiquitous Wi-Fi Sensing	METADATA_ONLY	chase=S2-040/backward
+S2-204	Wi-Fi Sensing	OpenAlex	2021	10.1016/j.neucom.2021.04.021	Applications of information channels to physics-informed neural networks for WiFi signal propagation simulation at the edge of the industrial internet of things	METADATA_ONLY	chase=S2-040/backward
+S2-205	Wi-Fi Sensing	OpenAlex	2022	10.1109/jsac.2022.3156632	Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond	METADATA_ONLY	chase=S2-040/backward
+S2-206	Wi-Fi Sensing	OpenAlex	2021	10.1109/tpami.2021.3105387	Widar3.0: Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi	METADATA_ONLY	chase=S2-040/backward
+S2-207	Wi-Fi Sensing	OpenAlex	2021	10.1109/jiot.2021.3114309	WiFi-Based Cross-Domain Gesture Recognition via Modified Prototypical Networks	METADATA_ONLY	chase=S2-040/backward
+S2-208	Wi-Fi Sensing	OpenAlex	2021	10.1109/icccworkshops52231.2021.9538931	WiWave: WiFi-based Human Activity Recognition Using the Wavelet Integrated CNN	METADATA_ONLY	chase=S2-040/backward
+S2-209	Wi-Fi Sensing	OpenAlex	2022	10.1016/j.cma.2022.114823	Gradient-enhanced physics-informed neural networks for forward and inverse PDE problems	METADATA_ONLY	chase=S2-040/backward
+S2-210	Wi-Fi Sensing	OpenAlex	2021	10.1109/jiot.2021.3122435	WiHGR: A Robust WiFi-Based Human Gesture Recognition System via Sparse Recovery and Modified Attention-Based BGRU	METADATA_ONLY	chase=S2-040/backward
+S2-211	Wi-Fi Sensing	OpenAlex	2021	10.1109/jsac.2021.3126087	Learning Task-Oriented Communication for Edge Inference: An Information Bottleneck Approach	METADATA_ONLY	chase=S2-040/backward
+S2-212	Wi-Fi Sensing	OpenAlex	2022	10.1109/jiot.2021.3139958	EfficientFi: Toward Large-Scale Lightweight WiFi Sensing via CSI Compression	ABSTRACT_ONLY	chase=S2-040/backward
+S2-213	Wi-Fi Sensing	OpenAlex	2021	10.1109/jiot.2021.3137793	WiFederated: Scalable WiFi Sensing Using Edge-Based Federated Learning	METADATA_ONLY	chase=S2-040/backward
+S2-214	Wi-Fi Sensing	OpenAlex	2022	10.1109/jiot.2022.3156099	CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition	ABSTRACT_ONLY	chase=S2-040/backward
+S2-215	Wi-Fi Sensing	OpenAlex	2022	10.1109/jcs54387.2022.9743514	Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-040/backward
+S2-216	Wi-Fi Sensing	OpenAlex	2022	10.1109/icassp43922.2022.9746803	LiteHAR: Lightweight Human Activity Recognition from WIFI Signals with Random Convolution Kernels	ABSTRACT_ONLY	chase=S2-040/backward
+S2-217	Wi-Fi Sensing	OpenAlex	2022	10.1109/thms.2022.3163189	WiGRUNT: WiFi-Enabled Gesture Recognition Using Dual-Attention Network	ABSTRACT_ONLY	chase=S2-040/backward
+S2-218	Wi-Fi Sensing	OpenAlex	2006	10.1109/tit.2006.871582	Compressed sensing	METADATA_ONLY	chase=S2-040/backward
+S2-219	Wi-Fi Sensing	OpenAlex	2022	10.1109/tmc.2022.3185681	SHARP: Environment and Person Independent Activity Recognition With Commodity IEEE 802.11 Access Points	ABSTRACT_ONLY	chase=S2-040/backward
+S2-220	Wi-Fi Sensing	OpenAlex	2022	10.1109/tai.2022.3192362	Learning in Sinusoidal Spaces With Physics-Informed Neural Networks	METADATA_ONLY	chase=S2-040/backward
+S2-221	Wi-Fi Sensing	OpenAlex	2022	10.1109/comst.2022.3209144	WiFi Sensing on the Edge: Signal Processing Techniques and Challenges for Real-World Systems	ABSTRACT_ONLY	chase=S2-040/backward
+S2-222	Wi-Fi Sensing	OpenAlex	2022	10.1109/jbhi.2022.3219640	Dual-Stream Contrastive Learning for Channel State Information Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-040/backward
+S2-223	Wi-Fi Sensing	OpenAlex	2015	10.48550/arxiv.1508.01991	Bidirectional LSTM-CRF Models for Sequence Tagging	METADATA_ONLY	chase=S2-044/backward
+S2-224	Wi-Fi Sensing	OpenAlex	2007	10.5281/zenodo.1082414	Data Preprocessing For Supervised Leaning	METADATA_ONLY	chase=S2-044/backward
+S2-225	Wi-Fi Sensing	OpenAlex	2015	10.1145/2746285.2746303	Tracking Vital Signs During Sleep Leveraging Off-the-shelf WiFi	METADATA_ONLY	chase=S2-044/backward
+S2-226	Wi-Fi Sensing	OpenAlex	2013	10.5121/ijmnct.2013.3405	On IEEE 802.11: Wireless Lan Technology	METADATA_ONLY	chase=S2-044/backward
+S2-227	Wi-Fi Sensing	OpenAlex	2014	10.1145/2639108.2639112	We can hear you with Wi-Fi!	METADATA_ONLY	chase=S2-044/backward
+S2-228	Wi-Fi Sensing	OpenAlex	2015	10.1145/2789168.2790124	Precise Power Delay Profiling with Commodity WiFi	METADATA_ONLY	chase=S2-044/backward
+S2-229	Wi-Fi Sensing	OpenAlex	1986	10.1109/tap.1986.1143830	Multiple emitter location and signal parameter estimation	METADATA_ONLY	chase=S2-044/backward
+S2-230	Wi-Fi Sensing	OpenAlex	2005	10.1109/ictai.2004.93	Noise identification with the k-means algorithm	METADATA_ONLY	chase=S2-044/backward
+S2-231	Wi-Fi Sensing	OpenAlex	2010		Noise-contrastive estimation: A new estimation principle for unnormalized statistical models	METADATA_ONLY	chase=S2-044/backward
+S2-232	Wi-Fi Sensing	OpenAlex	2015	10.1109/tst.2015.7040509	Sensorless sensing with WiFi	METADATA_ONLY	chase=S2-044/backward
+S2-233	Wi-Fi Sensing	OpenAlex	2016	10.1145/2935651.2935657	A Trained-once Crowd Counting Method Using Differential WiFi Channel State Information	METADATA_ONLY	chase=S2-044/backward
+S2-234	Wi-Fi Sensing	OpenAlex	2016	10.1145/2942358.2942393	WiFinger: leveraging commodity WiFi for fine-grained finger gesture recognition	METADATA_ONLY	chase=S2-044/backward
+S2-235	Wi-Fi Sensing	OpenAlex	2017	10.1109/jproc.2017.2761740	Efficient Processing of Deep Neural Networks: A Tutorial and Survey	METADATA_ONLY	chase=S2-044/backward
+S2-236	Wi-Fi Sensing	OpenAlex	2017	10.1109/icdcs.2017.206	PhaseBeat: Exploiting CSI Phase Data for Vital Sign Monitoring with Commodity WiFi Devices	METADATA_ONLY	chase=S2-044/backward
+S2-237	Wi-Fi Sensing	OpenAlex	2018	10.48550/arxiv.1801.01078	Recent Advances in Recurrent Neural Networks	METADATA_ONLY	chase=S2-044/backward
+S2-238	Wi-Fi Sensing	OpenAlex	2018	10.1109/cvpr.2018.00393	Unsupervised Feature Learning via Non-parametric Instance Discrimination	METADATA_ONLY	chase=S2-044/backward
+S2-239	Wi-Fi Sensing	OpenAlex	2017	10.1109/ispa/iucc.2017.00148	WiCount: A Deep Learning Approach for Crowd Counting Using WiFi Signals	METADATA_ONLY	chase=S2-044/backward
+S2-240	Wi-Fi Sensing	OpenAlex	2018	10.1109/icdcs.2018.00045	WiBot! In-Vehicle Behaviour and Gesture Recognition Using Wireless Network Edge	METADATA_ONLY	chase=S2-044/backward
+S2-241	Wi-Fi Sensing	OpenAlex	2018	10.1109/sahcn.2018.8397121	Device-Free Localization Based on CSI Fingerprints and Deep Neural Networks	METADATA_ONLY	chase=S2-044/backward
+S2-242	Wi-Fi Sensing	OpenAlex	2020	10.1016/j.physd.2019.132306	Fundamentals of Recurrent Neural Network (RNN) and Long Short-Term Memory (LSTM) network	METADATA_ONLY	chase=S2-044/backward
+S2-243	Wi-Fi Sensing	OpenAlex	2026	10.3390/app16031448	Autoencoder-Based Self-Supervised Anomaly Detection in Wireless Sensor Networks: A Taxonomy-Driven Meta-Synthesis	METADATA_ONLY	chase=S2-044/forward
+S2-244	Wi-Fi Sensing	OpenAlex	2025	10.1109/tim.2025.3636629	A Deep Learning-Enhanced CSI-Based System for High-Precision Indoor Positioning	ABSTRACT_ONLY	chase=S2-044/forward
+S2-245	Wi-Fi Sensing	OpenAlex	2026	10.1109/tnse.2026.3667788	A Self-Supervised Masked Autoencoder Leveraging Temporal-Frequency Representation for CSI Localization	ABSTRACT_ONLY	chase=S2-044/forward
+S2-246	Wi-Fi Sensing	OpenAlex	2026	10.1109/comst.2026.3699223	A Survey on Deep Multi-Task Learning in Connected Autonomous Vehicles	METADATA_ONLY	chase=S2-044/forward
+S2-247	Wi-Fi Sensing	OpenAlex	2025	10.1109/camsap66162.2025.11423973	Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI	ABSTRACT_ONLY	chase=S2-044/forward
+S2-248	Wi-Fi Sensing	OpenAlex	2026	10.1109/jiot.2026.3686090	MU-SHOT-Fi: Self-Supervised Multiuser Wi-Fi Sensing With Source-Free Unsupervised Domain Adaptation	ABSTRACT_ONLY	chase=S2-044/forward
+S2-249	Wi-Fi Sensing	OpenAlex	2026	10.1109/jiot.2026.3696504	CIG-MAE: Cross-Modal Information-Guided Masked Autoencoder for Self-Supervised Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-044/forward
+S2-250	Wi-Fi Sensing	OpenAlex	2026	10.1109/icassp55912.2026.11462336	Doppler Radiance Field-Guided Antenna Selection for Improved Generalization in Multi-Antenna Wi-Fi-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-044/forward
+S2-251	Wi-Fi Sensing	OpenAlex	2026	10.1109/jiot.2026.3728259	Parameter-Efficient Domain Adaptation for CSI Crowd-Counting via Self-Supervised Learning With Adapter Modules	ABSTRACT_ONLY	chase=S2-044/forward
+S2-252	Wi-Fi Sensing	OpenAlex	2025	10.1109/ucom67224.2025.11336877	WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-044/forward
+S2-253	Wi-Fi Sensing	OpenAlex	2026	10.1109/chase69719.2026.00037	Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models	ABSTRACT_ONLY	chase=S2-044/forward
+S2-254	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2602.11200	AmbientFM: A Foundation Model for Ambient Sensing	METADATA_ONLY	chase=S2-044/forward
+S2-255	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2603.11858	Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data	ABSTRACT_ONLY	chase=S2-044/forward
+S2-256	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2607.09798	JEPA for AI-Native 6G: Predictive Representations and Open Challenges	METADATA_ONLY	chase=S2-044/forward
+S2-257	Wi-Fi Sensing	OpenAlex	2025	10.1109/mswim67937.2025.11308743	Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning	ABSTRACT_ONLY	chase=S2-044/forward
+S2-258	Wi-Fi Sensing	OpenAlex	2025	10.1109/iccbdai66607.2025.11388599	Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition	ABSTRACT_ONLY	chase=S2-044/forward
+S2-259	Wi-Fi Sensing	OpenAlex	2026	10.1109/jiot.2026.3672036	Enabling Efficient RF Sensing With Small Language Models via Functional Data Analysis and Parameter Efficient Tuning	METADATA_ONLY	chase=S2-044/forward
+S2-260	Wi-Fi Sensing	OpenAlex	2026	10.7717/peerj-cs.3746	Fusion of AI and cloud in human activity recognition: potential and future directions	METADATA_ONLY	chase=S2-044/forward
+S2-261	Wi-Fi Sensing	OpenAlex	2026	10.1109/wcncw67598.2026.11555215	SALxO: Semantic Augmentation via Latent-Space Exploration	METADATA_ONLY	chase=S2-044/forward
+S2-262	Wi-Fi Sensing	OpenAlex	2026	10.1109/percomworkshops68308.2026.11585447	Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation	ABSTRACT_ONLY	chase=S2-044/forward
+S2-263	Wi-Fi Sensing	OpenAlex	2026	10.1109/lcomm.2026.3715770	MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition	ABSTRACT_ONLY	chase=S2-044/forward
+S2-264	Wi-Fi Sensing	OpenAlex	2026		Toward Robust and Deployable Representation Learning for AI-Native Wireless Sensing	METADATA_ONLY	chase=S2-044/forward
+S2-265	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2608.00642	WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features	ABSTRACT_ONLY	chase=S2-044/forward
+S2-266	Wi-Fi Sensing	OpenAlex	2026	10.1109/comst.2026.3720687	Path to Diversity: A Primer on ISAC-izing Commodity Wi-Fi for Practical Deployments	ABSTRACT_ONLY	chase=S2-044/forward
+S2-267	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2608.23995	Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings	ABSTRACT_ONLY	chase=S2-044/forward
+S2-268	Wi-Fi Sensing	OpenAlex	2026	10.1007/978-3-032-19883-9_2	Architecting Intelligent Connectivity: Foundational Perspectives on Artificial Intelligence (AI) and Machine Learning (ML) for Next-Generation Wireless Networks	METADATA_ONLY	chase=S2-044/forward
+S2-269	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.ccr.2026.218697	Chiral flexible sensing: from material design and characterization to device innovation and diversified applications	METADATA_ONLY	chase=S2-044/forward
+S2-270	Wi-Fi Sensing	OpenAlex	2015	10.1109/icccn.2015.7288485	WiG: WiFi-Based Gesture Recognition System	METADATA_ONLY	chase=S2-062/backward
+S2-271	Wi-Fi Sensing	OpenAlex	2014	10.1109/lcn.2014.6925773	CSI-MIMO: Indoor Wi-Fi fingerprinting system	METADATA_ONLY	chase=S2-062/backward
+S2-272	Wi-Fi Sensing	OpenAlex	1985	10.1207/s15516709cog0901_7	A Learning Algorithm for Boltzmann Machines*	METADATA_ONLY	chase=S2-062/backward
+S2-273	Wi-Fi Sensing	OpenAlex	2012	10.1109/icccn.2012.6289200	FIFS: Fine-Grained Indoor Fingerprinting System	METADATA_ONLY	chase=S2-062/backward
+S2-274	Wi-Fi Sensing	OpenAlex	2012	10.1109/surv.2012.110112.00192	A Survey on Human Activity Recognition using Wearable Sensors	METADATA_ONLY	chase=S2-062/backward
+S2-275	Wi-Fi Sensing	OpenAlex	2015	10.1145/2820716.2820727	Device-free Human Activity Recognition using CSI	METADATA_ONLY	chase=S2-062/backward
+S2-276	Wi-Fi Sensing	OpenAlex	1964	10.1021/ac60214a047	Smoothing and Differentiation of Data by Simplified Least Squares Procedures.	METADATA_ONLY	chase=S2-062/backward
+S2-277	Wi-Fi Sensing	OpenAlex	2006	10.1016/j.neucom.2005.12.126	Extreme learning machine: Theory and applications	METADATA_ONLY	chase=S2-062/backward
+S2-278	Wi-Fi Sensing	OpenAlex	2008	10.1109/jsen.2008.2006453	Mitigation of Multipath Fading Effects to Improve Indoor RSSI Performance	METADATA_ONLY	chase=S2-062/backward
+S2-279	Wi-Fi Sensing	OpenAlex	2003	10.1007/978-3-540-39964-3_62	KNN Model-Based Approach in Classification	METADATA_ONLY	chase=S2-062/backward
+S2-280	Wi-Fi Sensing	OpenAlex	2002	10.1613/jair.953	SMOTE: Synthetic Minority Over-sampling Technique	METADATA_ONLY	chase=S2-062/backward
+S2-281	Wi-Fi Sensing	OpenAlex	2009	10.1109/tevc.2009.2017515	Multiobjective Evolutionary Algorithm With Controllable Focus on the Knees of the Pareto Front	METADATA_ONLY	chase=S2-062/backward
+S2-282	Wi-Fi Sensing	OpenAlex	2016	10.1109/tmc.2016.2557792	WiFall: Device-Free Fall Detection by Wireless Networks	METADATA_ONLY	chase=S2-062/backward
+S2-283	Wi-Fi Sensing	OpenAlex	2010	10.1002/9780470976777	Modulation and Coding Techniques in Wireless Communications	METADATA_ONLY	chase=S2-062/backward
+S2-284	Wi-Fi Sensing	OpenAlex	2016	10.1145/2971648.2971670	Gait recognition using wifi signals	METADATA_ONLY	chase=S2-062/backward
+S2-285	Wi-Fi Sensing	OpenAlex	2016	10.1145/2976749.2978397	When CSI Meets Public WiFi: Inferring Your Mobile Phone Password via WiFi Signals	METADATA_ONLY	chase=S2-062/backward
+S2-286	Wi-Fi Sensing	OpenAlex	2016	10.1145/2994374.2994377	WFID: Passive Device-free Human Identification Using WiFi Signal	METADATA_ONLY	chase=S2-062/backward
+S2-287	Wi-Fi Sensing	OpenAlex	2016	10.1109/cis.2016.0022	A Device-Free Number Gesture Recognition Approach Based on Deep Learning	METADATA_ONLY	chase=S2-062/backward
+S2-288	Wi-Fi Sensing	OpenAlex	2017	10.1145/3025453.3025678	Inferring Motion Direction using Commodity Wi-Fi for Interactive Exergames	METADATA_ONLY	chase=S2-062/backward
+S2-289	Wi-Fi Sensing	OpenAlex	2017	10.1109/wowmom.2017.7974315	Wi-chase: A WiFi based human activity recognition system for sensorless environments	METADATA_ONLY	chase=S2-062/backward
+S2-290	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.inffus.2026.104459	Reliability-governed scaling of mobile crowdsensing-based 3D radio mapping for ubiquitous indoor positioning: An uncertainty-aware lifecycle review and deployment-oriented pipeline	METADATA_ONLY	chase=S2-062/forward
+S2-291	Wi-Fi Sensing	OpenAlex	2026	10.1109/iccworkshops63917.2026.11586719	WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware	ABSTRACT_ONLY	chase=S2-062/forward
+S2-292	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2608.14694	A Comprehensive Survey of Wireless Foundation Models for AI-Native 6G Networks	METADATA_ONLY	chase=S2-062/forward
+S2-293	Wi-Fi Sensing	OpenAlex	2026	10.1109/jsen.2026.3690368	Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation	ABSTRACT_ONLY	chase=S2-062/forward
+S2-294	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2606.01834	Physics-Guided Attention in a Lightweight TCN for Efficient WiFi CSI-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-062/forward
+S2-295	Wi-Fi Sensing	OpenAlex	2026	10.3390/electronics15112437	Resilient Cooperative Localisation for EVs Using V2X Sidelink Measurements Under Hybrid Cyber-Attacks: A Deep Learning-Based Physical-Layer Security Framework	METADATA_ONLY	chase=S2-062/forward
+S2-296	Wi-Fi Sensing	OpenAlex	2026	10.64643/ijirtv12i12-201819-459	Multimodal Stress Detection Using Bio signals And Wireless Signals	METADATA_ONLY	chase=S2-062/forward
+S2-297	Wi-Fi Sensing	OpenAlex	2026	10.3390/fi18080417	Wi-CSNet: A Spatio-Temporal Model for CSI-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-062/forward
+S2-298	Wi-Fi Sensing	OpenAlex	2026	10.1007/s12243-026-01207-3	A transformer-based framework for device-free human activity recognition using Wi-Fi CSI	ABSTRACT_ONLY	chase=S2-062/forward
+S2-299	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3724418	Low-Data Cross-Environment Transfer Learning for Wi-Fi CSI-Based Human Activity Recognition: An Inductive Bias Perspective	ABSTRACT_ONLY	chase=S2-062/forward
+S2-300	Wi-Fi Sensing	OpenAlex	2026	10.1109/cisat71030.2026.11682587	Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning	ABSTRACT_ONLY	chase=S2-062/forward
+S2-301	Wi-Fi Sensing	OpenAlex	2026	10.3390/network6040083	Improved Soft Rough Set Covering Model for Wireless Indoor Localization: Modeling and Accuracy Analysis	METADATA_ONLY	chase=S2-062/forward
+S2-302	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3738941	Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers	ABSTRACT_ONLY	chase=S2-062/forward
+S2-303	Wi-Fi Sensing	OpenAlex	2026	10.1109/icsgrc69436.2026.11711006	Indoor Robot Localization Model Based on Supervised Learning Approach	METADATA_ONLY	chase=S2-062/forward
+S2-304	Wi-Fi Sensing	OpenAlex	2026	10.1109/pimrc69400.2026.11711942	Human Trajectory Tracking with Wi-Fi Integrating Machine Learning and Radio Feature Extraction	ABSTRACT_ONLY	chase=S2-062/forward
+S2-305	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3748318	Toward an Explainable Machine Learning Method for Wi-Fi CSI-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-062/forward
+S2-306	Wi-Fi Sensing	OpenAlex	2015		WiDeo: fine-grained device-free motion tracing using RF backscatter	METADATA_ONLY	chase=S2-074/backward
+S2-307	Wi-Fi Sensing	OpenAlex	2015	10.1145/2789168.2790109	Keystroke Recognition Using WiFi Signals	METADATA_ONLY	chase=S2-074/backward
+S2-308	Wi-Fi Sensing	OpenAlex	2014	10.1145/2639108.2639142	Accurate indoor localization with zero start-up cost	METADATA_ONLY	chase=S2-074/backward
+S2-309	Wi-Fi Sensing	OpenAlex	2012	10.1109/icpads.2012.40	FIMD: Fine-grained Device-free Motion Detection	METADATA_ONLY	chase=S2-074/backward
+S2-310	Wi-Fi Sensing	OpenAlex	2014	10.1109/padsw.2014.7097784	PADS: Passive detection of moving targets with dynamic speed using PHY layer information	METADATA_ONLY	chase=S2-074/backward
+S2-311	Wi-Fi Sensing	OpenAlex	1997	10.1162/neco.1997.9.8.1735	Long Short-Term Memory	METADATA_ONLY	chase=S2-074/backward
+S2-312	Wi-Fi Sensing	OpenAlex	2015	10.1109/jsac.2015.2430272	Occupancy Estimation Using Only WiFi Power Measurements	METADATA_ONLY	chase=S2-074/backward
+S2-313	Wi-Fi Sensing	OpenAlex	2012	10.1109/percom.2012.6199865	RASID: A robust WLAN device-free passive motion detection system	METADATA_ONLY	chase=S2-074/backward
+S2-314	Wi-Fi Sensing	OpenAlex	2013	10.1145/2500423.2500436	Whole-home gesture recognition using wireless signals	METADATA_ONLY	chase=S2-074/backward
+S2-315	Wi-Fi Sensing	OpenAlex	2008	10.1109/comst.2008.4625802	Securing wireless sensor networks: a survey	METADATA_ONLY	chase=S2-074/backward
+S2-316	Wi-Fi Sensing	OpenAlex	2010	10.1109/tmc.2009.174	Radio Tomographic Imaging with Wireless Networks	METADATA_ONLY	chase=S2-074/backward
+S2-317	Wi-Fi Sensing	OpenAlex	2011	10.1109/sahcn.2011.5984895	Noise reduction for variance-based device-free localization and tracking	METADATA_ONLY	chase=S2-074/backward
+S2-318	Wi-Fi Sensing	OpenAlex	2014	10.3115/v1/d14-1179	Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation	METADATA_ONLY	chase=S2-074/backward
+S2-319	Wi-Fi Sensing	OpenAlex	2014	10.1145/2639108.2639143	E-eyes: device-free location-oriented activity identification using fine-grained WiFi signatures	METADATA_ONLY	chase=S2-074/backward
+S2-320	Wi-Fi Sensing	OpenAlex	2015	10.1145/2817761.2817766	EkhoNet: High-Speed Ultra Low-Power Backscatter for Next Generation Sensors	METADATA_ONLY	chase=S2-074/backward
+S2-321	Wi-Fi Sensing	OpenAlex	2016	10.1109/dcoss.2016.30	WiFi-ID: Human Identification Using WiFi Signal	METADATA_ONLY	chase=S2-074/backward
+S2-322	Wi-Fi Sensing	OpenAlex	2016	10.1109/glocom.2016.7841847	FreeSense: Indoor Human Identification with Wi-Fi Signals	METADATA_ONLY	chase=S2-074/backward
+S2-323	Wi-Fi Sensing	OpenAlex	2017	10.1145/3078855	TensorBeat: Tensor Decomposition for Monitoring Multiperson Breathing Beats with Commodity WiFi	METADATA_ONLY	chase=S2-074/backward
+S2-324	Wi-Fi Sensing	OpenAlex	2017	10.1109/access.2017.2688279	Comparison of the Device Lifetime in Wireless Networks for the Internet of Things	METADATA_ONLY	chase=S2-074/backward
+S2-325	Wi-Fi Sensing	OpenAlex	2017	10.1145/3084041.3084067	Widar: Decimeter-Level Passive Tracking via Velocity Monitoring with Commodity Wi-Fi	METADATA_ONLY	chase=S2-074/backward
+S2-326	Wi-Fi Sensing	OpenAlex	2026	10.20944/preprints202604.0624.v1	A Multitask 1D Convolutional Neural Network for Joint Occupancy, Movement, and Heart Rate Extraction via Wi-Fi Channel State Information	ABSTRACT_ONLY	chase=S2-074/forward
+S2-327	Wi-Fi Sensing	OpenAlex	2026	10.1109/icassp55912.2026.11464773	Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments	ABSTRACT_ONLY	chase=S2-074/forward
+S2-328	Wi-Fi Sensing	OpenAlex	2026	10.1109/icassp55912.2026.11462343	Real-Time Thermal Anomaly Detection Via Commodity WiFi Sensing For Autonomous IoT Systems	ABSTRACT_ONLY	chase=S2-074/forward
+S2-329	Wi-Fi Sensing	OpenAlex	2026	10.1109/sensys-adjunct71932.2026.00076	Poster Abstract: Privacy-Generalisation Trade-Offs in Federated Learning for Cross-Room Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-074/forward
+S2-330	Wi-Fi Sensing	OpenAlex	2026	10.1109/sensys-adjunct71932.2026.00041	Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices	ABSTRACT_ONLY	chase=S2-074/forward
+S2-331	Wi-Fi Sensing	OpenAlex	2026	10.62731/mcnd-18.09.2026.010	ПОРІВНЯЛЬНИЙ АНАЛІЗ ЛЕГКОВАЖНИХ КЛАСИФІКАТОРІВ ДЛЯ ОБРОБКИ ПРОСТОРОВО-ЧАСОВИХ ОЗНАК CSI-СИГНАЛІВ	METADATA_ONLY	chase=S2-074/forward
+S2-332	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.ijmecsci.2026.112216	Wide-range-tunable galloping energy harvester via an external double-leaf door-like spoiler	METADATA_ONLY	chase=S2-074/forward
+S2-333	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3742666	Feasibility and Deployment Analysis of Wi-Fi-Based Human Activity Recognition on a Memory-Constrained Microcontroller	ABSTRACT_ONLY	chase=S2-074/forward
+S2-334	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.nanoen.2026.112574	A wind-speed-adaptive piezoelectric wind energy harvester by introducing a self-folding double-leaf spoiler for passive vibration regulation	METADATA_ONLY	chase=S2-074/forward
+S2-335	Wi-Fi Sensing	OpenAlex	2014	10.48550/arxiv.1412.3474	Deep Domain Confusion: Maximizing for Domain Invariance	METADATA_ONLY	chase=S2-079/backward
+S2-336	Wi-Fi Sensing	OpenAlex	2017		Optimization as a Model for Few-Shot Learning	METADATA_ONLY	chase=S2-079/backward
+S2-337	Wi-Fi Sensing	OpenAlex	2018	10.1109/cvpr.2018.00131	Learning to Compare: Relation Network for Few-Shot Learning	METADATA_ONLY	chase=S2-079/backward
+S2-338	Wi-Fi Sensing	OpenAlex	2018	10.1109/jiot.2018.2849655	Device-Free Occupant Activity Sensing Using WiFi-Enabled IoT Devices for Smart Homes	METADATA_ONLY	chase=S2-079/backward
+S2-339	Wi-Fi Sensing	OpenAlex	2018	10.1145/3210240.3210335	Multi-User Gesture Recognition Using WiFi	METADATA_ONLY	chase=S2-079/backward
+S2-340	Wi-Fi Sensing	OpenAlex	2018	10.1109/cns.2018.8433142	Towards In-baggage Suspicious Object Detection Using Commodity WiFi	METADATA_ONLY	chase=S2-079/backward
+S2-341	Wi-Fi Sensing	OpenAlex	2020	10.1007/s10462-020-09825-6	A survey of the recent architectures of deep convolutional neural networks	METADATA_ONLY	chase=S2-079/backward
+S2-342	Wi-Fi Sensing	OpenAlex	2019	10.1109/access.2019.2923743	Joint Activity Recognition and Indoor Localization With WiFi Fingerprints	METADATA_ONLY	chase=S2-079/backward
+S2-343	Wi-Fi Sensing	OpenAlex	2019	10.1109/tii.2019.2909877	Practical Device-Free Gesture Recognition Using WiFi Signals Based on Metalearning	METADATA_ONLY	chase=S2-079/backward
+S2-344	Wi-Fi Sensing	OpenAlex	2015	10.1109/infocom.2015.7218525	WiGest: A ubiquitous WiFi-based gesture recognition system	METADATA_ONLY	chase=S2-079/backward
+S2-345	Wi-Fi Sensing	OpenAlex	2019	10.1109/jiot.2019.2941527	Learning Gestures From WiFi: A Siamese Recurrent Convolutional Architecture	METADATA_ONLY	chase=S2-079/backward
+S2-346	Wi-Fi Sensing	OpenAlex	2019	10.1145/3349623.3355477	Free Your CSI: A Channel State Information Extraction Platform For Modern Wi-Fi Chipsets	METADATA_ONLY	chase=S2-079/backward
+S2-347	Wi-Fi Sensing	OpenAlex	2020	10.1145/3380981	FingerDraw: Sub-wavelength Level Finger Motion Tracking with WiFi Signals	METADATA_ONLY	chase=S2-079/backward
+S2-348	Wi-Fi Sensing	OpenAlex	2020	10.1109/jiot.2020.2989426	WiFi Vision: Sensing, Recognition, and Detection With Commodity MIMO-OFDM WiFi	METADATA_ONLY	chase=S2-079/backward
+S2-349	Wi-Fi Sensing	OpenAlex	2020	10.1016/j.adhoc.2020.102226	WiRelax: Towards real-time respiratory biofeedback during meditation using WiFi	METADATA_ONLY	chase=S2-079/backward
+S2-350	Wi-Fi Sensing	OpenAlex	2020	10.1145/3386252	Generalizing from a Few Examples: A Survey on Few-shot Learning	METADATA_ONLY	chase=S2-079/backward
+S2-351	Wi-Fi Sensing	OpenAlex	2020	10.1016/j.knosys.2020.106157	Secure collaborative few-shot learning	METADATA_ONLY	chase=S2-079/backward
+S2-352	Wi-Fi Sensing	OpenAlex	2015		Siamese Neural Networks for One-shot Image Recognition	METADATA_ONLY	chase=S2-079/backward
+S2-353	Wi-Fi Sensing	OpenAlex	2020	10.1109/wowmom49955.2020.00056	Lightweight and Standalone IoT Based WiFi Sensing for Active Repositioning and Mobility	METADATA_ONLY	chase=S2-079/backward
+S2-354	Wi-Fi Sensing	OpenAlex	2020	10.1109/tmc.2020.3041756	Human Activity Recognition Across Scenes and Categories Based on CSI	METADATA_ONLY	chase=S2-079/backward
+S2-355	Wi-Fi Sensing	OpenAlex	2026	10.1109/comst.2026.3670854	A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects	ABSTRACT_ONLY	chase=S2-079/forward
+S2-356	Wi-Fi Sensing	OpenAlex	2025	10.1145/3715130	Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-079/forward
+S2-357	Wi-Fi Sensing	OpenAlex	2025	10.1039/d5ay01580d	Non-invasive biochemical sensing with AI-driven analytics: a comprehensive review of technologies, applications, and future directions	METADATA_ONLY	chase=S2-079/forward
+S2-358	Wi-Fi Sensing	OpenAlex	2024	10.3389/fdata.2024.1501154	Enhancing sentiment and intent analysis in public health via fine-tuned Large Language Models on tobacco and e-cigarette-related tweets	METADATA_ONLY	chase=S2-079/forward
+S2-359	Wi-Fi Sensing	OpenAlex	2025	10.3390/s25082465	Optimized Identity Authentication via Channel State Information for Two-Factor User Verification in Information Systems	ABSTRACT_ONLY	chase=S2-079/forward
+S2-360	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.adhoc.2025.104049	VPrWS: Vision transformer-based prototypical network with cross-inductive bias distillation for cross-domain wireless human sensing	METADATA_ONLY	chase=S2-079/forward
+S2-361	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.neucom.2025.130879	Reducing hubness to improve inductive few-shot learning	METADATA_ONLY	chase=S2-079/forward
+S2-362	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.eswa.2025.130344	Enhancing CSI-based gait recognition through multi-view feature extraction and few-sample adaptability	METADATA_ONLY	chase=S2-079/forward
+S2-363	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.foodchem.2026.148342	Self-supervised learning for aflatoxin B1 detection using masked spectra	METADATA_ONLY	chase=S2-079/forward
+S2-364	Wi-Fi Sensing	OpenAlex	2024	10.3390/jimaging10070167	Few-Shot Conditional Learning: Automatic and Reliable Device Classification for Medical Test Equipment	METADATA_ONLY	chase=S2-079/forward
+S2-365	Wi-Fi Sensing	OpenAlex	2024	10.1109/icmla61862.2024.00070	Evaluation of Few-Shot Learning Algorithms, Training Methods, Backbones and Learning Task for Crack Detection in Manufacturing	METADATA_ONLY	chase=S2-079/forward
+S2-366	Wi-Fi Sensing	OpenAlex	2025	10.1088/2631-8695/adcc81	Cross-domain gesture activity recognition via dual-path prototypical network using Wi-Fi signals	ABSTRACT_ONLY	chase=S2-079/forward
+S2-367	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.phycom.2025.102991	CSI-Based Location-Independent human activity recognition using spatiotemporal feature alignment	METADATA_ONLY	chase=S2-079/forward
+S2-368	Wi-Fi Sensing	OpenAlex	2026	10.1109/jiot.2026.3663441	A Cross-Domain Milk Freshness Detection Method Based on Transfer Learning	METADATA_ONLY	chase=S2-079/forward
+S2-369	Wi-Fi Sensing	OpenAlex	2026	10.56578/ataiml050301	Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification	ABSTRACT_ONLY	chase=S2-079/forward
+S2-370	Wi-Fi Sensing	OpenAlex	2024	10.29322/ijsrp.14.10.2024.p15420	Deep Learning Approaches to Profiling Organizational Threats in NextGen SOC	METADATA_ONLY	chase=S2-079/forward
+S2-371	Wi-Fi Sensing	OpenAlex	2025	10.1109/iccsai64074.2025.11064651	M.I.N.D.S – Minimal Instance Neural Data System	METADATA_ONLY	chase=S2-079/forward
+S2-372	Wi-Fi Sensing	OpenAlex	2024	10.48550/arxiv.2402.03017	A Complete Survey on Contemporary Methods, Emerging Paradigms and Hybrid Approaches for Few-Shot Learning	METADATA_ONLY	chase=S2-079/forward
+S2-373	Wi-Fi Sensing	OpenAlex	2025	10.48550/arxiv.2511.20456	Towards Trustworthy Wi-Fi CSI-based Sensing: Systematic Evaluation of Adversarial Robustness	ABSTRACT_ONLY	chase=S2-079/forward
+S2-374	Wi-Fi Sensing	OpenAlex	2026	10.1002/9781394384990.ch2	Innovative AI Paradigms for Achieving Environmental Sustainability	METADATA_ONLY	chase=S2-079/forward
+S2-375	Wi-Fi Sensing	OpenAlex	2026	10.1002/9781394384990.ch1	Harnessing Artificial Intelligence to Address Global Environmental Challenges	METADATA_ONLY	chase=S2-079/forward
+S2-376	Wi-Fi Sensing	OpenAlex	2026	10.1109/iscait69154.2026.11477250	Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices	ABSTRACT_ONLY	chase=S2-079/forward
+S2-377	Wi-Fi Sensing	OpenAlex	2026	10.1016/b978-0-443-29266-8.00010-4	Navigating human-robot interaction challenges in private and residential aged care homes	METADATA_ONLY	chase=S2-079/forward
+S2-378	Wi-Fi Sensing	OpenAlex	2026	10.3390/s26134182	DUAL-Net: Joint Domain-Invariant and User-Adaptive Feature Learning for Gesture Recognition	ABSTRACT_ONLY	chase=S2-079/forward
+S2-379	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2609.31990	CSI-Agent: LLM-Assisted Few-Shot Adaptation for Cross-Domain Wi-Fi CSI Sensing	ABSTRACT_ONLY	chase=S2-079/forward
+S2-380	Wi-Fi Sensing	OpenAlex	2024	10.68159/k643824908	Efficient Electric Vehicle Fleet Management in Smart Cities: A Hybrid Deep Learning Approach for Charging Load Forecasting and Route Optimization	METADATA_ONLY	chase=S2-079/forward
+S2-381	Wi-Fi Sensing	OpenAlex	2026	10.1016/j.cviu.2026.105022	Confidence-aware multi-granularity feature fusion for few-shot image classification	METADATA_ONLY	chase=S2-079/forward
+S2-382	Wi-Fi Sensing	OpenAlex	2016	10.1145/2942358	Proceedings of the 17th ACM International Symposium on Mobile Ad Hoc Networking and Computing	METADATA_ONLY	chase=S2-098/backward
+S2-383	Wi-Fi Sensing	OpenAlex	2017	10.1145/3131672	Proceedings of the 15th ACM Conference on Embedded Network Sensor Systems	METADATA_ONLY	chase=S2-098/backward
+S2-384	Wi-Fi Sensing	OpenAlex	2015	10.1109/jsac.2015.2430294	Non-Invasive Detection of Moving and Stationary Human With WiFi	METADATA_ONLY	chase=S2-098/backward
+S2-385	Wi-Fi Sensing	OpenAlex	2008	10.1049/iet-rsn:20070086	Feature-based human motion parameter estimation with radar	METADATA_ONLY	chase=S2-098/backward
+S2-386	Wi-Fi Sensing	OpenAlex	2014	10.1109/rtss.2014.30	Wi-Sleep: Contactless Sleep Monitoring via WiFi Signals	METADATA_ONLY	chase=S2-098/backward
+S2-387	Wi-Fi Sensing	OpenAlex	2014	10.1109/cvpr.2014.223	Large-Scale Video Classification with Convolutional Neural Networks	METADATA_ONLY	chase=S2-098/backward
+S2-388	Wi-Fi Sensing	OpenAlex	2008	10.1145/1390156.1390294	Extracting and composing robust features with denoising autoencoders	METADATA_ONLY	chase=S2-098/backward
+S2-389	Wi-Fi Sensing	OpenAlex	2013	10.1007/s10115-013-0665-3	Transfer learning for activity recognition: a survey	METADATA_ONLY	chase=S2-098/backward
+S2-390	Wi-Fi Sensing	OpenAlex	2015	10.1145/2737095.2737117	Radio-based device-free activity recognition with radio frequency interference	METADATA_ONLY	chase=S2-098/backward
+S2-391	Wi-Fi Sensing	OpenAlex	1977	10.1111/j.2517-6161.1977.tb01600.x	Maximum Likelihood from Incomplete Data Via the EM Algorithm	METADATA_ONLY	chase=S2-098/backward
+S2-392	Wi-Fi Sensing	OpenAlex	2013	10.1007/s10115-013-0706-y	Self-labeled techniques for semi-supervised learning: taxonomy, software and empirical study	METADATA_ONLY	chase=S2-098/backward
+S2-393	Wi-Fi Sensing	OpenAlex	2014	10.5555/2616448.2616478	3D tracking via body radio reflections	METADATA_ONLY	chase=S2-098/backward
+S2-394	Wi-Fi Sensing	OpenAlex	2012		Optimal kernel choice for large-scale two-sample tests	METADATA_ONLY	chase=S2-098/backward
+S2-395	Wi-Fi Sensing	OpenAlex	2014	10.48550/arxiv.1406.2199	Two-Stream Convolutional Networks for Action Recognition in Videos	METADATA_ONLY	chase=S2-098/backward
+S2-396	Wi-Fi Sensing	OpenAlex	2009	10.1109/tkde.2009.191	A Survey on Transfer Learning	METADATA_ONLY	chase=S2-098/backward
+S2-397	Wi-Fi Sensing	OpenAlex	2015	10.1109/tmc.2015.2504935	Contactless Respiration Monitoring Via Off-the-Shelf WiFi Devices	METADATA_ONLY	chase=S2-098/backward
+S2-398	Wi-Fi Sensing	OpenAlex	2016	10.48550/arxiv.1606.04080	Matching Networks for One Shot Learning	METADATA_ONLY	chase=S2-098/backward
+S2-399	Wi-Fi Sensing	OpenAlex	2016	10.1145/2942358.2942373	How can I guard my AP? non-intrusive user identification for mobile devices using WiFi signals	METADATA_ONLY	chase=S2-098/backward
+S2-400	Wi-Fi Sensing	OpenAlex	2016	10.1109/icc.2016.7511472	Wi-metal: Detecting metal by using wireless networks	METADATA_ONLY	chase=S2-098/backward
+S2-401	Wi-Fi Sensing	OpenAlex	2016	10.1145/2971648.2971744	Human respiration detection with commodity wifi devices: do user location and body orientation matter?	METADATA_ONLY	chase=S2-098/backward
+S2-402	Wi-Fi Sensing	OpenAlex	2024	10.1007/978-3-031-72946-1_5	WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing	METADATA_ONLY	chase=S2-098/forward
+S2-403	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3552538	Leveraging Online Learning for Domain-Adaptation in Wi-Fi-Based Device-Free Localization	ABSTRACT_ONLY	chase=S2-098/forward
+S2-404	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3542850	CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network	ABSTRACT_ONLY	chase=S2-098/forward
+S2-405	Wi-Fi Sensing	OpenAlex	2023	10.1109/tmc.2023.3292229	WiSR: Wireless Domain Generalization Based on Style Randomization	METADATA_ONLY	chase=S2-098/forward
+S2-406	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3554228	Wi-SFDAGR: WiFi-Based Cross-Domain Gesture Recognition via Source-Free Domain Adaptation	ABSTRACT_ONLY	chase=S2-098/forward
+S2-407	Wi-Fi Sensing	OpenAlex	2025	10.3390/s25061913	A Survey on Secure WiFi Sensing Technology: Attacks and Defenses	ABSTRACT_ONLY	chase=S2-098/forward
+S2-408	Wi-Fi Sensing	OpenAlex	2024	10.1007/978-3-031-63211-2_4	Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition	METADATA_ONLY	chase=S2-098/forward
+S2-409	Wi-Fi Sensing	OpenAlex	2024	10.1109/jsen.2024.3520857	TF-Mamba: A Lightweight State-Space Model for Wi-Fi-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-098/forward
+S2-410	Wi-Fi Sensing	OpenAlex	2025	10.1145/3711875.3729123	Data Can Speak for Itself: Quality-guided Utilization of Wireless Synthetic Data	METADATA_ONLY	chase=S2-098/forward
+S2-411	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.nexres.2025.101195	Smart sensors and AI: Sustainable solutions for environmental pollution challenges	METADATA_ONLY	chase=S2-098/forward
+S2-412	Wi-Fi Sensing	OpenAlex	2023	10.1109/tmc.2023.3301501	Generalizing Wireless Cross-Multiple-Factor Gesture Recognition to Unseen Domains	METADATA_ONLY	chase=S2-098/forward
+S2-413	Wi-Fi Sensing	OpenAlex	2024	10.1109/tmc.2024.3427406	SBRF: A Fine-Grained Radar Signal Generator for Human Sensing	METADATA_ONLY	chase=S2-098/forward
+S2-414	Wi-Fi Sensing	OpenAlex	2024	10.1109/ipsn61024.2024.00018	Continuous Multi-user Activity Tracking via Room-Scale mmWave Sensing	METADATA_ONLY	chase=S2-098/forward
+S2-415	Wi-Fi Sensing	OpenAlex	2023	10.1016/j.pmcj.2023.101850	DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition	METADATA_ONLY	chase=S2-098/forward
+S2-416	Wi-Fi Sensing	OpenAlex	2024	10.3390/en17020485	Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic	ABSTRACT_ONLY	chase=S2-098/forward
+S2-417	Wi-Fi Sensing	OpenAlex	2023	10.1109/jsen.2023.3326490	Few-Shot Cross-Domain-Based WiFi Sensing System for Online Learning in IoT	ABSTRACT_ONLY	chase=S2-098/forward
+S2-418	Wi-Fi Sensing	OpenAlex	2024	10.1109/tmc.2024.3501299	WiSDA: Subdomain Adaptation Human Activity Recognition Method Using Wi-Fi Signals	ABSTRACT_ONLY	chase=S2-098/forward
+S2-419	Wi-Fi Sensing	OpenAlex	2025	10.1109/comst.2025.3597716	A Survey of Wireless Sensing Security From a Role-Based View	METADATA_ONLY	chase=S2-098/forward
+S2-420	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3574568	TRIS-HAR: Transmissive Reconfigurable Intelligent Surfaces-Assisted Human Activity Recognition Using State Space Models	METADATA_ONLY	chase=S2-098/forward
+S2-421	Wi-Fi Sensing	OpenAlex	2024	10.1016/j.sigpro.2024.109756	Last-seen time is critical: Revisiting RSSI-based WiFi indoor localization	METADATA_ONLY	chase=S2-098/forward
+S2-422	Wi-Fi Sensing	OpenAlex	2024	10.1371/journal.pone.0298888	Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals	ABSTRACT_ONLY	chase=S2-098/forward
+S2-423	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.iot.2025.101634	Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing	ABSTRACT_ONLY	chase=S2-098/forward
+S2-424	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3583742	A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI	ABSTRACT_ONLY	chase=S2-098/forward
+S2-425	Wi-Fi Sensing	OpenAlex	2024	10.1109/icip51287.2024.10647775	Through-Wall Imaging Based On WiFi Channel State Information	ABSTRACT_ONLY	chase=S2-098/forward
+S2-426	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsen.2025.3540664	A High-Efficient Wi-Fi-Based Cross-Domain Recognition Framework Using Multisource Domain Adaptation for Single-Transceiver Scenarios	ABSTRACT_ONLY	chase=S2-098/forward
+S2-427	Wi-Fi Sensing	OpenAlex	2025	10.1145/3680207.3723459	Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning	ABSTRACT_ONLY	chase=S2-098/forward
+S2-428	Wi-Fi Sensing	OpenAlex	2025	10.1109/sp61157.2025.00210	CamLopa: A Hidden Wireless Camera Localization Framework via Signal Propagation Path Analysis	METADATA_ONLY	chase=S2-098/forward
+S2-429	Wi-Fi Sensing	OpenAlex	2024	10.1109/tnse.2024.3496496	OpenFi: Open-Set WiFi Human Sensing via Virtual Embedding Confidence-Aware	ABSTRACT_ONLY	chase=S2-098/forward
+S2-430	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3581549	Wi-GR: Wi-Fi-Based Gait Recognition Using Multi-Part Velocity Profile	ABSTRACT_ONLY	chase=S2-098/forward
+S2-431	Wi-Fi Sensing	OpenAlex	2025	10.1109/twc.2025.3588914	Cross-Domain Continual Learning for Edge Intelligence in Wireless ISAC Networks	METADATA_ONLY	chase=S2-098/forward
+S2-432	Wi-Fi Sensing	OpenAlex	2023	10.1145/3597061.3597261	Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network	ABSTRACT_ONLY	chase=S2-098/forward
+S2-433	Wi-Fi Sensing	OpenAlex	2025	10.1109/icnc64010.2025.10993928	Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links	ABSTRACT_ONLY	chase=S2-098/forward
+S2-434	Wi-Fi Sensing	OpenAlex	2023	10.1145/3615984.3616501	FallDeWideo: Vision-Aided Wireless Sensing Dataset for Fall Detection with Commodity Wi-Fi Devices	ABSTRACT_ONLY	chase=S2-098/forward
+S2-435	Wi-Fi Sensing	OpenAlex	2024	10.1109/jiot.2024.3419181	CRPF-QC: An Efficient CSI Recurrence Plot-Based Framework for Queue Counting	ABSTRACT_ONLY	chase=S2-098/forward
+S2-436	Wi-Fi Sensing	OpenAlex	2024	10.1109/tii.2024.3360719	Transferable Physical Layer Authentication Based on Time-Varying Patterns Toward Zero Training Deployment for Mobile IIoT Devices	METADATA_ONLY	chase=S2-098/forward
+S2-437	Wi-Fi Sensing	OpenAlex	2024	10.1007/s12652-024-04865-0	Depth-based interactive assistive system for dementia care	METADATA_ONLY	chase=S2-098/forward
+S2-438	Wi-Fi Sensing	OpenAlex	2025	10.3390/fi17010020	Conservative Interference Injection to Minimize Wi-Fi Sensing Privacy Risks and Bandwidth Loss	ABSTRACT_ONLY	chase=S2-098/forward
+S2-439	Wi-Fi Sensing	OpenAlex	2025	10.3390/s25061876	Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification	ABSTRACT_ONLY	chase=S2-098/forward
+S2-440	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3584584	WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring	ABSTRACT_ONLY	chase=S2-098/forward
+S2-441	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsac.2025.3584540	WiCAL: Accurate Wi-Fi-Based 3D Localization Enabled by Collaborative Antenna Arrays	ABSTRACT_ONLY	chase=S2-098/forward
+S2-442	Wi-Fi Sensing	OpenAlex	2025	10.1109/wcnc61545.2025.10978183	Towards a Quantitative Analysis of CSI for AI/ML Based Sensing	ABSTRACT_ONLY	chase=S2-098/forward
+S2-443	Wi-Fi Sensing	OpenAlex	2026	10.1038/s44459-026-00053-y	Rethinking RSSI for WiFi sensing	ABSTRACT_ONLY	chase=S2-098/forward
+S2-444	Wi-Fi Sensing	OpenAlex	2019	10.1145/3307334.3326081	Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi	METADATA_ONLY	chase=S2-102/backward
+S2-445	Wi-Fi Sensing	OpenAlex	2019	10.1109/comst.2019.2934489	Wireless Sensing for Human Activity: A Survey	METADATA_ONLY	chase=S2-102/backward
+S2-446	Wi-Fi Sensing	OpenAlex	2019	10.1109/access.2019.2956952	WiFi CSI-Based Human Activity Recognition Using Deep Recurrent Neural Network	METADATA_ONLY	chase=S2-102/backward
+S2-447	Wi-Fi Sensing	OpenAlex	2020	10.1109/jiot.2020.2973272	Deep Spatial–Temporal Model Based Cross-Scene Action Recognition Using Commodity WiFi	METADATA_ONLY	chase=S2-102/backward
+S2-448	Wi-Fi Sensing	OpenAlex	2020	10.1155/2020/3185416	CSI-HC: A WiFi-Based Indoor Complex Human Motion Recognition Method	METADATA_ONLY	chase=S2-102/backward
+S2-449	Wi-Fi Sensing	OpenAlex	2020	10.1145/3380980	DeepMV: Multi-View Deep Learning for Device-Free Human Activity Recognition	METADATA_ONLY	chase=S2-102/backward
+S2-450	Wi-Fi Sensing	OpenAlex	2020	10.1109/jiot.2020.3033173	DeepSeg: Deep-Learning-Based Activity Segmentation Framework for Activity Recognition Using WiFi	METADATA_ONLY	chase=S2-102/backward
+S2-451	Wi-Fi Sensing	OpenAlex	2021	10.2197/ipsjjip.29.46	Context Recognition by Wireless Sensing: A Comprehensive Survey	METADATA_ONLY	chase=S2-102/backward
+S2-452	Wi-Fi Sensing	OpenAlex	2021	10.1145/3424739	Location- and Person-Independent Activity Recognition with WiFi, Deep Neural Networks, and Reinforcement Learning	METADATA_ONLY	chase=S2-102/backward
+S2-453	Wi-Fi Sensing	OpenAlex	2021	10.3390/electronics10030315	Device-Free Crowd Counting Using Multi-Link Wi-Fi CSI Descriptors in Doppler Spectrum	METADATA_ONLY	chase=S2-102/backward
+S2-454	Wi-Fi Sensing	OpenAlex	2021	10.1155/2021/6654752	A Framework for Human Activity Recognition Based on WiFi CSI Signal Enhancement	METADATA_ONLY	chase=S2-102/backward
+S2-455	Wi-Fi Sensing	OpenAlex	2021	10.1145/3436729	Deep AI Enabled Ubiquitous Wireless Sensing: A Survey	METADATA_ONLY	chase=S2-102/backward
+S2-456	Wi-Fi Sensing	OpenAlex	2021	10.1109/tcss.2021.3056654	WiONE: One-Shot Learning for Environment-Robust Device-Free User Authentication via Commodity Wi-Fi in Man–Machine System	METADATA_ONLY	chase=S2-102/backward
+S2-457	Wi-Fi Sensing	OpenAlex	2021	10.3390/app11083329	WiGR: A Practical Wi-Fi-Based Gesture Recognition System with a Lightweight Few-Shot Network	METADATA_ONLY	chase=S2-102/backward
+S2-458	Wi-Fi Sensing	OpenAlex	2021	10.1109/jiot.2021.3080401	Multimodal CSI-Based Human Activity Recognition Using GANs	METADATA_ONLY	chase=S2-102/backward
+S2-459	Wi-Fi Sensing	OpenAlex	2021	10.1109/wcnc49053.2021.9417590	Improving WiFi-based Human Activity Recognition with Adaptive Initial State via One-shot Learning	METADATA_ONLY	chase=S2-102/backward
+S2-460	Wi-Fi Sensing	OpenAlex	2021	10.1038/s41598-021-96689-7	5G-enabled contactless multi-user presence and activity detection for independent assisted living	METADATA_ONLY	chase=S2-102/backward
+S2-461	Wi-Fi Sensing	OpenAlex	2021	10.1609/aaai.v35i1.16103	Two-Stream Convolution Augmented Transformer for Human Activity Recognition	METADATA_ONLY	chase=S2-102/backward
+S2-462	Wi-Fi Sensing	OpenAlex	2021	10.3390/app11198860	Human Activity Recognition Using CSI Information with Nexmon	METADATA_ONLY	chase=S2-102/backward
+S2-463	Wi-Fi Sensing	OpenAlex	2022	10.3390/app12020930	A CSI-Based Multi-Environment Human Activity Recognition Framework	ABSTRACT_ONLY	chase=S2-102/backward
+S2-464	Wi-Fi Sensing	OpenAlex	2022	10.1016/j.procs.2021.12.211	Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach	ABSTRACT_ONLY	chase=S2-102/backward
+S2-465	Wi-Fi Sensing	OpenAlex	2022	10.1109/access.2022.3185112	A Multichannel CNN-GRU Model for Human Activity Recognition	METADATA_ONLY	chase=S2-102/backward
+S2-466	Wi-Fi Sensing	OpenAlex	2023	10.1016/j.patter.2023.100703	SenseFi: A library and benchmark on deep-learning-empowered WiFi human sensing	ABSTRACT_ONLY	chase=S2-102/backward
+S2-467	Wi-Fi Sensing	OpenAlex	2023	10.3390/electronics12234858	A Comprehensive Survey on Wi-Fi Sensing for Human Identity Recognition	ABSTRACT_ONLY	chase=S2-102/backward
+S2-468	Wi-Fi Sensing	OpenAlex	2024	10.3390/fi16040127	Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device	ABSTRACT_ONLY	chase=S2-102/backward
+S2-469	Wi-Fi Sensing	OpenAlex	2024	10.1109/access.2024.3395173	Wi-MIR: A CSI Dataset for Wi-Fi Based Multi-Person Interaction Recognition	ABSTRACT_ONLY	chase=S2-102/backward
+S2-470	Wi-Fi Sensing	OpenAlex	2024	10.1109/ojcoms.2024.3411529	WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities	ABSTRACT_ONLY	chase=S2-102/backward
+S2-471	Wi-Fi Sensing	OpenAlex	2024	10.1016/j.dib.2024.110673	A high-dimensional, multi-transceiver channel state information dataset for enhanced human activity recognition	METADATA_ONLY	chase=S2-102/backward
+S2-472	Wi-Fi Sensing	OpenAlex	2024	10.3390/s24196413	WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey	ABSTRACT_ONLY	chase=S2-102/backward
+S2-473	Wi-Fi Sensing	OpenAlex	2025	10.3390/ai6010006	MultiSenseX: A Sustainable Solution for Multi-Human Activity Recognition and Localization in Smart Environments	ABSTRACT_ONLY	chase=S2-102/backward
+S2-474	Wi-Fi Sensing	OpenAlex	2024	10.1109/wcsp62071.2024.10827309	Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints	ABSTRACT_ONLY	chase=S2-102/backward
+S2-475	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsen.2025.3540882	WiFi-Based Multiuser Identity, Location, and Activity Recognition Using InceptionTime-Attention Networks	ABSTRACT_ONLY	chase=S2-102/backward
+S2-476	Wi-Fi Sensing	OpenAlex	2024	10.1109/ricai64321.2024.10911416	Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-102/backward
+S2-477	Wi-Fi Sensing	OpenAlex	2025	10.3390/electronics14081594	Motion Pattern Recognition via CNN-LSTM-Attention Model Using Array-Based Wi-Fi CSI Sensors in GNSS-Denied Areas	ABSTRACT_ONLY	chase=S2-102/backward
+S2-478	Wi-Fi Sensing	OpenAlex	2025	10.3390/s25103108	Self-Supervised WiFi-Based Identity Recognition in Multi-User Smart Environments	ABSTRACT_ONLY	chase=S2-102/backward
+S2-479	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3580141	Lightweight CSI-Based Human Activity Recognition for Multitask IoT Applications	ABSTRACT_ONLY	chase=S2-102/backward
+S2-480	Wi-Fi Sensing	OpenAlex	2025	10.3390/s25133955	Enhancing Multi-User Activity Recognition in an Indoor Environment with Augmented Wi-Fi Channel State Information and Transformer Architectures	ABSTRACT_ONLY	chase=S2-102/backward
+S2-481	Wi-Fi Sensing	OpenAlex	2015	10.1109/access.2015.2453991	Ray Tracing for Radio Propagation Modeling: Principles and Applications	METADATA_ONLY	chase=S2-103/backward
+S2-482	Wi-Fi Sensing	OpenAlex	2011	10.1109/msp.2011.940267	OFDM Versus Filter Bank Multicarrier	METADATA_ONLY	chase=S2-103/backward
+S2-483	Wi-Fi Sensing	OpenAlex	2009	10.1109/wpnc.2009.4907834	A comparative survey of WLAN location fingerprinting methods	METADATA_ONLY	chase=S2-103/backward
+S2-484	Wi-Fi Sensing	OpenAlex	2012	10.1109/tim.2011.2181912	An RFID-Based Position and Orientation Measurement System for Mobile Objects in Intelligent Environments	METADATA_ONLY	chase=S2-103/backward
+S2-485	Wi-Fi Sensing	OpenAlex	2009	10.1109/car.2009.93	An Improved Ultrasonic-Based Localization Using Reflection Method	METADATA_ONLY	chase=S2-103/backward
+S2-486	Wi-Fi Sensing	OpenAlex	2014	10.1109/comst.2014.2320099	Machine Learning in Wireless Sensor Networks: Algorithms, Strategies, and Applications	METADATA_ONLY	chase=S2-103/backward
+S2-487	Wi-Fi Sensing	OpenAlex	2009	10.1109/tie.2009.2013690	Autonomous Mobile Robot Navigation Using Passive RFID in Indoor Environment	METADATA_ONLY	chase=S2-103/backward
+S2-488	Wi-Fi Sensing	OpenAlex	1994	10.1109/78.324732	Space-alternating generalized expectation-maximization algorithm	METADATA_ONLY	chase=S2-103/backward
+S2-489	Wi-Fi Sensing	OpenAlex	2016		Decimeter-level localization with a single WiFi access point	METADATA_ONLY	chase=S2-103/backward
+S2-490	Wi-Fi Sensing	OpenAlex	2016	10.3390/s16050707	Ultra Wideband Indoor Positioning Technologies: Analysis and Recent Advances	METADATA_ONLY	chase=S2-103/backward
+S2-491	Wi-Fi Sensing	OpenAlex	2016	10.1016/j.sigpro.2016.07.005	Wireless RSSI fingerprinting localization	METADATA_ONLY	chase=S2-103/backward
+S2-492	Wi-Fi Sensing	OpenAlex	2016	10.1145/2981548.2981556	Towards a visible light network architecture for continuous communication and localization	METADATA_ONLY	chase=S2-103/backward
+S2-493	Wi-Fi Sensing	OpenAlex	2009	10.1109/wcsn.2009.5434802	Distance measurement and error estimation scheme for RSSI based localization in Wireless Sensor Networks	METADATA_ONLY	chase=S2-103/backward
+S2-494	Wi-Fi Sensing	OpenAlex	2015	10.1109/tnet.2015.2429657	Twins: Device-Free Object Tracking Using Passive Tags	METADATA_ONLY	chase=S2-103/backward
+S2-495	Wi-Fi Sensing	OpenAlex	2017	10.48550/arxiv.1706.03762	Attention Is All You Need	METADATA_ONLY	chase=S2-103/backward
+S2-496	Wi-Fi Sensing	OpenAlex	2017	10.1145/3081333.3081335	Enabling High-Precision Visible Light Localization in Today's Buildings	METADATA_ONLY	chase=S2-103/backward
+S2-497	Wi-Fi Sensing	OpenAlex	2017	10.1145/3130940	IndoTrack: Device-Free Indoor Human Tracking with Commodity Wi-Fi	METADATA_ONLY	chase=S2-103/backward
+S2-498	Wi-Fi Sensing	OpenAlex	2017	10.1145/3131898	Detecting State Changes of Indoor Everyday Objects using Wi-Fi Channel State Information	METADATA_ONLY	chase=S2-103/backward
+S2-499	Wi-Fi Sensing	OpenAlex	2018	10.1109/jsac.2018.2872615	Fundamentals of Wireless Information and Power Transfer: From RF Energy Harvester Models to Signal and System Designs	METADATA_ONLY	chase=S2-103/backward
+S2-500	Wi-Fi Sensing	OpenAlex	2018	10.1109/jproc.2018.2823500	Localization via Visible Light Systems	METADATA_ONLY	chase=S2-103/backward
+S2-501	Wi-Fi Sensing	OpenAlex	2024	10.1109/comst.2024.3361991	A Survey of Beam Management for mmWave and THz Communications Towards 6G	METADATA_ONLY	chase=S2-103/forward
+S2-502	Wi-Fi Sensing	OpenAlex	2025	10.1109/comst.2025.3565534	ISAC—A Survey on Its Layered Architecture, Technologies, Standardizations, Prototypes, and Testbeds	METADATA_ONLY	chase=S2-103/forward
+S2-503	Wi-Fi Sensing	OpenAlex	2023	10.1109/jsen.2023.3296445	ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image	ABSTRACT_ONLY	chase=S2-103/forward
+S2-504	Wi-Fi Sensing	OpenAlex	2023	10.1109/jsyst.2023.3293482	An Efficient Human Activity Recognition System Using WiFi Channel State Information	ABSTRACT_ONLY	chase=S2-103/forward
+S2-505	Wi-Fi Sensing	OpenAlex	2025	10.1109/jproc.2026.3662513	Wi-Fi: 25 Years and Counting	ABSTRACT_ONLY	chase=S2-103/forward
+S2-506	Wi-Fi Sensing	OpenAlex	2024	10.1109/jsen.2024.3379222	Spatial Environment Perception and Sensing in Automated Systems: A Review	METADATA_ONLY	chase=S2-103/forward
+S2-507	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsteap.2025.3610564	Integrated Sensing and Communication (ISAC) Transceiver: Hardware Architectures, Enabling Technologies, and Emerging Trends	METADATA_ONLY	chase=S2-103/forward
+S2-508	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsteap.2025.3604368	Integrated Sensing and Communication: Research Advances and Industry Outlook	METADATA_ONLY	chase=S2-103/forward
+S2-509	Wi-Fi Sensing	OpenAlex	2022	10.1109/tgrs.2022.3232528	Waveform Design for Watermark Framework Based DFRC System With Application on Joint SAR Imaging and Communication	METADATA_ONLY	chase=S2-103/forward
+S2-510	Wi-Fi Sensing	OpenAlex	2023	10.1109/lwc.2023.3262280	CSI-Based NOMA for Integrated Sensing and Communication	ABSTRACT_ONLY	chase=S2-103/forward
+S2-511	Wi-Fi Sensing	OpenAlex	2024	10.1109/jcs61227.2024.10646326	Joint Communication and Sensing for 6G - A Cross-Layer Perspective	METADATA_ONLY	chase=S2-103/forward
+S2-512	Wi-Fi Sensing	OpenAlex	2025	10.1109/twc.2025.3613548	Hierarchically Tunable 6DMA for Wireless Communication and Sensing: Modeling and Performance Optimization	METADATA_ONLY	chase=S2-103/forward
+S2-513	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3579940	AI-Enabled Integrated Sensing, Communication, and Computation Survey: Techniques, Status, and Perspectives	METADATA_ONLY	chase=S2-103/forward
+S2-514	Wi-Fi Sensing	OpenAlex	2024	10.1109/jcs61227.2024.10646236	A Digital Twinning Platform for Integrated Sensing, Communications and Robotics	METADATA_ONLY	chase=S2-103/forward
+S2-515	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3626854	Opportunities and Challenges of Native Sensing in 6G: A Survey on Research and Standardization	METADATA_ONLY	chase=S2-103/forward
+S2-516	Wi-Fi Sensing	OpenAlex	2025	10.3390/info16010031	Communication and Sensing: Wireless PHY-Layer Threats to Security and Privacy for IoT Systems and Possible Countermeasures	METADATA_ONLY	chase=S2-103/forward
+S2-517	Wi-Fi Sensing	OpenAlex	2025	10.3390/e27040378	Exploring ISAC: Information-Theoretic Insights	METADATA_ONLY	chase=S2-103/forward
+S2-518	Wi-Fi Sensing	OpenAlex	2026	10.1109/twc.2026.3660641	CRB-Rate Tradeoff for Bistatic ISAC With Gaussian Information and Deterministic Sensing Signals	METADATA_ONLY	chase=S2-103/forward
+S2-519	Wi-Fi Sensing	OpenAlex	2025	10.1109/iotm.001.2400123	Dual Function of Sensing and Backscatter Communication in Cellular Networks	METADATA_ONLY	chase=S2-103/forward
+S2-520	Wi-Fi Sensing	OpenAlex	2025	10.1109/lwc.2025.3575711	A Novel Pilot Allocation Technique for Uplink OFDMA in ISAC Systems	METADATA_ONLY	chase=S2-103/forward
+S2-521	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3591919	CAFE: Towards Practical WiFi Localization via Continuous Angle Focusing Effect	ABSTRACT_ONLY	chase=S2-103/forward
+S2-522	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsac.2025.3610494	Subspace-Based Super-Resolution Sensing for Bi-Static ISAC With Clock Asynchronism	METADATA_ONLY	chase=S2-103/forward
+S2-523	Wi-Fi Sensing	OpenAlex	2025	10.1109/icc52391.2025.11161858	When Sensing Meets Communication: Coexistence Analysis of IEEE 802.11bf and IEEE 802.11ax	ABSTRACT_ONLY	dup_of=S2-542
+S2-524	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3649899	Hierarchical Multi-Agent Reinforcement Learning-Based Coordinated Spatial Reuse for Next Generation WLANs	METADATA_ONLY	chase=S2-103/forward
+S2-525	Wi-Fi Sensing	OpenAlex	2026	10.1109/comst.2026.3674599	Vehicular Wireless Positioning: A Survey	METADATA_ONLY	chase=S2-103/forward
+S2-526	Wi-Fi Sensing	OpenAlex	2023	10.3991/ijim.v17i12.36613	A Monitoring System for Elderly People Using WiFi Sensing with Channel State Information	ABSTRACT_ONLY	chase=S2-103/forward
+S2-527	Wi-Fi Sensing	OpenAlex	2024	10.1109/radarconf2458775.2024.10549000	Deceptive Jamming in WLAN Sensing	ABSTRACT_ONLY	chase=S2-103/forward
+S2-528	Wi-Fi Sensing	OpenAlex	2024	10.1109/tmc.2024.3445507	Seeing the Invisible: Recovering Surveillance Video With COTS mmWave Radar	METADATA_ONLY	chase=S2-103/forward
+S2-529	Wi-Fi Sensing	OpenAlex	2024	10.1109/icassp48485.2024.10446149	WiGig-based Joint Multi-Person Positioning and Respiration Sensing	METADATA_ONLY	chase=S2-103/forward
+S2-530	Wi-Fi Sensing	OpenAlex	2025	10.1016/b978-0-44-322143-9.00029-1	ISAC standardization and synergies with key technology enablers: overview and future prospects	METADATA_ONLY	chase=S2-103/forward
+S2-531	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.procir.2025.01.030	The applications of joint communication and sensing in manufacturing: a 6G technology	METADATA_ONLY	chase=S2-103/forward
+S2-532	Wi-Fi Sensing	OpenAlex	2023	10.1109/twc.2023.3325345	On the Design and Performance of QRD-Based Beamforming Feedback for Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-103/forward
+S2-533	Wi-Fi Sensing	OpenAlex	2026	10.1109/tpami.2026.3740360	MORIC: CSI Delay-Doppler Decomposition for Robust Wi-Fi-based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-103/forward
+S2-534	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsteap.2025.3602748	Integrated Sensing and Communication in Wi-Fi and Cellular: An Industry and Standards Perspective	ABSTRACT_ONLY	chase=S2-103/forward
+S2-535	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsen.2025.3602354	An Energy-Aware Cluster Head Selection and Relay Strategy for Efficient Data Transmission in Smart City WSNs	METADATA_ONLY	chase=S2-103/forward
+S2-536	Wi-Fi Sensing	OpenAlex	2026	10.1109/mcom.001.2400733	Holography with Dense Wireless Networks: A Case for Ethical Design	METADATA_ONLY	chase=S2-103/forward
+S2-537	Wi-Fi Sensing	OpenAlex	2025	10.3390/electronics14193787	Sensing-Assisted Communication for mmWave Networks: A Review of Techniques, Applications, and Future Directions	METADATA_ONLY	chase=S2-103/forward
+S2-538	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3619644	Efficient 6-GHz Wi-Fi-Based Occupancy Detection: Channel Model-Informed Feature Engineering and Random Forest Optimization	ABSTRACT_ONLY	chase=S2-103/forward
+S2-539	Wi-Fi Sensing	OpenAlex	2026	10.1109/tmc.2026.3668636	DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing	ABSTRACT_ONLY	chase=S2-103/forward
+S2-540	Wi-Fi Sensing	OpenAlex	2023	10.1145/3615984.3616506	Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard	ABSTRACT_ONLY	chase=S2-103/forward
+S2-541	Wi-Fi Sensing	OpenAlex	2024	10.1109/dcoss-iot61029.2024.00110	Vehicular Named-Data Networking: Background, State of the Art, and Challenges. A Review	METADATA_ONLY	chase=S2-103/forward
+S2-542	Wi-Fi Sensing	OpenAlex	2026	10.1109/tmc.2026.3730742	When Next-Gen Sensing Meets Legacy Wi-Fi: Performance Analyses of IEEE 802.11bf and IEEE 802.11ax Coexistence	ABSTRACT_ONLY	chase=S2-103/forward
+S2-543	Wi-Fi Sensing	OpenAlex	2025	10.1109/apscon63569.2025.11144180	Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices	ABSTRACT_ONLY	chase=S2-103/forward
+S2-544	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3529499	Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance	ABSTRACT_ONLY	chase=S2-103/forward
+S2-545	Wi-Fi Sensing	OpenAlex	2025	10.1109/lsp.2025.3565168	Multi Target Localization With Block Orthogonal Least Squares for Multistatic MIMO Radars	METADATA_ONLY	chase=S2-103/forward
+S2-546	Wi-Fi Sensing	OpenAlex	2010	10.1145/1851182.1851203	Predictable 802.11 packet delivery from wireless channel measurements	METADATA_ONLY	chase=S2-071/backward
+S2-547	Wi-Fi Sensing	OpenAlex	2017	10.1109/mc.2017.7	Toward Centimeter-Scale Human Activity Sensing with Wi-Fi Signals	METADATA_ONLY	chase=S2-071/backward
+S2-548	Wi-Fi Sensing	OpenAlex	2018	10.1109/jiot.2018.2826227	WiSpeed: A Statistical Electromagnetic Approach for Device-Free Indoor Speed Estimation	METADATA_ONLY	chase=S2-071/backward
+S2-549	Wi-Fi Sensing	OpenAlex	2018	10.1145/3191785	From Fresnel Diffraction Model to Fine-grained Human Respiration Sensing with Commodity Wi-Fi Devices	METADATA_ONLY	chase=S2-071/backward
+S2-550	Wi-Fi Sensing	OpenAlex	2018	10.1145/3191742	SiFi: Pushing the Limit of Time-Based WiFi Localization Using a Single Commodity Access Point	METADATA_ONLY	chase=S2-071/backward
+S2-551	Wi-Fi Sensing	OpenAlex	2018	10.1145/3287079	Tap-to-Pair: Associating Wireless Devices with Synchronous Tapping	METADATA_ONLY	chase=S2-071/backward
+S2-552	Wi-Fi Sensing	OpenAlex	2019	10.1145/3314420	Towards a Diffraction-based Sensing Approach on Human Activity Recognition	METADATA_ONLY	chase=S2-071/backward
+S2-553	Wi-Fi Sensing	OpenAlex	2019	10.1145/3351279	FarSense: Pushing the Range Limit of WiFi-based Respiration Sensing with CSI Ratio of Two Antennas	METADATA_ONLY	chase=S2-071/backward
+S2-554	Wi-Fi Sensing	OpenAlex	2019	10.1109/tmc.2019.2939791	SMARS: Sleep Monitoring via Ambient Radio Signals	METADATA_ONLY	chase=S2-071/backward
+S2-555	Wi-Fi Sensing	OpenAlex	2019	10.1145/3351280	WiDetect: Robust Motion Detection with a Statistical Electromagnetic Model	METADATA_ONLY	chase=S2-071/backward
+S2-556	Wi-Fi Sensing	OpenAlex	2019	10.1145/3300061.3345437	XModal-ID: Using WiFi for Through-Wall Person Identification from Candidate Video Footage	METADATA_ONLY	chase=S2-071/backward
+S2-557	Wi-Fi Sensing	OpenAlex	2019	10.1109/access.2019.2949123	A Survey on Human Behavior Recognition Using Channel State Information	METADATA_ONLY	chase=S2-071/backward
+S2-558	Wi-Fi Sensing	OpenAlex	2020	10.1109/tmc.2020.2975158	GaitWay: Monitoring and Recognizing Gait Speed Through the Walls	METADATA_ONLY	chase=S2-071/backward
+S2-559	Wi-Fi Sensing	OpenAlex	2020	10.1109/jiot.2020.2977254	Respiration Tracking for People Counting and Recognition	METADATA_ONLY	chase=S2-071/backward
+S2-560	Wi-Fi Sensing	OpenAlex	2020	10.1145/3372224.3380900	Towards 3D human pose construction using wifi	METADATA_ONLY	chase=S2-071/backward
+S2-561	Wi-Fi Sensing	OpenAlex	2020	10.1145/3411816	MultiSense: Enabling Multi-person Respiration Sensing with Commodity WiFi	METADATA_ONLY	chase=S2-071/backward
+S2-562	Wi-Fi Sensing	OpenAlex	2019	10.1145/3369839	Facilitating Temporal Synchronous Target Selection through User Behavior Modeling	METADATA_ONLY	chase=S2-071/backward
+S2-563	Wi-Fi Sensing	OpenAlex	2020	10.1145/3384419.3430725	Wi-fi see it all: generative adversarial network-augmented versatile wi-fi imaging	METADATA_ONLY	chase=S2-071/backward
+S2-564	Wi-Fi Sensing	OpenAlex	2020	10.1109/mprv.2020.3041024	Boosting WiFi Sensing Performance via CSI Ratio	METADATA_ONLY	chase=S2-071/backward
+S2-565	Wi-Fi Sensing	OpenAlex	2021	10.3390/s21030751	WiMonitor: Continuous Long-Term Human Vitality Monitoring Using Commodity Wi-Fi Devices	METADATA_ONLY	chase=S2-071/backward
+S2-566	Wi-Fi Sensing	OpenAlex	2025	10.3390/s26010061	GECO: A Real-Time Computer Vision-Assisted Gesture Controller for Advanced IoT Home System	METADATA_ONLY	chase=S2-071/forward
+S2-567	Wi-Fi Sensing	OpenAlex	2026	10.1109/jsen.2026.3671464	AI-Enabled Human Activity Recognition—Bridging Contact-Based and RF-Based Contactless Sensing Paradigms: A Review	METADATA_ONLY	chase=S2-071/forward
+S2-568	Wi-Fi Sensing	OpenAlex	2025	10.3390/electronics14152965	KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier	ABSTRACT_ONLY	chase=S2-071/forward
+S2-569	Wi-Fi Sensing	OpenAlex	2026	10.1109/icccn69946.2026.11662657	Leveraging Wi-Fi Signals for Monitoring Seasonal Changes	ABSTRACT_ONLY	dup_of=S2-177
+S2-570	Wi-Fi Sensing	OpenAlex	2026	10.1109/ojvt.2026.3739002	AI-Enabled Joint Sensing and Communications for UAV-Assisted Networks With Intelligent Surfaces: A Survey and Architectural Perspective	METADATA_ONLY	chase=S2-071/forward
+S2-571	Wi-Fi Sensing	OpenAlex	2026	10.20944/preprints202601.1934.v1	Wi-Fi CSI Thermal Tomography with ESP32 Arrays: Contactless 2D Indoor Temperature Field Mapping for Smart Buildings	ABSTRACT_ONLY	chase=S2-071/forward
+S2-572	Wi-Fi Sensing	OpenAlex	2025	10.1109/icpads67057.2025.11322991	LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi	ABSTRACT_ONLY	chase=S2-071/forward
+S2-573	Wi-Fi Sensing	OpenAlex	2025	10.1109/spic68204.2025.11470758	Research on Cross-Domain Gesture Recognition Method Based on Prototype Networks	METADATA_ONLY	chase=S2-071/forward
+S2-574	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2605.04570	PINsight: Systematic Threat Assessment of Cross-Domain Wi-Fi-based PIN Inference	ABSTRACT_ONLY	chase=S2-071/forward
+S2-575	Wi-Fi Sensing	OpenAlex	2026	10.1109/csnt69054.2026.11502328	Respiratory Rate Estimation for the Elderly Deployed on Low-Power Microcontrollers	METADATA_ONLY	chase=S2-071/forward
+S2-576	Wi-Fi Sensing	OpenAlex	2026		Beyond Motion: Affordable Human Presence Detection for Smart Homes	METADATA_ONLY	chase=S2-071/forward
+S2-577	Wi-Fi Sensing	OpenAlex	2026	10.37868/sei.v8i2.id970	Overhead- and energy-aware integrated sensing and communication for IoT: A dual-mode edge-intelligent framework	METADATA_ONLY	chase=S2-071/forward
+S2-578	Wi-Fi Sensing	OpenAlex	2026	10.1109/crsit69981.2026.11605362	Internal Response-Guided Test-Time Adaptation for Cross-Location CSI-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-071/forward
+S2-579	Wi-Fi Sensing	OpenAlex	2026	10.1007/978-3-032-28304-7_8	SenseBeyond: Deep Learning for Through Wall Object Detection	METADATA_ONLY	chase=S2-071/forward
+S2-580	Wi-Fi Sensing	OpenAlex	2026	10.48550/arxiv.2608.19357	Untangling Dense Crowds with mmWave Radar: From Crowd Semantics to Individual Spatial Behaviors	METADATA_ONLY	chase=S2-071/forward
+S2-581	Wi-Fi Sensing	OpenAlex	2026	10.3390/electronics15173845	Learning Shared Semantic Representations from WiFi CSI for Unified Multi-Task Human Activity Recognition	ABSTRACT_ONLY	chase=S2-071/forward
+S2-582	Wi-Fi Sensing	OpenAlex	2026		Efficient and predictable wireless communication constrained by latency, energy consumption or capacity	METADATA_ONLY	chase=S2-071/forward
+S2-583	Wi-Fi Sensing	OpenAlex	2026		Détection de chutes humaines basée sur MobileNetV2 et l'information sur l'état du canal Wi-Fi	METADATA_ONLY	chase=S2-071/forward
+S2-584	Wi-Fi Sensing	OpenAlex	2026	10.1109/aims71270.2026.11712934	Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare	ABSTRACT_ONLY	chase=S2-071/forward
+S2-585	Wi-Fi Sensing	OpenAlex	2015	10.1109/tvcg.2015.2489649	A Survey of Colormaps in Visualization	METADATA_ONLY	chase=S2-001/backward
+S2-586	Wi-Fi Sensing	OpenAlex	2007	10.1109/mcg.2007.323435	Rainbow Color Map (Still) Considered Harmful	METADATA_ONLY	chase=S2-001/backward
+S2-587	Wi-Fi Sensing	OpenAlex	2015	10.3390/s150408072	Nonlinear Optimization-Based Device-Free Localization with Outlier Link Rejection	METADATA_ONLY	chase=S2-001/backward
+S2-588	Wi-Fi Sensing	OpenAlex	2013	10.1109/tmc.2012.106	Nuzzer: A Large-Scale Device-Free Passive Localization System for Wireless Environments	METADATA_ONLY	chase=S2-001/backward
+S2-589	Wi-Fi Sensing	OpenAlex	2008		Visualizing Data using t-SNE	METADATA_ONLY	chase=S2-001/backward
+S2-590	Wi-Fi Sensing	OpenAlex	2017	10.1109/tvcg.2017.2743978	The Good, the Bad, and the Ugly: A Theoretical Framework for the Assessment of Continuous Colormaps	METADATA_ONLY	chase=S2-001/backward
+S2-591	Wi-Fi Sensing	OpenAlex	2018	10.1109/access.2018.2818794	End-to-End Learning From Spectrum Data: A Deep Learning Approach for Wireless Signal Identification in Spectrum Monitoring Applications	METADATA_ONLY	chase=S2-001/backward
+S2-592	Wi-Fi Sensing	OpenAlex	2018	10.1109/jiot.2018.2806990	Device-Free People Counting in IoT Environments: New Insights, Results, and Open Challenges	METADATA_ONLY	chase=S2-001/backward
+S2-593	Wi-Fi Sensing	OpenAlex	2019	10.3390/s19163450	People Counting by Dense WiFi MIMO Networks: Channel Features and Machine Learning Algorithms	METADATA_ONLY	chase=S2-001/backward
+S2-594	Wi-Fi Sensing	OpenAlex	2020	10.3390/s20041210	Human Activity Sensing with Wireless Signals: A Survey	METADATA_ONLY	chase=S2-001/backward
+S2-595	Wi-Fi Sensing	OpenAlex	2019	10.23919/jcin.2019.8917884	DeepCount: Crowd Counting with Wi-Fi using Deep Learning	METADATA_ONLY	chase=S2-001/backward
+S2-596	Wi-Fi Sensing	OpenAlex	2020	10.1109/jsyst.2020.2994062	Que-Fi: A Wi-Fi Deep-Learning-Based Queuing People Counting	METADATA_ONLY	chase=S2-001/backward
+S2-597	Wi-Fi Sensing	OpenAlex	2021	10.1109/comst.2021.3058333	Deep Learning for Radio-Based Human Sensing: Recent Advances and Future Directions	METADATA_ONLY	chase=S2-001/backward
+S2-598	Wi-Fi Sensing	OpenAlex	2021	10.1109/iccworkshops50388.2021.9473816	Robust ML Model for Human Counting Using Ambient WiFi Traffic from Multiple Sources	METADATA_ONLY	chase=S2-001/backward
+S2-599	Wi-Fi Sensing	OpenAlex	2021	10.1109/tpami.2021.3124956	Locating and Counting Heads in Crowds With a Depth Prior	METADATA_ONLY	chase=S2-001/backward
+S2-600	Wi-Fi Sensing	OpenAlex	2022	10.1109/jsen.2022.3144454	A Sensor-Free Crowd Counting Framework for Indoor Environments Based on Channel State Information	ABSTRACT_ONLY	chase=S2-001/backward
+S2-601	Wi-Fi Sensing	OpenAlex	2022	10.1016/j.imu.2022.100911	Impact of quality, type and volume of data used by deep learning models in the analysis of medical images	METADATA_ONLY	chase=S2-001/backward
+S2-602	Wi-Fi Sensing	OpenAlex	2022	10.1145/3506712	Machine Learning and Data Cleaning: Which Serves the Other?	METADATA_ONLY	chase=S2-001/backward
+S2-603	Wi-Fi Sensing	OpenAlex	2022	10.1016/j.imavis.2022.104597	Revisiting crowd counting: State-of-the-art, trends, and future perspectives	METADATA_ONLY	chase=S2-001/backward
+S2-604	Wi-Fi Sensing	OpenAlex	2022	10.1109/globecom48099.2022.10001169	Optimised CNN for Human Counting Using Spectrograms of Probabilistic WiFi CSI	ABSTRACT_ONLY	chase=S2-001/backward
+S2-605	Wi-Fi Sensing	OpenAlex	2023	10.1109/mcg.2023.3246111	Rainbow Colormaps Are Not All Bad	METADATA_ONLY	chase=S2-001/backward
+S2-606	Wi-Fi Sensing	OpenAlex	2023	10.3390/app132212509	Proactive Service Caching in a MEC System by Using Spatio-Temporal Correlation among MEC Servers	METADATA_ONLY	chase=S2-001/backward
+S2-607	Wi-Fi Sensing	OpenAlex	2024	10.1109/jsen.2023.3346482	Attention-Enhanced Deep Learning for Device-Free Through-the-Wall Presence Detection Using Indoor WiFi Systems	ABSTRACT_ONLY	chase=S2-001/backward
+S2-608	Wi-Fi Sensing	OpenAlex	2025	10.3390/bios15050273	Respiration Signal Pattern Analysis for Doppler Radar Sensor with Passive Node and Its Application in Occupancy Sensing of a Stationary Subject	METADATA_ONLY	chase=S2-001/forward
+S2-609	Wi-Fi Sensing	OpenAlex	2025	10.22266/ijies2025.0831.48	Gradient Boosting-Based Residual Correction Model for Occupancy Estimation Using Channel State Information Signals in Under-Actuated Zones	ABSTRACT_ONLY	chase=S2-001/forward
+S2-610	Wi-Fi Sensing	OpenAlex	2025	10.1109/icc52391.2025.11161216	AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities	ABSTRACT_ONLY	chase=S2-001/forward
+S2-611	Wi-Fi Sensing	OpenAlex	2025	10.18260/1-2--54648	Advancing WiFi-based Imaging: An Approach for Real-Time Object Detection and Classification	METADATA_ONLY	chase=S2-001/forward
+S2-612	Wi-Fi Sensing	OpenAlex	2026	10.1109/icscis69190.2026.11453402	Real-Time Radio Environment Mapping for Multi-Class Occupancy Detection	METADATA_ONLY	chase=S2-001/forward
+S2-613	Wi-Fi Sensing	OpenAlex	2026	10.1109/icmsci67830.2026.11469453	Robust, Real-Time Respiratory Rate Estimation using Wi-Fi Channel State Information	ABSTRACT_ONLY	chase=S2-001/forward
+S2-614	Wi-Fi Sensing	OpenAlex	2026	10.1109/sensys-adjunct71932.2026.00034	Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices	ABSTRACT_ONLY	chase=S2-001/forward
+S2-615	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3741999	A Systematic Review of Sensor-Based Machine Learning Methods for Building Occupancy Estimation	METADATA_ONLY	chase=S2-001/forward
+S2-616	Wi-Fi Sensing	OpenAlex	2026	10.1088/2631-8695/aeb9a8	STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation	ABSTRACT_ONLY	chase=S2-001/forward
+S2-617	Wi-Fi Sensing	OpenAlex	2014	10.1007/978-3-319-10602-1_48	Microsoft COCO: Common Objects in Context	METADATA_ONLY	chase=S2-002/backward
+S2-618	Wi-Fi Sensing	OpenAlex	2015	10.1007/s11263-015-0816-y	ImageNet Large Scale Visual Recognition Challenge	METADATA_ONLY	chase=S2-002/backward
+S2-619	Wi-Fi Sensing	OpenAlex	2018	10.1109/comst.2018.2871099	A Tutorial on IEEE 802.11ax High Efficiency WLANs	METADATA_ONLY	chase=S2-002/backward
+S2-620	Wi-Fi Sensing	OpenAlex	2018	10.1109/tmc.2018.2879075	A Ubiquitous WiFi-Based Fine-Grained Gesture Recognition System	METADATA_ONLY	chase=S2-002/backward
+S2-621	Wi-Fi Sensing	OpenAlex	2019	10.1109/cvpr.2019.00794	3D Human Pose Estimation in Video With Temporal Convolutions and Semi-Supervised Training	METADATA_ONLY	chase=S2-002/backward
+S2-622	Wi-Fi Sensing	OpenAlex	2019	10.1109/percom.2019.8767421	WiDeep: WiFi-based Accurate and Robust Indoor Localization System using Deep Learning	METADATA_ONLY	chase=S2-002/backward
+S2-623	Wi-Fi Sensing	OpenAlex	2019	10.1145/3338026	From Real to Complex: Enhancing Radio-based Activity Recognition Using Complex-Valued CSI	METADATA_ONLY	chase=S2-002/backward
+S2-624	Wi-Fi Sensing	OpenAlex	2020	10.1109/tgrs.2020.3006387	Passive WiFi Radar for Human Sensing Using a Stand-Alone Access Point	METADATA_ONLY	chase=S2-002/backward
+S2-625	Wi-Fi Sensing	OpenAlex	2020	10.1109/jiot.2020.3037945	Multiple People Identification Through Walls Using Off-the-Shelf WiFi	METADATA_ONLY	chase=S2-002/backward
+S2-626	Wi-Fi Sensing	OpenAlex	2020	10.1145/3384419.3430735	RF-net: a unified meta-learning framework for RF-enabled one-shot human activity recognition	METADATA_ONLY	chase=S2-002/backward
+S2-627	Wi-Fi Sensing	OpenAlex	2020	10.1145/3432224	Teaching RF to Sense without RF Training Measurements	METADATA_ONLY	chase=S2-002/backward
+S2-628	Wi-Fi Sensing	OpenAlex	2021	10.1109/jiot.2021.3104666	Eliminating the Barriers: Demystifying Wi-Fi Baseband Design and Introducing the PicoScenes Wi-Fi Sensing Platform	METADATA_ONLY	chase=S2-002/backward
+S2-629	Wi-Fi Sensing	OpenAlex	2021	10.1145/3477086.3480833	AX-CSI: Enabling CSI Extraction on Commercial 802.11ax Wi-Fi Platforms	METADATA_ONLY	chase=S2-002/backward
+S2-630	Wi-Fi Sensing	OpenAlex	2021	10.1145/3447993.3482857	Tracking free-form activity using wifi signals	METADATA_ONLY	chase=S2-002/backward
+S2-631	Wi-Fi Sensing	OpenAlex	2021	10.1145/3485730.3485936	OneFi: One-Shot Recognition for Unseen Gesture via COTS WiFi	METADATA_ONLY	chase=S2-002/backward
+S2-632	Wi-Fi Sensing	OpenAlex	2021	10.1145/3494973	Winect: 3D Human Pose Tracking for Free-form Activity Using Commodity WiFi	METADATA_ONLY	chase=S2-002/backward
+S2-633	Wi-Fi Sensing	OpenAlex	2021	10.1109/mass52906.2021.00018	Environment-independent In-baggage Object Identification Using WiFi Signals	METADATA_ONLY	chase=S2-002/backward
+S2-634	Wi-Fi Sensing	OpenAlex	2021	10.1109/ieeestd.2021.9442429	IEEE Standard for Information Technology--Telecommunications and Information Exchange between Systems Local and Metropolitan Area Networks--Specific Requirements Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications Amendment 1: Enhancements for High-Efficiency WLAN	METADATA_ONLY	chase=S2-002/backward
+S2-635	Wi-Fi Sensing	OpenAlex	2016	10.1109/ipsn.2016.7460727	WiWho: WiFi-Based Person Identification in Smart Spaces	METADATA_ONLY	chase=S2-002/backward
+S2-636	Wi-Fi Sensing	OpenAlex	2024	10.1109/jiot.2024.3375337	Vision Transformers for Human Activity Recognition Using WiFi Channel State Information	ABSTRACT_ONLY	chase=S2-002/forward
+S2-637	Wi-Fi Sensing	OpenAlex	2024	10.1016/j.eswa.2024.125802	Wi-Fi CSI fingerprinting-based indoor positioning using deep learning and vector embedding for temporal stability	METADATA_ONLY	chase=S2-002/forward
+S2-638	Wi-Fi Sensing	OpenAlex	2025	10.1145/3712271	Slim-Sense: A Resource Efficient WiFi Sensing Framework towards Integrated Sensing and Communication	ABSTRACT_ONLY	chase=S2-002/forward
+S2-639	Wi-Fi Sensing	OpenAlex	2023	10.23919/fusion52260.2023.10224098	Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data	ABSTRACT_ONLY	chase=S2-002/forward
+S2-640	Wi-Fi Sensing	OpenAlex	2024	10.23919/fusion59988.2024.10706320	Neuro-Symbolic Fusion of Wi-Fi Sensing Data for Passive Radar with Inter-Modal Knowledge Transfer	ABSTRACT_ONLY	chase=S2-002/forward
+S2-641	Wi-Fi Sensing	OpenAlex	2025	10.1109/percom64205.2025.00043	Deciphering Micro-Scale, Sub-Hertz Mechanical Vibrations in Industry 4.0: A Battery-Free Sensing Approach	METADATA_ONLY	chase=S2-002/forward
+S2-642	Wi-Fi Sensing	OpenAlex	2024	10.1145/3699728	DEWS: A Distributed Measurement Scheme for Efficient Wireless Sensing	METADATA_ONLY	chase=S2-002/forward
+S2-643	Wi-Fi Sensing	OpenAlex	2025	10.1109/percom64205.2025.00022	FineSat: Enhancing GNSS Signals for High-precision Sensing	METADATA_ONLY	chase=S2-002/forward
+S2-644	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.jobe.2025.113155	Implementing Wi-Fi CSI-based room-level occupancy Estimation: an experimental study in multi-zone residential environments	METADATA_ONLY	chase=S2-002/forward
+S2-645	Wi-Fi Sensing	OpenAlex	2023	10.1109/iccke60553.2023.10326282	Efficient Sub-Carrier Relationship Extraction for Human Activity Recognition via EEGNet in Wireless Sensing	METADATA_ONLY	chase=S2-002/forward
+S2-646	Wi-Fi Sensing	OpenAlex	2024	10.1109/globecom52923.2024.10901597	Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems	ABSTRACT_ONLY	chase=S2-002/forward
+S2-647	Wi-Fi Sensing	OpenAlex	2025	10.1109/ton.2025.3553023	Scalable Multi-Modal Learning for Cross-Link Channel Prediction in Massive IoT Networks	METADATA_ONLY	chase=S2-002/forward
+S2-648	Wi-Fi Sensing	OpenAlex	2025	10.23919/fusion65864.2025.11123929	Preliminary Insights Into Resource-Constrained Neuro-Symbolic Causal Complex Event Processing	METADATA_ONLY	chase=S2-002/forward
+S2-649	Wi-Fi Sensing	OpenAlex	2024	10.1109/tce.2024.3416166	Toward Hybrid Wi-Fi HaLow Radar CSI Coverage Estimation in Collapsed Structures	ABSTRACT_ONLY	chase=S2-002/forward
+S2-650	Wi-Fi Sensing	OpenAlex	2025	10.1109/wd67713.2025.11302741	Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition	ABSTRACT_ONLY	chase=S2-002/forward
+S2-651	Wi-Fi Sensing	OpenAlex	2023	10.1109/milcom58377.2023.10356277	Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring	ABSTRACT_ONLY	chase=S2-002/forward
+S2-652	Wi-Fi Sensing	OpenAlex	2025	10.1109/percomworkshops65533.2025.00164	SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits	ABSTRACT_ONLY	chase=S2-002/forward
+S2-653	Wi-Fi Sensing	OpenAlex	2026	10.1109/percomworkshops68308.2026.11585338	Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer	ABSTRACT_ONLY	chase=S2-002/forward
+S2-654	Wi-Fi Sensing	OpenAlex	2026	10.1109/access.2026.3677814	WiZeCSi: Toward Wi-Fi-Based Single-Link Zero-Effort Cross-Domain Gesture Recognition	ABSTRACT_ONLY	chase=S2-002/forward
+S2-655	Wi-Fi Sensing	OpenAlex	2026	10.23919/fusion67272.2026.11726698	Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction	ABSTRACT_ONLY	chase=S2-002/forward
+S2-656	Wi-Fi Sensing	OpenAlex	2023	10.1109/techdefense59795.2023.10380847	PRIVAtE: Passive Radar Interpretability using Variational Auto Encoders	ABSTRACT_ONLY	chase=S2-002/forward
+S2-657	Wi-Fi Sensing	OpenAlex	2024	10.18260/1-2--45648	Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation	ABSTRACT_ONLY	chase=S2-002/forward
+S2-658	Wi-Fi Sensing	OpenAlex	2024	10.1109/percomworkshops59983.2024.10503162	WirelessEye - Seeing over WiFi Made Accessible	ABSTRACT_ONLY	chase=S2-002/forward
+S2-659	Wi-Fi Sensing	OpenAlex	2025	10.1109/medcomnet65822.2025.11103523	For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation	ABSTRACT_ONLY	chase=S2-002/forward
+S2-660	Wi-Fi Sensing	OpenAlex	2024	10.48550/arxiv.2407.21125	A Dataset for Multi-intensity Continuous Human Activity Recognition through Passive Sensing	METADATA_ONLY	chase=S2-002/forward
+S2-661	Wi-Fi Sensing	OpenAlex	2025	10.48550/arxiv.2505.15835	Transforming Decoder-Only Transformers for Accurate WiFi-Telemetry Based Indoor Localization	ABSTRACT_ONLY	chase=S2-002/forward
+S2-662	Wi-Fi Sensing	OpenAlex	2025	10.48550/arxiv.2511.18792	Scale What Counts, Mask What Matters: Evaluating Foundation Models for Zero-Shot Cross-Domain Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-002/forward
+S2-663	Wi-Fi Sensing	OpenAlex	2024	10.5753/sbrc.2024.1544	Detecção de pessoas e dispositivos utilizando Channel State Information: IDS com features de camada física	METADATA_ONLY	chase=S2-002/forward
+S2-664	Wi-Fi Sensing	OpenAlex	2025	10.6703/ijase.202503_22(1).001	Human flow detection using CSI technology combined with STFT and machine learning	ABSTRACT_ONLY	chase=S2-002/forward
+S2-665	Wi-Fi Sensing	OpenAlex	2025	10.1007/978-981-96-8728-2_2	CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network	METADATA_ONLY	chase=S2-002/forward
+S2-666	Wi-Fi Sensing	OpenAlex	2025	10.1109/etcc65847.2025.11108539	ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model	ABSTRACT_ONLY	chase=S2-002/forward
+S2-667	Wi-Fi Sensing	OpenAlex	2025	10.1109/pimrc62392.2025.11275155	Robotic Surveillance with Channel State Information for Object Tracking and Counting	ABSTRACT_ONLY	chase=S2-002/forward
+S2-668	Wi-Fi Sensing	OpenAlex	2025	10.54097/cszw2v77	Wireless Sensing Technology Empowers Fall Protection for the Elderly	METADATA_ONLY	chase=S2-002/forward
+S2-669	Wi-Fi Sensing	OpenAlex	2025	10.1109/elticom67568.2025.11335859	A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs	ABSTRACT_ONLY	chase=S2-002/forward
+S2-670	Wi-Fi Sensing	OpenAlex	2025	10.1109/icvrv67992.2025.00045	Station Behavior Recognition Method Based on Rssi Multi-Dimensional Feature Knowledge Graph	METADATA_ONLY	chase=S2-002/forward
+S2-671	Wi-Fi Sensing	OpenAlex	2026	10.1109/percomworkshops68308.2026.11585336	CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand	ABSTRACT_ONLY	chase=S2-002/forward
+S2-672	Wi-Fi Sensing	OpenAlex	1982	10.1109/map.1982.27654	Antenna theory, analysis, and design	METADATA_ONLY	chase=S2-004/backward
+S2-673	Wi-Fi Sensing	OpenAlex	2014	10.1145/2632048.2632053	Capacitive near-field communication for ubiquitous interaction and perception	METADATA_ONLY	chase=S2-004/backward
+S2-674	Wi-Fi Sensing	OpenAlex	2011	10.1109/ithings/cpscom.2011.43	MuZi: Multi-channel ZigBee Networks for Avoiding WiFi Interference	METADATA_ONLY	chase=S2-004/backward
+S2-675	Wi-Fi Sensing	OpenAlex	2010	10.1007/s11042-010-0660-6	Augmented reality technologies, systems and applications	METADATA_ONLY	chase=S2-004/backward
+S2-676	Wi-Fi Sensing	OpenAlex	1948	10.7551/mitpress/12274.003.0014	A Mathematical Theory of Communication	METADATA_ONLY	chase=S2-004/backward
+S2-677	Wi-Fi Sensing	OpenAlex	2015	10.1145/2702123.2702200	Smart Homes that Monitor Breathing and Heart Rate	METADATA_ONLY	chase=S2-004/backward
+S2-678	Wi-Fi Sensing	OpenAlex	2015	10.1145/2789168.2790129	WiDraw: Enabling Hands-free Drawing in the Air on Commodity WiFi Devices	METADATA_ONLY	chase=S2-004/backward
+S2-679	Wi-Fi Sensing	OpenAlex	2013	10.1109/mcom.2013.6619570	IEEE 802.11ac: from channelization to multi-user MIMO	METADATA_ONLY	chase=S2-004/backward
+S2-680	Wi-Fi Sensing	OpenAlex	2000	10.1016/s0893-6080(00)00026-5	Independent component analysis: algorithms and applications	METADATA_ONLY	chase=S2-004/backward
+S2-681	Wi-Fi Sensing	OpenAlex	1989	10.1109/29.45540	Performance analysis of Root-Music	METADATA_ONLY	chase=S2-004/backward
+S2-682	Wi-Fi Sensing	OpenAlex	2001	10.1109/76.911156	Streaming video over the Internet: approaches and directions	METADATA_ONLY	chase=S2-004/backward
+S2-683	Wi-Fi Sensing	OpenAlex	2009	10.1145/1614320.1614350	SurroundSense: mobile phone localization via ambience fingerprinting	METADATA_ONLY	chase=S2-004/backward
+S2-684	Wi-Fi Sensing	OpenAlex	2013	10.1145/2491288.2491292	FAVOR: frequency allocation for versatile occupancy of spectrum in wireless sensor networks	METADATA_ONLY	chase=S2-004/backward
+S2-685	Wi-Fi Sensing	OpenAlex	2014	10.1145/2668332.2668345	iLocScan: harnessing multipath for simultaneous indoor source localization and space scanning	METADATA_ONLY	chase=S2-004/backward
+S2-686	Wi-Fi Sensing	OpenAlex	2016	10.1109/tmc.2016.2573303	ART: Adaptive fRequency-Temporal Co-Existing of ZigBee and WiFi	METADATA_ONLY	chase=S2-004/backward
+S2-687	Wi-Fi Sensing	OpenAlex	2016	10.1145/2973750.2973758	Practical MU-MIMO user selection on 802.11ac commodity networks	METADATA_ONLY	chase=S2-004/backward
+S2-688	Wi-Fi Sensing	OpenAlex	2016	10.1145/2973750.2973776	LiFS: low human-effort, device-free localization with fine-grained subcarrier information	METADATA_ONLY	chase=S2-004/backward
+S2-689	Wi-Fi Sensing	OpenAlex	2017	10.1109/tbme.2017.2699422	TR-BREATH: Time-Reversal Breathing Rate Estimation and Detection	METADATA_ONLY	chase=S2-004/backward
+S2-690	Wi-Fi Sensing	OpenAlex	2017	10.1145/3081333.3081356	Strata: Fine-Grained Acoustic-based Device-Free Tracking	METADATA_ONLY	chase=S2-004/backward
+S2-691	Wi-Fi Sensing	OpenAlex	2018	10.1109/mcom.2018.1700064	Exploiting WiFi Channel State Information for Residential Healthcare Informatics	METADATA_ONLY	chase=S2-004/backward
+S2-692	Wi-Fi Sensing	OpenAlex	2023	10.1145/3570361.3613274	SenCom: Integrated Sensing and Communication with Practical WiFi	ABSTRACT_ONLY	dup_of=S2-698
+S2-693	Wi-Fi Sensing	OpenAlex	2023	10.1145/3576915.3623088	Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping	ABSTRACT_ONLY	chase=S2-004/forward
+S2-694	Wi-Fi Sensing	OpenAlex	2024	10.1109/jsac.2024.3414597	WiShield: Privacy Against Wi-Fi Human Tracking	ABSTRACT_ONLY	chase=S2-004/forward
+S2-695	Wi-Fi Sensing	OpenAlex	2024	10.1145/3643832.3661889	UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing	ABSTRACT_ONLY	chase=S2-004/forward
+S2-696	Wi-Fi Sensing	OpenAlex	2024	10.1109/sp54263.2024.00025	MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption	ABSTRACT_ONLY	chase=S2-004/forward
+S2-697	Wi-Fi Sensing	OpenAlex	2024	10.1145/3708323	A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions	ABSTRACT_ONLY	chase=S2-004/forward
+S2-698	Wi-Fi Sensing	OpenAlex	2024	10.1109/jsac.2024.3413955	Forward-Compatible Integrated Sensing and Communication for WiFi	ABSTRACT_ONLY	chase=S2-004/forward
+S2-699	Wi-Fi Sensing	OpenAlex	2024	10.1109/twc.2024.3448456	A Dual-Functional Sensing-Communication Waveform Design Based on OFDM	METADATA_ONLY	chase=S2-004/forward
+S2-700	Wi-Fi Sensing	OpenAlex	2024	10.1145/3666025.3699351	RFCanvas: Modeling RF Channel by Fusing Visual Priors and Few-shot RF Measurements	METADATA_ONLY	chase=S2-004/forward
+S2-701	Wi-Fi Sensing	OpenAlex	2024	10.1109/tmc.2024.3465564	Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback	ABSTRACT_ONLY	chase=S2-004/forward
+S2-702	Wi-Fi Sensing	OpenAlex	2024	10.1145/3666025.3699349	Large Model for Small Data: Foundation Model for Cross-Modal RF Human Activity Recognition	METADATA_ONLY	chase=S2-004/forward
+S2-703	Wi-Fi Sensing	OpenAlex	2024	10.1109/infocom52122.2024.10621199	M 2 -Fi: Multi-person Respiration Monitoring via Handheld WiFi Devices	ABSTRACT_ONLY	chase=S2-004/forward
+S2-704	Wi-Fi Sensing	OpenAlex	2024	10.1109/tmc.2024.3514311	FinerSense: A Fine-Grained Respiration Sensing System Based on Precise Separation of Wi-Fi Signals	ABSTRACT_ONLY	chase=S2-004/forward
+S2-705	Wi-Fi Sensing	OpenAlex	2025	10.14722/ndss.2025.240005	Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi	ABSTRACT_ONLY	chase=S2-004/forward
+S2-706	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3641899	Task-Oriented Integrated Sensing and Semantic Communications for Multi-Device Video Analytics	METADATA_ONLY	chase=S2-004/forward
+S2-707	Wi-Fi Sensing	OpenAlex	2024	10.1145/3688855	Wi-PT-Hand: Wireless Sensing based Low-cost Physical Rehabilitation Tracking for Hand Movements	METADATA_ONLY	chase=S2-004/forward
+S2-708	Wi-Fi Sensing	OpenAlex	2024	10.1145/3636534.3690669	Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery	ABSTRACT_ONLY	chase=S2-004/forward
+S2-709	Wi-Fi Sensing	OpenAlex	2024	10.1109/jsac.2024.3414600	Cross-Domain Learning Framework for Tracking Users in RIS-Aided Multi-Band ISAC Systems With Sparse Labeled Data	METADATA_ONLY	chase=S2-004/forward
+S2-710	Wi-Fi Sensing	OpenAlex	2026	10.1145/3810203	RayLoc: Wireless Indoor Localization via Fully Differentiable Ray-tracing	METADATA_ONLY	chase=S2-004/forward
+S2-711	Wi-Fi Sensing	OpenAlex	2024	10.1016/j.eswa.2024.126178	Multi-subject human activities: A survey of recognition and evaluation methods based on a formal framework	METADATA_ONLY	chase=S2-004/forward
+S2-712	Wi-Fi Sensing	OpenAlex	2024	10.1109/tifs.2024.3414249	AutoSMC: An Automated Machine Learning Framework for Signal Modulation Classification	METADATA_ONLY	chase=S2-004/forward
+S2-713	Wi-Fi Sensing	OpenAlex	2024	10.1109/mnet.2024.3518514	Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing	ABSTRACT_ONLY	chase=S2-004/forward
+S2-714	Wi-Fi Sensing	OpenAlex	2024	10.1145/3641512.3686361	BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information	ABSTRACT_ONLY	chase=S2-004/forward
+S2-715	Wi-Fi Sensing	OpenAlex	2025	10.1145/3749466	Breaking the Resolution Barriers of mmWave Arrays via Null Steering for Sleep Monitoring in Multi-Person Scenarios	METADATA_ONLY	chase=S2-004/forward
+S2-716	Wi-Fi Sensing	OpenAlex	2025	10.1145/3749477	Beam-Fi: Integrated Sensing and Communication via MU-MIMO upon Commodity Wi-Fi	ABSTRACT_ONLY	dup_of=S2-728
+S2-717	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3557561	VR-Fi: Positioning and Recognizing Hand Gestures via VR-Embedded Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-004/forward
+S2-718	Wi-Fi Sensing	OpenAlex	2025	10.1145/3680207.3765263	μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing	ABSTRACT_ONLY	chase=S2-004/forward
+S2-719	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3593406	FM-Fi 2.0: Foundation Model for Cross-Modal Multi-Person Human Activity Recognition	METADATA_ONLY	chase=S2-004/forward
+S2-720	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3583946	CSID: Enhancing Wi-Fi Based Gait Recognition via Adversarial Learning	ABSTRACT_ONLY	chase=S2-004/forward
+S2-721	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsac.2025.3584510	Enabling Ultra-Wideband Wi-Fi Sensing via Sparse Channel Sampling	ABSTRACT_ONLY	chase=S2-004/forward
+S2-722	Wi-Fi Sensing	OpenAlex	2026	10.1145/3774906.3800469	Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces	ABSTRACT_ONLY	chase=S2-004/forward
+S2-723	Wi-Fi Sensing	OpenAlex	2024	10.1109/infocom52122.2024.10621321	Silent Thief: Password Eavesdropping Leveraging Wi-Fi Beamforming Feedback from POS Terminal	ABSTRACT_ONLY	chase=S2-004/forward
+S2-724	Wi-Fi Sensing	OpenAlex	2026	10.1145/3795866.3796697	Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation	ABSTRACT_ONLY	chase=S2-004/forward
+S2-725	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3587079	MultiScanner: Enabling Simultaneous Detection of Multiple Liquids With mmWave Radar Based on a Composite Reflection Model	METADATA_ONLY	chase=S2-004/forward
+S2-726	Wi-Fi Sensing	OpenAlex	2025	10.1145/3749489	SpiroSense: Transforming Smartphones into Pulmonary Metrics Monitors with Ultrasonic Technology	METADATA_ONLY	chase=S2-004/forward
+S2-727	Wi-Fi Sensing	OpenAlex	2025	10.1109/tmc.2025.3620409	Metasurface-Enabled Multi-Target WiFi Sensing	ABSTRACT_ONLY	chase=S2-004/forward
+S2-728	Wi-Fi Sensing	OpenAlex	2026	10.1109/tmc.2026.3672117	Beamforming-Enabled Integrated Sensing and Communication Over Commodity Multi-User Wi-Fi	ABSTRACT_ONLY	chase=S2-004/forward
+S2-729	Wi-Fi Sensing	OpenAlex	2025	10.1145/3749522	SenLoRa: Integrated Sensing and Communication with Ambient LoRa	METADATA_ONLY	chase=S2-004/forward
+S2-730	Wi-Fi Sensing	OpenAlex	2025	10.1109/jsac.2025.3617012	Fundamentals and Experiments of Robust Respiration Sensing via Cell-Free Massive MIMO	METADATA_ONLY	chase=S2-004/forward
+S2-731	Wi-Fi Sensing	OpenAlex	2025	10.1016/j.comnet.2025.111907	Si-FI: Learning the Beamforming Feedback for Simultaneous Multi-Subject Sensing	ABSTRACT_ONLY	chase=S2-004/forward
+S2-732	Wi-Fi Sensing	OpenAlex	2026	10.7717/peerj-cs.3375	Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review	ABSTRACT_ONLY	chase=S2-004/forward
+S2-733	Wi-Fi Sensing	OpenAlex	2026	10.1109/tccn.2026.3660764	WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion	ABSTRACT_ONLY	chase=S2-004/forward
+S2-734	Wi-Fi Sensing	OpenAlex	2026	10.1109/tmc.2026.3678326	CIRSense: Rethinking WiFi Sensing With Channel Impulse Response	ABSTRACT_ONLY	chase=S2-004/forward
+S2-735	Wi-Fi Sensing	OpenAlex	2025	10.1109/jiot.2025.3545946	ISAC-Oriented Beamforming Feedback Design and Optimization for WiFi Systems	ABSTRACT_ONLY	chase=S2-004/forward
+S2-736	Wi-Fi Sensing	OpenAlex	2025	10.1109/icdcs63083.2025.00021	BEyes: Unseen Eyes Snooping Pattern Lock via BFI	ABSTRACT_ONLY	chase=S2-004/forward
+S2-737	Wi-Fi Sensing	OpenAlex	2026	10.1145/3799718	WECAR: An End-Edge Collaborative Inference and Training Framework for WiFi-Based Continuous Human Activity Recognition	ABSTRACT_ONLY	chase=S2-004/forward

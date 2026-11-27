@@ -1,0 +1,292 @@
+{
+ "study_id": "S2-076",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Enhanced+Human+Activity+Recognition+Using+Wi-Fi+Sensing%3A+Phase+and+Amplitude+with+Attention&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:05Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "Enhanced Human Activity Recognition Using Wi-Fi Sensing: Phase and Amplitude with Attention"
+ },
+ "extracted": {
+  "authors": [
+   "Quy, Thai Duy",
+   "Lin, Chih-Yang",
+   "Shih, Timothy K."
+  ],
+  "title": "Enhanced Human Activity Recognition Using Wi-Fi Sensing: Leveraging Phase and Amplitude with Attention Mechanisms",
+  "year": "2025",
+  "venue": "Sensors",
+  "volume": "25",
+  "issue": "4",
+  "pages": "1038",
+  "doi": "10.3390/s25041038",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.89",
+  "raw": {
+   "DOI": "10.3390/s25041038",
+   "title": [
+    "Enhanced Human Activity Recognition Using Wi-Fi Sensing: Leveraging Phase and Amplitude with Attention Mechanisms"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3991-2037",
+     "authenticated-orcid": false,
+     "given": "Thai Duy",
+     "family": "Quy",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science and Information Engineering, National Central University, Taoyuan City 320317, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0401-8473",
+     "authenticated-orcid": false,
+     "given": "Chih-Yang",
+     "family": "Lin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Mechanical Engineering, National Central University, Taoyuan City 320317, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Timothy K.",
+     "family": "Shih",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science and Information Engineering, National Central University, Taoyuan City 320317, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      9
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "25",
+   "issue": "4",
+   "page": "1038",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Enhanced Human Activity Recognition Using Wi-Fi Sensing: Phase and Amplitude with Attention",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/s25041038",
+   "title": [
+    "Enhanced Human Activity Recognition Using Wi-Fi Sensing: Leveraging Phase and Amplitude with Attention Mechanisms"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3991-2037",
+     "authenticated-orcid": false,
+     "given": "Thai Duy",
+     "family": "Quy",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science and Information Engineering, National Central University, Taoyuan City 320317, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0401-8473",
+     "authenticated-orcid": false,
+     "given": "Chih-Yang",
+     "family": "Lin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Mechanical Engineering, National Central University, Taoyuan City 320317, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Timothy K.",
+     "family": "Shih",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science and Information Engineering, National Central University, Taoyuan City 320317, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      9
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "25",
+   "issue": "4",
+   "page": "1038",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.886,
+  "candidates": [
+   {
+    "DOI": "10.3390/s25041038",
+    "title": [
+     "Enhanced Human Activity Recognition Using Wi-Fi Sensing: Leveraging Phase and Amplitude with Attention Mechanisms"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       9
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.2139/ssrn.7387387",
+    "title": [
+     "PA-TriFormer: A Phase–Amplitude Fusion Transformer Framework for Robust Wi-Fi-Based Human Activity Recognition"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/gseact68539.2026.11620430",
+    "title": [
+     "Human Activity Recognition via Wi-Fi CSI with Unified Phase-Amplitude Attention"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       6
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.18494/sam5740",
+    "title": [
+     "EnSta-Fi: Ensemble Stacking-based Human Activity Recognition by Leveraging Channel State Information Amplitude in Wi-Fi Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       3
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.20944/preprints202412.2585.v1",
+    "title": [
+     "Enhanced Wi-Fi Sensing: Leveraging Phase and Amplitude of CSI for Superior Accuracy"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       31
+      ]
+     ]
+    },
+    "type": "posted-content"
+   }
+  ]
+ }
+}

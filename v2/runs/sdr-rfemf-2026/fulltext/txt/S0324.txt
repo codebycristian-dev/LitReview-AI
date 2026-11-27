@@ -1,0 +1,686 @@
+                                                                                                                                                ORIGINAL RESEARCH
+                                                                                                                                                published: 12 May 2022
+                                                                                                                                       doi: 10.3389/fpubh.2022.871134
+
+
+
+
+                                              Measurement and Exposure
+                                              Assessment of Intermediate
+                                              Frequency Magnetic Fields From
+                                              Electronic Article Surveillance (EAS)
+                                              Gates in Libraries
+                                              Miwa Ikuyo 1,2 , Kaoru Esaki 1 , Atsuko Aimoto 1 , Kanako Wake 2 ,
+                                              Sachiko Yamaguchi-Sekino 3 , Noriko Kojimahara 4 , Yukihisa Suzuki 1 and Masao Taki 1,2*
+                                              1
+                                               Department of Systems Design, Tokyo Metropolitan University, Hachioji, Japan, 2 Electromagnetic Compatibility Laboratory,
+                           Edited by:
+                                              National Institute of Information and Communications Technology, Koganei, Japan, 3 Work Environment Research Group,
+                         Myrtill Simkó,
+                                              National Institute of Occupational Safety and Health, Kawasaki, Japan, 4 Epidemiology, Shizuoka Graduate University of
+       SciProof International, Sweden
+                                              Public Health, Shizuoka, Japan
+                       Reviewed by:
+                      Gernot Schmid,
+     Seibersdorf Laboratories, Austria        Exposure to magnetic fields from the electronic article surveillance (EAS) gate was
+                  Kjell Hansson Mild,         evaluated in consideration of the application to epidemiological studies of library workers
+            Umeå University, Sweden
+                Christian Bornkessel,
+                                              who are exposed continually to intermediate frequency magnetic fields from the EAS
+              Technische Universität          gate. Two types of exposures were investigated. One was transient exposure due
+                   Ilmenau, Germany
+                                              to passing through or beside the gate and another was chronic exposure in the
+                   *Correspondence:
+                                              room. We measured magnetic fields from five EAS gate models which were commonly
+                           Masao Taki
+                    masao@tmu.ac.jp;          used in libraries in Japan. Detailed measurements were performed for two of them in
+                     m_taki@nict.go.jp        consideration of the phase difference of vector components of magnetic flux density.
+                                              The polarization of the magnetic field in the gate was investigated with the index of
+                    Specialty section:
+          This article was submitted to       ellipticity. The induced electric field in a human body was numerically calculated for
+                  Radiation and Health,       exposures to magnetic fields of the two gate models. The results provide a quantitative
+                a section of the journal
+              Frontiers in Public Health
+                                              understanding of exposures during passing through or by the EAS gate. Magnetic field
+         Received: 07 February 2022
+                                              distribution was measured in a large room for one gate model to quantify the chronic
+          Accepted: 28 March 2022             exposure of library workers during the work at the desk. It was found that the magnetic
+            Published: 12 May 2022            field was distributed as a function of the horizontal distance to the nearest gatepost.
+                               Citation:      The 45-point average value BIEC defined by the IEC standard was suggested to be a
+ Ikuyo M, Esaki K, Aimoto A, Wake K,
+  Yamaguchi-Sekino S, Kojimahara N,           useful quantity to characterize the magnitude of the magnetic field from the EAS gate.
+            Suzuki Y and Taki M (2022)        Exposures to different EAS gates are expected to be compared through this quantity
+           Measurement and Exposure
+           Assessment of Intermediate
+                                              without detailed measurements. These results are expected to provide useful means for
+      Frequency Magnetic Fields From          exposure assessment of epidemiological studies on the association between the IF-EMF
+   Electronic Article Surveillance (EAS)      exposure and possible health outcomes.
+                      Gates in Libraries.
+       Front. Public Health 10:871134.        Keywords: electromagnetic field (EMF), exposure assessment, electronic article surveillance (EAS) gate,
+     doi: 10.3389/fpubh.2022.871134           dosimetry, induced electric field, ellipticity, library worker, epidemiology
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                    1                                             May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                       Exposure Assessment of EAS
+
+
+
+INTRODUCTION                                                             research has been performed on EM-EAS gates (17, 18), but they
+                                                                         used the simulated magnetic fields generated by a model of a
+It has long been pointed out that studies have not been done             gatepost consisting of two coils. In addition, they did not take
+sufficiently on the health effects of exposure to electromagnetic        the elliptical polarization of the magnetic field due to the phase
+fields (EMF) in the frequency range from 300 Hz to 10 MHz                difference of coil currents into account.
+(referred to as the Intermediate Frequency (IF) range) compared              In this study, we measured IF magnetic fields from five EM-
+to extremely low frequency (ELF) and radiofrequency (RF)                 EAS gate models which are commonly used in libraries in Japan.
+ranges (1, 2), especially epidemiological studies on IF-EMF are          Detailed measurements were performed for two of them in
+needed, but are not yet sufficient (3, 4). On the other hand, the        consideration of the phase difference of vector components of
+opportunities for exposure to IF-EMF in daily lives are expected         magnetic flux density. Characteristics of polarization of magnetic
+to increase with the spread of wireless power transfer (WPT)             field were investigated in terms of ellipticity. Comparison of
+for electric vehicles soon. Therefore, epidemiological studies for       exposures was performed between exposures during passing
+risk assessment of IF-EMF are urgently needed. This paper deals          through the gate and passing beside the gatepost.
+with the exposure assessment for IF-EMF as a key issue for the               The results are compared with exposure guidelines. An
+epidemiological study.                                                   exposure index named exposure ratio (ER) is quantified for the
+    The types of IF-EMF equipment and their magnetic field               exposures from the EAS gates. We discuss the application of our
+levels have been reported by a systematic review paper (5).              results to exposure assessment for an epidemiological study on
+The occupational exposures to IF-EMF were investigated by                IF-EMF exposures of library workers.
+the development of a source-based measurement database (6)
+and source-exposure matrix (7). Also, the measured IF-EMF
+                                                                         MATERIALS AND METHODS
+levels emitted from a wide variety of home appliances have been
+reported (8, 9). These studies show that one of the devices that         Investigated EAS Gates
+causes high human exposure to IF-EMF is the walk-through                 We first performed a preliminary survey of university libraries
+gate for the Electronic Article Surveillance (EAS) systems. As           in Japan to identify commonly used EAS gates. The survey
+mentioned in the report of the International Commission on               suggested that most of the university libraries with EAS gates
+Non-Ionizing Radiation Protection (ICNIRP) (10), several types           are equipped with EM-EAS gates. We selected five models with
+of EAS technology have achieved significant market success and           relatively high adoption rates. These five models cover about 90%
+represent the vast majority of installed systems. Among them,            of the EAS gates used in university libraries in Japan.
+our research is focused on the EAS gate using “electromagnetic”              Table 1 summarizes the frequency and external specifications
+technology (referred to as EM-EAS). This category of EAS                 of the investigated five EM-EAS gates G1–G5. It should be noted
+systems has been used commonly in libraries in Japan.                    that the operating frequency ranges from 220 Hz to 14 kHz and
+    Exposure to magnetic fields emitted from EAS gates is divided        the frequencies of G4 and G5 are 220 Hz, which is not in the IF
+into two types: one is the exposure of people going through the          region (> 300 Hz). Those are included in this study considering
+gate or passing beside the gatepost, and the other is the exposure       the common nature of the exposure.
+of library workers who work long hours in the surrounding space              Those five models have built-in coils (current-carrying coils)
+of the gate. The former, as stated in the ICNIRP Statement (11),         inside the gateposts. The coils are excited by continuous
+is the main factor of human exposure to IF-EMF generated by              sinusoidal currents to generate sinusoidal magnetic fields of
+security devices, and is being focused on in previous studies.           continuous waves. Although their frequencies are different as
+The latter is a factor related to occupational exposure, and the         shown in Table 1, the magnetic fields generated by the coils have
+ICNIRP Statement (11) pointed out that exposure time can be              similar characteristics regarding spatial distributions. Normally,
+extended to full working hours at the longest. However, no paper         two gateposts are erected vertically, facing each other at a
+has ever examined this kind of long-time exposure to relatively          predetermined interval. The monitoring zone is formed between
+low-level IF-EMF among library workers sitting at some distance          the gateposts to detect the magnetic tags.
+from the gate.
+    The magnetic fields emitted from the EM-EAS gates are                Measurement of Magnetic Fields
+spatially non-uniform, sinusoidal continuous waves of several            Measurement Equipment
+hundred Hz to several tens of kHz. Assessment of magnetic fields         We measured the magnetic fields from the EAS gates using
+from EAS gates was carried out in Sweden (12) showing that               a magnetic field meter (Model FT3470; Hioki, Japan) with an
+the arithmetic means of measured magnetic fields according to            isotropic 3-axis probe (3 cm2 sensor). The measured waveforms
+CENELEC standard (13) exceeded the ICNIRP 1998 reference                 were stored in a data acquisition oscilloscope (MEMORY
+level (14) for all the EM-EAS gates investigated. Similar                HiCORDER MR8847A; Hioki, Japan).
+excesses were reported in subsequent investigations (15, 16).                Magnetic fields generated by the EM-EAS gates are sinusoidal
+These measurements also showed that the magnetic fields were             IF-EMF. As several coils are driven by a current with different
+significantly higher in the proximity to the gatepost than in            phases, the magnetic fields are not necessarily linearly polarized
+the middle of the gate aisle. Assessment of the induced electric         but they can be elliptically polarized. In this case, the phase of
+field in the body is needed to ensure conformity with the basic          each vector component is different from each other. Therefore, it
+restrictions in the proximity to the gatepost. Some dosimetric           is necessary to measure the phases of each vector component. For
+
+
+Frontiers in Public Health | www.frontiersin.org                     2                                     May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                      Exposure Assessment of EAS
+
+
+
+TABLE 1 | Specifications of investigated EM-EAS gates.
+
+EM-EAS Gate                       Operating frequency          Sizes of gatepost H × W × D [cm3 ]                         Distance between gateposts [cm]
+
+G1                                         366 Hz                            180 × 79 × 10                                                90
+G2                                         14 kHz                            178 × 66 × 6.4                                               91
+G3                                         366 Hz                            149 × 73 × 2.0                                               90
+G4                                         220 Hz                            178 × 65 × 6.4                                               90
+G5                                         220 Hz                            180 × 66 × 8.8                                               100
+
+
+
+
+this reason, a phase reference magnetic field was measured at a              40 cm are applied in the rather distant regions. The total number
+fixed point using another magnetic field sensor (Custom-made by              of measurement points is 3,564.
+Hotonikusu, Japan). The measured components of the magnetic                      Only one model G2 was allowed measurements in detail as
+field vector are represented by complex quantities (phasors) with            the model was installed in our laboratory for test. The magnetic
+absolute value for the amplitude in root-mean-square (rms) value             field of G2 was measured in all zones A–D. Another model G1
+and argument for the phase.                                                  was also investigated in detail as it was installed in our university
+                                                                             library. Measurements for G2 were carried out in zones A and C.
+                                                                             Other models were not allowed to investigate in detail. Only IEC
+Measurement Zones                                                            measurement (in zone C) and measurements at several selected
+Measurements were performed in four zones A–D shown in                       points were carried out for the other three models (G3–G5).
+Figure 1. Zone A is inside the EAS gate aisle. Exposure of a
+                                                                             Measurement Procedure
+person passing through the gate is evaluated in zone A. Zone
+                                                                             All measurements were performed manually using the 3-axis
+B is similar to zone A in size but just outside of the gatepost.
+                                                                             measurement system mentioned above and a wooden positioning
+Exposure of a person passing beside the gate is evaluated in
+                                                                             device. Zones A and B are close to the multiple coils of the EAS
+zone B. Zone C is a limited region to evaluate human exposure
+                                                                             gatepost which are excited by sinusoidal currents with different
+in a way specified in an international standard of IEC (19) for
+                                                                             phases. Therefore, the phase of each vector component needs to
+evaluation of human exposure to electromagnetic fields from
+                                                                             be measured in the measurements in zones A and B.
+short-range devices including EAS gates. The same method is also
+                                                                                The sinusoidal magnetic field vector rotates elliptically when
+standardized as a European Norm (20). Zone D is a larger space
+                                                                             the phases of the vector components are different. The elliptically
+to evaluate the exposure of a person staying in a room where an
+                                                                             polarized magnetic field is characterized by an index of ellipticity
+EAS gate is equipped.
+                                                                             that is defined by the ratio of the short axis to the long axis of the
+    The locations of each zone, measurement intervals, and
+                                                                             orbit of the magnetic field vector. The ellipticity is obtained by
+numbers of measurement points are summarized in Table 2.
+                                                                             Equation (1).
+Zones A and B are defined to contain a whole human body
+to allow the analysis of induced electric field in a human body                                 v
+                                                                                                u                 p
+passing through (zone A) or by (zone B) the gate. Measurement                                   u B2x + B2y + B2z − α 2 + β 2
+                                                                                         Bmin
+                                                                                                                                                        (1)
+                                                                                                u
+grid intervals in zones A and B are 10 cm and the total number of                             = t                p
+                                                                                         Bmax     B2x + B2y + B2z + α 2 + β 2
+measurement points are 760 for each zone.
+    Zone C is a sub-region of zone A for the spatial measurement
+according to the standards (19, 20). Those standards specify 45
+(=3 x 3 x 5) measurement points with 15 cm grid intervals. The                            α = B2x cos 2θx + B2y cos 2θy + B2z cos 2θz
+arithmetic mean of the 45 measurements is used for comparison
+                                                                                              β = B2x sin 2θx + B2y sin 2θy + B2z sin 2θz
+with the ICNIRP reference level (14, 21), which is supposed
+to be compared with the spatial average of the magnetic field
+                                                                             where Bmin and Bmax are the rms values of the semi-minor and
+strength in a space to be occupied by an entire human body. The
+                                                                             semi-major axes of the field ellipse, respectively. Bx , By , Bz , θx ,
+procedure is useful in the case when the magnetic field strength
+                                                                             θy , θz are the rms amplitude and the phases of phasor vector
+locally exceeds the reference level but the spatial average is
+                                                                             components of the magnetic flux density, respectively.
+expected below the reference level. Measurements at 45 points are
+                                                                                 The magnitude of the magnetic field is evaluated by the
+practically feasible rather than averaging the incident magnetic
+                                                                             resultant rms value BR (22) obtained by Equation (2).
+field in the entire human body, or dosimetric evaluation based on
+the basic restrictions. Figure 2 illustrates the grid points specified                              q                     q
+for an EAS gate consisting of a dual floor standing antenna (19),                         BR =          B2max + B2min =       B2x + B2y + B2z           (2)
+a typical EAS gate in libraries.
+    Zone D covers a large space surrounding a pair of EAS                    Measurement in zone C was performed according to the
+gateposts. The grid intervals range from 10 to 40 cm. Grid                   standardized procedure (19). The resultant rms values of
+intervals of 10 cm are applied near the gate. Grid intervals of 20 or        magnetic flux density were measured at 45 grid points in zone
+
+
+Frontiers in Public Health | www.frontiersin.org                         3                                            May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                   Exposure Assessment of EAS
+
+
+
+
+  FIGURE 1 | Illustration of measurement zones.
+
+
+
+
+TABLE 2 | Measurement intervals and numbers measurement points in each zone.
+
+Location                              Zone             Interval of measurement points [cm]                 Number of measurement points                    Measured gates
+
+Between gateposts                     A                                   10                                                760                                 G1, G2
+Beside of gatepost                    B                                   10                                                760                                     G2
+Specified by IEC 62369-1              C                                   15                                                45                                  G1– G5
+Surrounding EAS gate                  D                                 10–40                                              3564                                     G2
+
+
+
+
+  FIGURE 2 | illustration of the grid points specified by IEC 62369-1 for an EAS gate consisting of dual floor standing antenna, a typical EAS gate in libraries.
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                      4                                              May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                            Exposure Assessment of EAS
+
+
+
+C. Then the average of the resultant rms values measured at                 gatepost from the nearest part of the human model (arm) in zone
+the 45 points was calculated to obtain an estimate of spatially             A (inside of the aisle) or zone B (outside of the aisle).
+averaged magnetic flux density in the space where a human body                 The movement of the human body passing the gate causes
+is assumed to occupy.                                                       additional time derivative of the magnetic field to induce
+    The estimate of the spatial average obtained from 45-point              additional electric field in tissue. This effect is ignored here
+average is named IEC average BIEC in this paper. The values of              as the time derivative due to the movement is negligibly
+BIEC were obtained for all EAS gates G1–G5.                                 small compared to the sinusoidal change with time at
+    Measurement in zone D covers a large space and the number               intermediate frequencies.
+of measurement points is very large. Only resultant rms values
+were of interest in this measurement as magnetic fields are
+almost linearly polarized in the region distant from the coils of
+                                                                            RESULTS
+the EAS gate. The measurement was performed only for G2.                    The data in the following sub-sections are summarized in
+Limited numbers of measurements were performed in zone D                    Tables 3, 4. The list of symbols is given in Table 5.
+for G3 (30 points) and G4 (10 points) to examine the consistency
+of the spatial distribution of the magnetic fields from different
+EAS gates.
+                                                                            Magnetic Field Near the Gate
+                                                                            It was confirmed by the measurement that the waveforms
+Calculation of the Induced Electric Field                                   of magnetic fields from EAS gates are continuous sinusoidal
+                                                                            waves at frequencies nearly equal to the nominal frequencies
+Strength Inside a Human Body                                                shown in Table 1. Figure 3 shows the distribution of the
+Numerical Method and Human Model                                            resultant rms values of magnetic flux density for G1 (366 Hz)
+The magnetic fields emitted from EAS gates are spatially non-               in zone A. Measured points were on the 10 cm grid and the
+uniform and can locally exceed the reference levels of exposure             measured data were interpolated to 2 mm resolution using bi-
+guidelines in terms of magnetic flux density. The spatial average           cubic interpolation to apply to dosimetry calculations with 2 mm
+of incident magnetic field may be used as a next step to compare            resolution. The maximum was 430 µT, the average 100 µT, and
+with the reference level, but it may still exceed the reference level       the minimum 30 µT in zone A. The maximum, average, and
+in some cases. Induced electric field should be evaluated in those          minimum for G2 (14 kHz) in zone A were also obtained and were
+cases to compare with the basic restrictions.                               439, 128, 19 µT, respectively.
+    The induced electric field in tissue was calculated using an                Figure 4 illustrates ellipticity in zone A for G1. The ellipticity
+anatomical voxel human model TARO developed by the National                 is larger near the center of the gate while it is small (or close to
+Institute of Information and Communications Technology                      linearly polarized) near the gatepost (see also Figure 8). It should
+(NICT) (23), The model consists of 51 tissues with a spatial                be noted that significant ellipticity is found only in the region
+resolution of 2 mm. The total number of voxels is about 8 million.          where the magnetic flux density is rather small.
+The electric constants of those tissues were derived from the                   Measurements were carried out for G2 in zone B, or just
+publicized database (24).                                                   outside of the gate aisle. The maximum, minimum, and average
+    The EAS gates investigated emit magnetic fields of frequencies          values were 371, 70, 8 µT, respectively. It was suggested that
+from 220 Hz to 14 kHz. A quasi-static approximation is applied              similar exposure occurs either passing through the aisle or
+in this case and the impedance method (25) was employed for                 passing by the gatepost.
+the calculation of induced electric field in tissues. The impedance
+method is formulated based on Kirchhoff ’s loop law (or second
+                                                                            IEC Average
+law). Measured magnetic field data can be directly used to
+                                                                            The IEC averages for G1–G5 were 87, 111, 68, 87, and 105 µT,
+provide electromotive force in the loop with Faraday’s law of
+                                                                            respectively. The ratios to ICNIRP reference levels range from 34
+induction. This is an advantage over the SPFD method which
+                                                                            to 411 % for the general public and 8.2–111 % for occupational
+requires the calculation of vector potential from the measured
+                                                                            exposures as shown in Table 3. The results confirmed that EM-
+data of magnetic fields (26).
+                                                                            EAS gates are sources of significantly strong IF-EMF encountered
+    It should be noted that the incident magnetic fields are
+                                                                            in daily lives.
+elliptically polarized near the gatepost. The orientation of
+magnetic fields incident on the body varies with time in this
+case. The numerical calculations were performed using phasors
+                                                                            Magnetic Field Distribution in a Large
+as variables for magnetic flux density and induced electric field to        Space
+deal with elliptically polarized fields.                                    Figure 5 shows the distribution of rms magnetic flux density
+                                                                            in zone D for G2 in contour lines. The magnetic flux density
+Exposure Conditions                                                         is approximately constant in the vertical direction and decays
+Induced electric fields are calculated for a human model passing            steeply with distance.
+through the gate assuming a human model standing in zone A.                    Dependency on the distance to the nearest gatepost is shown
+We also calculated a human model passing beside the gatepost                in Figure 6. The magnetic flux density is normalized by the
+assuming a human model standing in zone B. The human model                  IEC average BIEC to allow comparison with different gates.
+was assumed to stand at a distance of 10 cm to the surface of the           The normalized magnetic flux density depends similarly on the
+
+
+Frontiers in Public Health | www.frontiersin.org                        5                                       May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                       Exposure Assessment of EAS
+
+
+
+TABLE 3 | Summary of exposure characteristics.
+
+EAS Gate                                                              G1                               G2                       G3                    G4                    G5
+
+f [ Hz ]                                                              366                             14 k                      366                   220                   220
+BR [ µT ] in zone A                                               430/100/30                      439/128/19                     –                     –                       –
+max./average/min.
+Binc [ µT ] in human body                                          181/68/30                       282/88/19                     –                     –                       –
+max./average/min.
+BIEC [ µT ] for zone C                                                    87                           111                      68                    87                    105
+Ein [ V/ m ] in human body                                       0.017 (0.032)                     0.88 (1.72)                   –                     –                       –
+p99 (p99.9)
+Exposure ratios to guidelines for general public exposure
+BRL(g) [ µT ]                                                         200                              27                       200                   200                   200
+ERRL(g) : BIEC / BRL(g) [ % ]                                             44                           411                      34                    44                    53
+EBR(g) [ V/ m ]                                                       0.4                              1.9                      0.4                   0.4                   0.4
+ERBR(g) : Ein / E BR (g) [%]                                        4.3 (8.0)                        47 (91)                     -                     -                       -
+p99 (p99.9)
+Exposure ratios to guidelines for occupational exposure
+BRL(o) [ µT ]                                                         820                              100                      820                  1000                  1000
+ERRL(o) : BIEC / BRL(o) [ % ]                                             11                           111                      8.2                   8.7                   11
+EBR(o) [ V/ m ]                                                       0.8                              3.8                      0.8                   0.8                   0.8
+ERBR(o) : Ein / EBR(o) [%]                                          2.1 (4.0)                        23 (46)                     -                     -                       -
+p99 (p99.9)
+
+
+
+TABLE 4 | Comparison of exposures in human bodies standing in the aisle (zone A) and beside the gatepost (zone B) of EAS gate G2.
+
+Measurement zone                                                                                                                        zone A                         zone B
+
+BR [µT ] max./average/min (in zone)                                                                                                   439/128/19                      371/70/8
+Binc [ µT ] max./average/min (in human)                                                                                                282/88/19                      365/74/8
+Ein [V/ m]                                                  p99 (p99.9)                                                                0.88 (1.72)                   0.95 (1.57)
+ERBR [%]                                                    general public exposure (BR=1.89 V/ m) p99 (p99.9)                           47 (91)                      50 (100)
+                                                            occupational exposure (BR=3.78 V/ m) p99 (p99.9)                             23 (46)                       25 (50)
+
+
+
+TABLE 5 | List of quantities with descriptions.
+
+Quantity                                                                       Description
+
+Measurement
+BR [ µT ]                                                                      Resultant magnetic flux density in rms value.
+Binc [ µT ]                                                                    Incident magnetic flux density in the space where human body is supposed to occupy.
+BIEC [ µT ]                                                                    Average of BR measured at the 45 points according to IEC62369-1.
+Dosimetry
+Ein [ V/ m ]                                                                   Dosimetric quantity of induced electric field inside the human body exposed to magnetic fields.
+ICNIRP guidelines 2010 and exposure ratio
+BRL(g) [ µT ]                                                                  Corresponding reference level in terms of magnetic flux density for general public exposure.
+EBR(g) [ V/ m ]                                                                Corresponding basic restriction in terms of induced electric field for general public exposure.
+BRL(o) [ µT ]                                                                  Corresponding reference level in terms of magnetic flux density for occupational exposure.
+EBR(o) [ V/ m ]                                                                Corresponding basic restriction in terms of induced electric field for occupational exposure.
+
+
+
+
+distance to the nearest gatepost regardless of the direction. The                            where r is the distance to the nearest gatepost in cm and BR (r)
+dependency is approximated by Equation (3).                                                  is the resultant magnetic flux density at the distance r. The
+                                                                                             coefficient of determination R2 is 0.976 for this approximation.
+                                BR (r)                                                       The approximation is valid in the region r > 50 cm. The magnetic
+                                       = 7.8 × 104 r−2.9                           (3)       flux density at r = 50 cm is nearly equal to BIEC . It decays to 13%
+                                BIEC
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                         6                                              May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                               Exposure Assessment of EAS
+
+
+
+
+  FIGURE 3 | Distribution of magnetic field of EAS gate G1 (366 Hz) in zone A. Magnetic field was expressed in resultant rms value of magnetic flux density. The xy-cut
+  is at z = 100 cm and the xz-cut is at y = 20 cm.
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                    7                                             May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                         Exposure Assessment of EAS
+
+
+
+
+  FIGURE 4 | Illustration of elliptical rotation of magnetic field vectors in the gate aisle of G1. The scales in each direction of x, y, z are not the same to clarify the
+  distribution of rotations.
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                         8                                                 May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                    Exposure Assessment of EAS
+
+
+
+
+  FIGURE 5 | Contour map of magnetic flux density (resultant rms value) surrounding EAS gate G2 in zone D.
+
+
+
+
+of BIEC at 1 m from the nearest gatepost. It becomes 1.7 % at 2 m,                   Induced Electric Field
+and 0.6 % at 3 m distance from the nearest gatepost.                                 Figure 7 shows the calculated result of induced electric field
+   The data measured in situ for G3 and G4 are superimposed on                       Ein in the human body passing through gate G1. The human
+Figure 6. It is found that the magnetic flux density normalized                      model is located in zone A. The 99th and 99.9th percentile values
+by BIEC is well approximated by Equation (3) for different EAS                       (p99 and p99.9) in the whole body were 0.017 and 0.032 V/m,
+gate models.                                                                         respectively, for G1. The p99 and p99.9 for G2 were 0.88 and
+   Equation 3 suggests that magnetic field from EAS gates                            1.72 V/m, respectively. The values will be discussed in the next
+decays in proportion to the approximately third power of the                         section.
+distance. The dependency is similar to the magnetic field from                           The magnetic fields from the EM-EAS gates are not linearly
+an equivalent dipole source (27). The approximation holds in the                     but elliptically polarized. Hence, the induced electric field in
+region r > 50 cm while the source is larger than the distance                        the body should also be elliptically polarized. Figure 8 shows
+where the approximation holds. It is not natural for the large                       the distributions of the ellipticity of incident magnetic flux
+current source to be equivalent to a dipole source having the third                  density (left) and the ellipticity of induced electric field (right)
+power decay, but the relationship holds for the data measured                        in the mid-coronal and mid-sagittal sections of the body. It is
+for three different EAS gates consisting of two gateposts. The                       confirmed that an elliptically polarized electric field is induced
+approximation formula is empirically obtained from a limited                         in tissue.
+number of samples but it may be useful for estimation of                                 Figure 9 shows the frequency of ellipticity in voxels in
+exposure in a room equipped with EAS gates. It should be                             the human model as a function of ellipticity and induced
+noted that the dependency is well approximated by Equation                           resultant electric field in the decile scale. Small ellipticity
+3 when the distance is measured to the closer post of the pair                       is significantly frequent in the 10th decile of the induced
+of gateposts.                                                                        electric field in the tissue. This means that ellipticity is
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                 9                                      May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                         Exposure Assessment of EAS
+
+
+
+
+  FIGURE 6 | Dependency of magnetic flux density on the distance to the nearest gatepost. The values are measured for G2, G3, and G4, and they are normalized by
+  BIEC of each gate to allow comparison between different gates.
+
+
+
+
+rather small in the tissue where the induced electric field is                        be close to each other assuming that the spatial distributions of
+large.                                                                                incident magnetic flux density are similar for different gates and
+    The induced electric field is also calculated for a human                         the electric constants of tissues are not significantly dependent
+passing beside the gate in zone B for G2 to compare                                   on frequency. We have calculated the p99 of induced electric
+the cases between passing inside and outside of the gate                              fields Ein = 0.017 V/m for G1 (f = 366 Hz, BIEC =87 µT)
+aisle. The p99 and p99.9 values were 0.95 and 1.57 V/m,                               and Ein = 0.88 V/m for G2 (f = 14 kHz, BIEC =111 µT).
+respectively, for zone B while they were 0.88 and 1.72 V/m                            Then the constant k for the p99 is obtained as 5.34 ×10−7 (V
+for zone A as mentioned above. The results suggested that                             m−1 Hz−1 µT−1 ) from the values for G1, and 5.66 ×10−7 from
+exposure is almost of the same level in terms of the induced                          the values for G2. There is a 6% difference between the estimated
+electric field between the cases during passing inside and                            k values but they are reasonably close. The result suggests that
+outside of the gate aisle. The detailed comparison between                            the maximum (e.g., p99) induced electric field should be roughly
+exposures in zones A and zone B for G2 is shown in                                    estimated for different EAS gates without detailed measurements
+Table 4.                                                                              and dosimetry calculations if BIEC is obtained. It should be noted
+                                                                                      that the constant k may not be so close if the configuration of the
+DISCUSSION                                                                            coils is different from each other.
+
+Comparison of Induced Electric Field
+Between Different Gates                                                               Comparison With Exposure Guidelines
+The induced electric field is proportional to both frequency and                      The exposure levels near the gates are compared with the
+magnitude of the magnetic field (represented by BIEC ). Then, the                     ICNIRP guidelines (21). Table 3 summarizes the obtained data
+induced electric field is represented by Equation (4).                                and results of the comparison. Table 3 also includes the spatial
+                                                                                      maximum/average/minimum of incident magnetic flux density
+                                Ein = kfBIEC                               (4)        Binc , that is, magnetic flux density in the space where the human
+                                                                                      body is supposed to occupy. The human body is assumed here
+where k is a constant, f is the operating frequency in Hz, and BIEC                   to be at the location described in 2.3.2 in zone A. The average of
+is the IEC average in µT of the gate of interest. The proportional                    Binc is the quantity to be compared with the reference level for
+constant k corresponding to, for example, the p99 is expected to                      non-uniform EMF exposures.
+
+
+Frontiers in Public Health | www.frontiersin.org                                 10                                          May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                    Exposure Assessment of EAS
+
+
+
+
+  FIGURE 7 | Distribution of induced electric field on the mid-coronal section (left) and the mid-sagittal section (right). The human model is standing in the gate aisle of
+  G1.
+
+
+
+
+   Regarding the reference levels, the maximum magnetic flux                               This index is useful for whole-body uniform exposure but not
+density in zone A exceeds the reference level for the general                              relevant for localized exposures such as exposure of humans
+public both for G1 and G2. The spatial average of incident field                           passing the EAS gate. The exposure ratio of G2 to the reference
+Binc for G1 does not exceed the reference level but that of G2 still                       level exceeded 100% of the reference levels for both general public
+exceeds the reference level for the general public.                                        and occupational exposures.
+   BIEC is a quantity to be used for compliance assessment                                     We defined the exposure ratio to basic restriction (ERBR ) as
+instead of the spatial average of Binc according to the standardized                       Ein / EBR . This index is useful to evaluate exposures including
+assessment procedure. The measured values of BIEC for G1 and                               localized exposures. The exposure ratios of G1 and G2 to basic
+G2 are both close to but sufficiently larger (i.e., conservative) than                     restriction did not exceed 100% of the basic restrictions for both
+the average of Binc . This suggests that BIEC is a useful quantity to                      general public and occupational exposures.
+evaluate exposure due to EAS gates. For G3– G5, the values of                                  It was shown that magnetic fields from EAS gates are
+BIEC are well below the reference level.                                                   elliptically rotating fields. It should be noted that the orientation
+   We defined exposure ratio to reference level (ERRL ) as BIEC /                          of the magnetic field relative to the human body changes with
+BRL, where BRL is the reference level of ICNIRP guidelines (21).                           time. This characteristic results in different coupling with the
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                      11                                              May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                    Exposure Assessment of EAS
+
+
+
+
+  FIGURE 8 | Ellipticity of incident magnetic field (left of each) and induced electric field (right of each) on the mid-coronal section and mid-sagittal section of the human
+  model standing in the gate aisle of G1.
+
+
+
+
+body from linearly polarized fields. In addition, some studies had                         exposure, in this case, is relatively high-level transient exposure
+suggested that rotating fields might specifically affect melatonin                         repeated many times a day for a long term. It should be noted that
+secretion of animals (28) while no change was found for linearly                           exposures are similar between passing through and passing by the
+polarized fields (29). Though the evidence was evaluated weak                              gate. Exposure ratio to basic restriction ERBR was obtained and it
+due to the problem of experimental conditions (30), polarization                           will provide a useful index for this type of exposure, which allows
+may be taken into account for the health risk assessment of                                comparing exposures from EAS gates with different operating
+magnetic field exposures.                                                                  frequencies and different magnitudes of magnetic fields.
+                                                                                               There is another type of exposure for library workers at their
+                                                                                           working desks. It was found that IF-EMF from the EAS gate
+Consideration of Library Worker’s                                                          spreads a few meters from the gatepost. Library workers can be
+Exposures                                                                                  exposed the whole day long if the working desk is located within
+This study has been initiated to contribute to epidemiological                             a few meters from the gate. This type of exposure can be evaluated
+studies on IF-EMF exposures of library workers. The results                                based on the magnetic flux density estimated by Equation (3)
+of this study provide useful information about the exposure                                described in 3.3.
+assessment of library workers due to EAS gates.                                                In addition to these exposures, library workers are exposed
+   Library workers have opportunities to be exposed to IF-EMF                              to magnetic fields from the activator/deactivator of anti-theft
+from EAS gates when passing through or by the gate. The                                    magnetic strips for the EAS systems attached to the books
+
+
+Frontiers in Public Health | www.frontiersin.org                                      12                                               May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                     Exposure Assessment of EAS
+
+
+
+
+  FIGURE 9 | Distribution of relative frequency of voxels in the human model as a function of induced electric field and ellipticity in decile scales.
+
+
+
+
+(book-check unit, BCU). The device generates strong pulsed                                  models. The results provide a quantitative understanding
+magnetic fields. The pulsed fields include IF components. Library                           of the exposures of library workers to the magnetic
+workers operate BCU many times a day to cause repeated                                      fields from the EAS gate during passing through or by
+exposure to the pulsed magnetic field. This type of exposure                                the gate.
+should also be taken into account when an epidemiological study                                 Magnetic field distribution was measured in a large room
+is planned. This paper does not cover assessment for this type of                           for one gate model. It was found that the magnetic field was
+exposure but we will report it when we get another opportunity.                             distributed as a function of the horizontal distance to the nearest
+    It is a challenge for exposure assessment of library workers to                         gatepost. The results provide useful information on how to
+IF-EMF how to evaluate the combined exposure of those different                             evaluate the exposure of library workers during their work at
+types of exposures in epidemiological studies.                                              the desk.
+                                                                                                The 45-point average value BIEC defined by IEC standard
+CONCLUSION                                                                                  (19) and CENELEC standard (20) was suggested to be a useful
+                                                                                            quantity to characterize the magnitude of the magnetic field from
+We measured IF magnetic fields from five EM-EAS gate                                        the EAS gate. Exposures to different EAS gates are expected to be
+models which are commonly used in libraries in Japan.                                       compared through this quantity without detailed measurements.
+Detailed measurements were performed for two of them in                                         The results will provide useful means of exposure assessment
+consideration of the phase difference of vector components                                  of epidemiological studies on the association between IF-EMF
+of magnetic flux density. The polarization of the magnetic                                  exposure and possible health outcomes. The challenges are how
+field in the gate was investigated with the index of ellipticity.                           to extrapolate the exposure assessed for specific gate models to
+The induced electric field in a human body was numerically                                  different models, and how to combine transient exposures due to
+calculated for exposures to magnetic fields the two gate                                    passing the gate and chronic exposure during work at the desk.
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                       13                                               May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                  Exposure Assessment of EAS
+
+
+
+DATA AVAILABILITY STATEMENT                                                               FUNDING
+The original contributions presented in the study are included                            This work was supported by the Ministry of Internal Affairs and
+in the article/supplementary material, further inquiries can be                           Communications (JPMI10001), Japan.
+directed to the corresponding author.
+                                                                                          ACKNOWLEDGMENTS
+AUTHOR CONTRIBUTIONS
+                                                                                          The authors would like to acknowledge the Japan Association
+MI, AA, NK, SY-S, and MT contributed to the study conception                              of Electronic Article Surveillance Machines (JEAS) for providing
+and design. KE and KW contributed to measurement. MI and YS                               equipment for laboratory tests. They also thank Y. Imaoka and A.
+contributed to numerical calculation. All authors contributed to                          Kawana at the Tokyo Metropolitan University for their kind help
+the article and approved the submitted version.                                           for measurements and execution of the project.
+
+
+
+REFERENCES                                                                                    among personnel working near electronic article surveillance systems.
+                                                                                              Bioelectromagnetics. (2014) 35:245–50. doi: 10.1002/bem.21850
+ 1. ICNIRP. R. Matthes, E. von Rongen, Repacholi MH, editors. Health Effects of           17. Gandhi OP, Kang G. Calculation of induced current densities for humans by
+    Electromagnetic Fields in the Frequency Range 300 Hz to 10 MHz. (1999)                    magnetic fields from electronic article surveillance devices. Phys Med Biol.
+ 2. Litvak E, Foster KR, Repacholi MH. Health and safety implications of                      (2001) 46:2759–71. doi: 10.1088/0031-9155/46/11/301
+    exposure to electromagnetic fields in the frequency range 300 Hz to 10 MHz.           18. Li C, Wu T. Dosimetry for infant exposuresto electronic article surveillance
+    Bioelectromagnetics. (2002) 23:68–82. doi: 10.1002/bem.99                                 system:posture,physical dimension and anatomy. Bioelectromagnetics. (2015)
+ 3. SCENIHR. Potential health effects of exposure to electromagnetic fields                   36:319–24. doi: 10.1002/bem.21901
+    (EMF) (2015).                                                                         19. IEC 62369-1, Evaluation of human exposure to electromagnetic fields from
+ 4. SSM. Recent Research on EMF and Health Risk - Fourteenth report from SSM’s                short range devices (SRDs) in various applications over the frequency range
+    Scientific Council on Electromagnetic Fields (2019).                                      0 GHz to 300 GHz Part 1: Fields produced by devices used for electronic article
+ 5. Hirtl R, Bodewein L, Schmiedchen K, Dechent D, Stunder D, Gräfrath D, et al.              surveillance, radio frequency identification and similar systems (2008).
+    Report: Exposition und Wirkungen der elektromagnetischen Felder neuartiger            20. CENELEC. Evaluation of human exposure to electromagnetic fields from short
+    Technologien im Zwischenfrequenzbereich – systematischer Review. (2018).                  range devices (SRDs) in various applications over the frequency range 0 GHz
+ 6. Vila J, Bowman JD, Richardson L, Kincl L, Conover DL, McLean D, et al. A                  to 300 GHz - Part 1: Fields produced by devices used for electronic article
+    source-based measurement database for occupational exposure assessment of                 surveillance, radio frequency identification and similar systems.: European
+    electromagnetic fields in the INTEROCC Study: a literature review approach.               Committee for Electrotechnical Standardization (CENELEC) (2009).
+    Ann Occup Hyg. (2016) 60:184–204. doi: 10.1093/annhyg/mev076                          21. ICNIRP. Guidelines for limiting exposure to time-varying electric
+ 7. Vila J, Bowman JD, Figuerola J, Morina D, Kincl L, Richardson L,                          and magnetic fields (1 Hz to 100 kHz). Health Phys. (2010) 99:818–36.
+    et al. Development of a source-exposure matrix for occupational exposure                  doi: 10.1097/HP.0b013e3181f06c86
+    assessment of electromagnetic fields in the INTEROCC study. J Expo Sci                22. IEC 61786-1, Measurement of DC magnetic, ACmagnetic and AC electric
+    Environ Epidemiol. (2017) 27:398–408. doi: 10.1038/jes.2016.60                            fields from 1 Hz to 100 kHz with regard to exposure of human beings-Part 1:
+ 8. Aerts S, Calderon C, Valic B, Maslanyj M, Addison D, Mee                                  requirement for mesureing instruments. (2013).
+    T, et al. Measurements of intermediate-frequency electric and                         23. Nagaoka T, Watanabe S, Sakurai K, Kunieda E, Watanabe S, Taki M,
+    magnetic fields in households. Environ Res. (2017) 154:160–70.                            Yamanaka Y. Development of realistic high-resolution whole-body voxel
+    doi: 10.1016/j.envres.2017.01.001                                                         models of Japanese adult males and females of average height and weight, and
+ 9. Van Den Bossche M, Verloock L, Aerts S, Joseph W, Martens L. In situ                      application of models to radio-frequency electromagnetic-field dosimetry.
+    exposure assessment of intermediate frequency fields of diverse devices.                  Phys Med Biol. (2004) 49:1–15. doi: 10.1088/0031-9155/49/1/001
+    Radiat Prot Dosimetry. (2015) 164:252–64. doi: 10.1093/rpd/ncu257                     24. Hasgall P, Di Gennaro F, Baumgartner C, Neufeld E, Lloyd
+10. ICNIRP, H. Bernhatdt, F. McKinlay, Matthes R. Possible health risk to the                 B, Gosselin M, et al. IT’IS Database for Thermal and
+    general public from the use of security and similar devices (2002).                       Electromagnetic Parameters of Biological Tissues. Version 4.0. (2018).
+11. ICNIRP. ICNIRP Statement related to the use of security and similar                       doi: 10.13099.2018.VIP21000-04-0.itis.swiss/database
+    devices utilizing electromagnetic fields. Health Physics. (2004) 87:187–96.           25. Orcutt N, Gandhi O, A. 3-D impedance method to calculate power
+    doi: 10.1097/00004032-200408000-00007                                                     deposition in biological bodies subjected to time varying magnetic fields.
+12. Trulsson J, Anger G, Estenberg U. Assessment of magnetic fields surrounding               IEEE Transactions on Biomed Eng. (1988) 35:577–83. doi: 10.1109/10.
+    electronic article surveillance systems in Sweden. Bioelectromagnetics. (2007)            4590
+    28:664–6. doi: 10.1002/bem.20359                                                      26. Freschi F, Giaccone L, Cirimele V, Canova A. Numerical assessment of low-
+13. CENELEC. Evaluation of human exposure to electro- magnetic fields from                    frequency dosimetry from sampled magnetic fields. Physics Med Bio. (2017)
+    devices used in Electronic Article Surveillance (EAS), Radio Frequency                    63:015029. doi: 10.1088/1361-6560/aa9915
+    Identification (RFID) and similar applications. European Committee for                27. Yamazaki K, Kawamoto T, Fujinami H, Shigemitsu T. Equivalent
+    Electrotechnical Standardization (CENELEC) (2001).                                        dipole moment method to characterize magnetic fields generated
+14. ICNIRP. Guidelines for limiting exposure to time-varying electric, magnetic,              by electric appliances: extension to intermediate frequencies of up
+    and electromagnetic fields (up to 300 GHz). Health Phys. (1998) 74:494–522.               to 100 kHz. IEEE Trans Electromag Compatibility. (2004) 46:115–20.
+    doi: 10.1097/HP.0000000000001210                                                          doi: 10.1109/TEMC.2004.823621
+15. Joseph W, Vermeeren G, Verloock L, Goeminne F. In situ magnetic field                 28. Kato M, Honma K, Shigemitsu T, Shiga Y. Circularly polarized 50-Hz
+    exposure and ICNIRP-based safety distances for electronic article surveillance            magnetic field exposure reduces pineal gland and blood melatonin
+    systems. Radiat Prot Dosimetry. (2012) 148:420–7. doi: 10.1093/rpd/                       concentrations of long-evans rats. Neurosci Lett. (1994) 166:59–62.
+    ncr206                                                                                    doi: 10.1016/0304-3940(94)90840-0
+16. Roivainen P, Eskelinen T, Jokela K, Juutilainen J. Occupational exposure              29. Kato M, Honma K, Shigemitsu T, Shiga Y. Horizontal or vertical 50-
+    to intermediate frequency and extremely low frequency magnetic fields                     Hz, 1-µT magnetic fields have no effect on pineal gland or plasma
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                     14                                              May 2022 | Volume 10 | Article 871134
+Ikuyo et al.                                                                                                                                      Exposure Assessment of EAS
+
+
+
+    melatonin concentration of albino rats. Neurosci Lett. (1994) 168:205–8.                  the publisher, the editors and the reviewers. Any product that may be evaluated in
+    doi: 10.1016/0304-3940(94)90451-0                                                         this article, or claim that may be made by its manufacturer, is not guaranteed or
+30. WHO. Extremely Low Frequency Fields. (Environmental Health Criteria; no.                  endorsed by the publisher.
+    238). World Health Organization (2007).
+
+Conflict of Interest: The authors declare that the research was conducted in the              Copyright © 2022 Ikuyo, Esaki, Aimoto, Wake, Yamaguchi-Sekino, Kojimahara,
+absence of any commercial or financial relationships that could be construed as a             Suzuki and Taki. This is an open-access article distributed under the terms of
+potential conflict of interest.                                                               the Creative Commons Attribution License (CC BY). The use, distribution or
+                                                                                              reproduction in other forums is permitted, provided the original author(s) and the
+                                                                                              copyright owner(s) are credited and that the original publication in this journal
+Publisher’s Note: All claims expressed in this article are solely those of the authors        is cited, in accordance with accepted academic practice. No use, distribution or
+and do not necessarily represent those of their affiliated organizations, or those of         reproduction is permitted which does not comply with these terms.
+
+
+
+
+Frontiers in Public Health | www.frontiersin.org                                         15                                              May 2022 | Volume 10 | Article 871134
+

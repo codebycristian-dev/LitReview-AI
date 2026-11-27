@@ -1,0 +1,11 @@
+resolution attempt record for S2-020 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2025 identifier=10.1587/nolta.16.506
+record title: Pre-processing of CSI signal for Wi-Fi sensing-based motion detection
+route 1: Crossref works/10.1587/nolta.16.506 -> ok
+route 2: OpenAlex works/doi:10.1587/nolta.16.506 -> abstract present
+resolved metadata: year=2025 venue=Nonlinear Theory and Its Applications, IEICE doi=10.1587/nolta.16.506 type=journal-article
+abstract (retrieved):
+Wi-Fi sensing has emerged as a cost-effective and privacy-preserving solution for motion detection, offering significant potential for applications in intrusion detection and smart environments. This study proposes a novel preprocessing approach to enhance motion detection accuracy by addressing two critical challenges in Channel State Information (CSI) data: amplitude biases in the subcarrier direction and high-frequency noise in the temporal domain. The preprocessing methods—removal of DC components and lowpass filtering—are designed to isolate meaningful patterns while suppressing noise that could mislead classification. A deep learning architecture integrating Convolutional Neural Networks (CNN) and Long Short-Term Memory (LSTM) networks is employed to extract spatial and temporal features from preprocessed CSI data. Experimental evaluations demonstrate that the proposed system performs better than existing methods, particularly in detecting small movements, with a 17.4% improvement in true negative rates and enhanced robustness to environmental variations.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

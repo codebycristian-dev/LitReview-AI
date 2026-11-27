@@ -1,0 +1,80 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	Ray Tracing for Radio Propagation Modeling: Principles and Applications	10.1109/access.2015.2453991	yes	stage1_excluded	window	backward
+2011	OFDM Versus Filter Bank Multicarrier	10.1109/msp.2011.940267	yes	stage1_excluded	window	backward
+2015	Tracking Vital Signs During Sleep Leveraging Off-the-shelf WiFi	10.1145/2746285.2746303	no	duplicate_hit	dup_of=S2-225	backward
+2009	A comparative survey of WLAN location fingerprinting methods	10.1109/wpnc.2009.4907834	yes	stage1_excluded	window	backward
+2014	Wi-Sleep: Contactless Sleep Monitoring via WiFi Signals	10.1109/rtss.2014.30	no	duplicate_hit	dup_of=S2-386	backward
+1997	Long Short-Term Memory	10.1162/neco.1997.9.8.1735	no	duplicate_hit	dup_of=S2-311	backward
+2012	An RFID-Based Position and Orientation Measurement System for Mobile Objects in Intelligent Environments	10.1109/tim.2011.2181912	yes	stage1_excluded	window	backward
+2009	An Improved Ultrasonic-Based Localization Using Reflection Method	10.1109/car.2009.93	yes	stage1_excluded	window	backward
+1986	Multiple emitter location and signal parameter estimation	10.1109/tap.1986.1143830	no	duplicate_hit	dup_of=S2-229	backward
+1989	ESPRIT-estimation of signal parameters via rotational invariance techniques	10.1109/29.32276	no	duplicate_hit	dup_of=S1-120	backward
+2014	Machine Learning in Wireless Sensor Networks: Algorithms, Strategies, and Applications	10.1109/comst.2014.2320099	yes	stage1_excluded	window	backward
+2009	Autonomous Mobile Robot Navigation Using Passive RFID in Indoor Environment	10.1109/tie.2009.2013690	yes	stage1_excluded	window	backward
+2013	From RSSI to CSI: Indoor localization via channel response	10.1145/2543581.2543592	no	duplicate_hit	dup_of=S2-104	backward
+1994	Space-alternating generalized expectation-maximization algorithm	10.1109/78.324732	yes	stage1_excluded	window	backward
+2017	Cell-Free Massive MIMO Versus Small Cells	10.1109/twc.2017.2655515	no	duplicate_hit	dup_of=S1-233	backward
+2016	Decimeter-level localization with a single WiFi access point	W2307851164	yes	stage1_excluded	window	backward
+2016	Ultra Wideband Indoor Positioning Technologies: Analysis and Recent Advances	10.3390/s16050707	yes	stage1_excluded	window	backward
+2016	Wireless RSSI fingerprinting localization	10.1016/j.sigpro.2016.07.005	yes	stage1_excluded	window	backward
+2016	Towards a visible light network architecture for continuous communication and localization	10.1145/2981548.2981556	yes	stage1_excluded	window	backward
+2009	Distance measurement and error estimation scheme for RSSI based localization in Wireless Sensor Networks	10.1109/wcsn.2009.5434802	yes	stage1_excluded	window	backward
+2015	Twins: Device-Free Object Tracking Using Passive Tags	10.1109/tnet.2015.2429657	yes	stage1_excluded	window	backward
+2017	Attention Is All You Need	10.48550/arxiv.1706.03762	yes	stage1_excluded	window	backward
+2017	Enabling High-Precision Visible Light Localization in Today's Buildings	10.1145/3081333.3081335	yes	stage1_excluded	window	backward
+2017	PhaseBeat: Exploiting CSI Phase Data for Vital Sign Monitoring with Commodity WiFi Devices	10.1109/icdcs.2017.206	no	duplicate_hit	dup_of=S2-236	backward
+2017	IndoTrack: Device-Free Indoor Human Tracking with Commodity Wi-Fi	10.1145/3130940	yes	stage1_excluded	window	backward
+2017	Detecting State Changes of Indoor Everyday Objects using Wi-Fi Channel State Information	10.1145/3131898	yes	stage1_excluded	window	backward
+2017	Device-Free Presence Detection and Localization With SVM and CSI Fingerprinting	10.1109/jsen.2017.2762428	no	duplicate_hit	dup_of=S2-159	backward
+2018	Fundamentals of Wireless Information and Power Transfer: From RF Energy Harvester Models to Signal and System Designs	10.1109/jsac.2018.2872615	yes	stage1_excluded	window	backward
+2018	Localization via Visible Light Systems	10.1109/jproc.2018.2823500	yes	stage1_excluded	window	backward
+2024	A Survey of Beam Management for mmWave and THz Communications Towards 6G	10.1109/comst.2024.3361991	yes	stage1_excluded	not_question	forward
+2025	ISAC—A Survey on Its Layered Architecture, Technologies, Standardizations, Prototypes, and Testbeds	10.1109/comst.2025.3565534	yes	stage1_excluded	not_question	forward
+2023	ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image	10.1109/jsen.2023.3296445	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2023	An Efficient Human Activity Recognition System Using WiFi Channel State Information	10.1109/jsyst.2023.3293482	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Wi-Fi: 25 Years and Counting	10.1109/jproc.2026.3662513	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Spatial Environment Perception and Sensing in Automated Systems: A Review	10.1109/jsen.2024.3379222	yes	stage1_excluded	not_question	forward
+2025	A Tutorial-Cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook	10.1109/comst.2025.3586212	no	duplicate_hit	dup_of=S2-044	forward
+2025	Integrated Sensing and Communication (ISAC) Transceiver: Hardware Architectures, Enabling Technologies, and Emerging Trends	10.1109/jsteap.2025.3610564	yes	stage1_excluded	not_question	forward
+2025	Integrated Sensing and Communication: Research Advances and Industry Outlook	10.1109/jsteap.2025.3604368	yes	stage1_excluded	not_question	forward
+2022	Waveform Design for Watermark Framework Based DFRC System With Application on Joint SAR Imaging and Communication	10.1109/tgrs.2022.3232528	yes	stage1_excluded	not_question	forward
+2023	CSI-Based NOMA for Integrated Sensing and Communication	10.1109/lwc.2023.3262280	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Joint Communication and Sensing for 6G - A Cross-Layer Perspective	10.1109/jcs61227.2024.10646326	yes	stage1_excluded	not_question	forward
+2025	Hierarchically Tunable 6DMA for Wireless Communication and Sensing: Modeling and Performance Optimization	10.1109/twc.2025.3613548	yes	stage1_excluded	not_question	forward
+2025	AI-Enabled Integrated Sensing, Communication, and Computation Survey: Techniques, Status, and Perspectives	10.1109/jiot.2025.3579940	yes	stage1_excluded	not_question	forward
+2024	A Digital Twinning Platform for Integrated Sensing, Communications and Robotics	10.1109/jcs61227.2024.10646236	yes	stage1_excluded	not_question	forward
+2025	A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI	10.1109/jiot.2025.3583742	no	duplicate_hit	dup_of=S2-424	forward
+2025	Opportunities and Challenges of Native Sensing in 6G: A Survey on Research and Standardization	10.1109/jiot.2025.3626854	yes	stage1_excluded	not_question	forward
+2025	Communication and Sensing: Wireless PHY-Layer Threats to Security and Privacy for IoT Systems and Possible Countermeasures	10.3390/info16010031	yes	stage1_excluded	not_question	forward
+2025	Exploring ISAC: Information-Theoretic Insights	10.3390/e27040378	yes	stage1_excluded	not_question	forward
+2026	CRB-Rate Tradeoff for Bistatic ISAC With Gaussian Information and Deterministic Sensing Signals	10.1109/twc.2026.3660641	yes	stage1_excluded	not_question	forward
+2025	Dual Function of Sensing and Backscatter Communication in Cellular Networks	10.1109/iotm.001.2400123	yes	stage1_excluded	not_question	forward
+2026	A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning	10.3390/en19020573	no	duplicate_hit	dup_of=S2-074	forward
+2025	A Novel Pilot Allocation Technique for Uplink OFDMA in ISAC Systems	10.1109/lwc.2025.3575711	yes	stage1_excluded	not_question	forward
+2025	CAFE: Towards Practical WiFi Localization via Continuous Angle Focusing Effect	10.1109/tmc.2025.3591919	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Subspace-Based Super-Resolution Sensing for Bi-Static ISAC With Clock Asynchronism	10.1109/jsac.2025.3610494	yes	stage1_excluded	not_question	forward
+2025	When Sensing Meets Communication: Coexistence Analysis of IEEE 802.11bf and IEEE 802.11ax	10.1109/icc52391.2025.11161858	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Hierarchical Multi-Agent Reinforcement Learning-Based Coordinated Spatial Reuse for Next Generation WLANs	10.1109/tmc.2025.3649899	yes	stage1_excluded	not_question	forward
+2026	Vehicular Wireless Positioning: A Survey	10.1109/comst.2026.3674599	yes	stage1_excluded	not_question	forward
+2023	A Monitoring System for Elderly People Using WiFi Sensing with Channel State Information	10.3991/ijim.v17i12.36613	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Deceptive Jamming in WLAN Sensing	10.1109/radarconf2458775.2024.10549000	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Seeing the Invisible: Recovering Surveillance Video With COTS mmWave Radar	10.1109/tmc.2024.3445507	yes	stage1_excluded	not_question	forward
+2024	WiGig-based Joint Multi-Person Positioning and Respiration Sensing	10.1109/icassp48485.2024.10446149	yes	stage1_excluded	not_question	forward
+2025	ISAC standardization and synergies with key technology enablers: overview and future prospects	10.1016/b978-0-44-322143-9.00029-1	yes	stage1_excluded	not_question	forward
+2025	The applications of joint communication and sensing in manufacturing: a 6G technology	10.1016/j.procir.2025.01.030	yes	stage1_excluded	not_question	forward
+2023	On the Design and Performance of QRD-Based Beamforming Feedback for Wi-Fi Sensing	10.1109/twc.2023.3325345	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	MORIC: CSI Delay-Doppler Decomposition for Robust Wi-Fi-based Human Activity Recognition	10.1109/tpami.2026.3740360	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Integrated Sensing and Communication in Wi-Fi and Cellular: An Industry and Standards Perspective	10.1109/jsteap.2025.3602748	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Rethinking RSSI for WiFi sensing	10.1038/s44459-026-00053-y	no	duplicate_hit	dup_of=S2-443	forward
+2025	An Energy-Aware Cluster Head Selection and Relay Strategy for Efficient Data Transmission in Smart City WSNs	10.1109/jsen.2025.3602354	yes	stage1_excluded	not_question	forward
+2026	Holography with Dense Wireless Networks: A Case for Ethical Design	10.1109/mcom.001.2400733	yes	stage1_excluded	not_question	forward
+2025	Sensing-Assisted Communication for mmWave Networks: A Review of Techniques, Applications, and Future Directions	10.3390/electronics14193787	yes	stage1_excluded	not_question	forward
+2025	Efficient 6-GHz Wi-Fi-Based Occupancy Detection: Channel Model-Informed Feature Engineering and Random Forest Optimization	10.1109/jiot.2025.3619644	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing	10.1109/tmc.2026.3668636	yes	included	all clauses pass (Wi-Fi activity and indoor location sensing)	forward
+2026	FuseFi: Combining Irregularly Sampled CSI From Diverse Communication Packets and Frequency Bands for Wi-Fi Sensing	10.1109/jiot.2026.3731514	no	duplicate_hit	dup_of=S2-051	forward
+2023	Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard	10.1145/3615984.3616506	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Vehicular Named-Data Networking: Background, State of the Art, and Challenges. A Review	10.1109/dcoss-iot61029.2024.00110	yes	stage1_excluded	not_question	forward
+2026	When Next-Gen Sensing Meets Legacy Wi-Fi: Performance Analyses of IEEE 802.11bf and IEEE 802.11ax Coexistence	10.1109/tmc.2026.3730742	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices	10.1109/apscon63569.2025.11144180	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance	10.1109/jiot.2025.3529499	yes	included	all clauses pass (Wi-Fi CSI visual scene recovery)	forward
+2025	Multi Target Localization With Block Orthogonal Least Squares for Multistatic MIMO Radars	10.1109/lsp.2025.3565168	yes	stage1_excluded	not_question	forward

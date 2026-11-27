@@ -1,0 +1,704 @@
+[
+ {
+  "doi": "10.1088/1742-6596/1852/4/042094",
+  "year": 2021,
+  "type": "conference-paper",
+  "title": "A Brief Review of Machine Learning Algorithms for Cooperative Spectrum Sensing"
+ },
+ {
+  "doi": "10.1109/access.2022.3199689",
+  "year": 2022,
+  "type": "article",
+  "title": "A Comprehensive Review on Artificial Intelligence/Machine Learning Algorithms for Empowering the Future IoT Toward 6G Era"
+ },
+ {
+  "doi": "10.1109/jsyst.2021.3099072",
+  "year": 2021,
+  "type": "article",
+  "title": "A Deep Autoencoder Trust Model for Mitigating Jamming Attack in IoT Assisted by Cognitive Radio"
+ },
+ {
+  "doi": "10.1109/tmc.2021.3107409",
+  "year": 2021,
+  "type": "article",
+  "title": "A Novel Software Defined Radio for Practical, Mobile Crowd-sourced Spectrum Sensing"
+ },
+ {
+  "doi": "10.3390/s24041222",
+  "year": 2024,
+  "type": "review",
+  "title": "A Review of Sensing Technologies for Indoor Autonomous Mobile Robots"
+ },
+ {
+  "doi": "10.3390/telecom7040091",
+  "year": 2026,
+  "type": "article",
+  "title": "A Survey and Tutorial on 5G Electromagnetic Field (EMF) Measurement"
+ },
+ {
+  "doi": "10.1109/comst.2020.2988293",
+  "year": 2020,
+  "type": "article",
+  "title": "A Survey of Machine and Deep Learning Methods for Internet of Things (IoT) Security"
+ },
+ {
+  "doi": "10.3390/electronics11060864",
+  "year": 2022,
+  "type": "article",
+  "title": "A Survey of Magnetic-Field-Based Indoor Localization"
+ },
+ {
+  "doi": "10.1109/icecocs50124.2020.9314297",
+  "year": 2020,
+  "type": "conference-paper",
+  "title": "An overview of Cooperative Spectrum Sensing based on Machine Learning Techniques"
+ },
+ {
+  "doi": "10.1109/access.2025.3602263",
+  "year": 2025,
+  "type": "article",
+  "title": "Assessment of 5G RF-EMF Exposure During Large-Scale Public Events via Field Measurements"
+ },
+ {
+  "doi": "10.3390/ijerph16122087",
+  "year": 2019,
+  "type": "article",
+  "title": "Assessment of Personal Occupational Exposure to Radiofrequency Electromagnetic Fields in Libraries and Media Libraries, Using Calibrated On-Body Exposimeters"
+ },
+ {
+  "doi": "10.1109/access.2024.3363914",
+  "year": 2024,
+  "type": "article",
+  "title": "Assessment of Radio Frequency Electromagnetic Field Exposure Induced by Base Stations in Several Micro-Environments in France"
+ },
+ {
+  "doi": "10.26180/11876499",
+  "year": 2020,
+  "type": "dissertation",
+  "title": "Assessment of Uncertainties in Radiofrequency Electromagnetic Energy Exposure Assessment"
+ },
+ {
+  "doi": "10.58257/ijprems43008",
+  "year": 2025,
+  "type": "article",
+  "title": "COMPARATIVE ANALYSIS AND INTERPOLATION MODELING OF MEASURED AND SIMULATED ELECTROMAGNETIC POWER DENSITIES IN URBAN BTS DEPLOYMENTS"
+ },
+ {
+  "doi": "10.1109/access.2025.3555199",
+  "year": 2025,
+  "type": "article",
+  "title": "Comparative Analysis of Interpolation Models for IoT-Enabled RF-EMF Exposure Mapping in Urban Areas"
+ },
+ {
+  "doi": "10.1109/comm48946.2020.9142024",
+  "year": 2020,
+  "type": "conference-paper",
+  "title": "Comparative Analysis of Software Defined Radio Platforms for Spectrum Sensing Applications"
+ },
+ {
+  "doi": "10.3390/s23063312",
+  "year": 2023,
+  "type": "article",
+  "title": "Comparison of Low-Cost 5G Electromagnetic Field Sensors"
+ },
+ {
+  "doi": "10.1088/1742-6596/1961/1/012050",
+  "year": 2021,
+  "type": "conference-paper",
+  "title": "Comparison of spatial interpolation methods based on ArcGIS"
+ },
+ {
+  "doi": "10.1002/bem.70033",
+  "year": 2025,
+  "type": "article",
+  "title": "Comprehensive Measurement‐Based Assessment of Downlink RF‐EMF Exposure in Urban Environments: Multi‐Method Analysis and Intercomparison"
+ },
+ {
+  "doi": "10.1109/jsac.2023.3322795",
+  "year": 2023,
+  "type": "article",
+  "title": "Cooperative Deep-Learning Positioning in mmWave 5G-Advanced Networks"
+ },
+ {
+  "doi": "10.1007/s13204-021-02261-0",
+  "year": 2022,
+  "type": "article",
+  "title": "Cooperative spectrum sensing in cognitive radio networks using machine learning techniques"
+ },
+ {
+  "doi": "10.26636/jtit.2020.137219",
+  "year": 2020,
+  "type": "article",
+  "title": "Cooperative Spectrum Sensing in Cognitive Radio Networks: A Survey on Machine Learning-based Methods"
+ },
+ {
+  "doi": "10.1109/lcomm.2020.2984430",
+  "year": 2020,
+  "type": "article",
+  "title": "Cooperative Spectrum Sensing Meets Machine Learning: Deep Reinforcement Learning Approach"
+ },
+ {
+  "doi": "10.48084/etasr.6639",
+  "year": 2024,
+  "type": "article",
+  "title": "Cooperative Spectrum Sensing Performance Assessment using Machine Learning in Cognitive Radio Sensor Networks"
+ },
+ {
+  "doi": "10.1080/02564602.2021.1896979",
+  "year": 2021,
+  "type": "article",
+  "title": "Cooperative Spectrum Sensing Using Extreme Learning Machines for Cognitive Radio Networks"
+ },
+ {
+  "doi": "10.62110/sciencein.jist.2024.v12.778",
+  "year": 2024,
+  "type": "article",
+  "title": "Deep Learning approach for Co-operative Spectrum Sensing under Congested Cognitive IoT networks"
+ },
+ {
+  "doi": "10.1016/j.scitotenv.2023.165211",
+  "year": 2023,
+  "type": "article",
+  "title": "Defined exposure of honey bee colonies to simulated radiofrequency electromagnetic fields (RF-EMF): Negative effects on the homing ability, but not on brood development or longevity"
+ },
+ {
+  "doi": "10.3390/ijerph17155339",
+  "year": 2020,
+  "type": "article",
+  "title": "Design of an Integrated Platform for Mapping Residential Exposure to Rf-Emf Sources"
+ },
+ {
+  "doi": "10.3390/electronics10141687",
+  "year": 2021,
+  "type": "article",
+  "title": "Differential Evolution Based Machine Learning Scheme for Secure Cooperative Spectrum Sensing System"
+ },
+ {
+  "doi": "10.1002/bem.70020",
+  "year": 2025,
+  "type": "article",
+  "title": "Dual Evaluation and Spatial Analysis of RF‐EMF Exposure in 5G: Theoretical Extrapolations and Direct Measurements"
+ },
+ {
+  "doi": "10.3390/s20092533",
+  "year": 2020,
+  "type": "review",
+  "title": "Edge Machine Learning for AI-Enabled IoT Devices: A Review"
+ },
+ {
+  "doi": "10.3390/s26051406",
+  "year": 2026,
+  "type": "article",
+  "title": "Eigenbased Multi-Antenna Spectrum Sensing: Experimental Validation on a Software-Defined Radio Testbed"
+ },
+ {
+  "doi": "10.1504/ijcaet.2022.125713",
+  "year": 2021,
+  "type": "article",
+  "title": "Eigenvalue Fusion based Machine Learning Approach for Cooperative Spectrum Sensing in Cognitive Radio"
+ },
+ {
+  "doi": "10.3390/computers14090373",
+  "year": 2025,
+  "type": "article",
+  "title": "Electromagnetic Field Distribution Mapping: A Taxonomy and Comprehensive Review of Computational and Machine Learning Methods"
+ },
+ {
+  "doi": "10.1108/978-1-80686-849-020261006",
+  "year": 2026,
+  "type": "book-chapter",
+  "title": "Electromagnetic Field Exposure"
+ },
+ {
+  "doi": "10.3390/s22218481",
+  "year": 2022,
+  "type": "article",
+  "title": "Electromagnetic Fields Exposure Assessment in Europe Utilizing Publicly Available Data"
+ },
+ {
+  "doi": "10.23919/eucap53622.2022.9769645",
+  "year": 2022,
+  "type": "conference-paper",
+  "title": "EME-Net: A U-net-based Indoor EMF Exposure Map Reconstruction Method"
+ },
+ {
+  "doi": "10.3390/s22218230",
+  "year": 2022,
+  "type": "article",
+  "title": "Energy-Efficient Cooperative Spectrum Sensing Using Machine Learning Algorithm"
+ },
+ {
+  "doi": "10.3390/jof8111187",
+  "year": 2022,
+  "type": "article",
+  "title": "Enhancement of Fungal Enzyme Production by Radio-Frequency Electromagnetic Fields"
+ },
+ {
+  "doi": "10.1109/mttw64344.2024.10742171",
+  "year": 2024,
+  "type": "conference-paper",
+  "title": "Enhancing Classification Accuracy in Cooperative Spectrum Sensing Using Machine Learning"
+ },
+ {
+  "doi": "10.3390/fi18050260",
+  "year": 2026,
+  "type": "article",
+  "title": "Entropy-Based Spectrum Sensing for Cognitive Radio Networks Using Machine Learning and Software Defined Radio"
+ },
+ {
+  "doi": "10.1590/2179-10742022v21i2258350",
+  "year": 2022,
+  "type": "article",
+  "title": "Estimation and Mapping of the Received Power Level of Digital Signals TV Using Spatial Interpolation Methods"
+ },
+ {
+  "doi": "10.1093/rpd/ncae045",
+  "year": 2024,
+  "type": "review",
+  "title": "Evaluating radiofrequency electromagnetic field exposure in confined spaces: a systematic review of recent studies and future directions"
+ },
+ {
+  "doi": "10.1007/s11277-019-06641-2",
+  "year": 2019,
+  "type": "article",
+  "title": "Experimental Validation of Spectrum Sensing on Various Transceivers Using Software Defined Radio"
+ },
+ {
+  "doi": "10.1109/spin48934.2020.9071418",
+  "year": 2020,
+  "type": "conference-paper",
+  "title": "Extreme Learning Machine Based Cooperative Spectrum Sensing in Cognitive Radio Networks"
+ },
+ {
+  "doi": "10.1109/jiot.2020.2964162",
+  "year": 2020,
+  "type": "article",
+  "title": "Federated Learning With Cooperating Devices: A Consensus Approach for Massive IoT Networks"
+ },
+ {
+  "doi": "10.1109/tap.2026.3681071",
+  "year": 2026,
+  "type": "article",
+  "title": "Field Reconstruction for High-Frequency Electromagnetic Exposure Assessment Based on Deep Learning"
+ },
+ {
+  "doi": "10.2139/ssrn.7611842",
+  "year": 2026,
+  "type": "preprint",
+  "title": "Field Validation of a Compact mmWave Sensor for RF-EMF Exposure Assessment: Measurements in a Commercial 5G NR FR2 Network"
+ },
+ {
+  "doi": "10.1007/s10661-026-15361-7",
+  "year": 2026,
+  "type": "article",
+  "title": "Geospatial mapping and 7-year temporal trends of electromagnetic field bands in Cyprus"
+ },
+ {
+  "doi": "10.23919/eucap63536.2025.10999704",
+  "year": 2025,
+  "type": "conference-paper",
+  "title": "Holographic Phase Retrieval of RF-EMFs for Human Exposure Assessment Using Fine 3D Electric Field Measurements in a Real Environment from a Beamforming 28 GHz Antenna"
+ },
+ {
+  "doi": "10.5194/ars-19-233-2022",
+  "year": 2022,
+  "type": "article",
+  "title": "Human RF Electromagnetic Exposure to V2X-Communication"
+ },
+ {
+  "doi": "10.1016/j.rico.2026.100823",
+  "year": 2026,
+  "type": "article",
+  "title": "Hybrid GRU–LSTM–CNN deep learning model for cooperative spectrum sensing in cognitive radio networks"
+ },
+ {
+  "doi": "10.1109/access.2023.3293642",
+  "year": 2023,
+  "type": "article",
+  "title": "Impact of Indoor Distributed Antenna System on RF-EMF Global Exposure"
+ },
+ {
+  "doi": "10.3390/s20195495",
+  "year": 2020,
+  "type": "article",
+  "title": "Implementing Deep Learning Techniques in 5G IoT Networks for 3D Indoor Positioning: DELTA (DeEp Learning-Based Co-operaTive Architecture)"
+ },
+ {
+  "doi": "10.3390/s24237849",
+  "year": 2024,
+  "type": "article",
+  "title": "Improving Monitoring of Indoor RF-EMF Exposure Using IoT-Embedded Sensors and Kriging Techniques"
+ },
+ {
+  "doi": "10.1109/mim.2021.9580794",
+  "year": 2021,
+  "type": "article",
+  "title": "In-Situ RF Measurements of EMFs for Human Exposure Assessment Due to Modern Cellular Base Stations"
+ },
+ {
+  "doi": "10.3390/s21124191",
+  "year": 2021,
+  "type": "article",
+  "title": "Indoor Mapping of Magnetic Fields Using UAV Equipped with Fluxgate Magnetometer"
+ },
+ {
+  "doi": "10.1109/access.2024.3380835",
+  "year": 2024,
+  "type": "article",
+  "title": "Infinite Limits of Convolutional Neural Network for Urban Electromagnetic Field Exposure Reconstruction"
+ },
+ {
+  "doi": "10.3390/s25154866",
+  "year": 2025,
+  "type": "review",
+  "title": "Instruments and Measurement Techniques to Assess Extremely Low-Frequency Electromagnetic Fields"
+ },
+ {
+  "doi": "10.1007/s13246-022-01146-y",
+  "year": 2022,
+  "type": "review",
+  "title": "Instruments to measure environmental and personal radiofrequency-electromagnetic field exposures: an update"
+ },
+ {
+  "doi": "10.1109/globecom54140.2023.10436970",
+  "year": 2023,
+  "type": "conference-paper",
+  "title": "IRDM: A Generative Diffusion Model for Indoor Radio Map Interpolation"
+ },
+ {
+  "doi": "10.36227/techrxiv.171778397.70965428/v1",
+  "year": 2024,
+  "type": "preprint",
+  "title": "Joint Supervised and Unsupervised Machine Learning for Spectrum Sensing"
+ },
+ {
+  "doi": "10.3390/s23229110",
+  "year": 2023,
+  "type": "article",
+  "title": "Limited Sampling Spatial Interpolation Evaluation for 3D Radio Environment Mapping"
+ },
+ {
+  "doi": "10.1590/1806-9126-rbef-2022-0009",
+  "year": 2022,
+  "type": "article",
+  "title": "Low-Cost Measurement of Electromagnetic Leakeage in Domestic Appliances Using Software-Defined Radios"
+ },
+ {
+  "doi": "10.1109/aece59614.2023.10428591",
+  "year": 2023,
+  "type": "conference-paper",
+  "title": "Machine Learning Based Cooperative Spectrum Sensing Using Regression Methods"
+ },
+ {
+  "doi": "10.1002/ett.4352",
+  "year": 2021,
+  "type": "article",
+  "title": "Machine learning for cooperative spectrum sensing and sharing: A survey"
+ },
+ {
+  "doi": "10.1109/access.2023.3346320",
+  "year": 2023,
+  "type": "article",
+  "title": "Machine Learning for Healthcare-IoT Security: A Review and Risk Mitigation"
+ },
+ {
+  "doi": "10.1109/comst.2020.2964534",
+  "year": 2020,
+  "type": "article",
+  "title": "Machine Learning for Resource Management in Cellular and IoT Networks: Potentials, Current Solutions, and Open Challenges"
+ },
+ {
+  "doi": "10.1016/j.adhoc.2019.101913",
+  "year": 2019,
+  "type": "article",
+  "title": "Machine learning for wireless communications in the Internet of Things: A comprehensive survey"
+ },
+ {
+  "doi": "10.3390/en14041169",
+  "year": 2021,
+  "type": "article",
+  "title": "Machine Learning-Based Cooperative Spectrum Sensing in Dynamic Segmentation Enabled Cognitive Radio Vehicular Network"
+ },
+ {
+  "doi": "10.21203/rs.3.rs-11202257/v1",
+  "year": 2026,
+  "type": "preprint",
+  "title": "Machine Learning-Based Frequency-Selective RF-EMF Exposure Prediction in Mobile Communication Systems Using Spatial and Temporal Features"
+ },
+ {
+  "doi": "10.1016/j.mlwa.2021.100052",
+  "year": 2021,
+  "type": "article",
+  "title": "Machine learning-based malicious user detection for reliable cooperative radio spectrum sensing in Cognitive Radio-Internet of Things"
+ },
+ {
+  "doi": "10.1109/twc.2020.2995594",
+  "year": 2020,
+  "type": "article",
+  "title": "Machine Learning-Enabled Cooperative Spectrum Sensing for Non-Orthogonal Multiple Access"
+ },
+ {
+  "doi": "10.3390/electronics11172676",
+  "year": 2022,
+  "type": "article",
+  "title": "Machine Learning-Enabled Internet of Things (IoT): Data, Applications, and Industry Perspective"
+ },
+ {
+  "doi": "10.1049/iet-com.2019.0941",
+  "year": 2020,
+  "type": "article",
+  "title": "Machine learning‐based models for spectrum sensing in cooperative radio networks"
+ },
+ {
+  "doi": "10.1109/ccaaw50069.2021.9527294",
+  "year": 2021,
+  "type": "conference-paper",
+  "title": "Machine-learning-based spectrum sensing enhancement for software-defined radio applications"
+ },
+ {
+  "doi": "10.1016/j.envres.2022.114979",
+  "year": 2022,
+  "type": "review",
+  "title": "Measurement studies of personal exposure to radiofrequency electromagnetic fields: A systematic review"
+ },
+ {
+  "doi": "10.1109/access.2020.3033800",
+  "year": 2020,
+  "type": "article",
+  "title": "Measurements and Analysis of Personal Exposure to Radiofrequency Electromagnetic Fields at Outdoor and Indoor School Buildings: A Case Study at a Spanish School"
+ },
+ {
+  "doi": "10.3892/wasj.2022.157",
+  "year": 2022,
+  "type": "article",
+  "title": "Measurements of radiofrequency electromagnetic fields, including 5G, in the city of Columbia, SC, USA"
+ },
+ {
+  "doi": "10.1109/ojcoms.2022.3222537",
+  "year": 2022,
+  "type": "article",
+  "title": "Measuring 5G Electric Fields Strength With Software Defined Radios"
+ },
+ {
+  "doi": "10.21175/rad.abstr.book.2026.22.1",
+  "year": 2026,
+  "type": "conference-paper",
+  "title": "Methods for assessing radio frequency (RF) electromagnetic exposure in front of building facades using drone mounted instruments and radio wave propagation model"
+ },
+ {
+  "doi": "10.17694/bajece.1438843",
+  "year": 2024,
+  "type": "article",
+  "title": "Multi-Channel Cooperative Spectrum Sensing and Scheduling for Cognitive IoT Networks"
+ },
+ {
+  "doi": "10.1109/tbcas.2021.3134043",
+  "year": 2021,
+  "type": "article",
+  "title": "Multimodal Multiresolution Data Fusion Using Convolutional Neural Networks for IoT Wearable Sensing"
+ },
+ {
+  "doi": "10.2528/pierl21111106",
+  "year": 2022,
+  "type": "article",
+  "title": "NEAR-FIELD MEASUREMENT SYSTEM BASED ON A SOFTWARE DEFINED RADIO"
+ },
+ {
+  "doi": "10.3390/ijerph20126085",
+  "year": 2023,
+  "type": "article",
+  "title": "NextGEM: Next-Generation Integrated Sensing and Analytical System for Monitoring and Assessing Radiofrequency Electromagnetic Field Exposure and Health"
+ },
+ {
+  "doi": "10.3390/app16031418",
+  "year": 2026,
+  "type": "article",
+  "title": "Non-Ionising Electromagnetic Fields: Measurement of Exposure of City Dwellers in Urban Environments in Central Spain"
+ },
+ {
+  "doi": "10.5890/jvtsd.2023.06.004",
+  "year": 2023,
+  "type": "article",
+  "title": "Performance Comparison of Cooperative Spectrum Sensing Models Based on Machine Learning"
+ },
+ {
+  "doi": "10.1007/978-981-19-8086-2_25",
+  "year": 2023,
+  "type": "conference-paper",
+  "title": "Performance of Cooperative Spectrum Sensing Techniques in Cognitive Radio Based on Machine Learning"
+ },
+ {
+  "doi": "10.1016/j.envint.2023.108156",
+  "year": 2023,
+  "type": "article",
+  "title": "Personal exposure to radiofrequency electromagnetic fields in various occupations in Spain and France"
+ },
+ {
+  "doi": "10.3390/telecom3030021",
+  "year": 2022,
+  "type": "article",
+  "title": "Prediction of RF-EMF Exposure by Outdoor Drive Test Measurements"
+ },
+ {
+  "doi": "10.3390/ijerph16060955",
+  "year": 2019,
+  "type": "review",
+  "title": "Radio Frequency Electromagnetic Fields Exposure Assessment in Indoor Environments: A Review"
+ },
+ {
+  "doi": "10.29003/m3406.sudak.ns2023-19/295-296",
+  "year": 2023,
+  "type": "conference-paper",
+  "title": "RADIOBIOLOGICAL EVALUATION OF THE EXPOSURE TO ELECTROMAGNETIC FIELDS OF RADIO FREQUENCY (EMF RF) ON CHILDREN AND ADOLESCENTS"
+ },
+ {
+  "doi": "10.21496/ams.2023.027",
+  "year": 2023,
+  "type": "article",
+  "title": "Research into the methodology for measuring electromagnetic fields generated by base transceiver stations"
+ },
+ {
+  "doi": "10.3390/s25216710",
+  "year": 2025,
+  "type": "article",
+  "title": "RF-EMF Exposure Assessment: Comparison of Measurements in Airports and Flights with and Without Wi-Fi Service"
+ },
+ {
+  "doi": "10.1109/access.2022.3143805",
+  "year": 2022,
+  "type": "article",
+  "title": "RF-EMF Exposure Measurement for 5G Over Mm-Wave Base Station With MIMO Antenna"
+ },
+ {
+  "doi": "10.1088/1757-899x/1254/1/012002",
+  "year": 2022,
+  "type": "conference-paper",
+  "title": "RF-EMF Measurement for 5G over C-band and mm-Wave frequency band: Exposure assessment and Procedures"
+ },
+ {
+  "doi": "10.3390/e22060626",
+  "year": 2020,
+  "type": "article",
+  "title": "Rényi Entropy-Based Spectrum Sensing in Mobile Cognitive Radio Networks Using Software Defined Radio"
+ },
+ {
+  "doi": "10.3390/electronics12245003",
+  "year": 2023,
+  "type": "article",
+  "title": "SDR-Based Portable System for Evaluating Exposure to Ambient Electromagnetic Fields"
+ },
+ {
+  "doi": "10.3390/s24113561",
+  "year": 2024,
+  "type": "article",
+  "title": "Smartphone-Based Methodology Applied to Electromagnetic Field Exposure Assessment"
+ },
+ {
+  "doi": "10.1016/j.inffus.2023.102106",
+  "year": 2023,
+  "type": "article",
+  "title": "Software defined radio frequency sensing framework for Internet of Medical Things"
+ },
+ {
+  "doi": "10.3390/s25051301",
+  "year": 2025,
+  "type": "article",
+  "title": "Spatial and Temporal Mapping of RF Exposure in an Urban Core Using Exposimeter and GIS"
+ },
+ {
+  "doi": "10.1109/access.2019.2903405",
+  "year": 2019,
+  "type": "article",
+  "title": "Spatial Characterization of Personal RF-EMF Exposure in Public Transportation Buses"
+ },
+ {
+  "doi": "10.1103/physrevapplied.17.054039",
+  "year": 2022,
+  "type": "article",
+  "title": "Spatiotemporal Analysis of Electromagnetic Field Coherence in Complex Media"
+ },
+ {
+  "doi": "10.33564/ijeast.2020.v04i12.070",
+  "year": 2020,
+  "type": "article",
+  "title": "SPECTRUM SENSING AND SECURITY CONCERNS IN SOFTWARE-DEFINED RADIO AND COGNITIVE RADIO NETWORKS"
+ },
+ {
+  "doi": "10.1109/access.2022.3229739",
+  "year": 2022,
+  "type": "article",
+  "title": "Spectrum Sensing Using Software Defined Radio for Cognitive Radio Networks: A Survey"
+ },
+ {
+  "doi": "10.70675/c4adbacez6eafz4e97z8a46z4741110236d9",
+  "year": 2020,
+  "type": "dissertation",
+  "title": "Spectrum sensing using software defined radio receivers"
+ },
+ {
+  "doi": "10.3390/s23073583",
+  "year": 2023,
+  "type": "article",
+  "title": "Statistical Characterization and Modeling of Indoor RF-EMF Down-Link Exposure"
+ },
+ {
+  "doi": "10.3390/app11041751",
+  "year": 2021,
+  "type": "article",
+  "title": "Stochastic Dosimetry Assessment of the Human RF-EMF Exposure to 3D Beamforming Antennas in indoor 5G Networks"
+ },
+ {
+  "doi": "10.1038/s41528-025-00499-0",
+  "year": 2025,
+  "type": "article",
+  "title": "Strain-invariant frequency-selective metasurface for electromagnetic interference shielding in wearable electronics"
+ },
+ {
+  "doi": "10.1186/s12938-026-01633-3",
+  "year": 2026,
+  "type": "review",
+  "title": "System-level design trade-offs in magnetic hyperthermia RF instrumentation: a power electronics and electromagnetic design review"
+ },
+ {
+  "doi": "10.3390/app142311161",
+  "year": 2024,
+  "type": "review",
+  "title": "Systematic Review of Exposure Studies to Radiofrequency Electromagnetic Fields: Spot Measurements and Mixed Methodologies"
+ },
+ {
+  "doi": "10.1007/s11042-023-17692-w",
+  "year": 2024,
+  "type": "article",
+  "title": "The application and comparison between machine learning algorithms in cooperative spectrum sensing"
+ },
+ {
+  "doi": "10.1109/comst.2019.2916177",
+  "year": 2019,
+  "type": "article",
+  "title": "Toward Massive Machine Type Communications in Ultra-Dense Cellular IoT Networks: Current Issues and Machine Learning-Assisted Solutions"
+ },
+ {
+  "doi": "10.3390/s22249643",
+  "year": 2022,
+  "type": "article",
+  "title": "Towards Outdoor Electromagnetic Field Exposure Mapping Generation Using Conditional GANs"
+ },
+ {
+  "doi": "10.1109/jiot.2023.3243391",
+  "year": 2023,
+  "type": "article",
+  "title": "Unsupervised Deep Learning for IoT Time Series"
+ },
+ {
+  "doi": "10.1007/978-3-032-28573-7_32",
+  "year": 2026,
+  "type": "conference-paper",
+  "title": "Unsupervised Machine Learning for Cooperative Spectrum Sensing"
+ },
+ {
+  "doi": "10.1504/ijcat.2023.134037",
+  "year": 2023,
+  "type": "article",
+  "title": "Unsupervised machine learning schemes for cooperative spectrum sensing in cognitive radio"
+ }
+]

@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-263",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/lcomm.2026.3715770?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:18Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/lcomm.2026.3715770",
+  "title": "MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Pham, Minh Tuan",
+   "H., Phuoc Nguyen T."
+  ],
+  "title": "MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition",
+  "year": "2026",
+  "venue": "IEEE Communications Letters",
+  "volume": "30",
+  "issue": "",
+  "pages": "2670-2674",
+  "doi": "10.1109/lcomm.2026.3715770",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7169859724",
+   "doi": "https://doi.org/10.1109/lcomm.2026.3715770",
+   "title": "MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition",
+   "display_name": "MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "30",
+    "issue": null,
+    "first_page": "2670",
+    "last_page": "2674"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Minh Tuan Pham"
+     },
+     "raw_author_name": "Minh Tuan Pham"
+    },
+    {
+     "author": {
+      "display_name": "Phuoc Nguyen T. H."
+     },
+     "raw_author_name": "Phuoc Nguyen T. H."
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Communications Letters",
+     "id": "https://openalex.org/S147316732"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7169859724",
+    "doi": "https://doi.org/10.1109/lcomm.2026.3715770"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7169859724",
+  "doi": "https://doi.org/10.1109/lcomm.2026.3715770",
+  "title": "MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition",
+  "display_name": "MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "30",
+   "issue": null,
+   "first_page": "2670",
+   "last_page": "2674"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Minh Tuan Pham"
+    },
+    "raw_author_name": "Minh Tuan Pham"
+   },
+   {
+    "author": {
+     "display_name": "Phuoc Nguyen T. H."
+    },
+    "raw_author_name": "Phuoc Nguyen T. H."
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Communications Letters",
+    "id": "https://openalex.org/S147316732"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7169859724",
+   "doi": "https://doi.org/10.1109/lcomm.2026.3715770"
+  }
+ }
+}

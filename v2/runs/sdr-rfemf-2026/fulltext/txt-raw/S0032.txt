@@ -1,0 +1,575 @@
+COMPUTER DESIGN SYSTEMS. THEORY AND PRACTICE
+Vol. 5, No. 1, 2023
+82
+Mykhaylo Andriychuk1,2
+, Taras Nazarovets3
+1
+Computer Aided Design Systems Department, Lviv Polytechnic National University, S. Bandery street 12,
+Lviv, Ukraine, E-mail: mykhaylo.i.andriychuk@lpnu.ua, ORCID 0000-0001-9380-8807
+2
+Pidstryhach Institute for Applied Problems of Mechanics and Mathematics, NASU, Naukova St., 3-b,
+Lviv, Ukraine, E-mail: andr@iapmm.lviv.ua, ORCID 0000-0001-9380-8807
+3
+Computer Aided Design Systems Department, Lviv Polytechnic National University,
+S. Bandery street 12, Lviv, Ukraine, E-mail: taras.b.nazarovets@lpnu.ua
+EVALUATION OFTHE EM FIELD EXPOSURE IN THE RANGE OF 4G
+FREQUENCIES IN THE LABORATORY ENVIRONMENT
+Received: September 20, 2023 / Revised: October 02, 2023 / Accepted: October 10, 2023
+© Andriychuk M., Nazarovets T., 2023
+https://doi.org/
+Abstract. Theaimofpaperistoestimatetheelectromagnetic(EM)fieldradiationonthe human
+body in the range of 4G operations. The analytical approach consists of application of concept of the
+equivalent cylindrical monopole antenna presenting grounded standing human. The analytical
+formulas, allowingtodeterminethe EMfieldexposure are derived. The experimentalsetup, consisting
+of the spectrum analyzer USB-SA44B supplementedbythe respective software, notebookfor analysis
+of signals, transmitting-receiving antenna array designed of four microstrip antennas, the transmitting
+antenna operating in the frequencies 0.9 GHz, 1.8 GHz and 2.45 GHz, and signal generator SA6 are
+used for the measurements. The designed setup demonstrates the possibility to extract the spectral
+characteristics of radiation in the range of 4G operations that will used subsequently for the
+comparison with the modeling data. It is observed that the fixed strength of radiation depends on the
+sources of radiation. The perspective ofdesignis evaluation oftheSAR atthe laboratory environment.
+Keywords: 4G radiation, transmitting-receiving antenna, spectrum analyzer, outside
+calibration, EM wave spectrum radiation, SAR
+Introduction
+The increasing use of electromagnetic (EM) fields for a wide spectrum of applications is one of the
+technological achievements nowadays. But the ratio of the possible harmful effects of EM fields is also
+growing in the human life. Exceeding total-body exposure to the radio-frequency (RF) EM fields results in
+the increasing the human body inside temperature. To handle this issue, the international standards [1] and
+guidelines [2] have been substantiated, which use the total-body averaged specific absorption rate (SAR) as
+a representative metric to quantify the temperature rise in the human body. The SAR is the quantity of the
+RF power absorbed by the human body averaged over the total body. Since it is not suitable to evaluate the
+SAR inside the human, the computational results are often used to associate the SAR with the quantities
+external measurable, such as the characteristics of the incident EM field.
+One of such technological applications is the mobile telephony. Now, the mobile phones are the most
+used electronic devices in the usual human activity despite the valuable impact that they have been and now
+expressed on the possible risk for health. The estimation shows that this impact is increasing now
+exponentially. The above requires the comprehensive study of their impact on the users.
+The close nearest of mobile phones to the head of users results in a high SAR of the EM fields of
+radiofrequency range comparably to other sources of the radiation of such kind [1].
+The EM fields of the G4/G5 telephony can evoke effects on human organisms due to both the thermal
+and non-thermal effects. The definitive effects of the first type on the human body and the brain tissue have
+been extensively studied, and the impact limits were estimated [2] – [4], but the effects of the second typeEvaluation of the EM Field Exposure in the Range of 4G Frequencies …
+83
+are studied to a lesser extent [5] – [7].
+The effects of EM field impact have been evaluated on the basis of the different experimental models
+at thelaboratory environment[8], [9], andbymodelingfor humans[10], [11]. Sucheffects invokealterations
+in the intracellular signal pathways likely the ionic density and changes in the calcium ionic permeability
+[12], the growing cell excitability or evoking the cell response to the stresses [13]. The EM fields radiated
+by mobile phones cause influence on the usual brain physiology by changes of cortical excitability that
+modulates the activity of the neural networks regarding the EM field instability in humans [14]. The above
+confirms that the measuring the rate of EM Field in the indoor environment, where the users of mobile
+phones spend their maintime, and study of the EM radiation impact on the human bodyis an actual problem.
+In this paper, we analyze the different kind of the equipment that can be used for the measuring the
+EM field intensity and basing on the extracted data to evaluate the strength of EM radiation, including the
+SAR values.
+Main Material Presentation
+The Parameters Defining the EM Field Exposure
+For evaluation of the exposure of EM field on the human body a series of parameters is applied for
+using. The most usually involved isthe specific Absorption rate (SAR). Thisparameter characterizes the rate
+of energy absorbed by unit mass of human body and is measured in units of watt per kilogram (W/kg) [15].
+In practice, SAR is averaged either over the whole body, or over a smallpart of its. SAR for the EMradiation
+can be determined by the value of electric field vector and material parameter of body, and it defines as
+, (1)
+where s V V / is volume of body or its part only,  (r) is the electrical conductivity of body,  (r) is
+body/sample density. Usually, SAR is used to measure the exposure to EM fields in range from 100 kHz to
+10GHz (range of radio waves [5]. As a rule, SAR is used for measurement of power, which is absorbed from
+mobile phone or during build of magnetic resonance imaging (MRI).
+The value of SAR depends too much on the geometry of the body or its parts that is exposed by
+radiofrequency (RF) energy, as well as on the location and form of the source of RF radiation. Therefore,
+the measures must be realized taking into account the specific of source, such as mobile phone or MRI
+device.
+Another recipe of measuring the impact of the EM field radiation is whole-body averaged (WBA)
+SAR. This characteristic is applied when the far-field exposure is determined for the case of a grounded
+human body in the frequency of 1-150 MHz. Usually, a semi-analytic approach based on the theory of
+cylindrical antenna is applied in such a situation, and a human body is approached by a lossy cylindrical
+homogeneous monopole antenna. The progress of such investigation that focus on the antenna theory and
+similarity between a quarter-wave monopole antenna and a ground human body one can find in [16] – [18].
+Later, this approach was extended for the estimation of the EM field exposure at the resonant frequencies
+[19] – [21].
+The aim of this paper is to extend the approach based on the theory of cylindrical antenna theory for
+study of the impact of the EM field exposure in the frequency range of 1-150 MHz [22] to range of 4G
+frequencies, to build the experimental setup for the explore the impact of the EM field radiation in the above
+frequencies, as well as to compare the computational and experimental data.
+The Currents Acting on the Human Body
+We should estimate the currents, which are induced on the human body under action of the EM field
+radiation to estimate the EM field exposure. We consider here the action of vertically polarized plane wave.
+The induced axial currents and total dissipated power inside the body (cylinder) supplemented this power
+are important to evaluate the respective SAR.
+We assume that a symmetric current density inside the equivalent cylindrical monopole antenna
+2
+1 ( ) ( )
+SAR
+( )
+s V /V
+| |
+d
+V
+
+=
+
+
+r E r
+r
+rMykhaylo Andriychuk, Taras Nazarovets
+84
+presenting grounded standing human induces bytime-harmonic vertically polarized plane wave. Let thehigh
+of antenna is equal to l, its radius is equal to a , and body is characterized by complex conductivity b  .
+The total induced axial current inside the equivalent antenna is [16]
+, (2)
+where
+, ,
+(3)
+(4)
+, (5)
+where 0 E (measured in 1 −
+Vm ) is the electric incident field at the surface of body (antenna), 0 k is the
+wave number of free space, ( ) ) 0 ( 2 / 1  = A Z (measured in )is the driving point impedance of the same
+cylinder if driven at the ground. ) ( L Z is the load impedance at the ground of cylinder, ) 0 ( 0u U Isc = is the
+current at the ground if there no load, and 0  is the impedance of free space. The specification of the
+coefficients D U D U H H T T , , , , and dR  one can find in [21]; they presents some integral formula, which can
+be calculated numerically. The imperfectly conducting characteristic of the equivalent cylindrical antenna is
+described by the complex propagation constant  [22]
+, (6)
+where i z (measured in 1 −
+m ) is the surface impedance situated to unit length of cylinder, which
+defines as [16]
+, (7)
+where ( ) ka J0 and ( ) ka J1 are the zeroth- and first-order function of Bessel, respectively. The
+coefficient  has form
+,
+(8)
+where  is the angular frequency, 0  and 0  are the permittivity and permeability of a free space,
+respectively.
+We should have the value of the total average dissipated power dis P inside the cylinder, for our
+situation it has form [18]
+dz z I r P z
+l
+i dis
+2
+0
+) (
+2
+1 ~
+ − , (9)
+where i r is real part of i z in (7). WBA SAR is characterized as the total average RF power, which is
+absorbed by the antenna (human body), divided on its total mass [23]. Following this rule, the total
+0 0 ( ) ( ) z I V v z U u z 
+= +
+0
+2
+(0)
+2Z +Z
+A L
+sc
+A L
+Z Z
+V I 
+= −
+0
+0
+2
+E
+U
+k
+=
+0
+0
+0 0
+2
+( ) sin ( | |)
+cos( )
+1 1
+(cos( )-cos( )) (cos( ) cos( )),
+2 2
+dR
+U D
+i k
+v z h z
+h
+T z h T k z k h
+
+=  − +
+  
+  + −
+0 0
+0
+4 1
+( ) (cos( )-cos( ))+ (cos( z)-cos( ))
+2
+U D
+i
+u z H z h H k k h
+  
+=       
+0
+0 0
+4
+1 i
+dR
+z
+k i
+k
+
+ = −
+ 
+0
+1
+( )
+( ) 2
+i i i *
+J ka
+z r ix
+J ka a 
+
+= = +
+ 
+*
+0 0
+0 0
+4
+( ) i
+dR
+z
+i -i   
+ = −   −
+  Evaluation of the EM Field Exposure in the Range of 4G Frequencies …
+85
+averaged absorbed power per unit mass is
+, (10)
+where  is density of body, weight l a Wc
+2
+ = .
+An equivalent cylindrical dipole antenna approaching the isolated human body is characterized by
+the parameters [22]
+, ,
+(11)
+, (12)
+,
+(13)
+where 2 1,L L and 3 L are known constant, 
+mus  is defined in accordance with [23], 1050  m  kg/m3
+[24], variable t is function defining the lean-body-mass of the body [22]. The function t is given as
+, (14)
+for males, and
+,
+(15)
+for females.
+Eqs. (14) and (15) testify that parameter depends on the weight and high of human. If to consider
+the fixed frequency and parameters of body, one can conclude that value of cyl SAR WBA− in Eq. (10)
+depends on the three parameters 3 2 1 , , L L L [22]. These parameters can be used either as the optimization
+ones or they can be used for the validation of model when comparing with other approaches, as example, the
+FDTD-method, proposedin[24]. Theotherimportantroleoftheseparametersisapplicationtodetermination
+of the resonant frequencies providing the extrema of SAR [22].
+Equipment for Measurement of EM Field
+The equipment for measurement of EM field characteristics consists of receiving-transmitting antenna
+of pin type, allowing to operate in the range of frequencies 900 GHz, 1800 GHz, and 2450 GHz. The
+spectrum analyzer SA6 with the standard input impedance 50 Ohm, operating in the range up to 6GHz is
+considered as source of high-frequency radiation. The frequency range of built-in tracking generator is from
+35 MHz up to 6.2 GHz that allow to evaluate the 4G/5G working frequency range. The noise floor is not less
+than -90 dBm that provide the visible difference between the active signals and noise, and the value of error
+attenuation is not greater than 8dB. The attractive frequency characteristics of device are the following:
+frequency range: from 1 Hz to 4.4 GHz (RF Preamp Off); 500 kHz to 4.4 GHz (RF Preamp On); internal
+frequency reference accuracy: ±1 ppm; counter accuracy: ± (1 Hz + time base error); resolution bandwidth:
+0.1 Hz to 250 kHz and 5 MHz. The above parameters allow to curry out the measurement with accuracy
+sufficient to many practical applications. The receiving-transmitting antenna with the connected generator is
+shown in Fig. 1.
+The receiving antenna array consisting of four microstrip antennas is used for getting the signals. It is
+connected with the spectrum analyzer by the standard 50 Ohm SMA RG316 RF cable, and the spectrum
+analyzer is connected with PC by USB 2.0 port. The setup for fixing the input radiation is shown in Fig. 2.
+2
+2
+0
+| ( )|
+2
+l
+dis i
+cyl z
+c
+P r
+WBA SAR I z dz
+W a l
+− = =
+
+
+1
+W
+a L
+H
+=
+ h H =
+2
+2
+3
+* *
+mus
+x
+L
+t
+  = 
+−
+3
+m L
+t
+
+ =
+1
+0 321 (33.92 -29.53) t . H
+W
+= +
+1
+0 295 (41.81 -43.29) t . H
+W
+= +
+xMykhaylo Andriychuk, Taras Nazarovets
+86
+Fig. 1. The receiving-transmitting antenna with the
+generator SA6.
+Fig. 2. The setup for measurement of the spectral EM
+field characteristics
+The USB-SA44B Measurement Capabilities
+The USB-SA44B provides carrying out a considerable range of the RF measurements, with the
+resolution bandwidths from 1 Hz up to 250 kHz. The existing internal I/Q demodulator collects about 2
+Megabytes oftheinformationpersecond, anda hardware-limitedbandwidthisequalto250KHz. The ranges
+with spans greater than the above are as a rule a superpositionof many smaller ranges, combined analytically
+to reject image and falsified responses.
+The specific characteristics of device are:
+• The spectrum analyzer USB-SA44B does not posses image rejection on the hardware-based
+implementation, instead ofthis, oneisrelyingontheown software algorithm, whichallowtoreject the image
+responses. This algorithm combines the incoming RF signals with two separate local oscillator frequencies,
+which are spaced typically by 21.4 MHz and in the time diapason up to 100 milliseconds, and rejects
+responses which are not presented in both the ranges.
+• The wide sweeps of the strong signals, mainly at the frequencies higher than 1 GHz, may be
+characterized by the noticeable fractional-N spurs. In order to eliminate these spurs, we should set our span
+up to 200 kHz or less. For such narrowband mode, the input signal is mixed by two not neighbor local
+oscillator frequencies with the different frac-N modulus parameters to two not neighbor but close
+frequencies, switch are that the fractional-N spurs are fully masked out.
+• The spectrum analyzer USB-SA44B at each time can stream up to 250 kHz of spectrum to its
+internal software operating on the connected PC or laptop. The real-time mode demonstrates this data stream
+in the specified frequency domain.
+• In the case of modulated signals, which do not exceed the value of 250 kHz bandwidth, the
+characteristics of time-domain amplitude, frequency, and phase data, as well as the several modulation
+measurements, are visible in the Zero Span mode.
+• The switches of spectrum analyzer between two neighbor frequencies, four attenuator
+parameters, two settings of preamplifier, two frequencies of ADC clock, and three settings of IF gain, when
+the measuring signals and performing image suppression, are accessible. Unless one can disable explicitly
+the automatic settings, the optimal settings for the reference level, the central frequency, and span settings
+are automatically selected. One can simply select a reference level, which is a several dB greater than the
+level of the input signal.
+The above characteristics allow to curry out the measurements with a high precision allowed for many
+laboratory researches.
+Results and discussion
+Calibration of Device using Antenna Setup
+The previous analysis of EM radiation in the 4G range showed that due to the lack of an internal
+antenna, such an analysis can not be carried out without external antenna equipment; this conclusion isEvaluation of the EM Field Exposure in the Range of 4G Frequencies …
+87
+confirmed by the results shown in Fig. 3. The level of electromagnetic radiation in dB/m is shown here in
+the entire range of operation of the spectrum analyzer.
+Fig. 3. The total level of radiation (noises) is in the analyzing range - without a receiving antenna.
+At such measurement, the analyzer provide with the noise only in the extracted range. The whole
+accessible span from 100 kHz up to 4.4 GHz was analyzed. The reference level of amplitude is equal to -
+30 dBm, and RBW is assumed to 100.0 kHz, and VBV is also equal to 100.0 kHz. The level of extracted
+signal is less than -90 dBm at lower frequencies, and it groves slowly up to level of -85 dBm in the vicinity
+of maximal frequency 4.4 GHz. The spectral data are measured in the 153997 points with the step in time
+equal to 29 ms. The presence of any signal does not observed. Such level of noise allows to extract the signal
+with the low strength that makes possible to use the transmitting-receiving antenna with low gain in our
+setup.
+In order to check the presence of EM radiation, the receiving array, consisting of four microstrip
+antennas was used. The antenna is connected with the spectrum analyzer USB-SA44B by standard 50 Ohm
+connecting cable. In Fig. 4, one can observe a series of the peaks of EM signal in the range of 4G stations.
+The first peak in the spectrum corresponds to the frequency 1.7 GHz of the PC processor is used in the
+measurement setup. The next four peaks correspond to the signals of the 4G stations received. The third
+sharp peak of the above corresponds to the signal of 4G station supplementing the connection with the
+institute Internet network. Unfortunately, the analyzer can not identify the Internet providers that does not
+give the information about belonging of the extracted signal to one or another operator. But the presence of
+separate peaks provides data about the number of active operators around the laboratory.
+This can be provided by the special software sharing online. This information can be useful at the
+choosing the Internet operator, because strength of the signal is connected directly with the quality of the
+Internet communication.
+Fig. 4. The peaks of radiation in the range of 4G providers in the analyzing range – application of
+receiving antenna array.Mykhaylo Andriychuk, Taras Nazarovets
+88
+The Analysis of the SA6 Signal Generator
+The designed setup was used for checking the possibility to receive signals of the SA6 signal
+generator. The experiments were carried out at the frequencies 0.9 GHz, 1.8 GHz, and 2.4 GHz, at which the
+receiving-transmitting antenna, shown in Fig. 1, can operate. The spectrum of radiation is checked in the
+neighboring of 0.9 GHz in the frequency range equal to50 MHz. The results presented in Fig. 5 demonstrate
+the existence of main peak corresponding to the work frequency of generator. The other two peaks with
+smallervalues appearattheendofcheckedrange. Theextractedpeakisclearlyobservedwithintheoperating
+range. The above demonstrates a high selectivity of USB-SA44B at this central frequency.
+Fig. 5. The spectral radiation characteristic of generator SA6 at the generator frequency 0.9 GHz.
+The measurements on the frequency 1.8 GHz demonstrate the analogous spectrum of radiation. There
+exists the clearly visible peak corresponding to work frequency of generator and other peaks corresponding
+to signals of G4 operators in the range from 1.8 GHz up to 2.2 GHz.
+The different spectrum of radiation is observed at the frequency 2.45 GHz. For such central frequency
+at span 200 MHz, only one peak of radiation was detected and no visible radiation at the other frequencies.
+The results of measurements at this central frequency are shown in Fig. 6.
+The extracted data inthe specifiedspan have simultaneous character, therefore in order to extractthem
+at the fixed frequencies, the spectrum analyser allowstofix some frequencies, andthe additionalinformation
+about the sthength of the EM field appears in the screen.
+The conducted experimentsallowustodiscover theseparate signalsforthe frequencies upto4.5 GHz.
+But, there no possibility to extract the real strength of signals because of low gain of the antennas used. In
+order to check that the strength of the received signal can be extracted with the higher characteristic values,
+the generator of the GPS signal at the working frequency 466 MHz was tested. The results of measurement
+are shown in Fig.7.
+Fig. 6. The spectral radiation characteristic of generator SA6 at the generator frequency 2.45 GHz.Evaluation of the EM Field Exposure in the Range of 4G Frequencies …
+89
+The extracted data demonstrate highstrengthof radiation equalto -26 dBm. The specific characteristic
+of radiation in the vicinity of central frequency is absence of the other sources of radiation because the
+checked range is lower of the 4G frequencies, and other sources of radiation are absent.
+The Perspective System for Measurement of Human Exposure to EM Field from 4G Radiation
+The proposed setup and the conducted measurements open perspective to develop the measurement
+system for human exposure to EM field radiation in the presence of 4G operations. The development of such
+system depends on the environment where the measurement is carried out, the 4G frequencies range, and the
+required parameters of exposure [25] – [27]. The scheme of the measurement setup is shown in Fig. 8.
+Fig. 7. The spectral radiation characteristic of the GPS signal generator at the generator frequency
+466 MHz.
+In the laboratory environment, the most researchers are mainly radiated by the EM field from their
+own mobile phones (or the near-field effects), therefore the EM field levels receiving by them are of huge
+interest to provide the EM compatibility. In this connection, the different factors (exclude the SAR
+parameters), namely the device’s external radiated power, a working cycle of the signals, as well as the crest
+factor (CF) must be to taking into account at the various operational cycles. It is important to define the
+breaks in the time-amplitude variations of the released signals by the devices, which are connected to the 4G
+and characterized by the LTE (Long Term Evolution), as well as 5G in terms of the NR (New Radio) work
+networks, which are close to the human body. In order to explain such exposure, some new metrics using
+the external physical parameters, the characteristic of Instantaneous Power Density (IPD) was introduced
+[28].
+One more definitiveissue, which concerns to requirements ofthe exposure safety, is the determination
+of allowed limitsfrom the transmittingantennasofRBS(Radio BaseStation) (beinginto service). The above
+is usually estimated by both the measurements and calculations or simulations in the areas filled by the
+humans. Such determination of the allowed limits can be done by the variety of methods (see, for example,
+[26]).
+Fig. 8. The measurement setup for the fixation of human exposure to EM field.
+The measurements are planning in the frequency range from 460 MHz up to 2.45 GHz to define all
+the sources, which may be appear in the measurement scenario. The extracted signals will be GSM trafficMykhaylo Andriychuk, Taras Nazarovets
+90
+provider at 466MHz, KyivStar operator signals at1800MHz and 2450MHz. To evaluateinvestigatedsignal
+power characteristic, the value
+,
+(16)
+is used for exposure of the EM field radiation [26]. The value PBCH P is the power received by the
+collecting the Physical Broadcast Channel (PBCH) investigated channel. The sense of proposed
+characteristic is to determine the difference (in the dB) between the maximal and minimal values, which are
+experienced during some period acquisition. The lowest min max, R , the better the signal stability and,
+correspondingly, the closer theoretical evaluation of the PBCH signal stability. Ideally, min max, R is
+characterized by the value of 0 dB.
+Conclusions
+The analytical formulas for calculation of the SAR absorbing by the human body are derived in the
+framework of the equivalent cylindrical monopole antenna model. The simple analytical formula for the
+SAR is derived that allows to simplify the procedure of comparing with the experimental data. The
+experimental setup to extract the spectral frequency radiation and getting the SAR values in the range of 4G
+operators is elaborated. It consists of the spectrum analyzer USB-SA44B supplemented by the respective
+software, notebook for analysis of signals, transmitting-receiving antenna array, and transmitting antenna,
+and signal generator SA6 is used for the measurements. The setup was calibrated using the signal generator,
+and it demonstrates the possibility to extract the spectral characteristics of radiation in the range from GPS
+to 4G operator frequencies. The perspective of approach is determination of the resonance frequencies
+supplemented the maximal values of SAR and verification the obtained values using the developed
+experimental setup.
+References
+1. N. Kuster, Q. Balzano, and J. C. Lin, Mobile Communications Safety (Telecommunications Technology &
+Applications Series). First ed. London: Springer, 1997.
+2. G. J. Hyland, “Physics and biology of mobile telephony,” Lancet. 2000 Nov 25;356(9244):1833-1836. DOI:
+10.1016/s0140-6736(00)03243-8.
+3. T. Ishihara, K. Yamazaki, A. Araki, at al, “Exposure to Radiofrequency Electromagnetic Field in the High-
+Frequency Band and Cognitive Function in Children and Adolescents: A Literature Review,” Int. J. Environ. Res.
+Public Health, 2020, vol. 17, no. 24, # 9179. doi: 10.3390/ijerph17249179.
+4. P. Liang, Z. Li, J. Li, at all, “Impacts of complex electromagnetic radiation and low-frequency noise exposure
+conditions on the cognitive function of operators,” Front. Public Health, 2023, vol. 11, # 1138118. DOI:
+10.3389/fpubh.2023.1138118.
+5. International Commission on Non-Ionizing Radiation Protection, “Guidelines for limiting exposure to time-
+varying electric, magnetic, and electromagnetic fields (up to300GHz),” Health Phys., 1998, vol. 74, pp. 494–522.
+6. Y. Zhu, F. Gao, X. Yang, et. al. The effect of microwave emission from mobile phones on neuron survival in
+rat central nervous system. Prog. Electromagn. Res., 2008, vol. 82, pp. 287–98.
+7. R. M. Hepacholi, “Low-level exposure to radiofrequency electromagnetic fields: health effects and research
+needs,” Bioelectromagnetics, 1998, vol. 19, pp. 1–19.
+8. R. Nylund, D. Leszczynski, “Proteomics analysis of human endothelial cell line EA.hy926 after exposure to
+GS M900 radiation,” Proteomics, 2004, vol. 4, no. 5, pp. 1359–1365. DOI: 10.1002/pmic.200300773.
+9. R. Sarimov, L. O. G. Malmgren, E. Markova, at all, “Nonthermal GSM microwaves affect chromatin
+conformation in human lymphocytes similar to heat shock,” IEEE Transactions on Plasma Science, 2004, vol. 32, no.
+4, pp. 1600-1608. DOI: 10.1109/TPS.2004.832613.
+10. M. Buttiglione, L. Roca, E. Montemurno, at all, “Radiofrequency radiation (900MHz) induces Egr-1 gene
+expression and affects cell-cycle control in human neuro blastoma cells,” J. Cell Physiol., 2007, vol. 213, no. 3, pp.
+759–767. DOI: 10.1002/jcp.21146.
+max,min
+max( )
+10log( )
+min( )
+PBCH
+PBCH
+P
+R
+P
+=Evaluation of the EM Field Exposure in the Range of 4G Frequencies …
+91
+11. Y. M. Moustafa, R. M. Moustafa, A. Belacy, at all, “Effects of acute exposure to the radiofrequency fields
+of cellular phones on plasmalipid peroxideandantioxidase activitiesin human erythrocytes,”J. Pharm. Biomed. Anal.,
+2001, vol. 26, no. 4, pp. 605–608. DOI: 10.1016/s0731-7085(01)00492-7.
+12. K. A Hossmann, D. M. Hermann, “Effects of Electromagnetic Radiation of Mobile Phones on the Central
+Nervous System,” Bioelectromagnetics, 2003, vol. 24, pp. 49-62. DOI: 10.1002/bem.10068.
+13. J. E. Tattersall, I. R. Scott, S. J. Wood, et al, ”Effects of low intensity radiofrequency electromagnetic fields
+on electrical activity in rat hippocampal slices,” Brain Res., 2001, vol. 904, no.1, pp. 43–53. DOI: 10.1016/s0006-
+8993(01)02434-9.
+14. R. C. Beason, P. Semm, “Responses of neurons to an amplitude modulated microwave stimulus,” Neurosci.
+Lett., 2002, vol. 333, no. 3, pp. 175–178. DOI: 10.1016/S0304-3940(02)00903-5.
+15. J. Jin, Electromagnetic analysis and design in magnetic resonance imaging”, CRC Pres, #5.3.3, pp. 226ff,
+1998.
+16. R. W. P. King and T. T. Wu, “The imperfectly conducting cylindrical transmitting antenna, ”IEEE Trans.
+Antennas Propag., vol. 14, no. 5, pp. 524–534, Sep. 1966.
+17. C. D. Taylor, W. H. Charles, and A. A. Eugene, “Resistive receiving and scattering antenna, ”IEEE Trans.
+Antennas Propag., vol. 15, no. 3, pp.371–376, May 1967.
+18. R. W. P. King and T. T. Wu, “The imperfectly conducting cylindrical transmitting antenna: Numerical
+results,” IEEE Trans. Antennas Propag., vol. AP-14, no. 5, pp. 535–542, Sep. 1966.
+19. A. Hirata et al.,“Estimation of the whole-body averaged SAR of grounded human models for plane wave
+exposure at respective resonance frequencies, ”Phys .Med. Biol., vol. 57, no. 24, p. 8427, 2012.
+20. A. Hirata, O. Fujiwara, T. Nagaoka, and S. Watanabe, “Estimation of whole-body average SAR in human
+models due to plane-wave exposure at resonance frequency, ”IEEE Trans. Electromagn. Compat., vol. 52, no. 1, pp.
+41–48, Feb. 2010.
+21. K. Yanase and A. Hirata, “Effective resistance of grounded humans for whole-body averaged SAR
+estimation at resonance frequencies,” Prog. Electromagn. Res. B, vol. 35, pp. 15–27, 2011.
+22. B. Kibret, A. K. Teshome, and D.T. H. Lai, “Cylindrical antenna theory for the analysis of whole-body
+averaged specific absorption rate,” IEEE Trans. Antennas Propag., vol. 63, no. 11, pp. 5234–5229, Nov. 2015.
+23. P. J. Dimbylow, “FDTD calculations of the whole-body average SAR in an anatomically realistic voxel
+model of the human body from 1MHz to 1GHz, ”Phys. Med. Biol., vol. 42, no. 3, pp. 479–490,1997.
+24. P.Dimbylow, “Resonance behaviour of whole-body averaged specific energy absorption rate (SAR) in the
+female voxel model, NAOMI, ”Phys. Med. Biol., vol. 50, no.17, p. 4053,2005.
+25. 5G, 4G, 3G Small Cell Tower Radiation Health Effects Science -https://ehtrust.org/5g-4g-3g-small-cell-
+tower-radiation-health-effects-science/.
+26. G Betta, D Capriglione, G Cerro, et al, “Measurements of Human Exposure to EMF from4G systems: some
+experimental issues in urban environments,” IOP Conf. Series: Materials Science and Engineering, 2022, vol. 1254, #
+012014. DOI: 10.1088/1757-899X/1254/1/012014.
+27. B. Levitt, H. Lai, A. Manville. “Effects of non-ionizing electromagnetic fields on flora and fauna, part 1.
+Rising ambient EMF levels in the environment,” Reviews on Environmental Health. Walter de Gruyter GmbH, 2021,
+vol. 37, no. 1, pp. 81–122. DOI: 10.1515/reveh-2021-0026.
+28. D. B. Deaconescu, A. M. Buda, D. Vatamanu, and S. Miclaus, “The Dynamics of the Radiated Field Near a
+Mobile Phone Connected to a 4G or 5G Network,” Engineering, Technology & Applied Science Research, Feb. 2022,
+vol. 12, no. 1, pp. 8101–8106. DOI: DOI: 10.48084/etasr.4670.
+Михайло Андрійчук1,2
+, Тарас Назаровець3
+1
+Кафедра систем автоматизованого проектування, Національний університет Львівська політехніка, вул.
+Степана Бандери 12, Львів, Україна, E-mail: mykhaylo.i.andriychuk@lpnu.ua, ORCID 0000-0001-9380-8807
+2
+Інститут прикладних проблем механіки і математики ім. Підстригача, НАНУ, вул. Наукова 3-б,
+Львів, Україна, E-mail: andr@iapmm.lviv.ua, ORCID 0000-0001-9380-8807
+3
+Кафедра систем автоматизованого проектування, Національний університет Львівська політехніка, вул.
+Степана Бандери 12, Львів, Україна, E-mail: taras.b.nazarovets@lpnu.uaMykhaylo Andriychuk, Taras Nazarovets
+92
+ОЦІНКА ОПРОМІНЕННЯ ЕМ ПОЛЯ В ДІАПАЗОНІ ЧАСТОТ 4GВ
+ЛАБОРАТОРНИХ УМОВАХ
+Отримано: вересень 20, 2023 / Переглянуто: жовтень 02, 2023 / Прийнято: жовтень 10, 2023
+© Aндрійчук M., Назаровець T., 2023
+Aнотація. Метою роботи є оцінка випромінювання електромагнітного (ЕМ) поля на
+організм людини в діапазоні роботи 4G. Аналітичний підхід полягає в застосуванні концепції
+еквівалентноїциліндричної монопольної антени, яка представляє заземлену людину. Виведено
+аналітичні формули, що дозволяють визначити напругу ЕМ поля. Експериментальна
+установка, що складається з аналізатора спектру USB-SA44B з відповідним програмним
+забезпеченням, ноутбука для аналізу сигналів, приймально-передавальної антенної решітки з
+чотирьох мікросмужкових антен, передавальної антени, що працює на частотах 0,9 ГГц, 1,8
+ГГц і 2,45 ГГц. , а для вимірювань використовується генератор сигналів SA6. Розроблена
+установка демонструє можливість вилучення спектральних характеристик випромінювання в
+діапазоні роботи 4G, які в подальшому будуть використані для порівняння з даними
+моделювання. Помічено, що фіксована сила випромінювання залежить від джерел
+випромінювання. Перспективою розробки є оцінка SAR в лабораторних умовах.
+Kлючові слова: 4G випромінювання, приймально-передавальна антена,
+спектроаналізатор, зовнішнє калібрування, електромагнітне випромінювання, SAR
+.

@@ -1,0 +1,242 @@
+4th URSI AT-RASC, Gran Canaria, 19 – 24 May 2024
+
+
+Focused Downlink Radiofrequency Electromagnetic Field Exposure at 26 GHz Using an Analytical
+                                         Model
+
+                                           Hanne Herssens*(1) , Arno Thielens(1)(2)
+    (1) Department of Information Technology, Ghent University, 9000 Ghent, Belgium, *email:hanne.herssens@ugent.be
+(2) Photonics Initiative, the Advanced Science and Research Center, the Graduate Center of the City University of New York,
+                                                 10031 New York, NY, USA
+
+
+
+                         Abstract                                 frequencies, the short penetration depth will lead to a su-
+                                                                  perficial absorption of the EMFs. Therefore, the exposure
+Wireless telecommunication requires downlink (DL) data            will be limited to superficial tissues like the skin. It is no
+transmission from the network to the user equipment (UE)          longer useful to use (a part of) a whole-body model, as was
+and vice versa. New technologies for DL transmission              done at lower frequencies [1, 2]. Additionally, these whole-
+use focusing of radiofrequency (RF) electromagnetic fields        body models will lead to a high computational cost. An
+(EMFs) at the UE. Therefore, the DL exposure focused at           often used model at this frequency is a multi-layered skin
+the UE is determined here. We consider a UE located next          model [4, 5]. The authors of [5] compare such a model with
+to the skin receiving at 26 GHz. At this frequency, the ex-       an anatomically accurate whole-body model. They found
+posure will be limited to superficial tissues such as the skin,   that at this frequency the EMF distribution inside the tis-
+which is modeled using a multi-layered model. Using this          sues differs in a non-negligible way between the two types
+model, the EMFs can be determined analytically. Focus-            of models. However, we assume that the precoding of the
+ing of the EMFs is achieved by applying maximum ratio             EMFs will make this difference in distribution less impor-
+transmission precoding. It is found that there is a minimum       tant, since the exposure in this case will be even more local-
+number of incident plane waves (> 10) needed to achieve           ized than with single plane wave exposure. Such a multi-
+an EMF hotspot at the UE. The exposure is quantified us-          layered skin model has more advantages compared to the
+ing the peak spatial absorbed power density at the surface of     whole-body models besides computational cost. The thick-
+the model. The absorbed power density depends on the UE           ness of the different layers can more easily be varied and the
+location and behaves periodically as a function of distance       far-field exposure of such a model can be calculated theo-
+between the UE and the skin if focusing is achieved.              retically [6].
+
+                                                                  In this work, the DL exposure focused at the UE, so-called
+1   Introduction
+                                                                  auto-induced DL (a-DL) exposure [7], is determined using
+                                                                  an analytical model. The UE is located next to the skin and
+The deployment of the 5th generation (5G) cellular mobile         operates at 26 GHz. The outline is as follows. Section 2
+networks changes the radiofrequency electromagnetic field         explains the analytical model and precoding that is used.
+(RF-EMF) exposure compared to the legacy technologies             Section 3 describes the obtained results. Section 4 forms a
+(2G-4G). In 5G networks, the downlink (DL) data trans-            conclusion.
+mission occurs over beams directed at the user equipment
+(UE), so-called beamforming, or by constructive interfer-
+ence using excitation of multiple channels with precoded          2     Materials and Methods
+antenna array transmissions, leading to a focusing of the
+EMFs around the UE location [1, 2]. This is a result of the       2.1    Analytical Model
+Multiple-Input-Multiple-Output (MIMO) technology that
+is used by the base stations (BS) [3]. This technology en-        Figure 1 shows the multi-layered skin model exposed to an
+ables precoding, i.e., the controlling of the amplitudes and      incident plane wave (E0+ ). The model consists of a skin
+phases of the BS antennas such that constructive interfer-        (epidermis + dermis, l1 = 1.2 mm), a fat (l2 = 4 mm), and a
+ence occurs at the intended receiver (UE). As a result of         muscle (l3 = ∞) layer representing the wrist [4]. This case
+this, the RF-EMF exposure will be focused at the UE.              could occur e.g., when wearing a smartwatch. At 26 GHz,
+                                                                  the stratum corneum has a negligible effect, therefore this
+The majority of the 5G networks that are rolled out in the        is not included in the model [5]. The dielectric properties
+EU operate in the frequency band around 3.5 GHz. Our              of the layers are taken from [8]. In the x- and y-direction
+previous work also focused on this frequency [2]. A new           all layers have infinite dimensions.
+frequency band of emerging 5G networks is a frequency
+band centered around 26 GHz (24-28 GHz). At these higher          The electric field resulting from an obliquely incident plane
+                 x                                                malization constant, wl (d) the precoding weight, El (r) the
+          E +0           l1         l2           ∞                                                                 ∗ (0, 0, −d)
+                                                                  electric field obtained with plane wave l, and Ei,l
+   H +0          k+ 0
+                                                                  the complex conjugate of the ith-component of the electric
+           θ0                                                     field at UE at z = −d obtained with plane wave l. The best
+                                                                  component of the electric field, i.e., Ei in (3), to use for
+      n0                n1          n2           n3               the precoding depends on the assumed polarization of the
+                 y                                                antenna in the UE. In this work, we have chosen to focus
+                                                        z
+      air               skin        fat        muscle             to an x-polarized UE. However, any random polarization
+                                                                  could be studied in our approach. Note that, if the incident
+Figure 1. Multi-layered skin model consisting of a skin, fat      plane waves are TE-polarized, Ex = Ez = 0 and Ey ̸= 0. If
+and muscle layer exposed to an incident plane wave (E0+ ).        the incident plane waves are TM-polarized, Ey = 0 and, Ex
+                                                                  and/or Ez ̸= 0. An incident plane wave with a random po-
+                                                                  larization ψ, see (1), could thus induce any component Ex ,
+wave (E0+ ) under incidence angle θ0 [−π/2, π/2] is calcu-        Ey , or Ez .
+lated [6]. Multiple reflections will occur at the tissue inter-
+faces. The total electric field in each layer will thus be the    At 26 GHz, the peak spatial absorbed power density (psSab )
+sum of the incident and reflected fields in that layer. The       averaged over 4 cm2 is used to quantify the exposure [10].
+muscle layer is assumed to be infinitely long such that there     At this frequency, the ICNIRP basic restriction is 20 W/m2 .
+is no reflected wave in this layer. Using this and the bound-     The absorbed power density is determined by:
+ary conditions, the total electric field can be calculated. Two
+                                                                                           1
+                                                                                                 Z
+polarizations of the incident field are considered in the cal-                         Sab =    S · n dA                      (5)
+culations, i.e., TE (electric field perpendicular to xz-plane)                             A A
+and TM (electric field parallel to xz-plane). The electric                                Re(E × H∗ )
+field for any polarization angle ψ can then be obtained by                             S=                                     (6)
+                                                                                              2
+                  E = sin(ψ)ET E + cos(ψ)ET M .             (1)   with A the averaging area on the body surface (z = 0 cm)
+                                                                  and n the unit vector normal to the averaging area. In this
+The same can be done for the magnetic field. The solutions        work, the EMFs will be invariant along the y-direction (Fig-
+of the electric and magnetic fields for any incidence angle       ure 1), therefore the power density S will be averaged along
+θ0 and any polarization angle ψ can then be used to deter-        a line of 2 cm for z = 0 cm. The studied exposure situa-
+mine the focused exposure discussed in the next section.          tion consists of an UE located at a distance d from the skin.
+                                                                  There are N incident plane waves with each a random inci-
+2.2    Focused Exposure                                           dence angle θ0 and random polarization ψ.
+
+We assume that the base station is found in the far-field
+                                                                  3     Results
+of the user, i.e., the incoming EMFs can be modelled as
+plane waves obtained in the previous section with an inci-
+dent electric field strength E0+ = 1 V/m. Additionally, it is     3.1    Focused Power Density
+assumed that the plane waves can be incident from any di-
+rection, i.e., any θ0 in Figure 1, and that the plane waves are   Figure 2 shows the power density flux focused at the UE
+randomly polarized. This study is limited to variations of        (red circle) which is situated at a distance d = 5 mm from
+the elevation angle and the azimuth angle is 0 such that the      the phantom for a different number of incident plane waves
+model is invariant along the y-direction. The focused expo-       N. Each plane wave has a random incidence angle θ0 and
+sure is obtained by ensuring that the incident plane waves        is randomly polarized. The maximum |S| is 7 dB, 13 dB
+will interfere constructively at the UE. A virtual UE is con-     and 15 dB higher than what is found for a single plane
+sidered at different distances d from the skin (x = 0, z = −d     wave with θ0 = 0, ψ = 0 (max(|S|) = 0.73 mW/m2 ) with
+in Figure 1). Maximum ratio transmission precoding is             the same incident power density for N = 10, N = 40 and
+used to focus the electric field to the location of the UE.       N = 70, respectively. For each N, the maximum power den-
+This is done by controlling the phase and the amplitude of        sity is not found at the UE, but close to it, i.e., at x = −2 mm
+the individual plane waves [9]:                                   and z = −9 mm, x = 0 mm and z = −3 mm, and x = 0 mm
+                                                                  and z = −3 mm for N = 10, 40, and 70, respectively. Note
+                                     N−1                          that for each configuration the precoding weights are nor-
+                 E prec (d, r) = ∑ α(d)wl (d)El (r)         (2)   malized according to (4) such that each configuration has
+                                         l=0
+                           ∗                                      the same incident power density. For N = 10, the max-
+                 wl (d) = Ei,l (0, 0, −d)                   (3)   imum |S| (3.6 mW/m2 ) is much lower than in the other
+                          N−1                                     cases, i.e., 15.3 mW/m2 and 24.1 mW/m2 for N = 40 and
+                 α 2 (d) ∑ |wl (d)|2 = 1                    (4)   70, respectively. For N > 10, the precoding leads to a highly
+                              l=0
+                                                                  focused power density in the x-direction near the UE. The
+with E prec (d, r) the precoded electric field at UE at z = −d,   power density is less focused along the z-direction, since
+N the total number of incident plane waves, α(d) a nor-           the incidence angles of the plane waves are limited to θ0
+[−π/2, π/2]. A higher N leads to a better focusing of the        almost no effect compared to N = 40 and N = 70. This is
+EMFs. The focusing effect is quantified by the full width at     also an indication that no good focusing is achieved using
+half maximum (FWHM) along the x-direction. For N = 10,           only 10 plane waves. The psSab behaves periodically as
+the FWHM=∞, i.e., no hotspot of RF-EMF power density is          a function of distance. The peaks are found at distances
+formed. For N = 40, a hotspot is formed near the UE with         which are found at approximately half a wavelength apart
+FWHM=6 mm=0.52λ . Increasing N further to 70 leads               (λ /2 = 5.8 mm). This also illustrates the focusing, since if a
+to better focusing with FWHM=5 mm=0.43λ and a higher             maximum power density is found near the focus point, local
+power density at the UE, i.e., 21.5 mW/m2 , compared to          maxima will be found at distances nλ /2 from this point.
+13.7 mW/m2 for N = 40. Future work consists of further
+quantifying the focus effect in terms of N.                      4   Conclusion
+
+3.2    Exposure Assessment                                       The a-DL exposure at 26 GHz focused at the UE located
+                                                                 next to the skin is determined. The focusing of the EMFs
+The white line at z = 0 in Figure 2 shows the averaging          using MRT precoding for a different number of incident
+area for which the psSab is found. For the three cases, this     plane waves is investigated. It is found that using only 10
+area is centered along x = 0, i.e., along the same line as the   plane waves does not lead to a good focusing of the EMFs,
+focus point. This is not always the case. Figure 3 shows         i.e., the FWHM=∞. The peak spatial absorbed power was
+an example of this when d = 10 mm and N = 70. Figures 2          determined as a function of the distance between the focus
+and 3 also show that the EMFs are mostly situated at the         point and the skin. It was found that the psSab behaves peri-
+surface of the phantom (z = 0) and rapidly decrease for z >      odically as a function of distance if enough plane waves are
+0 as expected at 26 GHz, since the skin depth of human skin      present to achieve a good focusing. Future work consists of
+at this frequency is only 1 mm. The highest exposure will        normalizing the exposure to reference levels such that it can
+therefore be found at the surface.                               be compared with international guidelines. The thickness
+                                                                 of the layers will also be varied, since a different thickness
+The psSab is calculated for different distances of the fo-       can result in a matched layer leading to a higher transmis-
+cus point d for 100 samples when taking N random plane           sion of the EMFs. In this work random incidence of the
+waves, i.e., 100 samples of N random values of θ0 and ψ          plane waves is assumed. Channel measurements could be
+with θ0 and ψ uniformly distributed between −π/2 and             used as input to achieve a more realistic exposure. Future
+π/2, and 0 and 2π, respectively. The sample size is vali-        work also consists of extending this work to include the az-
+dated by repeating the procedure multiple times. Figure 4        imuthal angle and other UE polarizations.
+shows the cumulative distribution function (cdf) of psSab
+for a different number of incident plane waves N. For            5   Acknowledgements
+d = 30 mm, the median values are p50 = 0.77 mW/m2 and
+2.44 mW/m2 using 10 and 70 plane waves, respectively.            This research was funded by the ETAIN project. The
+For d = 5 mm, the median values are p50 = 0.97 mW/m2             ETAIN project is funded by the European Union’s Hori-
+and 5.15 mW/m2 using 10 and 70 plane waves, respec-              zon Europe research and innovation funding program under
+tively. Figure 4 also shows the case for a single incident       grant agreement No. 101057216.
+plane wave (N = 1). A lower exposure is found (p50 =
+0.29 mW/m2 ), since no focusing can occur. A higher num-
+ber of plane waves leads to a higher exposure for both lo-       References
+cations of focus points. This is also in line with Figures 2
+and 3 where higher fields were found with more incident           [1] S. Shikhantsov et al., “Hybrid Ray-Tracing/FDTD
+plane waves leading to a higher power density along the               Method for Human Exposure Evaluation of a Massive
+surface of the skin. For N = 70, the psSab increases for              MIMO Technology in an Industrial Indoor Environ-
+decreasing distance of the focus point to the skin. This is           ment,” IEEE Access, vol. 7, pp. 21 020–21 031, 2019.
+expected since the power density will be concentrated at
+                                                                  [2] H. Herssens and A. Thielens, “Auto-Induced, Ra-
+the focus point. Therefore a closer focus point will lead
+                                                                      diofrequency, Downlink Exposure Focused at the Hu-
+to higher fields at the surface. Using 10 plane waves, the
+                                                                      man Ear,” in 2023 53rd EuMC, 2023, pp. 444–447.
+distance of the focus point does not affect the psSab . Only
+using 10 plane waves does not lead to a focusing of EMFs.         [3] T. L. Marzetta, “Noncooperative Cellular Wireless
+This was also seen in Figure 2a.                                      with Unlimited Numbers of Base Station Antennas,”
+                                                                      IEEE Trans. on Wireless Commun., vol. 9, no. 11, pp.
+Figure 5 plots the psSab as a function of distance between            3590–3600, 2010.
+the focus point and the phantom d for a different number
+of plane waves. The same configurations of plane waves            [4] K. Sasaki, M. Mizuno, K. Wake, and S. Watanabe,
+as in Figure 2 are used. In general, the psSab decreases for          “Monte Carlo simulations of skin exposure to elec-
+increasing distance using N = 40 and N = 70. This behavior            tromagnetic field from 10 GHz to 1 THz,” Physics in
+is not seen with N = 10. The distance of the focus point has          Medicine & Biology, vol. 62, no. 17, p. 6993, 2017.
+                            (a)                                                      (b)                                                                    (c)
+
+Figure 2. The power density focused at the UE (red circle, d = 5 mm) with (a) N = 10. (b) N = 40. (c) N = 70. The precoding
+weights are normalized according to (4). The white line indicates the averaging area for which the psSab is found at the surface.
+
+
+
+
+                                                                                                                                                                            N = 10
+                                                                                                                                                                             N = 40
+
+                                                                                               psSab  mW/m2 
+                                                                                                                   
+                                                                                                                                                                             N = 70
+
+                                                                                                                   
+
+                                                                                                                   
+                                                                                                                                                                            
+                                                                                                                              ' L V W D Q F H  I R F X V  S R L Q W   P P 
+
+                                                                                           Figure 5. psSab as a function of distance of the focus point
+                                                                                           for a different number of plane waves sources N. The pre-
+Figure 3. The power density focused at the UE (red cir-                                    coding weights are normalized according to (4).
+cle, d = 10 mm) with N = 70. The precoding weights are
+normalized according to (4). The white line indicates the
+averaging area for which the psSab is found at the surface.                                 [5] M. Colella et al., “Advantages and Disadvantages
+                                                                                                of Computational Dosimetry Strategies in the Low
+                                                                                                mmW Range: Comparison Between Multilayer Slab
+                                                                                                and Anthropomorphic Models,” IEEE Trans. on Mi-
+                                                                                                crow. Theory and Tech., vol. 71, no. 10, pp. 4533–
+                                                                                                4545, 2023.
+                                                                                        [6] S. J. Orfanidis, “Electromagnetic waves and anten-
+                                                                                                nas,” 2002.
+                
+                                                                                            [7] M. Velghe et al., “Protocol for personal RF-EMF
+    F G I                                    1     
+                                                 G        P P   1                    exposure measurement studies in 5th generation
+                                                 G        P P   1                    telecommunication networks,” Environmental Health,
+                                             G       P P   1                      vol. 20, no. 1, pp. 1–10, 2021.
+                                                 G       P P   1      
+                                                                                        [8] P. Hasgall et al., “IT’IS Database for thermal and elec-
+                                                                                         tromagnetic parameters of biological tissues, Version
+                                  psSab  mW/m2                                               4.0,” IT’IS, 2018.
+                                                                                            [9] S. Saunders and A. Aragón-Zavala, Antennas and
+                                                                                                Propagation for Wireless Communication Systems.
+Figure 4. Cumulative distribution function (cdf) of psSab
+                                                                                                Wiley, 2007.
+for a different number of plane waves N for different dis-
+tances of the focus point d. The precoding weights are nor-                                [10] International Commission on Non-Ionizing Radiation
+malized according to (4).                                                                       Protection, “Guidelines for limiting exposure to elec-
+                                                                                                tromagnetic fields (100 kHz to 300 GHz),” Health
+                                                                                                Phys., vol. 118, no. 5, pp. 483–524, 2020.
+

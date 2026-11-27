@@ -1,0 +1,22 @@
+\section{Cómo leer este documento}
+
+\begin{itemize}
+  \item \textbf{Anclas.} La notación \S$n$ remite a una sección de la fuente y \texttt{L$n$} a una línea del snapshot
+        \src{} (478 líneas, SHA-256 \texttt{c12b0231\ldots056093b3}). Cuando aparece \S$n$, \lin{a}--\lin{b}, las dos
+        referencias apuntan al mismo pasaje.
+  \item \textbf{Literales.} Todo lo que el flujo debe producir o comparar exactamente --- estados
+        (\id{PROTOCOL_MET}), etiquetas (\id{Adequate}), campos (\id{per_query_stop}), marcadores
+        (\marker{no included evidence (bounded search)}) y las dos líneas de alcance en inglés --- se muestra en
+        tipografía de código y sin traducir.
+  \item \textbf{Figuras.} Cada figura declara en su pie el pasaje que representa. Las figuras son ayudas de lectura:
+        no agregan requisitos ni sustituyen el texto de la fuente.
+  \item \textbf{«No especificado».} Cuando la fuente no fija un detalle operativo, este documento lo dice así en lugar
+        de inventar una regla (Apéndice~\ref{ap:limites}).
+  \item \textbf{Alcance temporal.} El documento no fija fechas de ejecución ni plazos. La ventana de publicación por
+        defecto es la de la fuente, 2022--2026 inclusive, con cobertura parcial del año en curso (\S2, \lin{44}).
+\end{itemize}
+
+El orden de lectura recomendado es el del flujo: propósito (\S\ref{sec:proposito}), parámetros (\S\ref{sec:entradas}),
+fase 0 (\S\ref{sec:fase0}), fase 1 (\S\ref{sec:fase1}), fase 2 (\S\ref{sec:fase2}), fase 3 (\S\ref{sec:fase3}),
+salida (\S\ref{sec:salida}) y garantías de ejecución (\S\ref{sec:garantias}). El ejemplo de la fuente
+(\S\ref{sec:ejemplo}) es útil para ver las reglas aplicadas a un caso concreto sin confundirlo con una corrida real.

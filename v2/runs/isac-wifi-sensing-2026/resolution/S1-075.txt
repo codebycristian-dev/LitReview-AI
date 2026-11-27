@@ -1,0 +1,12 @@
+resolution attempt record for S1-075 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=IEEE Xplore year=not reported identifier=none on record
+record title: Deep Learning-Enabled Angle Estimation in Bistatic ISAC Systems
+route 1: Crossref bibliographic title search -> ok
+route 2: OpenAlex works/doi:10.1109/gcwkshps58843.2023.10464930 -> abstract present
+title-search identification accepted: 10.1109/gcwkshps58843.2023.10464930
+resolved metadata: year=2023 venue=2023 IEEE Globecom Workshops (GC Wkshps) doi=10.1109/gcwkshps58843.2023.10464930 type=proceedings-article
+abstract (retrieved):
+Integrated sensing and communication (ISAC) is becoming a vital technology for future wireless systems and is particularly relevant for many applications requiring both high-performance sensing and wireless communications. Our work presents a novel algorithm based on deep learning for estimating angles of arrival and angles of departure in bistatic ISAC systems, exploiting orthogonal frequency division multiplexing signals initially designed for communication purposes. Our proposed method incorporates a complex-valued neural network that takes advantage of the estimated channel matrix, along with a preprocessing step for coarse timing estimation. Comparative analysis with an adapted version of the multiple signal classification method demonstrates the effectiveness of our approach, showcasing remarkable performance in terms of mean squared error while requiring lower computational complexity.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,29 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	Multi-person localization via RF body reflections	W1666724740	yes	stage1_excluded	window	backward
+2005	The Horus WLAN location determination system	10.1145/1067170.1067193	yes	stage1_excluded	window	backward
+2015	A Time-Reversal Paradigm for Indoor Positioning System	10.1109/tvt.2015.2397437	yes	stage1_excluded	window	backward
+2015	WiFi-based indoor positioning	10.1109/mcom.2015.7060497	yes	stage1_excluded	window	backward
+2013	From RSSI to CSI: Indoor localization via channel response	10.1145/2543581.2543592	no	duplicate_hit	dup_of=S2-104	backward
+2007	Challenges: device-free passive localization for wireless environments	10.1145/1287853.1287880	yes	stage1_excluded	window	backward
+2016	CSI-Based Fingerprinting for Indoor Localization: A Deep Learning Approach	10.1109/tvt.2016.2545523	no	duplicate_hit	dup_of=S1-198	backward
+2016	Achieving Centimeter Accuracy Indoor Localization on WiFi Platforms: An Multi-Antenna Approach	10.1109/jiot.2016.2628713	yes	stage1_excluded	window	backward
+2016	Achieving Centimeter Accuracy Indoor Localization on WiFi Platforms: A Frequency Hopping Approach	10.1109/jiot.2016.2628701	yes	stage1_excluded	window	backward
+2016	Recent Advances in Indoor Localization: A Survey on Theoretical Approaches and Applications	10.1109/comst.2016.2632427	yes	stage1_excluded	window	backward
+2017	Passive Indoor Localization Based on CSI and Naive Bayes Classification	10.1109/tsmc.2017.2679725	yes	stage1_excluded	window	backward
+2018	Smart Home Based on WiFi Sensing: A Survey	10.1109/access.2018.2812887	yes	stage1_excluded	window	backward
+2018	Accurate Location Tracking From CSI-Based Passive Device-Free Probabilistic Fingerprinting	10.1109/tvt.2018.2810307	yes	stage1_excluded	window	backward
+2019	Recurrent Neural Networks for Accurate RSSI Indoor Localization	10.1109/jiot.2019.2940368	yes	stage1_excluded	window	backward
+2019	A novel CSI-based fingerprinting for localization with a single AP	10.1186/s13638-019-1371-y	yes	stage1_excluded	window	backward
+2019	A Survey of Indoor Localization Systems and Technologies	10.1109/comst.2019.2911558	yes	stage1_excluded	window	backward
+2018	Wi-Fi CSI-Based Behavior Recognition: From Signals and Actions to Activities	10.1109/mcom.2018.1700144	yes	stage1_excluded	window	backward
+2019	Wi‐Fi sensing: applications and challenges	10.1049/joe.2019.0790	no	duplicate_hit	dup_of=S2-088	backward
+2019	Survey on CSI-based Indoor Positioning Systems and Recent Advances	10.1109/ipin.2019.8911774	yes	stage1_excluded	window	backward
+2020	An evaluation method of channel state information fingerprinting for single gateway indoor localization	10.1016/j.jnca.2020.102591	yes	stage1_excluded	window	backward
+2020	Survey of CSI fingerprinting‐based indoor positioning and mobility tracking systems	10.1049/iet-spr.2020.0028	yes	stage1_excluded	window	backward
+2020	Channel State Information Based Indoor Localization Error Bound Leveraging Pedestrian Random Motion	10.1109/access.2020.3017730	yes	stage1_excluded	window	backward
+2020	Review of Indoor Positioning: Radio Wave Technology	10.3390/app11010279	yes	stage1_excluded	window	backward
+2024	A comprehensive algorithm for vertical positioning in multi-building environments as an advancement in indoor floor-level detection	10.1038/s41598-024-64824-9	yes	stage1_excluded	not_question	forward
+2025	Passive Channel Charting: Locating Passive Targets using a UWB Mesh	10.1109/ipin66788.2025.11213350	yes	stage1_excluded	not_question	forward
+2024	Application of Photovoltaic Panels as Producers of Electrical Energy With IoT Technology Based on Programmable Logic Controller	10.26418/elkha.v16i1.76663	yes	stage1_excluded	not_question	forward
+2024	Design of Level Sensor Prototype for Fuel Tank in Base Transceiver Station Facilities	10.26418/elkha.v16i2.78357	yes	stage1_excluded	not_question	forward
+2026	Використання технології Wi-Fi 6 у системах Інтернету речей для підвищення продуктивності та енергоефективності пристроїв	W7215573808	yes	stage1_excluded	language	forward

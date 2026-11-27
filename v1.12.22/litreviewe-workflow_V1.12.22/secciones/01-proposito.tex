@@ -1,0 +1,110 @@
+\section{Propósito: qué produce este flujo y qué no}\label{sec:proposito}
+
+La especificación de origen describe una habilidad que produce una \textbf{revisión bibliográfica asistida por búsqueda},
+construida mediante un proceso de búsqueda y cribado gobernado por un protocolo aprobado. La cobertura de esa revisión
+está acotada por las fuentes, las consultas, el punto de parada y la fecha de búsqueda realmente usados; por eso el
+resultado \emph{nunca} se presenta como exhaustivo (\S1, \lin{23}). El rastro completo por registro (consultas, hits,
+decisiones) queda como material de trabajo, pero el informe lleva una procedencia compacta y exacta de las consultas
+ejecutadas y una contabilidad agregada de disposiciones suficiente para reproducir la estrategia de búsqueda observable.
+Eso no equivale a garantizar que la recuperación se repita igual en bases de datos que cambian (\lin{23}).
+
+Por método, la revisión es una búsqueda sistemática con síntesis cartográfica: se parece a una revisión de alcance o a un
+mapa de evidencia. No puntúa formalmente el riesgo de sesgo, no agrupa tamaños de efecto y no hace cribado dual
+independiente; tampoco puede describirse como si lo hiciera. La apreciación derivada de DELTA (\S5.1.1) describe
+adecuación metodológica y no es un instrumento validado de riesgo de sesgo (\lin{25}).
+
+El flujo separa desde el inicio dos capas que no deben confundirse:
+
+\begin{itemize}
+  \item \textbf{Estado de trabajo} (\S3.1): registro estructurado de protocolo aprobado, cobertura, consultas, registros,
+        disposiciones, no resueltos, exclusiones, retracciones, registros DELTA, ubicaciones en el árbol, claves BibTeX y
+        resultados de compuerta. No es un entregable.
+  \item \textbf{Informe} (\S7): un único archivo \id{InputGatedEvidence.md} con protocolo, árbol taxonómico, narrativa,
+        worklist de búsqueda siguiente, tabla de papers y BibTeX.
+\end{itemize}
+
+\subsection{Requisitos de ejecución}
+
+La metadata de la fuente distingue lo obligatorio de lo opcional (\lin{16}--\lin{19}). Son
+\textbf{obligatorios} la búsqueda web y la extracción de páginas. Son \textbf{opcionales}: las API académicas
+(arXiv, Crossref, Semantic Scholar, OpenAlex), la ejecución de código para deduplicar y generar BibTeX, y un archivo
+de trabajo escribible para el estado (\S3.1). El validador \texttt{r44\_validator.py}, el motor v0.6 con SI-01 y la
+evaluación semántica también son soporte opcional, no requisitos (\lin{17}--\lin{18}).
+
+Cuando las herramientas pueden escribir un archivo, el estado vive en un archivo (\id{state: file}); si no, vive en
+la conversación (\id{state: context}) y la corrida no puede reanudarse (\lin{91}, \lin{115}). El entregable sigue
+siendo un único archivo, \id{InputGatedEvidence.md} (\lin{19}).
+
+\subsection{Invariantes que valen en toda fase}
+
+Los seis invariantes se enuncian una vez en la fuente y rigen las cuatro fases (\lin{27}--\lin{34}).
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}P{0.115\linewidth}P{0.71\linewidth}P{0.10\linewidth}@{}}
+\toprule
+Invariante & Contenido en español & Ancla\\
+\midrule
+\textbf{I1} & \emph{Alcance congelado.} Nunca se infiere, amplía ni estrecha la pregunta, el alcance, las reglas de
+elegibilidad ni la ventana de publicación; todo cambio exige aprobación del usuario (\S4.5). & \lin{29}\\
+\textbf{I2} & \emph{Incierto no es excluido.} Con evidencia insuficiente el registro es \id{uncertain}; se busca más
+texto o metadatos; si sigue sin resolverse no cuenta como incluido y permanece registrado como no resuelto. & \lin{30}\\
+\textbf{I3} & \emph{Elegibilidad no es apreciación.} La elegibilidad se decide antes de la apreciación metodológica y
+nunca por conteo de citas, prestigio de sede, puntaje de relevancia ni acuerdo con una conclusión. La retracción y el
+tope de \id{max_papers} son reglas separadas. & \lin{31}\\
+\textbf{I4} & \emph{Campos separados.} Tipo de publicación y estado de revisión por pares se registran como campos
+distintos. & \lin{32}\\
+\textbf{I5} & \emph{Las afirmaciones coinciden con la evidencia.} Toda afirmación sustantiva sobre la ventana cita un
+paper incluido; nada se infiere más allá de lo inspeccionado; cada paper lleva estado de acceso
+\id{FULL_TEXT}, \id{ABSTRACT_ONLY} o \id{METADATA_ONLY}; lo que el acceso no permite leer se registra como
+\id{Not accessed}. Anclas, adyacentes y grises se etiquetan siempre como tales y nunca sostienen afirmaciones sobre la
+ventana. & \lin{33}\\
+\textbf{I6} & \emph{Proceso honesto.} Nunca se insinúa cobertura de bases, cribado independiente ni resultados que no
+ocurrieron; el estado de completitud, sus obligaciones y los límites registrados declaran cómo se reunió la evidencia. & \lin{34}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Panorama del flujo}
+
+La Figura~\ref{fig:panorama} muestra el recorrido completo: cuatro fases, seis compuertas y un único entregable. El
+rasgo estructural que hay que retener es que \textbf{la búsqueda y el cribado están acoplados}: el rendimiento de una
+consulta se define por el resultado del cribado de etapa 1, de modo que ninguna de las dos actividades puede evaluarse
+por separado (\S4.2, \lin{155}; \S4.4).
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig01-panorama}
+\caption{Panorama del flujo. Las compuertas G0--G5 no son pasos de producción sino verificaciones sobre el estado
+registrado; el cambio de protocolo vuelve a G0 solo con aprobación (\S4.5). Un estado final \id{PROTOCOL_PARTIAL}
+sigue siendo entregable.}
+\label{fig:panorama}
+\end{figure}
+
+\subsection{Alcance de esta derivación}
+
+\begin{itemize}
+  \item Este documento \textbf{explica} el flujo; no lo ejecuta. No existe aquí un protocolo aprobado, ni consultas
+        ejecutadas, ni estudios cribados, ni resultados científicos.
+  \item Los archivos \texttt{.tex} y \texttt{.pdf} son material explicativo. El entregable del flujo, cuando se ejecuta
+        realmente, es un único \id{InputGatedEvidence.md} (\S7, \lin{373}--\lin{396}).
+  \item El texto está en español; los identificadores, estados, etiquetas y cadenas literales de la especificación se
+        conservan en su forma original para que sean verificables contra la fuente.
+  \item Cada capítulo cierra con una tabla de trazabilidad; el Apéndice~\ref{ap:matriz} da la matriz completa de
+        secciones y líneas, y el Apéndice~\ref{ap:checklist} reproduce las 28 verificaciones finales.
+\end{itemize}
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+la revisión se presenta como búsqueda sistemática con síntesis cartográfica, sin riesgo de sesgo formal, sin agrupación
+de efectos y sin cribado dual independiente & \S1, \lin{25} & ---\\
+la cobertura está acotada por fuentes, consultas, parada y fecha; nunca se declara exhaustiva & \S1, \lin{23} & Fig.~\ref{fig:panorama}\\
+el rastro por registro es material de trabajo; el informe lleva procedencia compacta y contabilidad agregada & \S1, \lin{23}; \S7, \lin{380} & ---\\
+los seis invariantes I1--I6 rigen todas las fases & \S1, \lin{27}--\lin{34} & ---\\
+el entregable es un único archivo \id{InputGatedEvidence.md} & \S7, \lin{373} & Fig.~\ref{fig:panorama}\\
+estado de trabajo separado del informe, y no entregable & \S3.1, \lin{89} & ---\\
+\\\bottomrule\end{longtable}}

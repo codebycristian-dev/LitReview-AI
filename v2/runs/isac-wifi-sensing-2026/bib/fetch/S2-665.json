@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-665",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1007/978-981-96-8728-2_2?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:51Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1007/978-981-96-8728-2_2",
+  "title": "CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network"
+ },
+ "extracted": {
+  "authors": [
+   "Zheng, Junru",
+   "Liang, Sihan",
+   "Li, Wenlin",
+   "Sun, Gaofei",
+   "Xian, Xiaobing"
+  ],
+  "title": "CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network",
+  "year": "2025",
+  "venue": "Lecture notes in computer science",
+  "volume": "",
+  "issue": "",
+  "pages": "13-24",
+  "doi": "10.1007/978-981-96-8728-2_2",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4411522957",
+   "doi": "https://doi.org/10.1007/978-981-96-8728-2_2",
+   "title": "CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network",
+   "display_name": "CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "13",
+    "last_page": "24"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Junru Zheng"
+     },
+     "raw_author_name": "Junru Zheng"
+    },
+    {
+     "author": {
+      "display_name": "Sihan Liang"
+     },
+     "raw_author_name": "Sihan Liang"
+    },
+    {
+     "author": {
+      "display_name": "Wenlin Li"
+     },
+     "raw_author_name": "Wenlin Li"
+    },
+    {
+     "author": {
+      "display_name": "Gaofei Sun"
+     },
+     "raw_author_name": "Gaofei Sun"
+    },
+    {
+     "author": {
+      "display_name": "Xiaobing Xian"
+     },
+     "raw_author_name": "Xiaobing Xian"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Lecture notes in computer science",
+     "id": "https://openalex.org/S106296714"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4411522957",
+    "doi": "https://doi.org/10.1007/978-981-96-8728-2_2"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4411522957",
+  "doi": "https://doi.org/10.1007/978-981-96-8728-2_2",
+  "title": "CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network",
+  "display_name": "CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "13",
+   "last_page": "24"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Junru Zheng"
+    },
+    "raw_author_name": "Junru Zheng"
+   },
+   {
+    "author": {
+     "display_name": "Sihan Liang"
+    },
+    "raw_author_name": "Sihan Liang"
+   },
+   {
+    "author": {
+     "display_name": "Wenlin Li"
+    },
+    "raw_author_name": "Wenlin Li"
+   },
+   {
+    "author": {
+     "display_name": "Gaofei Sun"
+    },
+    "raw_author_name": "Gaofei Sun"
+   },
+   {
+    "author": {
+     "display_name": "Xiaobing Xian"
+    },
+    "raw_author_name": "Xiaobing Xian"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Lecture notes in computer science",
+    "id": "https://openalex.org/S106296714"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411522957",
+   "doi": "https://doi.org/10.1007/978-981-96-8728-2_2"
+  }
+ }
+}

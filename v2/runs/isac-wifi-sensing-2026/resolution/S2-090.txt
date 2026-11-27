@@ -1,0 +1,9 @@
+resolution attempt record for S2-090 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Wiley/IET year=not reported identifier=none on record
+record title: Indoor passive localisation based on reliable CSI extraction
+route 1: Crossref bibliographic title search -> ok
+resolved metadata: year=2019 venue=IET Communications doi=10.1049/iet-com.2018.5037 type=journal-article
+abstract (retrieved):
+In indoor environment, passive human detection and localisation are important enabling technologies for elder healthcare, emergence rescue and target tracking applications. Recently, the fine‐grained channel state information (CSI) of Wi‐Fi was adopted for indoor localisation due to the low‐cost Wi‐Fi network interface card and available firmware modifications for CSI extraction. However, due to multipath fading and spatial‐temporal dynamics of wireless channel, stable CSI extraction is a challenging task to achieve reliable CSI fingerprint matching. In this study, the sensitivity of CSI is first analysed and stable CSI fingerprints can be obtained by reducing the variance from interference and white noise. The stable CSI fingerprints are then classified by quadratic discriminant analysis to achieve location matching. Extensive experiments have been conducted to justify the system performance. The results reveal that the proposed indoor passive localisation system outperforms passive CSI‐MIMO system in terms of performance.
+decision: disposition=stage1_excluded clause=window access_status=METADATA_ONLY
+decision basis: resolved publication year 2019/2018, outside the frozen 2022-2026 window

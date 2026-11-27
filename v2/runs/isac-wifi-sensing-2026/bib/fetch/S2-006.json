@@ -1,0 +1,207 @@
+{
+ "study_id": "S2-006",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2506.16957?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:08Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.48550/arxiv.2506.16957",
+  "title": "Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point"
+ },
+ "extracted": {
+  "authors": [
+   "Zisheng, Wang,",
+   "Feng, Li,",
+   "Hangbin, Zhao,",
+   "Zihuan, Mao,",
+   "Yaodong, Zhang,",
+   "Qisheng, Huang,",
+   "Bo, Cao,",
+   "Mingming, Cao,",
+   "Baolin, He,",
+   "Qilin, Hou,"
+  ],
+  "title": "Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point",
+  "year": "2025",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2506.16957",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4417539472",
+   "doi": "https://doi.org/10.48550/arxiv.2506.16957",
+   "title": "Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point",
+   "display_name": "Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point",
+   "publication_year": 2025,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Wang, Zisheng"
+     },
+     "raw_author_name": "Wang, Zisheng"
+    },
+    {
+     "author": {
+      "display_name": "Li, Feng"
+     },
+     "raw_author_name": "Li, Feng"
+    },
+    {
+     "author": {
+      "display_name": "Zhao, Hangbin"
+     },
+     "raw_author_name": "Zhao, Hangbin"
+    },
+    {
+     "author": {
+      "display_name": "Mao, Zihuan"
+     },
+     "raw_author_name": "Mao, Zihuan"
+    },
+    {
+     "author": {
+      "display_name": "Zhang, Yaodong"
+     },
+     "raw_author_name": "Zhang, Yaodong"
+    },
+    {
+     "author": {
+      "display_name": "Huang, Qisheng"
+     },
+     "raw_author_name": "Huang, Qisheng"
+    },
+    {
+     "author": {
+      "display_name": "Cao, Bo"
+     },
+     "raw_author_name": "Cao, Bo"
+    },
+    {
+     "author": {
+      "display_name": "Cao, Mingming"
+     },
+     "raw_author_name": "Cao, Mingming"
+    },
+    {
+     "author": {
+      "display_name": "He, Baolin"
+     },
+     "raw_author_name": "He, Baolin"
+    },
+    {
+     "author": {
+      "display_name": "Hou, Qilin"
+     },
+     "raw_author_name": "Hou, Qilin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4417539472",
+    "doi": "https://doi.org/10.48550/arxiv.2506.16957"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4417539472",
+  "doi": "https://doi.org/10.48550/arxiv.2506.16957",
+  "title": "Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point",
+  "display_name": "Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point",
+  "publication_year": 2025,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Wang, Zisheng"
+    },
+    "raw_author_name": "Wang, Zisheng"
+   },
+   {
+    "author": {
+     "display_name": "Li, Feng"
+    },
+    "raw_author_name": "Li, Feng"
+   },
+   {
+    "author": {
+     "display_name": "Zhao, Hangbin"
+    },
+    "raw_author_name": "Zhao, Hangbin"
+   },
+   {
+    "author": {
+     "display_name": "Mao, Zihuan"
+    },
+    "raw_author_name": "Mao, Zihuan"
+   },
+   {
+    "author": {
+     "display_name": "Zhang, Yaodong"
+    },
+    "raw_author_name": "Zhang, Yaodong"
+   },
+   {
+    "author": {
+     "display_name": "Huang, Qisheng"
+    },
+    "raw_author_name": "Huang, Qisheng"
+   },
+   {
+    "author": {
+     "display_name": "Cao, Bo"
+    },
+    "raw_author_name": "Cao, Bo"
+   },
+   {
+    "author": {
+     "display_name": "Cao, Mingming"
+    },
+    "raw_author_name": "Cao, Mingming"
+   },
+   {
+    "author": {
+     "display_name": "He, Baolin"
+    },
+    "raw_author_name": "He, Baolin"
+   },
+   {
+    "author": {
+     "display_name": "Hou, Qilin"
+    },
+    "raw_author_name": "Hou, Qilin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4417539472",
+   "doi": "https://doi.org/10.48550/arxiv.2506.16957"
+  }
+ }
+}

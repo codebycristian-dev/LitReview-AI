@@ -1,0 +1,142 @@
+{
+ "study_id": "S1-023",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/twc.2026.3695639?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:05Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/twc.2026.3695639",
+  "title": "Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression"
+ },
+ "extracted": {
+  "authors": [
+   "Zhao, Hongbo",
+   "Wu, Menghan",
+   "Wang, Dawei",
+   "Guizani, Mohsen",
+   "Leung, Victor C. M."
+  ],
+  "title": "Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression",
+  "year": "2026",
+  "venue": "IEEE Transactions on Wireless Communications",
+  "volume": "25",
+  "issue": "",
+  "pages": "17755-17769",
+  "doi": "10.1109/twc.2026.3695639",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7162756962",
+   "doi": "https://doi.org/10.1109/twc.2026.3695639",
+   "title": "Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression",
+   "display_name": "Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "25",
+    "issue": null,
+    "first_page": "17755",
+    "last_page": "17769"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Hongbo Zhao"
+     },
+     "raw_author_name": "Hongbo Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Menghan Wu"
+     },
+     "raw_author_name": "Menghan Wu"
+    },
+    {
+     "author": {
+      "display_name": "Dawei Wang"
+     },
+     "raw_author_name": "Dawei Wang"
+    },
+    {
+     "author": {
+      "display_name": "Mohsen Guizani"
+     },
+     "raw_author_name": "Mohsen Guizani"
+    },
+    {
+     "author": {
+      "display_name": "Victor C. M. Leung"
+     },
+     "raw_author_name": "Victor C. M. Leung"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Wireless Communications",
+     "id": "https://openalex.org/S63459445"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7162756962",
+    "doi": "https://doi.org/10.1109/twc.2026.3695639"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7162756962",
+  "doi": "https://doi.org/10.1109/twc.2026.3695639",
+  "title": "Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression",
+  "display_name": "Sensing-Assisted Secure Beamforming for RIS-Enabled ISAC With Leakage Suppression",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "25",
+   "issue": null,
+   "first_page": "17755",
+   "last_page": "17769"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Hongbo Zhao"
+    },
+    "raw_author_name": "Hongbo Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Menghan Wu"
+    },
+    "raw_author_name": "Menghan Wu"
+   },
+   {
+    "author": {
+     "display_name": "Dawei Wang"
+    },
+    "raw_author_name": "Dawei Wang"
+   },
+   {
+    "author": {
+     "display_name": "Mohsen Guizani"
+    },
+    "raw_author_name": "Mohsen Guizani"
+   },
+   {
+    "author": {
+     "display_name": "Victor C. M. Leung"
+    },
+    "raw_author_name": "Victor C. M. Leung"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Wireless Communications",
+    "id": "https://openalex.org/S63459445"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7162756962",
+   "doi": "https://doi.org/10.1109/twc.2026.3695639"
+  }
+ }
+}

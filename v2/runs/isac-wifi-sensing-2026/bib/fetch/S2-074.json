@@ -1,0 +1,328 @@
+{
+ "study_id": "S2-074",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=A+Survey+on+Green+Wireless+Sensing%3A+WiFi+CSI+and+Lightweight+Learning&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:04Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "",
+  "title": "A Survey on Green Wireless Sensing: WiFi CSI and Lightweight Learning"
+ },
+ "extracted": {
+  "authors": [
+   "Koo, Rod",
+   "Liang, Xihao",
+   "Mishra, Deepak",
+   "Seneviratne, Aruna"
+  ],
+  "title": "A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning",
+  "year": "2026",
+  "venue": "Energies",
+  "volume": "19",
+  "issue": "2",
+  "pages": "573",
+  "doi": "10.3390/en19020573",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.82",
+  "raw": {
+   "DOI": "10.3390/en19020573",
+   "title": [
+    "A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Rod",
+     "family": "Koo",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xihao",
+     "family": "Liang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3225-6495",
+     "authenticated-orcid": false,
+     "given": "Deepak",
+     "family": "Mishra",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6894-7987",
+     "authenticated-orcid": false,
+     "given": "Aruna",
+     "family": "Seneviratne",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      22
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      22
+     ]
+    ]
+   },
+   "container-title": [
+    "Energies"
+   ],
+   "event": null,
+   "volume": "19",
+   "issue": "2",
+   "page": "573",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "A Survey on Green Wireless Sensing: WiFi CSI and Lightweight Learning",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/en19020573",
+   "title": [
+    "A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Rod",
+     "family": "Koo",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xihao",
+     "family": "Liang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3225-6495",
+     "authenticated-orcid": false,
+     "given": "Deepak",
+     "family": "Mishra",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6894-7987",
+     "authenticated-orcid": false,
+     "given": "Aruna",
+     "family": "Seneviratne",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales (UNSW), Sydney, NSW 2052, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      22
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      22
+     ]
+    ]
+   },
+   "container-title": [
+    "Energies"
+   ],
+   "event": null,
+   "volume": "19",
+   "issue": "2",
+   "page": "573",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.823,
+  "candidates": [
+   {
+    "DOI": "10.3390/en19020573",
+    "title": [
+     "A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       22
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.23919/ieeeconf64570.2024.10739065",
+    "title": [
+     "ESPARGOS: Phase-Coherent WiFi CSI Datasets for Wireless Sensing Research"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       24
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/globecom59602.2025.11432076",
+    "title": [
+     "A Cross-scenario Wireless Sensing Method Based on Incremental Learning and EWCLoss Using WiFi CSI"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       8
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/wcnc57260.2024.10570850",
+    "title": [
+     "Wi-locind: Location-Independent Respiration Sensing Based on WIFI CSI"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       21
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/icnsc58704.2023.10319031",
+    "title": [
+     "Design and Deployment of a Practical Wireless Sensing System for HAR with WiFi CSI in the 5GHz Band"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       25
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

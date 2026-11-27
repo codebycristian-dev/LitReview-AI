@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-657",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.18260/1-2--45648?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:50Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.18260/1-2--45648",
+  "title": "Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation"
+ },
+ "extracted": {
+  "authors": [
+   "Lubina, Benjamin",
+   "Sundaram, Ramakrishnan"
+  ],
+  "title": "Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation",
+  "year": "2024",
+  "venue": "ASEE North Central Section Conference",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.18260/1-2--45648",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4393550125",
+   "doi": "https://doi.org/10.18260/1-2--45648",
+   "title": "Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation",
+   "display_name": "Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Benjamin Lubina"
+     },
+     "raw_author_name": "Benjamin Lubina"
+    },
+    {
+     "author": {
+      "display_name": "Ramakrishnan Sundaram"
+     },
+     "raw_author_name": "Ramakrishnan Sundaram"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ASEE North Central Section Conference",
+     "id": "https://openalex.org/S7407087506"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4393550125",
+    "doi": "https://doi.org/10.18260/1-2--45648"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4393550125",
+  "doi": "https://doi.org/10.18260/1-2--45648",
+  "title": "Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation",
+  "display_name": "Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Benjamin Lubina"
+    },
+    "raw_author_name": "Benjamin Lubina"
+   },
+   {
+    "author": {
+     "display_name": "Ramakrishnan Sundaram"
+    },
+    "raw_author_name": "Ramakrishnan Sundaram"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ASEE North Central Section Conference",
+    "id": "https://openalex.org/S7407087506"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4393550125",
+   "doi": "https://doi.org/10.18260/1-2--45648"
+  }
+ }
+}

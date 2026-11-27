@@ -1,0 +1,10 @@
+resolution attempt record for S1-084 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=MDPI year=2022 identifier=none on record
+record title: DOA Estimation in B5G/6G: Trends and Challenges
+route 1: Crossref bibliographic title search -> ok
+resolved metadata: year=2022 venue=Sensors doi=10.3390/s22145125 type=journal-article
+abstract (retrieved):
+Direction-of-arrival (DOA) estimation is the preliminary stage of communication, localization, and sensing. Hence, it is a canonical task for next-generation wireless communications, namely beyond 5G (B5G) or 6G communication networks. Both massive multiple-input multiple-output (MIMO) and millimeter wave (mmW) bands are emerging technologies that can be implemented to increase the spectral efficiency of an area, and a number of expectations have been placed on them for future-generation wireless communications. Meanwhile, they also create new challenges for DOA estimation, for instance, through extremely large-scale array data, the coexistence of far-field and near-field sources, mutual coupling effects, and complicated spatial-temporal signal sampling. This article discusses various open issues related to DOA estimation for B5G/6G communication networks. Moreover, some insights on current advances, including arrays, models, sampling, and algorithms, are provided. Finally, directions for future work on the development of DOA estimation are addressed.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

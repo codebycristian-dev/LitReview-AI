@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-474",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/wcsp62071.2024.10827309?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:36Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/wcsp62071.2024.10827309",
+  "title": "Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints"
+ },
+ "extracted": {
+  "authors": [
+   "Miao, Fucheng",
+   "Huang, Youxiang",
+   "Qian, Wenjie",
+   "Lu, Zhiyi",
+   "Lin, Yun",
+   "Gui, Guan"
+  ],
+  "title": "Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints",
+  "year": "2024",
+  "venue": "International Conference on Wireless Communications and Signal Processing (WCSP)",
+  "volume": "",
+  "issue": "",
+  "pages": "608-612",
+  "doi": "10.1109/wcsp62071.2024.10827309",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4406355642",
+   "doi": "https://doi.org/10.1109/wcsp62071.2024.10827309",
+   "title": "Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints",
+   "display_name": "Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "608",
+    "last_page": "612"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Fucheng Miao"
+     },
+     "raw_author_name": "Fucheng Miao"
+    },
+    {
+     "author": {
+      "display_name": "Youxiang Huang"
+     },
+     "raw_author_name": "Youxiang Huang"
+    },
+    {
+     "author": {
+      "display_name": "Wenjie Qian"
+     },
+     "raw_author_name": "Wenjie Qian"
+    },
+    {
+     "author": {
+      "display_name": "Zhiyi Lu"
+     },
+     "raw_author_name": "Zhiyi Lu"
+    },
+    {
+     "author": {
+      "display_name": "Yun Lin"
+     },
+     "raw_author_name": "Yun Lin"
+    },
+    {
+     "author": {
+      "display_name": "Guan Gui"
+     },
+     "raw_author_name": "Guan Gui"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Wireless Communications and Signal Processing (WCSP)",
+     "id": "https://openalex.org/S4363607893"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4406355642",
+    "doi": "https://doi.org/10.1109/wcsp62071.2024.10827309"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4406355642",
+  "doi": "https://doi.org/10.1109/wcsp62071.2024.10827309",
+  "title": "Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints",
+  "display_name": "Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "608",
+   "last_page": "612"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Fucheng Miao"
+    },
+    "raw_author_name": "Fucheng Miao"
+   },
+   {
+    "author": {
+     "display_name": "Youxiang Huang"
+    },
+    "raw_author_name": "Youxiang Huang"
+   },
+   {
+    "author": {
+     "display_name": "Wenjie Qian"
+    },
+    "raw_author_name": "Wenjie Qian"
+   },
+   {
+    "author": {
+     "display_name": "Zhiyi Lu"
+    },
+    "raw_author_name": "Zhiyi Lu"
+   },
+   {
+    "author": {
+     "display_name": "Yun Lin"
+    },
+    "raw_author_name": "Yun Lin"
+   },
+   {
+    "author": {
+     "display_name": "Guan Gui"
+    },
+    "raw_author_name": "Guan Gui"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Wireless Communications and Signal Processing (WCSP)",
+    "id": "https://openalex.org/S4363607893"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4406355642",
+   "doi": "https://doi.org/10.1109/wcsp62071.2024.10827309"
+  }
+ }
+}

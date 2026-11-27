@@ -1,0 +1,93 @@
+\section{Entradas y parámetros}\label{sec:entradas}
+
+La fuente define exactamente dieciocho parámetros (\S2, \lin{36}--\lin{57}). Tres de ellos --- \id{query_budget},
+\id{bounded_limits} y \id{per_query_stop} --- son \textbf{límites operativos}: acotan esfuerzo o tolerancia y jamás
+miden ni garantizan adecuación científica, representatividad o completitud.
+
+{\small
+\begin{longtable}{@{}P{0.222\linewidth}P{0.062\linewidth}P{0.539\linewidth}P{0.057\linewidth}@{}}
+\toprule
+Parámetro & Oblig. & Valor por defecto y significado & Línea\\
+\midrule
+\endhead
+\id{review_question} & Sí & Ninguna. La pregunta de la revisión. & \lin{40}\\
+\id{execution_profile} & No & \id{standard}; opciones \id{standard} y \id{extended} (\S3.2). Los perfiles ajustan
+esfuerzo, nunca I1--I6, la elegibilidad, la incertidumbre ni el anclaje en fuentes. & \lin{41}\\
+\id{scope} & Sí & Ninguno. Debe listar subtópicos; puede listar contextos/poblaciones, familias de métodos (las
+\emph{familias aprobadas}) y fronteras. & \lin{42}\\
+\id{exclusions} & No & Ninguna. Cada exclusión lleva \id{visibility} \id{hide} (por defecto) o \id{context}. & \lin{43}\\
+\id{publication_window} & No & 2022--2026 inclusive, con cobertura parcial del año en curso. & \lin{44}\\
+\id{publication_types} & No & Artículos de revista, ponencias, preprints, revisiones panorámicas (surveys) y revisiones, informes técnicos. & \lin{45}\\
+\id{language} & No & Inglés. & \lin{46}\\
+\id{sources} & No & Propuestas por el motor desde el alcance y aprobadas en Fase 0. Las fuentes nombradas por el usuario
+se conservan. El conjunto debe cubrir las clases de \S4.1, que también gobierna cómo se alcanza cada fuente. & \lin{47}\\
+\id{citation_chasing} & No & \id{conditional}; opciones \id{off}, \id{conditional}, \id{on}. Una ronda como máximo
+cuando se exige. Bajo \id{conditional} se aplican los disparadores registrados de \S4.6 después de la recuperación
+inicial por palabras clave y del cribado. & \lin{48}\\
+\id{source_diversity} & No & Se aplica una vez hay al menos 5 estudios incluidos: al menos 3 familias editoriales y
+ninguna familia por encima del 60\% de los incluidos (\S4.1). & \lin{49}\\
+\id{query_budget} & No & Techo operativo aprobado de consultas distintas por subtópico en todas las fuentes, no
+criterio de adecuación científica. Propuesta inicial: una por fuente planificada más dos consultas estrechadas; parada
+anterior si se observa la saturación de \S4.2. Ampliarlo exige \S4.5. La cobertura obligatoria prevalece sobre tratar el
+techo como parada exitosa. & \lin{50}\\
+\id{bounded_limits} & No & Tolerancia operativa de elegibilidad no resuelta: como máximo el 10\% de los estudios
+únicos cribados en título y resumen (\id{max_fraction: 0.10}). Conserva IDs por estudio, cláusulas pendientes,
+evidencia faltante e intentos de resolución, y exige evaluar y divulgar el impacto potencial. No certifica fiabilidad
+científica. Cambiarlo exige \S4.5. & \lin{51}\\
+\id{max_papers} & No & Sin tope. Si se fija, la selección sigue \S4.4 y el Protocolo declara que el conjunto puede ser
+incompleto. & \lin{52}\\
+\id{section_char_cap} & No & Ninguno. & \lin{53}\\
+\id{taxonomy_mode} & No & \id{landscape}; opciones \id{evidence} (solo papers incluidos) y \id{landscape} (además
+anclas y adyacentes). & \lin{54}\\
+\id{anchors_per_leaf} & No & Como máximo 2. & \lin{55}\\
+\id{context_per_branch} & No & Como máximo 3 citas \texttt{[X]} por rama de nivel 1. & \lin{56}\\
+\id{per_query_stop} & No & \id{20} resultados cribados consecutivos sin rendimiento por consulta o semilla de
+persecución. Límite operativo de profundidad de cribado: se reinicia con rendimiento, se registran cribados y no cribados
+observables y el motivo \id{no_yield_limit}, y nunca se infiere completitud. Aumentarlo exige \S4.5. & \lin{57}\\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{Perfiles de ejecución}
+
+Los perfiles cambian el esfuerzo de búsqueda, no lo que cuenta como evidencia, lo elegible, las definiciones G0--G5 ni
+la semántica de los estados (\S3.2, \lin{124}). Ambos exigen protocolo aprobado, al menos un índice académico y una
+fuente editorial o de repositorio relevante, deduplicación, cribado calibrado, manejo de retracciones, DELTA con
+apreciación E--T--A, incertidumbre explícita, procedencia exacta de consultas, contabilidad y evaluación G0--G5.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}P{0.115\linewidth}Y@{}}
+\toprule
+Perfil & Mínimos y reglas\\
+\midrule
+\id{standard} & Mapeo acotado o exploratorio. Propone al menos una fuente de clase I y una de clase P; propone una fuente
+de clase G cuando es demostrablemente relevante y, si no, explica y obtiene una exención explícita de clase G. Las fuentes
+P adicionales son opcionales y se aprueban en Fase 0. La cobertura requerida y el \id{query_budget} se calculan desde las
+fuentes aplicables aprobadas. La distribución por familia editorial se divulga como diagnóstico, no como fallo automático,
+salvo que el protocolo haga la diversidad vinculante.\\
+\id{extended} & Mapeo amplio orientado a publicación. Propone los mínimos de \S4.1 (al menos tres fuentes P de dos
+familias editoriales, una I y una G relevante salvo exención expresa); mismo valor por defecto de persecución
+\id{conditional}; aplica la compuerta de diversidad de \S4.1 cuando hay al menos cinco estudios incluidos, salvo exención
+expresa en Fase 0 con justificación. Todas las demás obligaciones y límites no cambian.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+La elección de perfil y todas las exenciones quedan congeladas en G0; cambiar de perfil, subir un límite o añadir fuentes
+después de G0 exige \S4.5 y una revisión registrada del protocolo. Un perfil no puede describirse como nivel de validación
+científica ni de calidad: una corrida \id{standard} puede llegar a \id{PROTOCOL_MET} frente a sus obligaciones aprobadas
+sin reclamar cobertura exhaustiva (\lin{129}).
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+dieciocho parámetros con obligatoriedad, valor por defecto y semántica & \S2, \lin{36}--\lin{57} & ---\\
+\id{query_budget}, \id{bounded_limits} y \id{per_query_stop} son límites operativos, no científicos & \S2, \lin{50}--\lin{51}, \lin{57} & Fig.~\ref{fig:paradas}\\
+los perfiles ajustan esfuerzo, no evidencia ni elegibilidad ni G0--G5 & \S3.2, \lin{124} & ---\\
+mínimos por perfil y congelamiento de perfil y exenciones en G0 & \S3.2, \lin{126}--\lin{129} & ---\\
+un perfil no es un nivel de validación; \id{standard} puede ser \id{PROTOCOL_MET} & \S3.2, \lin{129} & Fig.~\ref{fig:completitud}\\
+\\\bottomrule\end{longtable}}

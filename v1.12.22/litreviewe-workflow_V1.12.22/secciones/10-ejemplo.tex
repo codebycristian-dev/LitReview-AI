@@ -1,0 +1,58 @@
+\section{Ejemplo de la fuente}\label{sec:ejemplo}
+
+La fuente incluye un ejemplo completo de protocolo (\S8, \lin{433}--\lin{464}). Se reproduce aquí porque muestra, en un caso
+concreto, cómo se combinan alcance, exclusiones, fuentes por clase y límites operativos. \textbf{No es una corrida}: no hay
+protocolo aprobado, ni consultas ejecutadas, ni estudios cribados, ni resultados. El bloque se reproduce sin cambios; los cortes de línea son solo de composición.
+
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breaksymbolleft={},breaksymbolright={}]
+review_question: "How are stochastic methods used in spectrum sensing?"
+scope:
+  subtopics: ["Stochastic Resonance", "POMDP-based methods"]
+  contexts: ["IoT systems", "UAV systems"]
+  method_families: ["Stochastic-resonance detectors", "POMDP / belief-state sensing policies"]
+exclusions:
+  - {topic: "Deep-learning optimization", visibility: context}
+  - {topic: "Shadowing models", visibility: hide}
+publication_window: [2022, 2026]
+publication_types: [journal, conference, preprint, survey, technical_report]
+language: English
+sources:
+  - {name: arXiv, reached: direct}
+  - {name: IEEE Xplore, reached: web search}
+  - {name: ScienceDirect, reached: web search}
+  # added in Phase 0 and approved: one class-I and one class-G source, and a fourth class-P source
+  - {name: MDPI, class: P, reached: web search}
+  - {name: Semantic Scholar, class: I, reached: web search}
+  - {name: ITU-R and ETSI reports, class: G, reached: web search, subtopics: ["POMDP-based methods"]}
+bounded_limits: 0.10  # operational unresolved-eligibility tolerance; not a reliability criterion
+citation_chasing: conditional
+execution_profile: standard
+query_budget: 6   # approved operational ceiling per subtopic, not a completeness criterion
+per_query_stop: 20  # consecutive screened no-yield hits; operational depth limit only
+taxonomy_mode: landscape
+output: InputGatedEvidence.md
+\end{Verbatim}
+
+\textbf{Lectura de la cobertura que la fuente declara para este ejemplo} (\lin{464}). Con este alcance, la cobertura exige
+cada subtópico en las cuatro fuentes de clase P y en la de clase I, la fuente de clase G para el subtópico que tiene
+planificado, y cada uno de los cuatro pares subtópico $\times$ contexto al menos una vez. Como el usuario nombró tres
+fuentes, el motor las conservó y propuso las adiciones en Fase 0 para su aprobación. La Figura~\ref{fig:cobertura} representa
+exactamente esas dos obligaciones separadas.
+
+Nótese además que las dos exclusiones tienen visibilidad distinta: \emph{Deep-learning optimization} es \id{context} y por
+tanto puede aparecer como categoría adyacente \texttt{[X]}, mientras que \emph{Shadowing models} es \id{hide} y no puede
+aparecer en ningún tier, ni en la narrativa, ni en la tabla, ni en el BibTeX (aunque la exclusión sí se lista en el
+Protocolo). El \id{query_budget} de 6 y el \id{per_query_stop} de 20 son techos operativos: ninguno de los dos se lee
+como medida de completitud.
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+ejemplo de protocolo con alcance, exclusiones, fuentes por clase y límites & \S8, \lin{433}--\lin{461} & Fig.~\ref{fig:cobertura}\\
+lectura de cobertura del ejemplo: cada subtópico en las fuentes P e I, la G en su subtópico y los cuatro pares subtópico $\times$ contexto & \S8, \lin{464} & Fig.~\ref{fig:cobertura}\\
+exclusión \id{context} admite \texttt{[X]}; exclusión \id{hide} no aparece en ningún tier & \S5.3, \lin{312}, \lin{319} & Fig.~\ref{fig:arbol}\\
+\\\bottomrule\end{longtable}}

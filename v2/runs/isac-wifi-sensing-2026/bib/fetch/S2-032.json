@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-032",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icict64387.2024.10839707?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:14Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/icict64387.2024.10839707",
+  "title": "Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection"
+ },
+ "extracted": {
+  "authors": [
+   "Tias, Tahsin Azad",
+   "Asaduzzaman, Asaduzzaman"
+  ],
+  "title": "Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "115-119",
+  "doi": "10.1109/icict64387.2024.10839707",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4406658597",
+   "doi": "https://doi.org/10.1109/icict64387.2024.10839707",
+   "title": "Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection",
+   "display_name": "Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "115",
+    "last_page": "119"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Tahsin Azad Tias"
+     },
+     "raw_author_name": "Tahsin Azad Tias"
+    },
+    {
+     "author": {
+      "display_name": "Asaduzzaman Asaduzzaman"
+     },
+     "raw_author_name": "Asaduzzaman"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": null,
+     "id": null
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4406658597",
+    "doi": "https://doi.org/10.1109/icict64387.2024.10839707"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4406658597",
+  "doi": "https://doi.org/10.1109/icict64387.2024.10839707",
+  "title": "Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection",
+  "display_name": "Wi-Fi CSI-based Vibration Sensing for Industrial Fault Detection",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "115",
+   "last_page": "119"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Tahsin Azad Tias"
+    },
+    "raw_author_name": "Tahsin Azad Tias"
+   },
+   {
+    "author": {
+     "display_name": "Asaduzzaman Asaduzzaman"
+    },
+    "raw_author_name": "Asaduzzaman"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": null,
+    "id": null
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4406658597",
+   "doi": "https://doi.org/10.1109/icict64387.2024.10839707"
+  }
+ }
+}

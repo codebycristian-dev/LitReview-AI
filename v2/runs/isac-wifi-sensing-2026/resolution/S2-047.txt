@@ -1,0 +1,10 @@
+resolution attempt record for S2-047 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=arXiv year=2024 identifier=2407.12537
+record title: Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot
+route 1: arXiv API id_list=2407.12537 -> ok
+resolved metadata: year=2024 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+This paper presents a collaborative fall detection and response system integrating Wi-Fi sensing with robotic assistance. The proposed system leverages channel state information (CSI) disruptions caused by movements to detect falls in non-line-of-sight (NLOS) scenarios, offering non-intrusive monitoring. Besides, a companion robot is utilized to provide assistance capabilities to navigate and respond to incidents autonomously, improving efficiency in providing assistance in various environments. The experimental results demonstrate the effectiveness of the proposed system in detecting falls and responding effectively.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,11 @@
+resolution attempt record for S2-038 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Crossref year=2025 identifier=10.18494/sam5740
+record title: EnSta-Fi: Ensemble Stacking-based Human Activity Recognition by Leveraging Channel State Information Amplitude in Wi-Fi Sensing
+route 1: Crossref works/10.18494/sam5740 -> ok
+route 2: OpenAlex works/doi:10.18494/sam5740 -> abstract present
+resolved metadata: year=2025 venue=Sensors and Materials doi=10.18494/sam5740 type=journal-article
+abstract (retrieved):
+Wi-Fi
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: EnSta-Fi Wi-Fi CSI activity recognition; the retrieved abstract is a two-word stub, so no decision is possible
+unresolved_impact: potentially_consequential

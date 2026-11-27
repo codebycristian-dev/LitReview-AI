@@ -1,0 +1,611 @@
+                                                                                                                                               ORIGINAL RESEARCH
+                                                                                                                                              published: 28 March 2022
+                                                                                                                                        doi: 10.3389/fbuil.2021.764295
+
+
+
+
+                                            An Appraisal Among Wired, Hybrid and
+                                            Wireless Smart Homes to Mitigate
+                                            Electromagnetic Radiation
+                                            Reshna Raveendran and Kheira Anissa Tabet Aoul *
+                                            Architectural Engineering Department, College of Engineering, United Arab Emirates University, Al Ain, United Arab Emirates
+
+
+                                            The global Covid-19 pandemic caused a rapid transitioning to remote work settings, one
+                                            likely to linger post-pandemic, resulting on people spending more time at home for work or
+                                            study. The globalpandemic deﬁned a new normal that is expected to be digital and heavily
+                                            relying on technology. Smart buildings which are envisioned to be the next paradigm shift
+                                            in the built environment are also foreseen as a response solution to aid in situations like
+                                            pandemic. However, such a move yields beneﬁts as well as risks, prompting wide debates
+                                            on the priority to safeguard building occupants health, safety and well-being. Researchers,
+                                            designers and engineers are seeking solutions to incorporate or modify design features in
+                                            the indoor environment that prioritize the dwellers’ health and wellness. Though beneﬁts of
+                          Edited by:        smart and IoT devices aid in monitoring health and wellness, radiation from these wireless
+                         Sahar Zahiri,      devices may cause harm to human health, especially those with weaker health, as
+           Oxford Brookes University,
+                     United Kingdom
+                                            indicated by several research ﬁndings. Some of the negative impacts from wireless
+                       Reviewed by:
+                                            radiation include cell damage, cancer, tumor, change in hormonal levels, and
+                   Ana Karina Silverio,     neurological damage. Thus, this study seeks to determine the difference in radiation
+   University of the West of England,       level inside a wired, hybrid and a wireless smart home through Computer Simulation
+                     United Kingdom
+                      Gaetano Licitra,      Technology (CST) simulation. Such a quantiﬁcation can help designers develop strategies
+  Agenzia Regionale per la Protezione       to design smart buildings that cause low radiation for its occupants. Antenna ﬁeld source
+  Ambientale della Toscana (ARPAT),
+                                  Italy
+                                            was imported to CST to create the wireless and hybrid design scenario. The measurement
+                  *Correspondence:
+                                            for wired and hybrid were evaluated keeping the wired design as baseline. The results
+            Kheira Anissa Tabet Aoul        revealed that wireless produced 26.55% more radiation than wired scenario at 2.45 GHz,
+            kheira.anissa@uaeu.ac.ae        taken as baseline measurement. Further, the total Electromagnetic Radiation (EMR) and
+                                            radiation patterns are dependent on several factors like proximity of IoT and smart devices
+                   Specialty section:
+        This article was submitted to       to building walls and interior furnishings, frequency of operation. In order to create a safer
+                  Indoor Environment,       indoor environment, this study recommends the use of both wired and hybrid design in lieu
+               a section of the journal
+        Frontiers in Built Environment
+                                            of totally wireless smart buildings.
+         Received: 25 August 2021           Keywords: Internet of Things (IoT), indoor enviroment, electromagnetic radiation, human health, computer
+      Accepted: 17 December 2021            simulation technology
+         Published: 28 March 2022
+                              Citation:
+   Raveendran R and Tabet Aoul KA
+                                            INTRODUCTION
+  (2022) An Appraisal Among Wired,
+Hybrid and Wireless Smart Homes to
+                                            In general, people spend nearly 90% of their time indoors (American Society of Heating,
+  Mitigate Electromagnetic Radiation.       Refrigerating and Air-Conditioning Engineers, 2011); now, with the global pandemic and shift
+       Front. Built Environ. 7:764295.      towards the digital world, time spent in an indoor environment increased even more. This is a drastic
+      doi: 10.3389/fbuil.2021.764295        change by which home and ofﬁce border has blurred made people rely on smartphones and laptops
+
+
+Frontiers in Built Environment | www.frontiersin.org                               1                                           March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                             Smart Home Network Connectivity
+
+
+
+to work effectively. Such an unprecedented change is believed to              which do not consider that humans also have bio-energetic ﬁelds
+remain due to the onset of the fourth Industrial Revolution in                associated with them (Nbrega, 2006; Cifra and Pospíšil, 2014).
+which remote working, virtual learning, and virtual                           Humans use a bio-electromagnetic frequency that utilizes bio-
+entertainment are the new norms (Petrillo et al., 2018; Peña-                 photos (Hossu and Rupert, 2006; Zhang et al., 2019) for
+Cabrera et al., 2019). This trend is also visible in the new building         numerous macro and microbiological processes. This ﬁnding
+design where Internet of Things (IoT) are used for creating virtual           was due to the advancement in quantum biology (Cifra,
+realities, security and surveillance (Minoli et al., 2017), health            Fields, and Farhadi, 2011; Chaban et al., 2013; Farhadi, 2014)
+monitoring (Abdelgawad et al., 2016), while the fundamental                   and the inference that essentially, humans use a natural frequency
+prerequisite for all the aforementioned possibilities are rooted to           window of 0–30 Hz (Saliev et al., 2014; Hei et al., 2016; Choi et al.,
+‘internet’ and its effective utilization in the general wellness of the       2018). Cellular functions and tissue healing brain functions utilize
+community. However, similar to all previous industrial endeavors              this frequency range (Meyers, 2013; Saliev et al., 2014; Choi et al.,
+that affected the built environment, the virtual services, wireless           2018). Moreover, all materials, including building materials such
+IoT and smart devices also carry with them negative risks such as             as wood, concrete also have electromagnetic properties (Cuinas
+cyber-security problems, electromagnetic radiation (EMR),e-                   et al., 2000). The experiment by Kyoichi Nakagawa proved that
+waste accumulation, and an increase in datacenters                            people who lived away from natural magnetic and electric ﬁelds
+(Raveendran and Kheira, 2021). These worldwide threats to                     were affected by several ailments, including lethargy and dizziness
+human health, particularly those generated from e-waste                       (Meyers, 2013). Decades of research investigation also
+accumulation and the radiation from the extensive use of                      determined that natural frequencies are essential to human
+billions of high frequency IoT devices, require to be                         health and wellbeing (Becker, 1990), while artiﬁcial or man-
+holistically addressed and realistic strategies determined                    made EMR sourced be it from 50 Hz or 50 GHz, is harmful
+(Atlam et al., 2018; Russell,2018).                                           (Panagopoulos and Chrousos, 2019).
+    Typically, an indoor environment such as a residential or                    As such, only a few researches investigated the EMR pollution
+commercial building is subjected to two types of EMR pollution,               inside a building as most of them focused and veriﬁed only signal
+one from extremely low frequency (ELF) and the other from                     loss path between the wireless devices (Ghassemzadeh et al.,
+microwave and radio frequencies (Meyers, 2013).                               2003a; Ghassemzadeh et al., 2003b; Tayebi et al., 2019). There are
+Electromagnetic Radiation (EMR) from the former occurs due                    currently two research works published directly connecting
+to the operation of household appliances such as hairdryers,                  buildings and radiation and both simulation works performed
+televisions (IARC Working Group on the Evaluation of                          in CST used a plane wave excitation to study the distribution of
+Carcinogenic Risks toWorld Health Organizationand                             EMR inside building space. However, both of these studies did
+International Agency for Research on Cancer, 2002; Mark                       not use real antenna source excitation nor interior furnishings to
+et al., 2015) and the latter are from wireless devices such as                truly demonstrate the EMR inside the space (Vizi and
+baby monitors, mobile phones, cordless phones and Bluetooth                   Vandenbosch, 2016; Wahba et al., 2021).
+devices (Bhattacharjee, 2014). In a smart home or smart                          This makes studies dedicated to computing and quantifying the
+commercial building, the amount of exposure from EMR will                     EMR inside the indoor environment important as the radiation
+be higher due to two plausible reasons, one, a multitude of smart             levels in smart buildings using 5G may become very high. Some of
+or IoT devices will be connected, ﬁlling up the indoor space with             the strategies that examined reducing the radiation from wireless
+excessive radiation (Atlam, Walters, and Wills, 2018) and,                    devices highlight that ‘wired’ smart indoor environment can be
+second, due to the high range of frequencies used for 5G                      considered as a viable option instead of wireless to curb high-
+(Russell 2018), that include millimeter frequency. Scientists                 frequency radiation (Schulz et al., 2016; Clegg et al., 2020).
+and researchers believe both of these EMR sources cause                       Fundamentally, 99% of internet data transfer occurs via wired
+health problems like dizziness, nausea (Al-Khlaiwi and Meo,                   mode, and only 1% through satellite communications (Drew and
+2004), gene (Chen et al., 2008) and DNA alteration                            Hopper, 2009; Kugler, 2019). Currently, wireless devices
+(Panagopoulos, 2019), immunity issues (Gridley et al., 2006)                  predominantly use 2.45 GHz, one of the frequencies covered
+besides cancer and brain tumor (Pakhomov et al., 1997;                        under 4G LTE (Dahlman et al., 2013), but wireless internet
+Hardell, 2017; Prasad et al., 2017). The World Health                         connection is possible only for a few metres (Drew and Hopper,
+organization (WHO) declared that EMR produced from                            2009), and hence, for a large building to get full signal coverage, Wi-
+radiofrequency sources caused an increased risk occurrence of                 Fi repeaters are required (ElShafee and Karim, 2012). Thus, the
+glioma (a type of brain tumor) and classiﬁed it as group 2B                   notion of having a complete wireless smart home or building is
+(probable carcinogenic) (IARC Working Group on the                            partially true.
+Evaluation of Carcinogenic Risks toWorld Health                                  Due to several health concerns, scientists and researchers
+Organizationand International Agency for Research on                          advocate making the indoor environment wired for both smart
+Cancer, 2002). However, there is no consensus among the                       devices and IoT devices (Clegg et al., 2020). To implement this
+scientiﬁc or research community about the health problems                     concept, hybrid smart homes are proposed as a suitable option,
+from radiation thus it becomes necessary to deepen the studies                with appropriate zoning for schools, universities, airports (Clegg
+(Pockett, 2018).                                                              et al., 2020) to reduce EMR. Research ﬁndings from the possible
+    Moreover, the real problem with artiﬁcial radiation is more               implementation of wired and wireless smart buildings can assist
+convoluted and often overlooked in most research investigations               designers and architects in planning for a safer and smarter
+
+
+Frontiers in Built Environment | www.frontiersin.org                      2                                      March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                               Smart Home Network Connectivity
+
+
+
+indoor space. Furthermore, clients and building end-users can be               Fiber optics or STP is better than Unshielded Twisted Pair
+engaged at an earlier building design stage to take appropriate             (UTP) in diminishing unwanted EMF (Mardiguian and
+preventive measures to reduce overall radiation. However,                   Raimbourg, 2001). To differentiate the change in the overall
+research related to radiation and smart buildings remains                   EMR when smart devices are operated wirelessly and in wired
+scarce and, thus, forms the basis of this research study which              mode, it is assumed that when all three devices are given
+seeks to explore the difference in total radiation levels in a smart        simultaneous excitation, the resultant EMR produced from
+indoor environment for three different scenarios: wired, hybrid             simulation equates to a wireless scenario.
+and wireless at 2.45 GHz.                                                      Hence, when the number of devices operated wirelessly is one
+                                                                            or two, in the simulation run, the other devices are presumed to
+                                                                            be functioning via wired mode RJ-45 cable (Wani and Chaudhari,
+METHODOLOGY                                                                 2012) (RJ- 45 is an internet cable that can be used for multiple
+                                                                            devices), thus aiding to estimate the increase in EMR. Even
+The study seeks to determine EMR simulation inside indoor                   smartphones and tablets can be connected using appropriate
+environment based on internet connectivity among wired,                     RJ-connectors which allow the user to connect to the internet in
+wireless and hybrid design scenarios to quantify the propagation            wired mode.
+of electric and magnetic ﬁelds. For this purpose, Computer                     A validation process was conducted to validate the reliability
+Simulation Technology (CST) is employed, whose reliability in               of the results from CST simulation and also to verify radiation
+solving problems related to EMR has been proved by                          from the wired device. Real measurements are taken in a real
+academicians and industrialists alike (Vizi and Vandenbosch,                small concrete room and the size was kept small because, ﬁrstly,
+2016). The research problem also requires 3 days modelling of               the model has to be reconstructed in CST to verify the results-a
+the indoor environment and functioning of the modelled space                larger room would require high computational resources and
+with IoT devices (cisco packet tracer). Thus, the methodology               time. Secondly, the only requirement for the experimental part
+consists of using four different software programs (cisco packet            was to validate and see the difference in results from EMF device
+tracer, Sweethome 3D, CST and Antenna Magus) in juxtaposition to            and CST simulation results.
+obtain the difference in the radiation levels in different indoor
+layouts of smart and IoT devices. Smart devices include                     Modelling in “Sweet Home 3D”
+smartphones, tablets and IoT devices are those that are ordinary            An indoor environment depicting a one-bedroom apartment space is
+devices transformed to collect data, make decision using artiﬁcial          modelled in Sweet Home 3D, using wood as wall, ﬂooring and ceiling
+intelligence and internet connectivity. IoT devices can also be             material. The total size of the layout is 7 m × 5 m × 3 m, equivalent to
+controlled by smart devices as per user’s needs. However, both              a small living space of 35 m2. Small size was modelled to reduce the
+use antennas for their functionality (Berte, 2018). The design              computational resources and get the reasonable accuracy required for
+comprises of three parts, ﬁrstly to design and visualize the                electromagnetic simulation, used later in CST simulation. The interior
+different conﬁgurations of IoT and smart devices connected to a             space consists of an open space comprising of a kitchen, living room,
+home gateway in cisco packet tracer. The intent behind such a               and ofﬁce space, and an en-suite bedroom. Twelve IoT and smart
+process is to construct several scenarios for wired, hybrid and             devices, of the most recurrently occurring ones, were selected,
+wireless with realistic algorithms used behind the smart design.            including one laptop and one smartphone, which is the control
+The second part involved designing the model in sweethome 3D to             point of the IoT devices and can even be monitored remotely by the
+model the interior layout with furnishings. Finally, these models are       user. IoT devices used in the model are identical to those used in a real
+exported to CST and EMR is emulated for 2.45 GHz frequency in               indoor environment. Table 1 summarizes the different IoT and smart
+conjunction with Antenna Magus software.                                    devices connected to the home gateway. Figure 1 depict the model
+    Wood is selected as the building material (wall, ﬂoor, and              developed in Sweet Home 3D with furnishings.
+ceiling) used for the indoor environment as it requires less mesh
+cells than concrete or glass, an essential condition to obtain a
+reliable accuracy with multiple IoT devices. The frequency used
+for simulation is 2.45 GHz, as the IoT devices use this ISM band,           TABLE 1 | List of IoT/Smart devices used in the model.
+which is currently used for IoT devices. Moreover, the number of
+                                                                            IoT/smart devices                                              Description
+mesh cells and the accuracy of results are also tied to the
+simulation frequency. Thus, lowering the value of frequency                 IoT 1                                                        Coffee machine
+reduces the number of mesh cells and overall simulation time.               IoT 2                                                        Smoke Alarm
+                                                                            IoT 3                                                        Fire Sprinkler
+    In order to represent three design scenarios for EMR                    IoT 4                                                        Smart Window
+evaluation, the wireless and hybrid are directly computed                   IoT 5                                                        Bed Lamp
+using CST. EMR for the wired and hybrid (using some                         IoT 6                                                        Smart TV
+wired connections) is taken as zero (0) by using Shielded                   IoT 7                                                        Main Door
+Twisted Pair (STP) Category 7 (CAT 7) or CAT 8, the                         IoT 8                                                        Security Camera
+                                                                            IoT 9                                                        Printer
+preferred wired RJ-45 cable that produces almost 0 EMR                      IoT 10                                                       Thermostat
+(Sarma and Sarma, 2013) (also demonstrated in the                           Smart device 1                                               Smartphone
+validation section).                                                        Smart device 2                                               Laptop
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                    3                                          March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                                      Smart Home Network Connectivity
+
+
+
+
+  FIGURE 1 | Visual layout plan of smart indoor environment developed in Sweet Home 3D.
+
+
+
+
+  FIGURE 2 | Conﬁguration of IoT and smart devices in Cisco packet tracer connected to home gateway for the simulated model.
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                          4                                         March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                  Smart Home Network Connectivity
+
+
+
+
+  FIGURE 3 | Functioning of locking and unlocking of main door via security camera.
+
+
+
+
+  FIGURE 4 | Power radiated by antenna.
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                            5     March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                            Smart Home Network Connectivity
+
+
+
+
+  FIGURE 5 | Measuring points P1 and P2.
+
+
+
+
+Layout and Visualization in Cisco Packet                                  Numerical Simulation in CST
+Tracer                                                                    CST is a viable option to get reliable results for problems related
+A general layout of a smart home can be visualized and designed           to electromagnetism as proven by both academia and industry
+in cisco packet tracer for the three scenarios. Cisco packet tracer       (Vizi and Vandenbosch, 2016).
+helps designers verify the smart home design reliably by                     Time domain solver is used by CST to solve high frequency
+simulating several smart and IoT devices’ operation. In reality,          problems related to antennas, ﬁlters and is more accurate than
+any object or furniture can be transformed into a smart object by         frequency solver. It implements Finite Integration Technique (FIT)
+sensors and actuators. Moreover, a speciﬁc algorithm can be               or transient solver to compute Maxwell’s equation on each of the
+created for each device operation. For instance, the functioning of       hexahedral meshes. Maxwells’ equation are generally represented
+a thermostat can be set at a priorly speciﬁed temperature to              in partial differential equations and form the basis of classical
+determine when to turn it on/off, and it can be done using
+smartphone IoT monitor option (Alfarsi et al., 2019). Each
+interior space has been provided with 2–3 IoT devices totaling
+12. Figure 2 depicts the design of a smart home connecting
+several smart and IoT devices to the smartphone and home
+gateway. While 7 of the IoT devices are connected wirelessly
+to the home gateway, other devices are connected through
+ethernet cable, thus operating in wired mode.
+   Further, using a smartphone, speciﬁc algorithms can be set and
+modiﬁed any time. Figure 3 exhibits the algorithm to activate the
+process of locking and unlocking the main door is automated by
+sensing the occupant through the security camera. Apart from this,
+                                                                           FIGURE 6 | (A) Plan of real room where actual EMR measurements were
+users can also program using python scripts to control them via            taken (B) Far-ﬁeld pattern of the smartphone designed in CST.
+remote server instead of a home gateway (Sihombing et al., 2018).
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                  6                                         March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                                        Smart Home Network Connectivity
+
+
+
+                                                                                          problem that is solved in time or frequency domain (CST manual,
+                                                                                          2020). FIT also utilizes the integral form of Maxwell’s equation
+                                                                                          rather than the differential one. Numerical simulations are initiated
+                                                                                          by developing the ﬁnite calculation domain that encloses the
+                                                                                          application problem (This is followed by meshing, either
+                                                                                          automatic or manual (CST manual, 2020). CST uses perfect
+                                                                                          Boundary Approximation (PBA) to discretize the mesh cells to
+                                                                                          evaluate the necessary parameters like E-ﬁeld, power density.
+                                                                                          Finally, Maxwells’ equation are performed on each of the cells
+                                                                                          till a suitable accuracy is reached.
+                                                                                               Maxwell’equation in integral form:
+                                                                                                                    →
+                                                                                                                   ds  −  zB .dA
+                                                                                                               k            h  
+                                                                                                               E.                                            (1)
+                                                                                                               zA           A zt
+                                                                                                                →
+                                                                                                                        ⎝zD + J⎞
+                                                                                                           k          h    
+                                                                                                           H. ds   ⎛        ⎠ .d A                       (2)
+                                                                                                           zA         A   zt
+  FIGURE 7 | EMF measuring dosimeter.
+                                                                                             Where, E is the electric ﬁeld, H is the magnetic ﬁeld, J is the
+                                                                                          electric current density, D and B are electric and magnetic ﬂux
+electromagnetism (CST studio suite Manual, 2020). One of the                              densities respectively.
+signiﬁcant consequence of Maxwell’s equation is that it
+demonstrates the ﬂuctuating electric and magnetic ﬁelds                                   Determination of EMR in CST
+propagating at the speed of light. This equation have universal                           Due to the requirement of a lower number of mesh cells, wood is
+applicability and different version of this equation is used for                          provided as the material for ceiling, ﬂooring and walls. It has also
+solving different problems. This numerical method uses an                                 been shown from a research study that at lower frequency
+universal spatial discretizational scheme for the electromagnetic                         (2.45 GHz) that total EMR produced by different common
+
+
+
+
+  FIGURE 8 | Electric ﬁeld distribution for hybrid design (5 wireless and 7 wired).
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                                  7                                     March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                                      Smart Home Network Connectivity
+
+
+
+
+  FIGURE 9 | Electric ﬁeld distribution for wireless design (all 12 devices operational).
+
+
+
+building materials like concrete, wood and glass is nearly the same                         devices. Figure 4 shows the power radiated from antenna at
+though the rate of dissipation may vary. Besides, wood is the                               30 dBm.
+preferred sustainable and eco-friendly material compared to                                    EMR can be measured at any point or even at a plane inside
+concrete. A rectangular edge fed patch antenna is initially                                 the interior space; however, to depict a realistic situation,
+designed in a separate software called antenna magus to                                     measurements are taken at points where the occupant is
+provide a wireless internet connection inside this smart indoor                             likely to spend long hours in the indoor environment, one
+environment. The antenna is then run in CST to extract the ﬁeld                             such point in the ofﬁce room and the other in the bedroom as
+source which is used as an excitation source for IoT devices.                               shown in Figure 5. For the wired scenario, no measurement is
+Hence, different ﬁeld sources are provided for the wireless and                             made inside the simulation space as it is assumed that a
+hybrid modes to depict the radiation from these wireless IoT                                shielded ethernet wiring (CAT 7) do not cause measurable
+
+TABLE 2 | Summary results of E-ﬁeld, H-ﬁeld and far-ﬁeld directivity.
+
+Type of design                             E-Field                        E-Field at                    E-Field at        Maximum                   Far-ﬁeld
+                                        maximum (V/m)                 bedroom, P1 (V/m)              ofﬁce, P2 (V/m)     H-ﬁeld (A/m)           directivity (dBi)
+
+Wired (STP CAT 7, ethernet)                     0                               0                           0                  0                       0
+Hybrid (1 wireless, 11 wired)                 109.12                          0.483                     0.93122              0.324                   11.28
+Hybrid (2 wireless, 10 wired)                112.386                          0.748                     1.1283               0.329                   11.69
+Hybrid (3 wireless, 9 wired)                 112.399                          0.875                       1.23               0.330                   13.55
+Hybrid (4 wireless, 8 wired)                 119.171                          2.034                       1.23               0.326                   13.82
+Hybrid (5 wireless, 7 wired)                 123.513                          3.559                      1.597               0.325                   14.39
+Hybrid (6 wireless, 6 wired)                  123.92                          4.258                       1.61               0.325                   13.59
+Hybrid (7 wireless, 5 wired)                  121.98                          4.258                       1.61               0.325                   12.95
+Hybrid (8 wireless, 4 wired)                 121.396                          4.258                      1.668               0.325                   12.91
+Hybrid (9 wireless, 3 wired)                 117.379                          4.258                      2.875               0.323                   11.93
+Hybrid (10 wireless, 2 wired)                118.448                          4.258                      5.028               0.323                   11.37
+Hybrid (11 wireless,1 wired)                 138.164                          8.861                      5.028               0.359                   12.52
+Wireless                                     138.101                          8.861                      9.725               0.355                   13.52
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                                  8                                   March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                              Smart Home Network Connectivity
+
+
+
+
+  FIGURE 10 | Graph showing the E-ﬁeld variation at two measuring points.
+
+
+
+                                                                                2) Smartphone operating in wired mode; to measure the EMF in
+                                                                                   wired mode, CAT 7 STP ethernet RJ-45 wire is used to operate
+                                                                                   the laptop in wired internet mode. Initially, the electric ﬁeld
+                                                                                   read 4 V/m for video streaming; after a few seconds, it reduced
+                                                                                   to 0 and maintained zero electric ﬁeld while magnetic ﬁeld
+                                                                                   value was 0 from the beginning (Figure 6B).
+
+
+                                                                                RESULTS AND DISCUSSION
+                                                                                The visualization and value of electric ﬁeld distribution varied as
+                                                                                more devices were added to the simulation to run in wireless mode.
+                                                                                While Figure 8 depicts the E-ﬁeld distribution for hybrid design
+                                                                                (with 5 devices operating wirelessly and the other devices operating
+  FIGURE 11 | Maximum E-ﬁeld generated in the solution domain for the           via wired mode), Figure 9 shows the more intense radiation
+  different scenarios.                                                          distribution when all devices are operated wirelessly. In both
+                                                                                ﬁgures, the ceiling was used for simulation, but hidden in the
+                                                                                ﬁgures for better visualization. Table 2 indicates the summary
+EMR in the space (Sarma and Sarma, 2013) which is later                         results of maximum E-ﬁeld, maximum H-ﬁeld, far-ﬁeld
+veriﬁed in the validation section below. Thus, for the                          directivity and E-ﬁeld at measuring points where the occupant is
+simulation, devices without wireless ﬁeld sourced excitation                    likely to spend more time.
+are presumed to be working in a wired mode in each scenario.                        The E-ﬁeld accumulation slowly builds up as wireless devices
+Moreover, for the simulation simulataneous excitation is                        are added in the simulation one by one (Figure 10). The
+chosen, but in reality the EMR generated will be lower due                      maximum E-ﬁeld resulted in a 26.5% increase when the
+to intermittent working of the devices.                                         number of devices increased from one (109.12 V/m) to twelve
+                                                                                (138.101 V/m) (from Table 2). However, E-ﬁeld values remained
+Validation                                                                      constant at P1 and P2 for different hybrid setups; for instance,
+Validation was conducted for checking the result of wireless and                E-ﬁeld at P1 is the same for hybrid scenarios using 6–10 IoT
+wired scenario tested in a real concrete room.                                  devices. Similarly, E-ﬁeld at P2 is very low till Iot-10 (printer) is
+   Figure 6 (A) shows the room plan and the smartphone device                   added to the simulation domain and reaches a maximum value of
+used to check the generated EMF using wintact WT3121                            9.725 V/m for the scenario where all devices are operating
+instrument (Figure 7).                                                          wirelessly. The non-variance of E-ﬁeld value is related to the
+                                                                                distance between the IoT device and the measuring point far away
+1) Smartphone operating in wireless mode; the electric and                      from the device. The increase in the value of E-ﬁeld for P1 and P2
+   magnetic ﬁeld measured at 15 cm from the device was 26 V/                    is observed when more number of IoT and smart devices are kept
+   m and 0.05 A/m, and the electric and magnetic ﬁeld                           close to it, thus increasing the exposure. However, it is imperative
+   measured using CST were 27.769 V/m and 0.068 A/m                             to note that though the measuring points only recorded a
+   respectively.                                                                maximum value of 9.725 V/m, if the occupant is very close as
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                        9                                     March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                               Smart Home Network Connectivity
+
+
+
+
+  FIGURE 12 | Radiation pattern for hybrid design (2 wireless and 10 wired).
+
+
+
+
+in the case of holding the mobile phone or working with the                         placed closer to the wall, back-scattering from the wall
+laptop, the value then increases to around 26 V/m.                                  occurred, which made the directivity value drop slightly.
+   Maximum E-ﬁeld in the solution domain initially peaks up                         Figure 12 reveals the shape of far-ﬁeld directivity or the
+and steadily increases as wireless devices are added to the                         overall radiation pattern for hybrid (2 wireless) and wireless
+simulation until the seventh device (Figure 11). Afterwards, it                     scenarios (all 12 devices). The radiation pattern of Figure 13
+slowly decreases until the last two devices are added to the                        depicts the intense radiation compared to Figure 12 which has
+scenario. This is due to the position of the seventh (main door)                    fewer operating devices.
+and eighth (security camera) wireless device that are closer to
+the wall, thereby dissipating the radiation energy through the
+wall. The maximum value increases again with the                                    RECOMMENDATIONS AND FURTHER
+introduction the 10th device (thermostat) and ﬁnally                                RESEARCH DIRECTIONS
+reaching the maximum value of 138.164 V/m. Thus, it can
+be seen that the EMR inside the indoor environment is                               All the simulation runs were performed with 2.45 GHz, and
+dependent on factors such as electromagnetic properties of                          thus the EMR generated is small compared to the higher
+interior and building materials, the position of the wireless                       frequency range. Nonetheless, exposure from 2.45 GHz is
+device, proximity of the device and the occupant and the                            also linked to health impairments (Al-Khlaiwi and Meo,
+number of devices and also the frequency. Maximum                                   2004) and especially with the instruction of the governing
+H-ﬁeld values are almost constant for all simulation runs,                          authorities to increase the frequency to 28 and 58 GHz, the
+excluding wired scenario.                                                           proliferation of EMR inside the smart indoor environment will
+   As in the case with maximum E-ﬁeld, the far-ﬁeld                                 be even more important. Since the wired simulation scenario
+directivity also depicted a similar trend, initially rising and                     using STP CAT 7 revealed almost zero EMR (validation
+slowly dropping and ﬁnally peaking up with the addition of the                      section), it will be a viable option to consider while
+last wireless device. The reason is also similar as noticed with                    designing the indoor space. This is particularly a valid
+the variation in E-ﬁeld, as more wireless devices were added to                     option for the spaces where an occupant spends long hours
+the simulation scenario at different positions, especially those                    such as sleeping or working in an ofﬁce. These spaces will
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                           10                                  March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                        Smart Home Network Connectivity
+
+
+
+
+  FIGURE 13 | Radiation pattern for wireless scenario.
+
+
+
+beneﬁt from an integrated wired option that enables the user to         CONCLUSION
+select it. Also, whenever wireless IoT and smart devices need to
+be operated, hybrid design can be provided with appropriate             The rapid digital transformation occurring in the built environment,
+zoning separating both wired and wireless indoor spaces, as the         exacerbated by the pandemic crisis, has forced people to spend more
+simulation reveals for even comparatively low frequency of              time indoors, relying more on internet-based devices for work and
+2.45 GHz, radiation zone occurs in close proximity to the               entertainment. However, there are health concerns regarding the
+wireless device and drops signiﬁcantly as distance increases            harmful EMR from artiﬁcial sources such as a wireless device that the
+as per inverse squarw law of far-ﬁeld antenna radiation                 occupant may be using for long hours. 5G revolution is proposing to
+(Voudoukis and Oikonomidis, 2017). Using shielded cables                use higher frequencies to connect billions of IoT devices may pose a
+and early design intervention to reduce the EMR in a building           health threat. In an effort to quantify and compare the radiation levels
+space, an appropriate selection of building materials that can          present inside a smart indoor environment using 2.45 GHz, this
+effectively reduce radiation transmission can also be                   research study designed three scenarios-wired, hybrid and wireless
+considered as a vital choice (Panagopoulos and Chrousos,                using cisco packet tracer, Sweet home 3D and CST. It was found that
+2019).                                                                  while an STP based ethernet connectivity provides zero EMR, hybrid
+   Even the shielded ethernet wires can be designed to be               and wireless do cause EMR. The overall EMR produced is dependent
+placed inside the walls instead of outside, reducing EMR                on factors such as the proximity of occupant and the device, the
+further. Besides, special attention to design can be provided           indoor material and furnishings, frequency of operation. Further, it
+to counteract the radiation produced internally and externally          was observed that far-ﬁeld and EMR generated may decrease
+as per the shielding effectiveness of building materials                depending on the back reﬂection from the wall or other interior
+(Panagopoulos and Chrousos, 2019)                                       material, and do not follow a direct proportionality relation to the
+   Further research directions can include using different              number of the device itself. The study recommends applying options
+materials for walls, ﬂoor and ceilings with different building          for hybrid or wired smart and IoT devices, especially in home zones
+shape and size. Similarly, higher frequency can be tested with          where the occupants are likely to spend long hours, as an integrated
+multiple occupants to understand the increase and                       early decisions with architects and designers to provide a safer and
+distribution of radiation inside smart buildings.                       smarter building.
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org               11                                       March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                                                         Smart Home Network Connectivity
+
+
+
+
+DATA AVAILABILITY STATEMENT                                                                  editing, KA visualization, RR and KA; funding acquisition,
+                                                                                             KA. All authors have read and agreed to the published version
+The original contributions presented in the study are included in the                        of the manuscript.
+article, further inquiries can be directed to the corresponding author.
+
+                                                                                             FUNDING
+AUTHOR CONTRIBUTIONS
+                                                                                             This research was funded by the National Water and Energy
+Conceptualization, RR and KA; methodology, RR and KA;                                        Center at the United Arab Emirates University, Grant Number
+writing—original draft preparation, RR; writing—review and                                   31R102.
+
+
+                                                                                             Drew, S. C., and Hopper, A. G. (2009). Fishing and Submarine Cables Working
+REFERENCES                                                                                      Together. The International Cable Protection. Committee Second Edi (Catch
+                                                                                                ﬁsh, not cables!).
+Abdelgawad, A., Kumar, Y., and Ahmed, K. (2016). “IoT-Based Health Monitoring                ElShafee, A., and Karim, A. H. (2012). Design and Implementation of a WIFI Based
+   System for Active and Assisted Living,” in International Conference on Smart                 Home Automation System. World Acad. Sci. Eng. Technology. 68 363, 2177–2183.
+   Objects and Technologies for Social Good (Springer), 11–20.                               Farhadi, A. (2014). Non-Chemical Distant Cellular Interactions as a Potential
+Al-Khlaiwi, T., and Meo, S. A. (2004). Association of Mobile Phone Radiation with               Confounder of Cell Biology Experiments. Front. Physiol. 5, 405. doi:10.3389/
+   Fatigue, Headache, Dizziness, Tension and Sleep Disturbance in Saudi                         fphys.2014.00405
+   Population. Saudi Med. J. 25 (6), 732–736.                                                Ghassemzadeh, S. S., Greenstein, L. J., Kavcic, A., Sveinsson, T., and Tarokh, V. (2003a).
+Alfarsi, G., Jabbar, J., Tawafak, R. M., Malik, S. I., Alsidiri, A., and Alsinani, M.           “UWB Indoor Path Loss Model for Residential and Commercial Buildings,” in 2003
+   (2019). Using Cisco Packet Tracer to Simulate Smart Home. Int. J. Eng. Res.                  IEEE 58th Vehicular Technology Conference. VTC 2003-Fall (IEEE Cat. No.
+   Technology. 8 (12), 670–674. doi:10.30935/cedtech/10879                                      03CH37484) (IEEE), 3115–3119. doi:10.1109/vetecf.2003.1286197
+American Society of Heating, Refrigerating and Air-Conditioning Engineers                    Ghassemzadeh, S. S., Greenstein, L. J., Kavcic, A., Sveinsson, T., and Tarokh, V.
+   (2011). ASHRAE Guideline 10-2011, Interactions Affecting the Achievement                     (2003b). An Empirical Indoor Path Loss Model for Ultra-wideband Channels.
+   of Acceptable Indoor Environments. ASHRAE.                                                   J. Commun. Netw. 5 (4), 303–308. doi:10.1109/jcn.2003.6596612
+Atlam, H. F., Walters, R. J., and Wills, G. B. (2018). “Intelligence of Things:              Gridley, D. S., Dutta-Roy, R., Andres, M. L., Nelson, G. A., and Pecaut, M. J. (2006).
+   Opportunities & Challenges,” in 2018 3rd Cloudiﬁcation of the Internet of                    Acute Effects of Iron-Particle Radiation on Immunity. Part II: Leukocyte Activation,
+   Things (CIoT) (IEEE), 1–6. doi:10.1109/ciot.2018.8627114                                     Cytokines and Adhesion. Radiat. Res. 165 (1), 78–87. doi:10.1667/rr3490.1
+Becker, R. O. (1990). Cross Currents: The Startling Effects Of Electro-Magnetic              Hardell, L. (2017). World Health Organization, Radiofrequency Radiation and
+   Radiation On Your Health. Bloomsbury.                                                        Health - A Hard Nut to Crack (Review). Int. J. Oncol. 51 (2), 405–413. doi:10.
+Berte, D.-R. (2018). Deﬁning the Iot. Proc. Int. Conf. Business Excell. 12 (1),                 3892/ijo.2017.4046
+   118–128. doi:10.2478/picbe-2018-0013                                                      Hei, W. H., Byun, S. H., Kim, J. S., Kim, S., Seo, Y. K., Park, J. C., et al. (2016). Effects
+Bhattacharjee, S. (2014). Protective Measures to Minimize the Electromagnetic                   of Electromagnetic Field (PEMF) Exposure at Different Frequency and
+   Radiation. Electron. Electric Eng. 4 (4), 375–380.                                           Duration on the Peripheral Nerve Regeneration: In Vitro and In Vivo Study.
+Chaban, V. V., Cho, T., Reid, C. B., and Norris, K. C. (2013). Physically                       Int. J. Neurosci. 126 (8), 739–748. doi:10.3109/00207454.2015.1054032
+   Disconnected Non-Diffusible Cell-To-Cell Communication between                            Hossu, M., and Rupert, R. (2006). Quantum Events of Biophoton Emission
+   Neuroblastoma SH-Sy5y and DRG Primary Sensory Neurons. Am. J. Transl                         Associated with Complementary and Alternative Medicine Therapies: A
+   Res. 5 (1), 69–79.                                                                           Descriptive Pilot Study. J. Altern. Complement. Med. 12 (2), 119–124.
+Chen, Q., Lu, D. Q., Jiang, H., and Xu, Z. P. (2008). Effects of Millimeter Wave on             doi:10.1089/acm.2006.12.119
+   Gene Expression in Human Keratinocytes. Zhejiang Da Xue Xue Bao Yi Xue                    IARC Working Group on the Evaluation of Carcinogenic Risks to, World Health
+   BanMedical Sci. 37 (1), 23–28.                                                               Organization, and International Agency for Research on Cancer (2002). Non-Ionizing
+Choi, H. M. C., CheingCheing, A. K. K., Ng, G. Y. F., and CheingCheing, G. L. Y.                Radiation: Static and Extremely Low-Frequency (ELF) Electric and Magnetic Fields.
+   (2018). Effects of Pulsed Electromagnetic Field (PEMF) on the Tensile                     Kugler, L. (2019). How the Internet Spans the Globe. NY, USA: ACM New York.
+   Biomechanical Properties of Diabetic Wounds at Different Phases of                        Mardiguian, M., and Raimbourg, J. (2001). “Shielded (STP) versus Unshielded
+   Healing. PLoS One. 13 (1), e0191074. doi:10.1371/journal.pone.0191074                        (UTP) Twisted Pairs: An EMC Comparison,” in 2001 IEEE EMC International
+Cifra, M., FieldsFields, J. Z., and Farhadi, A. (2011). Electromagnetic Cellular                Symposium. Symposium Record. International Symposium on Electromagnetic
+   Interactions. Prog. Biophys. Mol. Biol. 105 (3), 223–246. doi:10.1016/j.                     Compatibility (Cat. No. 01CH37161) (IEEE), 43–46.
+   pbiomolbio.2010.07.003                                                                    Mark, M., Vermeulen, R., Nijssen, P. C. G., Mulleners, W. M., Sas, A. M. G., van
+Cifra, M., and Pospíšil, P. (2014). Ultra-Weak Photon Emission from Biological                  Laar, T., et al. (2015). Extremely Low-Frequency Magnetic Field Exposure,
+   Samples: Deﬁnition, Mechanisms, Properties, Detection and Applications.                      Electrical Shocks and Risk of Parkinson’s Disease. Int. Arch. Occup. Environ.
+   J. Photochem. Photobiol. B: Biol. 139, 2–10. doi:10.1016/j.jphotobiol.2014.                  Health 88 (2), 227–234. doi:10.1007/s00420-014-0949-2
+   02.009                                                                                    Meyers, B. A. (2013). Pemf-the Fifth Element Of Health: Learn Why Pulsed
+Clegg, F. M., Sears, M., Friesen, M., Scarato, T., Metzinger, R., Russell, C., et al.           Electromagnetic Field (Pemf) Therapy Supercharges Your Health like Nothing
+   (2020). Building Science and Radiofrequency Radiation: What Makes Smart                      Else! BalboaPress.
+   and Healthy Buildings. Building Environ. 176, 106324. doi:10.1016/j.buildenv.             Minoli, D., Sohraby, K., and Occhiogrosso, B. (2017). IoT Considerations,
+   2019.106324                                                                                  Requirements, and Architectures for Smart Buildings-Energy Optimization
+CST studio suite Manual, 2020.                                                                  and Next-Generation Building Management Systems. IEEE Internet Things J. 4
+Cuinas, I., Pugliese, J-P., Hammoudeh, A., and Garcia Sanchez, M. (2000).                       (1), 269–283. doi:10.1109/JIOT.2017.2647881
+   “Comparison of the Electromagnetic Properties of Building Materials at 5.8                Nbrega, C. (2006). Biophoton the Language of the Cells: What Can Living Systems Tell
+   GHz and 62.4 GHz,” in In Vehicular Technology Conference Fall 2000. IEEE                     Us about Interaction? Technoetic Arts 4 (3), 193–201. doi:10.1386/tear.4.3.193/1
+   VTS Fall VTC2000. 52nd Vehicular Technology Conference (Cat. No.                          Pakhomov, A. G., Howard, K., Mathur, S. P., Akyel, Y., and Campbell, C. B. G..
+   00CH37152) (IEEE), 780–785.                                                                  (1997). Role of Field Intensity in the Biological Effectiveness of Millimeter
+Dahlman, E., Parkvall, S., and Skold, J. (2013). 4G: LTE/LTE-Advanced for Mobile                Waves at a Resonance Frequency. Bioelectrochemistry Bioenerg. 43 (1): 27–33.
+   Broadband. Paris, France: Academic Press.                                                    doi:10.1016/S0302-4598(97)00022-6
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                                    12                                                 March 2022 | Volume 7 | Article 764295
+Raveendran and Tabet Aoul                                                                                                                        Smart Home Network Connectivity
+
+
+
+Panagopoulos, D. J., and Chrousos, G. P. (2019). Shielding Methods and Products                    Gateway Network Using Cisco Packet Tracer,” in Journal of Physics: Conference
+    against Man-Made Electromagnetic Fields: Protection versus Risk. Sci. Total                    Series (IOP Publishing), 12021. doi:10.1088/1742-6596/1007/1/012021
+    Environ. 667, 255–262. doi:10.1016/j.scitotenv.2019.02.344                                  Tayebi, A., Gomez, J., and Gutierrez, O. (2019). Development of a Web-Based
+Panagopoulos, D. J. (2019). Comparing DNA Damage Induced by Mobile                                 Simulation Tool to Estimate the Path Loss in Outdoor Environments Using
+    Telephony and Other Types of Man-Made Electromagnetic Fields. Mutat.                           Openstreetmaps [Wireless Corner]. IEEE Antennas Propagation Mag. 61 (1),
+    Research/Reviews Mutat. Res. 781, 53–62. doi:10.1016/j.mrrev.2019.03.003                       123–129. doi:10.1109/map.2018.2883088
+Peña-Cabrera, M., Lomas, V., and Lefranc, G. (2019). “Fourth Industrial                         Vizi, N., and Vandenbosch, G. A. E. (2016). Building Materials and
+    Revolution and its Impact on Society,” . in 2019 IEEE CHILEAN                                  Electromagnetic Radiation: The Role of Material and Shape. J. Building Eng.
+    Conference on Electrical, Electronics Engineering, Information and                             5, 96–103. doi:10.1016/j.jobe.2015.11.010
+    Communication Technologies (CHILECON) (IEEE), 1–6.                                          Voudoukis, N., and Oikonomidis, S. (2017). Inverse Square Law for Light and
+Petrillo, A., De Felice, F., Ciofﬁ, R., and Zomparelli, F. (2018). Fourth Industrial               Radiation: A Unifying Educational Approach. Eur. J. Eng. Technology Res. 2
+    Revolution: Current Practices, Challenges, and Opportunities. Digital                          (11), 23–27. doi:10.24018/ejers.2017.2.11.517
+    Transformation in Smart Manufacturing., 1–20. doi:10.5772/intechopen.72304                  Wahba, A. S., Elboushi, A., El-Sherbiny, Y. M., and El-Shazly, M. (2021).
+Pockett, S. (2018). Public Health and the Radio Frequency Radiation Emitted by                     Electromagnetic Energy in Buildings: Analysis of the Effect of Roof Shape
+    Cellphone Technology, Smart Meters and WiFi. New Zealand Med. J. (Online).                     and Treated Materials. J. Building Perform. Simulatio 14 (5), 536–553. doi:10.
+    131 (1487), 97.                                                                                1080/19401493.2021.1976276
+Prasad, M., Kathuria, P., Nair, P., Amit, K., and Prasad, K. (2017). Mobile Phone               Wani, S. A., and Chaudhari, R. P. (2012). “Ethernet Enabled Digital I/O Control in
+    Use and Risk of Brain Tumours: A Systematic Review of Association between                      Embedded Systems,” in 2012 International Conference on Computing, Electronics and
+    Study Quality, Source of Funding, and Research Outcomes. Neurol. Sci. : Ofﬁcial                Electrical Technologies (ICCEET) (IEEE), 634–637. doi:10.1109/icceet.2012.6203907
+    J. Ital. Neurol. Soc. Ital. Soc. Clin. Neurophysiol. 38 (5), 797–810. doi:10.1007/          Zhang, S., Clark, M., Liu, X., Chen, D., Thomas, P., and Ren, L. (2019). The Effects
+    s10072-017-2850-8                                                                              of Bio-Inspired Electromagnetic Fields on Healthy Enhancement with Case
+Raveendran, R., and Kheira, A. (2021). A Meta-Integrative Qualitative Study on the                 Studies. Emerging Sci. J. 3 (6), 369456–369481. doi:10.28991/esj-2019-01199
+    Hidden Threats of Smart Buildings/Cities and Their Associated Impacts on
+    Humans and the Environment. Buildings. 11 (6), 251. doi:10.3390/                            Conﬂict of Interest: The authors declare that the research was conducted in the
+    buildings11060251                                                                           absence of any commercial or ﬁnancial relationships that could be construed as a
+Russell, C. L. (2018). 5 G Wireless Telecommunications Expansion: Public Health                 potential conﬂict of interest.
+    and Environmental Implications. Environ. Res. 165 (April), 484–495. doi:10.
+    1016/j.envres.2018.01.016                                                                   Publisher’s Note: All claims expressed in this article are solely those of the authors
+Saliev, T., Mustapova, Z., Kulsharova, G., Bulanin, D., and Mikhalovsky, S. (2014).             and do not necessarily represent those of their afﬁliated organizations, or those of
+    Therapeutic Potential of Electromagnetic Fields for Tissue Engineering and                  the publisher, the editors and the reviewers. Any product that may be evaluated in
+    Wound Healing. Cell Prolif. 47 (6), 485–493. doi:10.1111/cpr.12142                          this article, or claim that may be made by its manufacturer, is not guaranteed or
+Sarma, M., and Sarma, S. K. (2013). “Effect of Ac Power Line on Utp cable: A                    endorsed by the publisher.
+    Review,” in 2013 4th International Conference on Intelligent Systems,
+    Modelling and Simulation, 549–552. doi:10.1109/isms.2013.79                                 Copyright © 2022 Raveendran and Tabet Aoul. This is an open-access article
+Schulz, M., Klapper, P., Hollick, M., Tews, E., and Katzenbeisser, S. (2016). “Trust the        distributed under the terms of the Creative Commons Attribution License (CC BY).
+    Wire, They Always Told Me! on Practical Non-Destructive Wire-Tap Attacks                    The use, distribution or reproduction in other forums is permitted, provided the
+    against Ethernet,” in Proceedings of the 9th ACM Conference on Security & Privacy           original author(s) and the copyright owner(s) are credited and that the original
+    in Wireless and Mobile Networks, 43–48.                                                     publication in this journal is cited, in accordance with accepted academic practice.
+Sihombing, O., Zendrato, N., Yonata, L., Nababan, M., Sitanggang, D., Purba, W., et al.         No use, distribution or reproduction is permitted which does not comply with
+    (2018). “Smart Home Design for Electronic Devices Monitoring Based Wireless                 these terms.
+
+
+
+
+Frontiers in Built Environment | www.frontiersin.org                                       13                                              March 2022 | Volume 7 | Article 764295
+

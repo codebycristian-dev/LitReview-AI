@@ -1,0 +1,10 @@
+resolution attempt record for S2-075 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=MDPI year=2023 identifier=none on record
+record title: High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks
+route 1: Crossref bibliographic title search -> ok
+resolved metadata: year=2023 venue=Electronics doi=10.3390/electronics12183931 type=journal-article
+abstract (retrieved):
+Indoor sensing is becoming increasingly important over time as it can be effectively utilized in many applications from digital health care systems to indoor safety and security systems. In particular, implementing sensing operations using existing infrastructures improves our experience and well-being, and exhibits unique advantages. The physical layer channel state information for wireless fidelity (WiFi) communications carries rich information about scatters in the propagation environment; hence, we exploited this information to enable detailed recognition of human behaviours in this study. Comprehensive calibration and filtering techniques were developed to alleviate the redundant responses embedded in the channel state information (CSI) data due to static objects and accidental events. Accurate information on breathing rate, heartbeat and angle of arrival of the incoming signal at the receiver side was inferred from the available CSI data. The method and procedure developed can be extended for sensing or imaging the environment utilizing wireless communication networks.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

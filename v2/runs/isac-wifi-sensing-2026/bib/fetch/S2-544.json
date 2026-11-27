@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-544",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2025.3529499?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:41Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/jiot.2025.3529499",
+  "title": "Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Cheng",
+   "Ohta, Shoki",
+   "Nishio, Takayuki",
+   "Bennis, Mehdi",
+   "Park, Jihong",
+   "Wahib, Mohamed"
+  ],
+  "title": "Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance",
+  "year": "2025",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "12",
+  "issue": "11",
+  "pages": "15040-15056",
+  "doi": "10.1109/jiot.2025.3529499",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4406354508",
+   "doi": "https://doi.org/10.1109/jiot.2025.3529499",
+   "title": "Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance",
+   "display_name": "Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": "11",
+    "first_page": "15040",
+    "last_page": "15056"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Cheng Chen"
+     },
+     "raw_author_name": "Cheng Chen"
+    },
+    {
+     "author": {
+      "display_name": "Shoki Ohta"
+     },
+     "raw_author_name": "Shoki Ohta"
+    },
+    {
+     "author": {
+      "display_name": "Takayuki Nishio"
+     },
+     "raw_author_name": "Takayuki Nishio"
+    },
+    {
+     "author": {
+      "display_name": "Mehdi Bennis"
+     },
+     "raw_author_name": "Mehdi Bennis"
+    },
+    {
+     "author": {
+      "display_name": "Jihong Park"
+     },
+     "raw_author_name": "Jihong Park"
+    },
+    {
+     "author": {
+      "display_name": "Mohamed Wahib"
+     },
+     "raw_author_name": "Mohamed Wahib"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4406354508",
+    "doi": "https://doi.org/10.1109/jiot.2025.3529499"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4406354508",
+  "doi": "https://doi.org/10.1109/jiot.2025.3529499",
+  "title": "Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance",
+  "display_name": "Enabling Visual Scene Recovery From Wi-Fi CSI for Occlusion-Free Surveillance",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": "11",
+   "first_page": "15040",
+   "last_page": "15056"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Cheng Chen"
+    },
+    "raw_author_name": "Cheng Chen"
+   },
+   {
+    "author": {
+     "display_name": "Shoki Ohta"
+    },
+    "raw_author_name": "Shoki Ohta"
+   },
+   {
+    "author": {
+     "display_name": "Takayuki Nishio"
+    },
+    "raw_author_name": "Takayuki Nishio"
+   },
+   {
+    "author": {
+     "display_name": "Mehdi Bennis"
+    },
+    "raw_author_name": "Mehdi Bennis"
+   },
+   {
+    "author": {
+     "display_name": "Jihong Park"
+    },
+    "raw_author_name": "Jihong Park"
+   },
+   {
+    "author": {
+     "display_name": "Mohamed Wahib"
+    },
+    "raw_author_name": "Mohamed Wahib"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4406354508",
+   "doi": "https://doi.org/10.1109/jiot.2025.3529499"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-705",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.14722/ndss.2025.240005?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:55Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.14722/ndss.2025.240005",
+  "title": "Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi"
+ },
+ "extracted": {
+  "authors": [
+   "Xiao, Rui",
+   "Chen, Xiankai",
+   "He, Yinghui",
+   "Han, Jun",
+   "Han, Jinsong"
+  ],
+  "title": "Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi",
+  "year": "2025",
+  "venue": "Network and Distributed System Security Symposium",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.14722/ndss.2025.240005",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4408750100",
+   "doi": "https://doi.org/10.14722/ndss.2025.240005",
+   "title": "Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi",
+   "display_name": "Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rui Xiao"
+     },
+     "raw_author_name": "Rui Xiao"
+    },
+    {
+     "author": {
+      "display_name": "Xiankai Chen"
+     },
+     "raw_author_name": "Xiankai Chen"
+    },
+    {
+     "author": {
+      "display_name": "Yinghui He"
+     },
+     "raw_author_name": "Yinghui He"
+    },
+    {
+     "author": {
+      "display_name": "Jun Han"
+     },
+     "raw_author_name": "Jun Han"
+    },
+    {
+     "author": {
+      "display_name": "Jinsong Han"
+     },
+     "raw_author_name": "Jinsong Han"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Network and Distributed System Security Symposium",
+     "id": "https://openalex.org/S4306420590"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4408750100",
+    "doi": "https://doi.org/10.14722/ndss.2025.240005"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4408750100",
+  "doi": "https://doi.org/10.14722/ndss.2025.240005",
+  "title": "Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi",
+  "display_name": "Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Rui Xiao"
+    },
+    "raw_author_name": "Rui Xiao"
+   },
+   {
+    "author": {
+     "display_name": "Xiankai Chen"
+    },
+    "raw_author_name": "Xiankai Chen"
+   },
+   {
+    "author": {
+     "display_name": "Yinghui He"
+    },
+    "raw_author_name": "Yinghui He"
+   },
+   {
+    "author": {
+     "display_name": "Jun Han"
+    },
+    "raw_author_name": "Jun Han"
+   },
+   {
+    "author": {
+     "display_name": "Jinsong Han"
+    },
+    "raw_author_name": "Jinsong Han"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Network and Distributed System Security Symposium",
+    "id": "https://openalex.org/S4306420590"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408750100",
+   "doi": "https://doi.org/10.14722/ndss.2025.240005"
+  }
+ }
+}

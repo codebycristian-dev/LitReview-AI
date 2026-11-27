@@ -1,0 +1,120 @@
+{
+ "study_id": "S2-177",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/s26216674?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:12Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.3390/s26216674",
+  "title": "LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes"
+ },
+ "extracted": {
+  "authors": [
+   "Mehrdad, Saeid",
+   "Mohammed, Alamin",
+   "Striegel, Aaron"
+  ],
+  "title": "LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes",
+  "year": "2026",
+  "venue": "Sensors",
+  "volume": "26",
+  "issue": "21",
+  "pages": "6674-6674",
+  "doi": "10.3390/s26216674",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7223410271",
+   "doi": "https://doi.org/10.3390/s26216674",
+   "title": "LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes",
+   "display_name": "LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "26",
+    "issue": "21",
+    "first_page": "6674",
+    "last_page": "6674"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Saeid Mehrdad"
+     },
+     "raw_author_name": "Saeid Mehrdad"
+    },
+    {
+     "author": {
+      "display_name": "Alamin Mohammed"
+     },
+     "raw_author_name": "Alamin Mohammed"
+    },
+    {
+     "author": {
+      "display_name": "Aaron Striegel"
+     },
+     "raw_author_name": "Aaron Striegel"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Sensors",
+     "id": "https://openalex.org/S101949793"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7223410271",
+    "doi": "https://doi.org/10.3390/s26216674",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/43029485",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13765554"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7223410271",
+  "doi": "https://doi.org/10.3390/s26216674",
+  "title": "LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes",
+  "display_name": "LeafSense: Leveraging Wi-Fi Signals for Monitoring Seasonal Changes",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "26",
+   "issue": "21",
+   "first_page": "6674",
+   "last_page": "6674"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Saeid Mehrdad"
+    },
+    "raw_author_name": "Saeid Mehrdad"
+   },
+   {
+    "author": {
+     "display_name": "Alamin Mohammed"
+    },
+    "raw_author_name": "Alamin Mohammed"
+   },
+   {
+    "author": {
+     "display_name": "Aaron Striegel"
+    },
+    "raw_author_name": "Aaron Striegel"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Sensors",
+    "id": "https://openalex.org/S101949793"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7223410271",
+   "doi": "https://doi.org/10.3390/s26216674",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/43029485",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13765554"
+  }
+ }
+}

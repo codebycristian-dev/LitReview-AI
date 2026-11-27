@@ -1,0 +1,264 @@
+{
+ "study_id": "S1-090",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=ISAC+system+assisted+by+RIS+with+sparse+active+elements&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:01Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "",
+  "title": "ISAC system assisted by RIS with sparse active elements"
+ },
+ "extracted": {
+  "authors": [
+   "Asif Haider, Mirza",
+   "Zhang, Yimin D.",
+   "Aboutanios, Elias"
+  ],
+  "title": "ISAC system assisted by RIS with sparse active elements",
+  "year": "2023",
+  "venue": "EURASIP Journal on Advances in Signal Processing",
+  "volume": "2023",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1186/s13634-023-00977-5",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1186/s13634-023-00977-5",
+   "title": [
+    "ISAC system assisted by RIS with sparse active elements"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Mirza",
+     "family": "Asif Haider",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4625-209X",
+     "authenticated-orcid": false,
+     "given": "Yimin D.",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Elias",
+     "family": "Aboutanios",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      3
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "EURASIP Journal on Advances in Signal Processing"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "ISAC system assisted by RIS with sparse active elements",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1186/s13634-023-00977-5",
+   "title": [
+    "ISAC system assisted by RIS with sparse active elements"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Mirza",
+     "family": "Asif Haider",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4625-209X",
+     "authenticated-orcid": false,
+     "given": "Yimin D.",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Elias",
+     "family": "Aboutanios",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      3
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "EURASIP Journal on Advances in Signal Processing"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1186/s13634-023-00977-5",
+    "title": [
+     "ISAC system assisted by RIS with sparse active elements"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       2,
+       3
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/icsi64877.2025.11009736",
+    "title": [
+     "Research on Total Power Optimization of NOMA-ISAC System Assisted by Dual Active RIS"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       21
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/vtc2026-fall68024.2026.11758352",
+    "title": [
+     "Artificial Noise Aided Secure Transmission in Active RIS-Assisted ISAC System Without Colluding Eavesdroppers' CSI"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       9
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.2139/ssrn.4123083",
+    "title": [
+     "Joint Design of Transmit Waveform and Passive Beamforming for Ris-Assisted Isac System"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/iccsn63464.2024.10793337",
+    "title": [
+     "Power Minimization Beamforming Design for Active RIS-Assisted ISAC System"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       18
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

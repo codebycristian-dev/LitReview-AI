@@ -1,0 +1,36 @@
+{
+ "study_id": "S2-046",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2310.06328",
+ "fetched_at": "2026-11-18T16:24:20Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "2310.06328",
+  "title": "ARC-Fi: Exploiting Antenna Spatial Diversity for Label-Efficient Domain Generalization in Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Xu, Ke",
+   "Zheng, Zhiyong",
+   "Zhu, Hongyuan",
+   "Wang, Lei",
+   "Wang, Jiangtao"
+  ],
+  "title": "ARC-Fi: Exploiting Antenna Spatial Diversity for Label-Efficient Domain Generalization in Wi-Fi Sensing",
+  "year": "2023",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2310.06328",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2310.06328v7</id>\n    <title>ARC-Fi: Exploiting Antenna Spatial Diversity for Label-Efficient Domain Generalization in Wi-Fi Sensing</title>\n    <updated>2026-06-16T12:39:25Z</updated>\n    <link href=\"https://arxiv.org/abs/2310.06328v7\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2310.06328v7\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi sensing systems are severely hindered by domain shifts when deployed in unseen real-world environments. While existing methods attempt to tackle this through Unsupervised Domain Adaptation (UDA) or Domain Generalization (DG), they critically rely on either inaccessible target data or prohibitively expensive, massive labeled source datasets. In practice, collecting abundant unlabeled Channel State Information (CSI) is feasible, whereas manual labeling is severely constrained. This realistic dilemma necessitates Semi-Supervised Domain Generalization (SSDG). To this end, we propose ARC-Fi, the first dedicated SSDG framework for Wi-Fi sensing. Directly applying conventional contrastive learning to CSI data inevitably triggers paradigm-specific \"shortcut learning,\" causing models to memorize environmental backgrounds rather than gesture dynamics. To overcome this, ARC-Fi introduces a physics-informed data augmentation strategy: the Antenna Response Consistency (ARC) module. ARC exploits the intrinsic spatial diversity of multi-antenna systems, treating signals from co-located antennas as naturally semantics-preserving augmented views to explicitly block environmental shortcuts. Furthermore, we introduce a unified Semi-Supervised Contrastive Objective that leverages scarce labels and reliable pseudo-labels to align cross-domain features, effectively preventing the blind repulsion of same-class instances. Extensive experiments on the Widar and CSIDA datasets demonstrate that ARC-Fi establishes a new state-of-the-art, significantly outperforming existing UDA, DG, and SSDG methods. Ultimately, this work provides a physics-grounded, label-efficient solution, advancing the scalable deployment of robust real-world Wi-Fi sensing systems. Code is available at: https://github.com/KaoruMiyazono/UniCrossFi.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-10-10T05:54:00Z</published>\n    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>\n    <arxiv:primary_category term=\"cs.LG\"/>\n    <author>\n      <name>Ke Xu</name>\n    </author>\n    <author>\n      <name>Zhiyong Zheng</name>\n    </author>\n    <author>\n      <name>Hongyuan Zhu</name>\n    </author>\n    <author>\n      <name>Lei Wang</name>\n    </author>\n    <author>\n      <name>Jiangtao Wang</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2310.06328v7</id>\n    <title>ARC-Fi: Exploiting Antenna Spatial Diversity for Label-Efficient Domain Generalization in Wi-Fi Sensing</title>\n    <updated>2026-06-16T12:39:25Z</updated>\n    <link href=\"https://arxiv.org/abs/2310.06328v7\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2310.06328v7\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi sensing systems are severely hindered by domain shifts when deployed in unseen real-world environments. While existing methods attempt to tackle this through Unsupervised Domain Adaptation (UDA) or Domain Generalization (DG), they critically rely on either inaccessible target data or prohibitively expensive, massive labeled source datasets. In practice, collecting abundant unlabeled Channel State Information (CSI) is feasible, whereas manual labeling is severely constrained. This realistic dilemma necessitates Semi-Supervised Domain Generalization (SSDG). To this end, we propose ARC-Fi, the first dedicated SSDG framework for Wi-Fi sensing. Directly applying conventional contrastive learning to CSI data inevitably triggers paradigm-specific \"shortcut learning,\" causing models to memorize environmental backgrounds rather than gesture dynamics. To overcome this, ARC-Fi introduces a physics-informed data augmentation strategy: the Antenna Response Consistency (ARC) module. ARC exploits the intrinsic spatial diversity of multi-antenna systems, treating signals from co-located antennas as naturally semantics-preserving augmented views to explicitly block environmental shortcuts. Furthermore, we introduce a unified Semi-Supervised Contrastive Objective that leverages scarce labels and reliable pseudo-labels to align cross-domain features, effectively preventing the blind repulsion of same-class instances. Extensive experiments on the Widar and CSIDA datasets demonstrate that ARC-Fi establishes a new state-of-the-art, significantly outperforming existing UDA, DG, and SSDG methods. Ultimately, this work provides a physics-grounded, label-efficient solution, advancing the scalable deployment of robust real-world Wi-Fi sensing systems. Code is available at: https://github.com/KaoruMiyazono/UniCrossFi.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-10-10T05:54:00Z</published>\n    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>\n    <arxiv:primary_category term=\"cs.LG\"/>\n    <author>\n      <name>Ke Xu</name>\n    </author>\n    <author>\n      <name>Zhiyong Zheng</name>\n    </author>\n    <author>\n      <name>Hongyuan Zhu</name>\n    </author>\n    <author>\n      <name>Lei Wang</name>\n    </author>\n    <author>\n      <name>Jiangtao Wang</name>\n    </author>\n  </entry>"
+ }
+}

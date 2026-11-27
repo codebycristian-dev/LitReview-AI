@@ -1,0 +1,10 @@
+resolution attempt record for S1-031 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2024 identifier=10.2139/ssrn.4788142
+record title: Real-Valued 2-D Direction of Arrival Estimation via Sparse Representation
+route 1: Crossref works/10.2139/ssrn.4788142 -> ok
+route 2: OpenAlex works/doi:10.2139/ssrn.4788142 -> no abstract (none returned)
+resolved metadata: year=2024 venue=SSRN Electronic Journal doi=10.2139/ssrn.4788142 type=journal-article
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: SSRN preprint of a sparse-representation 2-D DoA method; no abstract retrievable from Crossref or OpenAlex, so its ISAC framing cannot be checked
+unresolved_impact: potentially_consequential

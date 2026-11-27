@@ -1,0 +1,155 @@
+{
+ "study_id": "S1-017",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/iccc70295.2026.11680413?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:03Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/iccc70295.2026.11680413",
+  "title": "A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Gu, Peng",
+   "Wang, Haiyang",
+   "Gong, Yanyun",
+   "Yao, Zhicheng",
+   "Liu, Haochen",
+   "Shi, Jincheng"
+  ],
+  "title": "A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems",
+  "year": "2026",
+  "venue": "IEEE/CIC International Conference on Communications in China (ICCC)",
+  "volume": "",
+  "issue": "",
+  "pages": "1740-1745",
+  "doi": "10.1109/iccc70295.2026.11680413",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7213402065",
+   "doi": "https://doi.org/10.1109/iccc70295.2026.11680413",
+   "title": "A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems",
+   "display_name": "A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1740",
+    "last_page": "1745"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Peng Gu"
+     },
+     "raw_author_name": "Peng Gu"
+    },
+    {
+     "author": {
+      "display_name": "Haiyang Wang"
+     },
+     "raw_author_name": "Haiyang Wang"
+    },
+    {
+     "author": {
+      "display_name": "Yanyun Gong"
+     },
+     "raw_author_name": "Yanyun Gong"
+    },
+    {
+     "author": {
+      "display_name": "Zhicheng Yao"
+     },
+     "raw_author_name": "Zhicheng Yao"
+    },
+    {
+     "author": {
+      "display_name": "Haochen Liu"
+     },
+     "raw_author_name": "Haochen Liu"
+    },
+    {
+     "author": {
+      "display_name": "Jincheng Shi"
+     },
+     "raw_author_name": "Jincheng Shi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE/CIC International Conference on Communications in China (ICCC)",
+     "id": "https://openalex.org/S4363608039"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7213402065",
+    "doi": "https://doi.org/10.1109/iccc70295.2026.11680413"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7213402065",
+  "doi": "https://doi.org/10.1109/iccc70295.2026.11680413",
+  "title": "A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems",
+  "display_name": "A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1740",
+   "last_page": "1745"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Peng Gu"
+    },
+    "raw_author_name": "Peng Gu"
+   },
+   {
+    "author": {
+     "display_name": "Haiyang Wang"
+    },
+    "raw_author_name": "Haiyang Wang"
+   },
+   {
+    "author": {
+     "display_name": "Yanyun Gong"
+    },
+    "raw_author_name": "Yanyun Gong"
+   },
+   {
+    "author": {
+     "display_name": "Zhicheng Yao"
+    },
+    "raw_author_name": "Zhicheng Yao"
+   },
+   {
+    "author": {
+     "display_name": "Haochen Liu"
+    },
+    "raw_author_name": "Haochen Liu"
+   },
+   {
+    "author": {
+     "display_name": "Jincheng Shi"
+    },
+    "raw_author_name": "Jincheng Shi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE/CIC International Conference on Communications in China (ICCC)",
+    "id": "https://openalex.org/S4363608039"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7213402065",
+   "doi": "https://doi.org/10.1109/iccc70295.2026.11680413"
+  }
+ }
+}

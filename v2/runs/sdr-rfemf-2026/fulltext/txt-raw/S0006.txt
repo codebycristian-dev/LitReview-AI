@@ -1,0 +1,1288 @@
+Date of publication xxxx 00, 0000, date of current version xxxx 00, 0000.
+Digital Object Identifier 10.1109/ACCESS.2023.0322000
+EME-CNTK: Infinite Limits of Convolutional
+Neural Network for Urban Electromagnetic Field
+Exposure Reconstruction
+M. MALLIK 1
+, B. ALLAERT 2
+, E. EGEA-LOPEZ 3
+, D.P. GAILLOT 1
+, J. WIART 4
+, and
+L. CLAVIER 2,1
+1
+Univ. Lille, CNRS, UMR 8520 - IEMN, Lille, France (e-mail: firstname.name@imt-nord-europe.fr)
+2
+IMT Nord Europe, Lille, France (e-mail: firstname.name@imt-nord-europe.fr)
+3
+Universidad Politécnica de Cartagena (UPCT), Spain (e-mail: firstname.name@upct.es)
+4
+Chaire C2M, LTCI, Télécom Paris, Institut Polytechnique de Paris, Palaiseau, France (email: firstname.name@telecom-paris.fr)
+Corresponding author: Mohammed Mallik (e-mail: firstname.lastname@imt-nord-europe.fr).
+This research work was carried out in IRCICA, UAR CNRS 3380, Lille. The work was financed by Métropole Européenne de Lille (MEL).
+This work has also been partially funded by Grant PID2020-112675RB-C41 by MCIN/AEI/10.13039/501100011033 and was part of
+Beyond5G, a project funded by the French government as part of the economic recovery plan, namely ”France Relance”, and the
+investments for the future program. The authors also acknowledge the fruitful discussions in the COST Action CA20120 INTERACT.
+ABSTRACT Electromagnetic field exposure (EMF) has grown to be a critical concern as a consequence
+of the ongoing installation of fifth-generation cellular networks (5G). The lack of measurements makes it
+difficulttoaccuratelyassesstheEMFinaspecificurbanarea,asSpectrumcartography(SC)reliesonasetof
+measurements recorded by spatially distributed sensors for the generation of exposure maps. However, when
+the spatial sampling rate is limited, significant estimation errors. To overcome this issue, the exposure map
+estimation is addressed as a missing data imputation task. We compute a convolutional neural tangent kernel
+(CNTK) for an infinitely wide convolutional neural network whose training dynamics can be completely
+described by a closed-form formula. This CNTK is employed to impute the target matrix and estimate EMF
+exposure from a few sensor-measured values located in an urban environment. Experimental results show
+that the kernel, even when only sparse sensor data are available, can produce accurate estimates. It is a
+promising solution for exposure map reconstruction that does not require large training sets. The proposed
+method is compared with other machine learning approaches and Gaussian Process regression.
+INDEX TERMS 5G EMF exposure, kernel regression, neural tangent kernel, infinite width convolutional
+neural network, semi-supervised learning.
+I. INTRODUCTION
+TEchnologies for wireless communication have become
+a part of our everyday life. Radio-frequency electro-
+magnetic fields (RF-EMFs) are used to enable many modern
+devices to communicate via cellular networks, Wi-Fi, Blue-
+tooth, and many other technologies. Therefore, the effects
+of exposure to wireless systems need to be monitored. Even
+though 5G claims to be more energy efficient than previous
+generations, there are growing concerns over the deployment
+ofthe5Gnetworkforseveralreasons[1]–[3]andinparticular
+higher frequencies, the implementation of ultra-dense base
+stations and beam-forming.
+In Europe, "one-time" measurement programs are fre-
+quently conducted for EMF monitoring [3], [4]. Lexnet [5]
+and other initiatives investigated population radio frequency
+exposure. Mobile devices and base stations that emit EMFs
+for radio communication must comply with regulatory levels
+of human exposure. For instance, several organizations, in-
+cluding the International Commission on Non-Ionizing Ra-
+diation Protection (ICNIRP) and the Institute of Electrical
+and Electronics Engineers (IEEE), have conducted research
+on human exposure standards [6], [7]. But transmitted sig-
+nals from base stations and mobile devices generating EMF
+exposure are impacted by many factors such as building
+topology, roads, mobility in road traffic, etc. In addition, it
+is not possible to track the activity on multiple networks in
+real time. Thus, reconstructing the EMF exposure map in an
+urban region is challenging. It could then be of interest to use
+fixed sensors for monitoring the EMF exposure [8].
+This work aims to reconstruct the RF-EMF exposure map
+VOLUME 11, 2023 1
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+of a 1 km2
+rectangular area, discretized into a M × N grid
+in Lille city center, France, using only sparsely distributed
+fixed sensors located in that area and machine learning mod-
+els. A sensor located at position (m,n) in the grid, where
+m ∈ {1,··· ,M} and n ∈ {1,··· ,N} can measure the
+exposure locally in that area, i. e. the sensor located at (m,n)
+can acquire the exposure e(m,n) ∈ R. If every location (m,n)
+has a sensor, an exposure map matrix γ ∈ RM×N
+would be
+constructed. However, placing sensors at every location in
+the selected area is not a viable option. Hence, the task of
+exposure map reconstruction is to estimate the full exposure
+map γ using the sparsely distributed sensor measurements.
+One of the major problems is that there are no reference
+maps covering the entire area. In previous work, a ray-tracing
+simulator was used to generate the full reference maps and
+train the neural networks [9]. These simulations are complex
+tasks because they involve taking into account a large number
+of base stations, different technologies and operators, and
+network configurations that are unknown to us, such as the
+powers and beams used by the base stations.
+Based on a few sparsely distributed sensors, the proposed
+contribution is to train an infinitely wide Convolutional Neu-
+ral Network [10], [11] for matrix completion/matrix imputa-
+tiontoreconstructtheexposuremap.Theadvantagesofwider
+neural network models for generalization and efficiency in
+classificationandfeaturelearningtaskshavebeenhighlighted
+in numerous recent experiments [12], [13] but have never
+beenappliedtoEMFreconstruction.Exposurereconstruction
+isbasedonaninnovativeapproachexploitingthewidthlimits
+of neural networks. In the infinite width limit [14]–[17],
+artificialneuralnetworks(ANNs)arecomparabletoGaussian
+processes, which relates them to kernel methods. The pro-
+posed approach (noted EME-CNTK for Exposure Map Esti-
+mationusingConvolutionalNeuralTangentKernel)takesthis
+concept further by filling in the exposure map matrix using
+a Convolutional Neural Tangent Kernel (CNTK) [18]. This
+approach is inspired by the imputation of unobserved data
+into a matrix, also known as image inpainting. The efficiency
+of the suggested technique is demonstrated by evaluations
+conducted across a narrow frequency band, 5.89 GHz. It
+should be noted that the methodology can easily be extended
+to examine EMF exposure from various technologies, or even
+combinations, the limitation coming here from the full refer-
+ence map generation needed for the method evaluation rather
+than from the reconstruction technique itself. To evaluate
+and compare the performance of the proposed model, other
+reconstruction techniques, such as EMGAN [9] and EME-
+NET [19], are considered. Despite relying on a few fixed
+sensors only, the developed method performs well in terms
+of reconstruction.
+The main contributions of this paper can be summarized as
+follows:
+• We propose an innovative approach called EME-CNTK,
+exploiting the width limits of neural networks to faith-
+fully and quickly reconstruct an exposure field. Knowl-
+edge of the terrain is injected into the network to guar-
+antee the consistency of the reconstructed data.
+• We assess the performance of the proposed approach for
+reconstructing an exposure field in an urban area using
+a limited number of sensors. A complementary study of
+the inference time of the learning model is carried out,
+highlighting the capacity of the model to perform this
+task very quickly.
+The paper is structured as follows: Section II reviews the
+main research and progress carried out on the estimation
+of exposure fields. The scope and background of the study
+are explained in section III-A. Section III-A describes the
+proposed EME-CNTK approach for estimating an exposure
+field in an urban environment from a limited set of sensors.
+Qualitative and quantitative evaluations highlighting the per-
+formance of the proposed approach are conducted in Section
+IV. The discussion and conclusion are given in Section V and
+VI.
+II. RELATED WORKS
+This section presents different strategies that have been used
+to address the exposure evaluation. We can differentiate four
+different approaches based on propagation models, stochastic
+geometry, kriging, or machine learning.
+A. DETERMINISTIC AND EMPIRICAL PROPAGATION
+MODELS
+In a given urban region, it is highly complex to evaluate expo-
+suremapswithaccuracy.Deterministicpropagationtoolslike
+Veneris-Opal [20] and Atoll [21] are based on Ray Tracing
+(RT) methods, where the propagating field is simulated with
+an array of rays that go through the environment and re-
+flect, diffract, and scatter. These techniques use the Maxwell
+equations’ high-frequency approximation (optical ray). They
+need to simplify the true propagation mechanisms and envi-
+ronmental parameters and are not well adapted to dynamic
+situations. Despite their significant processing requirements
+andthefactthattheirperformancedependsonthecorrectness
+of the tridimensional model of the environment [22], RT and
+other empirical or semi-empirical propagation models like
+close-in (CI), floating intercept (FI), alpha, beta or gamma
+(ABG) [23]–[25], are often used to predict power coverage in
+metropolitan areas (see for instance [26]–[29]). But to assess
+the EMF level, one needs to consider all active networks and
+devices, which is practically not feasible.
+B. STOCHASTIC GEOMETRY APPROACH
+The concept of using stochastic geometric in wireless com-
+munications is not new [30]. Numerous works have used it,
+including localization, automobile radar [31], and cumulated
+interference power [32]. Stochastic geometry is a useful tool
+to provide the mean exposure or Cumulative Distribution
+Function (CDF) of exposure [33]. However, this estimated
+informationisnotdirectlyrelatedtothespatiallocationofthe
+userorthespecificspottobestudied.Measurementsobtained
+from a drive test are used to parameterize the models [33]–
+2 VOLUME 11, 2023
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+[35] and the outcome is a single map representing the mean
+exposure rather than a dynamic map.
+C. KRIGING
+The Gaussian process regression, commonly known as krig-
+ing [36], is the traditional approach for interpolating geo-
+graphical data. Kriging has been used in several studies to
+reconstruct exposure maps [37]–[40]. For instance, Solin et
+al. [41] interpolated magnetic field maps using data on the
+trajectory of a moving robot in an indoor scenario using
+a Gaussian process or a kriging approach, assuming so a
+constant field. However, time evaluation was not considered
+inanyofthesestudiesresultinginonesinglemapofthetarget
+area. Furthermore, the current body of scientific literature
+lacks substantial evidence or comprehensive research regard-
+ing the ability to accurately model EMF exposure through the
+implementation of Gaussian processes. This knowledge gap
+necessitates further investigation in order to establish a more
+robust understanding of the relationship between EMF expo-
+sure and its potential modeling methodologies. Future studies
+shouldaimtofillthisgapbyconductingrigorousexperiments
+and analyses to verify the effectiveness and limitations of
+using Gaussian processes to model EMF exposure.
+D. NEURAL NETWORK AND MATRIX COMPLETION
+APPROACH
+The standard approaches work effectively for coverage maps,
+rarely consider the presence of wide and unknown variations
+in the system such as the change of locations or number of
+active users. To address this issue, learning-based methods
+using neural networks are emerging in the field of EMF
+exposure study. Few studies have used artificial intelligence
+to forecast the uplink (UL) and downlink (DL) exposure of
+mobile phones. Specifically, some works have employed ma-
+chine learning models, specifically artificial neural network
+(ANN), to predict the power emitted by a mobile phone,
+which is equivalent to UL exposure [42], [43], as well as to
+estimatetheDLexposure[44],[45].ThemodelsforULexpo-
+sure prediction use readily available parameters, such as DL
+connection indicators (e.g., reference signal received power)
+and environmental information, as input features. Some ap-
+proaches are based on measurement data from indoor and
+outdoor environments to account for realistic scenarios [19],
+[45]. They employ supervised learning to estimate the levels
+of EMF exposure in the DL and UL in multi-source indoor
+WiFi settings. Convolutional neural networks were proposed
+to reconstruct DL exposure maps in indoor spaces. However,
+the accuracy of these models was evaluated solely on simu-
+lation data, indicating that prior knowledge of measurements
+or simulations was necessary for effective implementation.
+Indeed, Learning based methods require labeled data for
+training. However, it is impossible to measure such reference
+full maps, so simulated training sets must be used. To avoid
+thisrequirement,standardkriginginterpolationmethodshave
+been used to infer exposure to EMFs and train the models.
+However, the quality of model reconstruction is strongly
+linked to the ability of the Kriging method to infer reference
+maps. Xu et al. [46] have taken into account urban cognitive
+radio networks and estimated the power spectrum (PS) map
+using a CNN-based Generative Adversarial Network (GAN).
+25 MHz and 75 MHz were used as the bandwidths, and a
+uniform distribution of users was assumed. A GAN model
+built based on autoencoder analogy was used to reconstruct
+images using the under-sampled power spectrum maps as
+input. To generate full PS maps for training, the authors used
+theinversepolynomiallawmodel.Zhuoetal.[47]usedaself-
+supervised technique using GAN to generate a full RF map
+of the selected area from an undersampled RF Map. In that
+work, to train the model K-nearest neighbor algorithmis used
+to generate the reference maps. Wang et al. [45] estimated
+exposure in an urban environment from few sensor data using
+an artificial neural network but full map reconstruction was
+not considered. Two articles published recently [48], [49]
+presented deep learning methods for estimating radio maps.
+A CNN model is used by the authors to estimate the radio
+map for each Tx-Rx position. However, the network must
+be trained using a new city map and each trained network
+specifies a unique map.
+Another way to generate the training set is to employ a
+deterministic radio propagation simulator. Mallik et al. [19]
+proposed to use the UNet architecture to infer EMF from
+Wi-Fi access points in an indoor environment. Extensions
+have been proposed based on conditional GANs [9], where
+inference is conditioned by physical laws or structural con-
+straints. In both cases, full exposure maps were generated
+with Ray tracing simulators, which raises a major problem:
+simulated maps are not perfect and require time and expertise
+to evaluate.
+Finally, several works have been done using matrix com-
+pletion for radio map estimation [50], [51], avoiding the
+trainingphasewithreferencemapsandwherekernelmethods
+are not used. For example, Wang et al. [52] used matrix
+completion for low-ranked matrices to construct radio maps
+in an indoor system.
+Our objective is to consider an infinitely wide neural net-
+work based approach that does not require a large dataset
+(full reference maps) to be trained on. This objective can be
+achieved using the recently proposed Neural Tangent Kernel
+(NTK) [53] approach.
+III. RECONSTRUCTION METHOD
+A. SCOPE AND BACKGROUND
+Several techniques for imputing missing values using
+learning-basedapproachesrelyonstatisticsgatheredthrough-
+out the entire dataset. They use supervised algorithms that
+depend on datasets containing complete observations to iden-
+tify correlations between available data and missing data
+[54]–[59]. Another alternative for imputing missing data is
+to rely on unsupervised methods. These methods are based
+on variational autoencoders (VAEs) [60], [61] or generative
+adversarial networks (GANs) [62], [63]. In [64], a generic
+framework for missing data imputation on time series is
+VOLUME 11, 2023 3
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+FIGURE 1. Overview of the proposed EME-CNTK approach, which exploits the width limits of neural networks to faithfully and rapidly reconstruct an
+exposure field. Based on a set of measurements from a sparse sensor network and the terrain map, the neural network, based on ConvNet, infers a
+coherent exposure field. The main contribution lies in the construction of the kernel and the computation of the prior.
+developed by combining concepts from VAEs [65], Cauchy
+kernels [66], Gaussian Processes [67], structured variational
+distributions with efficient inference [68] and a particular
+Evidence Lower Bound (ELBO) for missing data [61]. A
+new structured variational approximation, the non-linear di-
+mensionality reduction in the presence of missing data, is ac-
+complished using the VAE method. In [69], authors designed
+variational graph autoencoders for matrix completion to infer
+air quality from a limited number of measurements. Deep
+matrixfactorization[70]andnuclearnormminimization[71],
+[72] are examples of common methods for matrix completion
+toproducelow-rankmatrices.Alow-rankcompletionishow-
+ever often inefficient for image inpainting and reconstruction
+sinceitignoreslocalimagestructure[73],[74].Severalworks
+for image inpainting/reconstruction [74]–[77] and supervised
+andunsupervisedinfinitelywideneuralnetwork[78]–[80]for
+prediction.Authorsof[75]introducedaninnovativeapproach
+for unsupervised 3D shape completion and reconstruction us-
+ingincompletescanneddata.Theirmethodinvolvescraftinga
+deeppriorbasedontheNTKconcept.Remarkably,theCNN-
+trainedcompletionofshapepatchesexhibitsastrikingresem-
+blance to pre-existing patches. This resemblance arises from
+their close proximity within the kernel feature space shaped
+by the NTK. In [81]–[83], it is shown that for any design
+composed of convolutions, skip-connections, and ReLUs, the
+network converges nearly certainly to its NTK in the infi-
+nite width limit. Works published involving recurrent NTK,
+residual CNTK, and residual convolutional Gaussian process
+kernel and others can be found in [84]–[87]. In the research
+of Arora et al. [18], the derivation and application of CNTK
+demonstrated enhanced performance for optimization and
+generalization.Notably,thisstudyprovidedanon-asymptotic
+proof, establishing the equivalence between a fully-trained,
+sufficiently wide neural network and the kernel regression
+predictor with NTK which can outperform standard CNNs
+on small data tasks.
+In this work, we propose to address the exposure map re-
+construction problem as missing data imputation in matrices
+usinginfinitelywideCNNforCNTK[18].Theexposuremap
+is reconstructed using only data recorded from a few sparse
+sensor values in a 1 km2
+area. A high-level overview of the
+proposed approach is depicted in Figure 1.
+B. GENERAL APPROACH
+Recently, several works highlighted that training neural net-
+works when the width size approaches infinity is similar to
+solving kernel regression with the NTK [18], [88]. Thus,
+training an unbounded size network is analogous to solving
+a linear system because the NTK can be quickly calculated
+in closed form for fully connected networks [53], [89]. In
+order to impute the matrix for exposure map reconstruction,
+it is necessary to construct the kernel, and then apply kernel
+regression.Thegoalistoimputetheunseenentriesinamatrix
+γ ∈ RM×N
+giventhatonlyasubsetofitscoordinateshasbeen
+observed. Examples of the matrix γ are depicted in Figure
+2. Both figures show the same exposure field in matrix form
+but with different measurements depending on the number of
+sensors 60 (2-B) and 100 (2-A), and also on their location.
+FIGURE 2. sparse exposure matrix γ with (a) 100 sensors and (b) 60
+sensors in 1km2
+area.
+C. CONSTRUCTING THE KERNEL
+In traditional supervised learning, the target is to learn a
+mapping function between data X and labels Y. The feed-
+forward deep neural network is a function γψ that can be
+represented as:
+γψ(x) = γψk ϕ(γψk−1ϕ(γψk−2 ϕ(...(γψ1(x))...)), (1)
+where x is the input and γψ ∈ {1,··· ,k}, are the layer func-
+tions. Layer functions can be designed as required, but com-
+monly they are formed by connecting simple scalar-valued
+4 VOLUME 11, 2023
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+functions called neurons, which represent a linear function
+followed by a non-linear function as activation ϕ [90]. Tra-
+ditionally, convolutional, pooling, and fully connected layers
+are implemented as layer functions. The vector ψk contains
+the parameters of the neural network, which are updated
+during the training phase. In [45], exposure in an urban area
+in Paris city was estimated using an artificial neural network
+from a few sparsely distributed sensors. In that work, the
+ANN model was trained by minimizing mean squared error
+(MSE) loss while having five input features such as location,
+transmitter distance to sensors, etc. In our method, exposure
+values from sensors in γ are modeled using a neural network
+function γψ in (1).
+The work by Jacot et al. [53] demonstrates that in the case
+of over-parameterized or infinitely wide neural networks,
+their behavior closely mimics that of a kernel function. Con-
+sequently,solvingkernelregressionwithNTK,asoutlinedby
+[18], [53], is equivalent. The definition of NTK is given by:
+Definition (Neural Tangent Kernel) Let f (w) : RP
+→
+R denote a neural network with initial parameters w(0)
+. The
+neural tangent kernel, K : R × R → R is a positive semi-
+definite function given by:
+K(x,x′
+) = ⟨∇fx(w(0)
+),∇fx′(w(0)
+)⟩, (2)
+where w(0)
+∈ RP
+denotes the parameters at initialization.
+Using Convolutional NTK (CNTK) for exposure map re-
+construction is a mapping of element coordinates in the ma-
+trix γ to the observed entries present in γ. The CNTK [18]
+is constructed from a convolutional network with a different
+number of layers, kernel size, and convolution incorporated
+withdownandupsampling.ThelinkbetweentheCNNmodel
+and the CNTK is given by:
+K(x,x′
+) = ⟨
+δf (θ,x)
+δWi,j,k,l
+×
+δf (θ,x′
+)
+δWi,j,k,l
+⟩, (3)
+where x and x′
+are input samples, θ represents parameters of
+the network,
+P
+i,j,k,l denotes the summation over the indices
+of the convolutional filters and their corresponding weights
+W,and the L-th layer CNTK kernel is given by:
+K(x,x′
+) = [ΘL
+(A,A′
+)]i,j,i′,j′ (4)
+A is a matrix, it is defined as A ∈ RC×M×N
+, where C is the
+number of information channels.
+In unsupervised neural networks, previous studies have
+demonstrated that using priors [91]–[93] where the channels
+of prior are drawn from a stationary distribution can perform
+well[91],[94]forinpaintingtasks,evenbetterthanonlyusing
+thecorruptedimages.Inthiswork,weusedapriortoinitialize
+A. The accuracy of the reconstruction is influenced by this
+prior that captures the relationship among the coordinates
+withinthetargetmatrix,resemblingsemi-supervisedlearning
+and such priors are extensively used in tasks related to image
+inpainting [91]. We kept two priors giving good results: a
+sensor-based prior (SBP), where A contains the sensor data at
+one time stamp or, a random i.i.d. tensor, where the channels
+are taken from a normal distribution (random normal prior -
+RNP).
+D. MODEL ARCHITECTURE
+During training, at initialization, a convolutional neural net-
+work is used and the kernel is derived when the Network’s
+width tends to be infinity. We choose a CNN with eight
+convolutional layers following the architecture used in [91],
+where each layer is accompanied by ReLU or LeakyReLU
+activation. To change The spatial dimensions of the feature
+maps transposed convolution or nearest neighbor and bilinear
+interpolation is used and the slope of the activation is set
+to 0.05 and a stabilization technique is applied to mitigate
+explodingorvanishinggradientissuesduringtraining.Model
+parameters,layers,andactivationfunctions,trainingmethods
+are taken from [95], [96]. The weights and filters are ini-
+tialized from a Gaussian distribution with mean 0 and std.
+deviation 1.
+Thedimensionofthematrixcanbe32×32,64×64,128×
+128. In this work, the dimension of the grid was limited to
+32×32and64×64andonly60observationsfromthesparsely
+distributed sensors are available.
+E. RECONSTRUCTING THE MAP.
+The goal of kernel Regression with CNTK is to fill in missing
+entries (missing exposure values) as a linear combination of
+training examples (observed exposure values) in the sparse
+exposure map image.
+The sparse exposure matrix γ (see Fig. 2) has dimensions
+M × N (in the following sections, we will choose M = N =
+32 or 64). We denote K ∈ RMN×MN
+the computed CNTK for
+the proposed CNN architecture. Let X be the set of measured
+point locations and y the corresponding measured values; x
+is the location of an unobserved point where we try to predict
+the field. As described in [18] the predicted value γ̂ (x) is
+given by:
+γ̂ (x) = K (x,X)
+T
+.K (X,X)
+−1
+.y (5)
+where K (x,X) is the CNTK evaluated between the location
+wherethepredictionistobemadeandthetrainingdataX and
+K (X,X) is the CNTK evaluated on the training data X.
+IV. RESULTS
+A. EVALUATION PROTOCOL
+1) Evaluation metrics
+To evaluate the performance of our system, we use two dif-
+ferent metrics.
+We first use the error |y − ŷ| between the predicted value ŷ
+and the reference value y. To have a complete representation
+of this error metric, we use the probability density function
+(PDF) or cumulative distribution function (CDF). We use a
+non-parametric kernel density estimation of these functions:
+fh(x) =
+1
+nh
+n X
+i=1
+K(
+x − xi
+h
+), (6)
+VOLUME 11, 2023 5
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+where K is the kernel a non-negative function, h > 0 is a
+smoothing parameter called the bandwidth, n the number of
+available samples and xi the sample values. In the following,
+we use a Gaussian kernel. To have a summarized metric we
+will consider the root mean squared error (RMSE) [97] given
+by:
+RMSE =
+v
+u
+u
+t1
+n
+n X
+i=1
+
+Yi − Ŷi
+2
+. (7)
+The error ratio R and the RMSE tend to emphasize the
+errors on large values and a relatively small error on a large
+value can have a larger impact than a relatively large error on
+a small value. To have a balanced view on this point, we also
+analyze the error ratio R. We define it as the ratio between the
+reconstructed map and the reference map, which is given by:
+R = 10log10
+
+ŷ
+y
+
+. (8)
+The ratio can then be seen as better emphasizing the error
+itself. It can also be difficult to interpret because a small
+error on a very small value can lead to a large error ratio,
+while the error is in fact not significant. Consequently, when
+using the error ratio we use a threshold (0.007 V/m), below
+which we suppress the values. The choice of the threshold
+suppresseslowimpactingfieldvaluesandkeepsasufficiently
+large number of values to estimate the distribution functions.
+2) Evaluation dataset
+The region of interest (RoI), Lille city center, is an area of
+1 km2
+. To evaluate the performance of the method, a 1.5-
+meter height grid is defined as sensor locations, as shown
+in Figure 3. One or two transmitters are placed in the RoI.
+FIGURE 3. The region of interest. a) shows the experimental 1km2
+area,
+red and blue represent sensor and transmitter respectively, and b) shows
+the city topology extracted as raster from OpenStreetMap.
+The exposure data for the sensors were generated for 20,
+40, 60, and 100 sparsely located sensors using Veneris sim-
+ulator. Different transmitter positions were used to generate
+different maps. The transmission frequency is 5.89 GHz with
+120 W transmitting power. If a full exposure would require
+a full bandwidth analysis, this choice is necessary for the
+reference maps simulations. It however does not impact the
+EME-CNTK methodology which can be extended to a full
+exposure analysis. Even, the addition of many frequencies
+and technologies will make the field smoother, making the
+reconstruction probably slightly easier, and improving its
+accuracy. Moreover, to implement the city topology effect in
+the proposed method, the environment (buildings, roads, etc.)
+hasbeenextractedfromOpenStreetMap.Thedatasetconsists
+of matrices, where each matrix is γ ∈ RM×N
+, where M and
+N are the number of rows and columns of the map grid.
+To make the neural networks robust to different changes in
+factors, e.g., sensor location or measures, the authors gener-
+ated a different scenario by changing the transmitter location
+for each map.
+3) EME-Net, EMGAN, and Gaussian Process Regression.
+We compare the EME-CNTK with the EME-Net [19] and
+the EMGAN [9], that have been shown to be effective for
+this task. These supervised machine learning models are pre-
+trained on a dataset utilized in [9]. The test data corresponds
+to a set of 100 matrices, each matrix containing 60 measure-
+ments as exposure fields as sensor data defined on the Lille
+topology illustrated in Figure 3. Both models are trained on
+2900 images and tested on 100 images. All dataset were gen-
+erated using Veneris [20] a 3D ray tracing network simulator.
+We will also compare our proposed method with Gaussian
+Process (GP) regression using the Random Fourier Features
+(RFF)toobtainthekernel.TheGPmodelwastrainedoneach
+matrixfor300epochswithalearningrateof0.01andADAM
+optimizer.
+B. VISUAL ANALYSIS
+Figure 4 shows the effectiveness of the proposed approach
+compared with the generative approaches EME-Net and EM-
+GAN, which looks satisfying even with only 40 measure-
+ments as an input.
+In Figure 5 (error maps), the estimation errors for all
+solutions remain reasonably small but in some places, espe-
+cially at the edge of the image. In these areas, the generative
+approaches tend to overestimate the EMF, which can be ex-
+plained by the absence of measurement sensors all around the
+prediction points but only on one side.
+Inthepresenceofasparsenumberofsensors,theEMGAN,
+which takes the street maps (Figure 3-B) as a conditionnal
+input, reaches better performance, at the price of a very high
+training cost. EME-Net is less constrained by topology since,
+the topology image was not used to train the model, and tends
+to infer exposure fields without real coherence, resulting in a
+highdegreeofdecorrelationwithreference.TheEME-CNTK
+approach performs well without using reference full maps
+for training compared to generative approaches. This shows
+the capacity of the approach to well infer the exposure field,
+without requiring a training phase on the full exposure maps.
+Figure 6 shows the comparison between the CNTK map
+and GP prior with RFF kernel while 60 sensors data was
+used. The GP has difficulties to correctly account for the city
+topology and the different propagation properties, depending
+on the street configurations, while the CNTK better captures
+the specific topologies.
+6 VOLUME 11, 2023
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+FIGURE 4. Comparison of inferred exposure maps of the proposed method, EME-Net, and EMGAN with reference map simulated by Veneris (reference
+values).
+FIGURE 5. Error maps of the proposed method for different numbers of
+sensors a) EME-CNTK 100 sensors, b) EME-CNTK 60 sensors, c) EME-CNTK
+40 sensors, d) EME-Net 60 sensors and e) EMGAN 60 sensors model.
+FIGURE 6. Comparison between Reconstructed CNTK maps - GP prior-RFF
+kernel
+C. QUANTITATIVE ANALYSIS
+The Probability Density Function (PDF) of the error ratio
+(8) and the cumulative distribution function (CDF) of the
+absolute error of the proposed EME-CNTK approach and
+other models (EME-Net and EMGAN) are shown in Figure
+7. In Figure 7-A, we also indicate the mean and variance of
+the random variable R.
+We acknowledge that, using 60 sensors, our proposed ap-
+proach provides better results than the EME-Net and very
+close results to the EMGAN. We can see in Figure 7-A some
+largeerrorsthatcanbeavoidedthankstothetrainingphaseof
+the EMGAN and EME-Net. However, the proposed approach
+works very well, while no full reference maps are used in the
+reconstruction phase, contrarily to EMGAN and EME-Net
+methods. As we can see 80% errors are less than 2,5.10−3
+V/m when the maximum exposure value was 0.101 V/m in
+reference values from Veneris. This can be considered as a
+very low error as an error of 2,5.10−3
+V/m is approximately
+2.475% relative error of the maximum value of 0.101 V/m.
+VOLUME 11, 2023 7
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+FIGURE 7. EME-CNTK performances and comparison with different
+models - A) PDF of the ratio R, B) CDF of error. (max. exposure 0.101 V/m.)
+D. IMPACT OF SENSOR DENSITY.
+Figure 4 and 5 showed the impact of changing the number
+of sensors (40, 60 and 100) Additionally, Figure 8 shows the
+EME-CNTK-based reconstructed maps using 40 (Figure 8-
+B) and 60 sensors (Figure 8-D) measurement points when
+2 transmitters are in the RoI. Figure 8 illustrates that the
+performance of the proposed approach remains consistent
+evenwhen2transmitters(upperrightandbottomleftcorners)
+are used. However, in both cases (one or two transmitters),
+even if the visual inspection is satisfying, some degradation
+can be observed for 40 sensor-measured maps.
+Toconfirmthiscomment,Figure9-AshowstheCDFofthe
+error absolute value and Figure 9-B, the probability density
+function (PDF) of the error ratio R along with the mean and
+standard deviation of the distribution when different numbers
+of sensors are used.
+When the number of sensors is as low as 20, the mean
+valueishighat1.39,andthestandarddeviationis7.04.When
+increasing the number of sensors from 40 to 100, the mean
+valueandstandarddeviationdecreasegradually.Thestandard
+deviation remains however high due to the large errors that
+sometimes occur, as seen in the CDF.
+Finally, we present in Table 1 the RMSE of the predicted
+and actual values of exposure. As shown, an increasing num-
+ber of sensors reduces the RMSE, leading to better recon-
+struction performance.
+The main conclusion is that the density of sensors and
+FIGURE 8. Comparison of Reconstructed and error maps of the proposed
+method when 2 transmitters are used. a) reference map, b) EME-CNTK 40
+sensors 2TX, c) EME-CNTK 40 sensors 2TX error map, d) EME-CNTK 60
+sensors 2TX, e) EME-CNTK 60 sensors 2TX error map.
+Number of sensors SBP RNP GP
+(RFF Kernel)
+20 / km2 7,47.10−3 8,43.10−2 6,93.10−3
+40 / km2 6,15.10−3 1,70.10−2 6,73.10−3
+60 / km2 5,7.10−3 9,32.10−3 6,22.10−3
+100 / km2 4,35.10−3 8,12.10−3 5,64.10−3
+TABLE 1. RMSE of the estimated exposure values using our approach.
+the way they are distributed play a significant role in the
+reconstructionprocess.Furtherresearchisneededtooptimize
+the sensors’ location and evaluate more carefully the cost of
+deployment and the accuracy of the maps. To do so, ones
+needs to take into account the fact that, in a city, the possible
+locations for sensors are extremely constrained.
+E. GRID RESOLUTION
+Keeping the same density of sensors, we wanted to check
+if the grid resolution impacted the quality of the prediction.
+Figure 10 shows on the left the case of 32 × 32 maps and
+on the right the 64 × 64 case. As expected, the quality of
+the reconstruction is very similar in both cases, the main
+difference being the resolution. The proposed EME-CNTK
+approach adapts perfectly from one resolution to another
+8 VOLUME 11, 2023
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+FIGURE 9. EME-CNTK performances - varying number of sensors - A) CDF
+of error B) PDF of the ratio R (max. exposure 0.101 V/m)
+without applying new training, or specific data augmentation,
+as required by existing generative approaches such as EME-
+Net and EMGAN.
+Tofurtherconfirmthisresult,theCDFoftheerrorabsolute
+value of the reconstructed map compared to the reference
+exposure map for 64 × 64 resolution, when EME-CNTK is
+used, is shown in Figure 11.
+When 100 images are analyzed for 11-A is very similar
+as 10-A, showing no noticeable change in the error between
+32 × 32 and 64 × 64 grid sizes. This is rather expected
+because, while the number of input pixels in comparison to
+the total number of pixels of the output image is divided by
+4, the density of sensors (per km2
+), i.e., the distance between
+sensors, remains the same.
+In 11-B, a similar CDF is plot but the images contain
+two transmitters. Reconstruction using the proposed EME-
+CNTK approach is proving effective, yielding approximately
+80% error fall under 0.0025 V/m or 2.5mV. This signifies
+a precision of approximately 2.5% relative to the maximum
+exposure value 0.101 V/m in the reference values, indicating
+a high level of accuracy and fidelity in the reconstruction
+being performed when employing an augmented spatial res-
+olution grid. No difference can be observe in the error when
+considering one or two transmitters.
+F. COMPARATIVE ANALYSIS OF TIME EFFICIENCY
+We assessed the efficiency of the proposed method in terms
+of the time required for inference and training. Our analysis
+shows that the cGAN-based approach EMGAN and Unet-
+FIGURE 10. Comparison of reconstructed exposure map with reference
+when different grid size is used. a) Reference map 32 × 32, b) reference
+map when resolution is 64 × 64, c) EME-CNTK - 60 sensors resolution
+32 × 32, d) EME-CNTK - 60 sensors resolution 64 × 64, e) EME-CNTK - 60
+sensors error map resolution 32 × 32, f) EME-CNTK - 60 sensors error
+map resolution 64 × 64.
+FIGURE 11. a) The CDF of the error (RMSE) between the reconstructed
+map and reference for 64 × 64; b) CDF when 2 transmitters are present.
+100 images are used to plot the CDF.
+VOLUME 11, 2023 9
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+Method Memory Usage Training Inference
+EMEGAN
+13GB RAM +
+1.5 Hrs 2s
+3.2GB VRAM
+EME-Net
+6GB RAM +
+20 min 1.5s
+2.5GB VRAM
+EME-CNTK 200MB RAM 3,4.10−4s 3,5.10−5 s
+EME-CNTK
+300MB RAM
+4,1.10−4 s 1,1.10−4 s
+300MB VRAM
+TABLE 2. Comparison of the proposed method with others with machine
+configuration and time
+based approach EME-Net required 1.5 hours and approxi-
+mately 20 minutes, respectively, to train on a machine with
+4GB GPU memory (Intel core i7, NVIDIA Quadro T1000).
+EMGAN iterated over 139K epochs, while EME-Net trained
+for 30 epochs. Both models required higher memory, ap-
+proximately 6-13 GB, and utilized 3.25GB GPU memory
+for training. In contrast, our proposed EME-CNTK method
+took only 4,4.10−4
+seconds to train and impute the matrix as
+shown in Table 2.
+V. DISCUSSION
+In this study, we introduced an infinite-width neural network-
+based approach, EME-CNTK, for estimating EMF exposure
+in missing points of an area. The proposed method was
+evaluated and compared with existing techniques, including
+a cGAN-based approach (EMGAN) and a Unet-based one
+(EME-Net),acrossvariousparameterssuchassensordensity,
+grid resolution, and computational efficiency.
+Comparison with existing techniques: our results show-
+case the superiority of the EME-CNTK approach over EME-
+Net and its competitive performance relative to EMGAN.
+Even utilizing fewer sensors, EME-CNTK consistently out-
+performed EME-Net and closely approached the accuracy
+achieved by EMGAN. This observation underscores the ef-
+fectiveness of our proposed methodology in accurately es-
+timating EMF exposure without the need for full reference
+maps and time consuming learning, a feature distinct from
+both other schemes.
+Advantages and limitations: one notable advantage of the
+EME-CNTK approach is its adaptability across varying sen-
+sordensities(20to100perkm2
+)andgridresolutions(32×32
+to 64 × 64). Our analyses revealed that the method main-
+tains consistent performance even with limited sensor de-
+ployment and varying grid sizes, showcasing its robustness in
+real-world scenarios. Furthermore, the EME-CNTK method
+demonstrated efficiency, requiring significantly less training
+time (4,1.10−4
+s) and computational resources compared to
+cGAN-based EMGAN and Unet-based EME-Net, owing to
+the simple closed form formula of the tangent kernel [18],
+[53]. The main advantage of our method is in solving kernel
+regression with CNTK as it involves solving linear systems
+of equations, which efficiently handles complex data patterns
+while optimizing computational resources.
+However, it is essential to acknowledge some limitations
+of our approach. While EME-CNTK yields satisfactory re-
+sults across different conditions, degradation in performance
+can be observed with a low density of sensors. Moreover,
+several neural network designing techniques such as kernel
+initializers,skipconnections,batchnormalization,etc.canbe
+utilized in our model to improve the estimation accuracy of
+the proposed method. Comparing our method with EMGAN,
+in scenarios involving a sparse number of sensors, EMGAN,
+which takes street maps (Figure 3-B) as a conditional input,
+achieves slightly superior performance than our proposed
+method. Additionally, while the method’s adaptability to dif-
+ferent grid resolutions was demonstrated, some minor dif-
+ferences in error metrics were observed between resolutions.
+They remain however negligible for our practical application.
+VI. CONCLUSION
+We have presented an EMF exposure reconstruction method
+using CNTK. Compared to other exposure reconstruction
+techniques, this approach significantly reduces the burden
+in terms of computational resources (machine configuration,
+memory, etc.) and time.
+Moreover, it does not require a large dataset of any refer-
+encemapsgeneratedfromasimulator,whichcannotnotrepli-
+cate true exposure maps in a realistic network configuration
+in an urban area, taking into account all the influencing pa-
+rameters as all the base stations from different technologies,
+the transmitting powers, the beam pattern for 5G, vehicles,
+houses, trees, etc. When training a generative model, it can
+take a significant amount of time to reach convergence to
+optimize the weights, because generative models typically
+have a large number of parameters and complex architec-
+tures. However, from only 60 sensor values in a 1 km2
+area,
+the proposed CNTK based method can reconstruct exposure
+maps rapidly and accurately. In conclusion, the EME-CNTK
+approach presents a promising solution for EMF exposure
+estimation, offering a balance between accuracy, efficiency,
+and adaptability. By leveraging neural network techniques,
+our method achieves commendable results even in scenarios
+with limited sensor deployment and varying grid resolutions.
+Moving forward, further refinements and validations will be
+conducted to enhance the method’s robustness and applica-
+bility in diverse real-world settings.
+Future work will concentrate on expanding the estimation
+of exposure maps using EME-CNTK with the propagation
+model implemented and in the temporal dimension, with
+a particular focus on interpreting the CNTK behavior and
+analyzing the kernel, as suggested in [98].
+REFERENCES
+[1] A. M. Niknejad, S. Thyagarajan, E. Alon, Y. Wang, and C. Hull, ‘‘A circuit
+designer’s guide to 5G mm-wave,’’ pp. 1–8, 2015.
+[2] P. Ahokangas, M. Matinmikko-Blue, S. Yrjölä, and H. Hämmäinen, ‘‘Plat-
+formconfigurationsforlocalandprivate5Gnetworksincomplexindustrial
+multi-stakeholder ecosystems,’’ Telecommunications Policy, vol. 45, no. 5,
+p. S0308596121000331, 2021.
+10 VOLUME 11, 2023
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+[3] P. Gajšek, P. Ravazzani, J. Wiart, J. Grellier, T. Samaras, and G. Thuróczy,
+‘‘Electromagnetic field exposure assessment in europe radiofrequency
+fields (10 MHz–6 GHz),’’ Journal of exposure science & environmental
+epidemiology, vol. 25, no. 1, pp. 37–44, 2015.
+[4] ANFR, ‘‘Etude de l’exposition du Public aux Ondes Radioélectriques.’’
+https://www.anfr.fr/fileadmin/mediatheque/documents/expace/
+20180919-Analyse-mesures-2017.pdf, 2022.
+[5] M. Tesanovic, E. Conil, A. De Domenico, R. Aguero, F. Freudenstein,
+L. M. Correia, S. Bories, L. Martens, P. M. Wiedemann, and J. Wiart,
+‘‘The LEXNET project: Wireless networks and emf: Paving the way for
+low-EMF networks of the future,’’ IEEE Vehicular Technology Magazine,
+vol. 9, no. 2, pp. 20–28, 2014.
+[6] I. C. on Non-Ionizing Radiation Protection et al., ‘‘Guidelines for limiting
+exposuretoelectromagneticfields(100KHzto300GHz),’’Healthphysics,
+vol. 118, no. 5, pp. 483–524, 2020.
+[7] W. H. Bailey, R. Bodemann, J. Bushberg, C.-K. Chou, R. Cleveland,
+A. Faraone, K. R. Foster, K. E. Gettman, K. Graf, T. Harrington, et al.,
+‘‘Synopsis of IEEE std c95. 1™-2019 “IEEE standard for safety levels
+with respect to human exposure to electric, magnetic, and electromagnetic
+fields, 0Hz to 300GHz”,’’ IEEE Access, vol. 7, pp. 171346–171356, 2019.
+[8] L. Diez, R. Agüero, and L. Muñoz, ‘‘Electromagnetic field assessment as
+a smart city service: The smartsantander use-case,’’ Sensors, vol. 17, no. 6,
+p. 1250, 2017.
+[9] M. Mallik, A. A. Tesfay, B. Allaert, R. Kassi, E. Egea-Lopez, J.-M.
+Molina-Garcia-Pardo,J.Wiart,D.P.Gaillot,andL.Clavier,‘‘Towardsout-
+door electromagnetic field exposure mapping generation using conditional
+GANs,’’ Sensors, vol. 22, no. 24, p. 9643, 2022.
+[10] C. K. I. Williams, ‘‘Computation with Infinite Neural Networks,’’ Neural
+Computation, vol. 10, pp. 1203–1216, 07 1998.
+[11] C. Williams, ‘‘Computing with infinite networks,’’ Advances in neural
+information processing systems, vol. 9, 1996.
+[12] J. Lee, L. Xiao, S. Schoenholz, Y. Bahri, R. Novak, J. Sohl-Dickstein, and
+J.Pennington,‘‘Wideneuralnetworksofanydepthevolveaslinearmodels
+under gradient descent,’’ Advances in neural information processing sys-
+tems, vol. 32, 2019.
+[13] V. Nagarajan and J. Z. Kolter, ‘‘Uniform convergence may be unable to
+explain generalization in deep learning,’’ Advances in Neural Information
+Processing Systems, vol. 32, 2019.
+[14] J. Lee, Y. Bahri, R. Novak, S. S. Schoenholz, J. Pennington, and J. Sohl-
+Dickstein, ‘‘Deep neural networks as gaussian processes,’’ arXiv preprint
+arXiv:1711.00165, 2017.
+[15] R. M. Neal, Bayesian learning for neural networks, vol. 118. Springer
+Science & Business Media, 2012.
+[16] G. Pleiss and J. P. Cunningham, ‘‘The limitations of large width
+in neural networks: A deep gaussian process perspective,’’ CoRR,
+vol. abs/2106.06529, 2021.
+[17] A. G. d. G. Matthews, M. Rowland, J. Hron, R. E. Turner, and Z. Ghahra-
+mani, ‘‘Gaussian process behaviour in wide deep neural networks,’’ arXiv
+preprint arXiv:1804.11271, 2018.
+[18] S. Arora, S. S. Du, W. Hu, Z. Li, R. R. Salakhutdinov, and R. Wang, ‘‘On
+exact computation with an infinitely wide neural net,’’ Advances in neural
+information processing systems, vol. 32, 2019.
+[19] M. Mallik, S. Kharbech, T. Mazloum, S. Wang, J. Wiart, D. P. Gaillot, and
+L. Clavier, ‘‘EME-net: AU-net-based indoor EMF exposure map recon-
+struction method,’’ in 2022 16th European Conference on Antennas and
+Propagation (EuCAP), pp. 1–5, IEEE, 2022.
+[20] E. Egea-Lopez, F. Losilla, J. Pascual-Garcia, and J. M. Molina-Garcia-
+Pardo, ‘‘Vehicular networks simulation with realistic physics,’’ IEEE Ac-
+cess, vol. 7, pp. 44021–44036, 2019.
+[21] A. Forsk, ‘‘Radio planning & optimisation software,’’ Technical Reference
+Guide., Blagnac-France: Copyright by Forsk, 2011.
+[22] Z. Yun and M. F. Iskander, ‘‘Ray tracing for radio propagation modeling:
+Principles and applications,’’ IEEE access, vol. 3, pp. 1089–1100, 2015.
+[23] G. R. MacCartney, J. Zhang, S. Nie, and T. S. Rappaport, ‘‘Path loss
+models for 5G millimeter wave propagation channels in urban micro-
+cells,’’ in 2013 IEEE Global Communications Conference (GLOBECOM),
+pp. 3948–3953, 2013.
+[24] S. Piersanti, L. A. Annoni, and D. Cassioli, ‘‘Millimeter waves channel
+measurements and path loss models,’’ in 2012 IEEE International Confer-
+ence on Communications (ICC), pp. 4552–4556, 2012.
+[25] J. Andersen, T. Rappaport, and S. Yoshida, ‘‘Propagation measurements
+and models for wireless communications channels,’’ IEEE Communica-
+tions Magazine, vol. 33, no. 1, pp. 42–49, 1995.
+[26] K. Rizk, J.-F. Wagen, and F. Gardiol, ‘‘Two-dimensional ray-tracing mod-
+eling for propagation prediction in microcellular environments,’’ IEEE
+Transactions on Vehicular Technology, vol. 46, no. 2, pp. 508–518, 1997.
+[27] R. Wahl, G. Wölfle, P. Wertz, P. Wildbolz, and F. Landstorfer, ‘‘Dominant
+path prediction model for urban scenarios,’’ 14th IST Mobile and Wireless
+Communications Summit, Dresden (Germany), 2005.
+[28] C. A. Balanis, Advanced engineering electromagnetics. John Wiley &
+Sons, 2012.
+[29] T. Zugno, M. Drago, M. Giordani, M. Polese, and M. Zorzi, ‘‘Toward stan-
+dardization of millimeter-wave vehicle-to-vehicle networks: Open chal-
+lenges and performance evaluation,’’ IEEE Communications Magazine,
+vol. 58, no. 9, pp. 79–85, 2020.
+[30] F.Baccelli,B.Błaszczyszyn,etal.,‘‘Stochasticgeometryandwirelessnet-
+works: Volume ii applications,’’ foundations and trends® in networking,
+vol. 4, no. 1–2, pp. 1–312, 2010.
+[31] E. Christopher, H. S. Dhillon, and R. M. Buehrer, ‘‘A statistical character-
+ization of localization performance in wireless networks,’’ IEEE Transac-
+tions on Wireless Communications, vol. 17, no. 9, pp. 5841–5856, 2018.
+[32] R. Mathar and J. Mattfeldt, ‘‘On the distribution of cumulated interference
+power in rayleigh fading channels,’’ Wireless Networks, vol. 1, no. 1,
+pp. 31–36, 1995.
+[33] Q. Gontier, L. Petrillo, F. Rottenberg, F. Horlin, J. Wiart, C. Oestges, and
+P.DeDoncker,‘‘Semi-empiricalmodelofglobalexposureusingstochastic
+geometry,’’ in 2021 IEEE International Conference on Communications
+Workshops (ICC Workshops), pp. 1–5, IEEE, 2021.
+[34] Q. Gontier, L. Petrillo, F. Rottenberg, F. Horlin, J. Wiart, C. Oestges,
+and P. De Doncker, ‘‘A stochastic geometry approach to EMF exposure
+modeling,’’ IEEE Access, vol. 9, pp. 91777–91787, 2021.
+[35] C. Wiame, S. Demey, L. Vandendorpe, P. D. Doncker, and C. Oestges,
+‘‘Joint data rate and emf exposure analysis in manhattan environments:
+stochastic geometry and ray tracing approaches,’’ 2023.
+[36] D.G.Krige,‘‘Astatisticalapproachtosomebasicminevaluationproblems
+on the witwatersrand,’’ Journal of the Southern African Institute of Mining
+and Metallurgy, vol. 52, no. 6, pp. 119–139, 1951.
+[37] S. Aerts, D. Deschrijver, L. Verloock, T. Dhaene, L. Martens, and
+W. Joseph, ‘‘Assessment of outdoor radiofrequency electromagnetic field
+exposure through hotspot localization using kriging-based sequential sam-
+pling,’’ Environmental research, vol. 126, pp. 184–191, 2013.
+[38] S. Aerts, Y. Huang, L. Martens, W. Joseph, and J. Wiart, ‘‘Use of artificial
+intelligence to model exposure to radiofrequency electromagnetic fields
+based on sensor network measurements,’’ in 4th Workshop on Uncertainty
+Modeling for Engineering Applications (UMEMA 2018), 2018.
+[39] A. Martínez-González, J. Monzó-Cabrera, A. Martínez-Sáez, and
+A. Lozano-Guerrero, ‘‘Minimization of measuring points for the electric
+field exposure map generation in indoor environments by means of kriging
+interpolation and selective sampling,’’ Environmental Research, vol. 212,
+p. 113577, 2022.
+[40] J. Shan, W. Shao, H. Xue, Y. Xu, and D. Mao, ‘‘The method of electro-
+magnetic environment map construction based on kriging spatial inter-
+polation,’’ in 2018 International Conference on Information Systems and
+Computer Aided Education (ICISCAE), pp. 212–217, IEEE, 2018.
+[41] A. Solin, M. Kok, N. Wahlström, T. B. Schön, and S. Särkkä, ‘‘Modeling
+and interpolation of the ambient magnetic field by gaussian processes,’’
+IEEE Transactions on robotics, vol. 34, no. 4, pp. 1112–1127, 2018.
+[42] T. Mazloum, S. Wang, M. Hamdi, B. Ashenafi Mulugeta, and J. Wiart,
+‘‘Artificial neural network-based uplink power prediction from multi-floor
+indoor measurement campaigns in 4G networks,’’ Frontiers in Public
+Health, vol. 9, p. 777798, 2021.
+[43] R. Falkenberg, B. Sliwa, N. Piatkowski, and C. Wietfeld, ‘‘Machine learn-
+ing based uplink transmission power prediction for LTE and upcoming 5g
+networks using passive downlink indicators,’’ in 2018 IEEE 88th Vehicular
+Technology Conference (VTC-Fall), pp. 1–7, IEEE, 2018.
+[44] G. Tognola, D. Plets, E. Chiaramello, S. Gallucci, M. Bonato, S. Fiocchi,
+M. Parazzini, L. Martens, W. Joseph, and P. Ravazzani, ‘‘Use of machine
+learning for the estimation of down-and up-link field exposure in multi-
+sourceindoorwifiscenarios,’’Bioelectromagnetics,vol.42,no.7,pp.550–
+561, 2021.
+[45] S. Wang and J. Wiart, ‘‘Sensor-aided EMF exposure assessments in an
+urban environment using artificial neural networks,’’ vol. 17, p. 3052,
+MDPI, 2020.
+[46] X. Han, L. Xue, F. Shao, and Y. Xu, ‘‘A power spectrum maps estimation
+algorithm based on generative adversarial networks for underlay cognitive
+radio networks,’’ Sensors, vol. 20, no. 1, 2020.
+VOLUME 11, 2023 11
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+[47] Z. Li, J. Cao, H. Wang, and M. Zhao, ‘‘Sparsely self-supervised generative
+adversarial nets for radio frequency estimation,’’ IEEE Journal on Selected
+Areas in Communications, vol. 37, no. 11, pp. 2428–2442, 2019.
+[48] K. Saito, Y. Jin, C. Kang, J.-i. Takada, and J.-S. Leu, ‘‘Two-step path loss
+prediction by artificial neural network for wireless service area planning,’’
+IEICE Communications Express, 2019.
+[49] T. Imai, K. Kitao, and M. Inomata, ‘‘Radio propagation prediction model
+using convolutional neural networks by deep learning,’’ in 2019 13th
+European Conference on Antennas and Propagation (EuCAP), pp. 1–5,
+IEEE, 2019.
+[50] S. Chouvardas, S. Valentin, M. Draief, and M. Leconte, ‘‘A method to
+reconstruct coverage loss maps based on matrix completion and adaptive
+sampling,’’ in 2016 IEEE International Conference on Acoustics, Speech
+and Signal Processing (ICASSP), pp. 6390–6394, IEEE, 2016.
+[51] M. Tang, G. Ding, Q. Wu, Z. Xue, and T. A. Tsiftsis, ‘‘A joint tensor
+completion and prediction scheme for multi-dimensional spectrum map
+construction,’’ IEEE Access, vol. 4, pp. 8044–8052, 2016.
+[52] Z. Wang, L. Zhang, Q. Kong, and K. Wang, ‘‘Fast construction of the
+radiomapbasedontheimprovedlow-rankmatrixcompletionandrecovery
+method for an indoor positioning system,’’ Journal of Sensors, vol. 2021,
+pp. 1–12, 2021.
+[53] A. Jacot, F. Gabriel, and C. Hongler, ‘‘Neural tangent kernel: Convergence
+and generalization in neural networks,’’ Advances in neural information
+processing systems, vol. 31, 2018.
+[54] M.Bertalmio,G.Sapiro,V.Caselles,andC.Ballester,‘‘Imageinpainting,’’
+in Proceedings of the 27th Annual Conference on Computer Graphics
+and Interactive Techniques, SIGGRAPH ’00, (USA), p. 417–424, ACM
+Press/Addison-Wesley Publishing Co., 2000.
+[55] C. Dong, C. C. Loy, K. He, and X. Tang, ‘‘Image super-resolution using
+deep convolutional networks,’’ IEEE Transactions on Pattern Analysis and
+Machine Intelligence, vol. 38, pp. 295–307, 2014.
+[56] W. Freeman, T. Jones, and E. Pasztor, ‘‘Example-based super-resolution,’’
+IEEEComputerGraphicsandApplications,vol.22,no.2,pp.56–65,2002.
+[57] J. Kim, J. K. Lee, and K. M. Lee, ‘‘Accurate image super-resolution using
+very deep convolutional networks,’’ CoRR, vol. abs/1511.04587, 2015.
+[58] J. Xie, L. Xu, and E. Chen, ‘‘Image denoising and inpainting with deep
+neural networks,’’ in Advances in Neural Information Processing Systems
+(F. Pereira, C. Burges, L. Bottou, and K. Weinberger, eds.), vol. 25, Curran
+Associates, Inc., 2012.
+[59] R. A. Yeh, C. Chen, T. Lim, M. Hasegawa-Johnson, and M. N. Do,
+‘‘Semanticimageinpaintingwithperceptualandcontextuallosses,’’CoRR,
+vol. abs/1607.07539, 2016.
+[60] S. K. Ainsworth, N. J. Foti, and E. B. Fox, ‘‘Disentangled VAE representa-
+tionsformulti-aspectandmissingdata,’’arXivpreprintarXiv:1806.09060,
+2018.
+[61] A. Nazabal, P. M. Olmos, Z. Ghahramani, and I. Valera, ‘‘Handling in-
+complete heterogeneous data using vaes,’’ Pattern Recognition, vol. 107,
+p. 107501, 2020.
+[62] S. C.-X. Li, B. Jiang, and B. Marlin, ‘‘MisGAN: Learning from in-
+complete data with generative adversarial networks,’’ arXiv preprint
+arXiv:1902.09599, 2019.
+[63] J. Yoon, J. Jordon, and M. Schaar, ‘‘GAIN: Missing data imputation
+using generative adversarial nets,’’ in International conference on machine
+learning, pp. 5689–5698, PMLR, 2018.
+[64] V. Fortuin, D. Baranchuk, G. Rätsch, and S. Mandt, ‘‘GP-VAE: Deep prob-
+abilistic time series imputation,’’ in International conference on artificial
+intelligence and statistics, pp. 1651–1661, PMLR, 2020.
+[65] P. K. Diederik, M. Welling, et al., ‘‘Auto-encoding variational bayes,’’ in
+Proceedings of the International Conference on Learning Representations
+(ICLR), vol. 1, 2014.
+[66] P.Jähnichen,F.Wenzel,M.Kloft,andS.Mandt,‘‘Scalablegeneralizeddy-
+namictopicmodels,’’inInternationalConferenceonArtificialIntelligence
+and Statistics, pp. 1427–1435, PMLR, 2018.
+[67] C. E. Rasmussen, C. K. Williams, et al., Gaussian processes for machine
+learning, vol. 1. Springer, 2006.
+[68] R. Bamler and S. Mandt, ‘‘Structured black box variational inference for
+latent time series models,’’ arXiv preprint arXiv:1707.01069, 2017.
+[69] T. H. Do, D. M. Nguyen, E. Tsiligianni, A. L. Aguirre, V. P. La Manna,
+F. Pasveer, W. Philips, and N. Deligiannis, ‘‘Matrix completion with vari-
+ational graph autoencoders: Application in hyperlocal air quality infer-
+ence,’’inICASSP2019-2019IEEEInternationalConferenceonAcoustics,
+Speech and Signal Processing (ICASSP), pp. 7535–7539, IEEE, 2019.
+[70] S. Arora, N. Cohen, W. Hu, and Y. Luo, ‘‘Implicit regularization in deep
+matrixfactorization,’’AdvancesinNeuralInformationProcessingSystems,
+vol. 32, 2019.
+[71] B. Recht, M. Fazel, and P. A. Parrilo, ‘‘Guaranteed minimum-rank solu-
+tions of linear matrix equations via nuclear norm minimization,’’ SIAM
+review, vol. 52, no. 3, pp. 471–501, 2010.
+[72] E. J. Candès and T. Tao, ‘‘The power of convex relaxation: Near-optimal
+matrix completion,’’ IEEE Transactions on Information Theory, vol. 56,
+no. 5, pp. 2053–2080, 2010.
+[73] Z. Li, Z.-Q. J. Xu, T. Luo, and H. Wang, ‘‘A regularised deep matrix
+factorised model of matrix completion for image restoration,’’ IET Image
+Processing, vol. 16, no. 12, pp. 3212–3224, 2022.
+[74] Z. Jia, M. K. Ng, and G.-J. Song, ‘‘Robust quaternion matrix completion
+with applications to image inpainting,’’ Numerical Linear Algebra with
+Applications, vol. 26, no. 4, p. e2245, 2019.
+[75] L. Chu, H. Pan, and W. Wang, ‘‘Unsupervised shape completion via deep
+prior in the neural tangent kernel perspective,’’ ACM Transactions on
+Graphics (TOG), vol. 40, no. 3, pp. 1–17, 2021.
+[76] A. Radhakrishnan, G. Stefanakis, M. Belkin, and C. Uhler, ‘‘Simple, fast,
+and flexible framework for matrix completion with infinite width neural
+networks,’’ CoRR, vol. abs/2108.00131, 2021.
+[77] ‘‘Neural tangents: Fast and easy infinite neural networks in python,’’ in
+International Conference on Learning Representations, 2020.
+[78] Z. Li, R. Wang, D. Yu, S. S. Du, W. Hu, R. Salakhutdinov, and
+S. Arora, ‘‘Enhanced convolutional neural tangent kernels,’’ arXiv preprint
+arXiv:1911.00809, 2019.
+[79] G.YangandE.J.Hu,‘‘Featurelearningininfinite-widthneuralnetworks,’’
+2022.
+[80] R. Novak, J. Sohl-Dickstein, and S. S. Schoenholz, ‘‘Fast finite width
+neural tangent kernel,’’ in International Conference on Machine Learning,
+2022.
+[81] G. Yang, ‘‘Tensor programs ii: Neural tangent kernel for any architecture,’’
+arXiv preprint arXiv:2006.14548, 2020.
+[82] G. Yang and E. Littwin, ‘‘Tensor programs iib: Architectural universality
+of neural tangent kernel training dynamics,’’ in International Conference
+on Machine Learning, pp. 11762–11772, PMLR, 2021.
+[83] B. Adlam, J. Lee, L. Xiao, J. Pennington, and J. Snoek, ‘‘Exploring the
+uncertainty properties of neural networks’ implicit priors in the infinite-
+width limit,’’ arXiv preprint arXiv:2010.07355, 2020.
+[84] D. Barzilai, A. Geifman, M. Galun, and R. Basri, ‘‘A kernel perspec-
+tive of skip connections in convolutional networks,’’ arXiv preprint
+arXiv:2211.14810, 2022.
+[85] S. Alemohammad, Z. Wang, R. Balestriero, and R. Baraniuk, ‘‘The recur-
+rent neural tangent kernel,’’ arXiv preprint arXiv:2006.10246, 2020.
+[86] J. Bradbury, R. Frostig, P. Hawkins, M. J. Johnson, C. Leary, D. Maclaurin,
+G. Necula, A. Paszke, J. VanderPlas, S. Wanderman-Milne, and Q. Zhang,
+‘‘JAX: composable transformations of Python+NumPy programs,’’ 2018.
+[87] D. Bracale, S. Favaro, S. Fortini, and S. Peluchetti, ‘‘Infinite-channel deep
+stable convolutional neural networks,’’ arXiv preprint arXiv:2102.03739,
+2021.
+[88] A. Bietti and J. Mairal, ‘‘On the inductive bias of neural tangent kernels,’’
+Advances in Neural Information Processing Systems, vol. 32, 2019.
+[89] C.Liu,L.Zhu,andM.Belkin,‘‘Onthelinearityoflargenon-linearmodels:
+when and why the tangent kernel is constant,’’ 2021.
+[90] J. Heaton, ‘‘Ian goodfellow, yoshua bengio, and aaron courville: Deep
+learning: The MIT press, 2016, 800 pp, isbn: 0262035618,’’ Genetic Pro-
+gramming and Evolvable Machines, vol. 19, no. 1-2, pp. 305–307, 2018.
+[91] D. Ulyanov, A. Vedaldi, and V. Lempitsky, ‘‘Deep image prior,’’ in Pro-
+ceedings of the IEEE conference on computer vision and pattern recogni-
+tion, pp. 9446–9454, 2018.
+[92] A. V. Dalca, G. Balakrishnan, J. Guttag, and M. R. Sabuncu, ‘‘Unsuper-
+vised learning of probabilistic diffeomorphic registration for images and
+surfaces,’’ Medical image analysis, vol. 57, pp. 226–236, 2019.
+[93] F. P. Casale, A. Dalca, L. Saglietti, J. Listgarten, and N. Fusi, ‘‘Gaussian
+process prior variational autoencoders,’’ Advances in neural information
+processing systems, vol. 31, 2018.
+[94] Z. Cheng, M. Gadelha, S. Maji, and D. Sheldon, ‘‘A bayesian perspective
+on the deep image prior,’’ in Proceedings of the IEEE/CVF Conference on
+Computer Vision and Pattern Recognition, pp. 5443–5451, 2019.
+[95] M. Abadi, A. Agarwal, P. Barham, E. Brevdo, Z. Chen, C. Citro, G. S. Cor-
+rado, A. Davis, J. Dean, M. Devin, S. Ghemawat, I. Goodfellow, A. Harp,
+G. Irving, M. Isard, Y. Jia, R. Jozefowicz, L. Kaiser, M. Kudlur, J. Leven-
+berg, D. Mané, R. Monga, S. Moore, D. Murray, C. Olah, M. Schuster,
+J. Shlens, B. Steiner, I. Sutskever, K. Talwar, P. Tucker, V. Vanhoucke,
+12 VOLUME 11, 2023
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/Author et al.: Preparation of Papers for IEEE TRANSACTIONS and JOURNALS
+V. Vasudevan, F. Viégas, O. Vinyals, P. Warden, M. Wattenberg, M. Wicke,
+Y. Yu, and X. Zheng, ‘‘TensorFlow: Large-scale machine learning on
+heterogeneous systems,’’ 2015. Software available from tensorflow.org.
+[96] P.Virtanen,R.Gommers,T.E.Oliphant,M.Haberland,T.Reddy,D.Cour-
+napeau, E. Burovski, P. Peterson, W. Weckesser, J. Bright, S. J. van der
+Walt, M. Brett, J. Wilson, K. J. Millman, N. Mayorov, A. R. J. Nelson,
+E. Jones, R. Kern, E. Larson, C. J. Carey, İ. Polat, Y. Feng, E. W. Moore,
+J. VanderPlas, D. Laxalde, J. Perktold, R. Cimrman, I. Henriksen, E. A.
+Quintero, C. R. Harris, A. M. Archibald, A. H. Ribeiro, F. Pedregosa,
+P. van Mulbregt, and SciPy 1.0 Contributors, ‘‘SciPy 1.0: Fundamental
+Algorithms for Scientific Computing in Python,’’ Nature Methods, vol. 17,
+pp. 261–272, 2020.
+[97] T. O. Hodson, ‘‘Root-mean-square error (rmse) or mean absolute error
+(mae): When to use them or not,’’ Geoscientific Model Development,
+vol. 15, no. 14, pp. 5481–5487, 2022.
+[98] Y. Yu and M. Yao, ‘‘When convolutional neural networks meet laser-
+induced breakdown spectroscopy: End-to-end quantitative analysis mod-
+eling of chemcam spectral data for major elements based on ensemble
+convolutional neural networks,’’ Remote Sensing, vol. 15, no. 13, p. 3422,
+2023.
+M. MALLIK has obtained his Ph.D. recently from
+the University of Lille and master’s degree in
+electronics and information technology from Ger-
+many. His research interest includes EMF expo-
+sure assessment, machine learning, and optimiza-
+tion. Currently, he is working as a research engi-
+neer at IMT Nord Europe, a French leading public
+institute of technology.
+BENJAMIN ALLAERT received his MS degree
+and his Ph.D. in Computer Science from the Uni-
+versity of Lille, France. In 2021, he integrated
+the IMT Nord Europe, french leading institute of
+technology as an Associate Professor. His research
+focuses on the development of digital simulation,
+deep learning and decision models to help humans
+better interact with their environment.
+ESTEBAN EGEA-LOPEZ received the bachelor’s
+degree in telecommunications engineering from
+the Universidad Politecnica de Valencia (UPV),
+Spain, in 2000, the master’s degree in electronics
+from the University of Gavle, Sweden, in 2001,
+and the Ph.D. degree in telecommunications from
+the Universidad Politecnica de Cartagena (UPCT),
+in2006.Heiscurrentlyanassociateprofessorwith
+the Department of Information Technologies and
+Communications, UPCT. His research interests in-
+clude vehicular networks and MAC protocols.
+DAVY P. GAILLOT was born in Arras, France,
+in October 1978. He received the B.Sc. degree in
+mechanical engineering from the École Nationale
+d’Ingénieurs de Metz (ENIM), Metz, France, in
+2002, the M.Sc. degree in mechanics, materials,
+structures, and processes from the University of
+Metz,Metz,in2002,andthePh.D.degreeinmate-
+rials science and engineering from the Department
+of Materials Science and Engineering, Georgia In-
+stitute of Technology, Atlanta, GA, USA, in 2007.
+Since 2008, he has been an Associate Professor with the IEMN/TELICE
+Group, University of Lille 1 (Institut d’Electronique, de Microélectronique
+et de Nanotechnologie/Télécommunications, Interférences et Compatibilité
+Electromagnétique), Villeneuve d’Ascq, France. His research interest in-
+cludes the development of outdoor/indoor radio channel models for localiza-
+tion techniques that are supported by legacy or upcoming millimeter-wave
+and centimeter-wave wireless network standards. In addition, he focuses on
+highly diffuse and industrial radio channels for propagation modeling and
+exposure assessment.
+JOE WIART (Senior Member, IEEE) received the
+Diploma degree in telecommunication engineer-
+ing, in 1992, the Ph.D. degree, in 1995, and the
+H.D.R. degree, in 2015. Since 2015, he has been
+the holder of the Chair C2M ‘‘Caractisation, Mod-
+lisation et Matrise of the Institut Mines Telecom’’
+with Télécom Paris. His works gave rise to more
+than 150 publications in journals and more than
+200 communications. His research interests in-
+clude experimental, numerical methods, machine
+learning, statistics applied in electromagnetism, dosimetry, and exposure
+monitoring. He has been an Emeritus Member of the Society of Electrical
+Engineers (SEE), since 2008. He is the Chairperson of the TC106x of the
+European Committee for Electrotechnical Standardization (CENELEC), in
+charge of EMF exposure standards. He is also the past Chairperson of
+the International Union of Radio Science (URSI) Commission K and the
+Chairperson of the French Chapter of URSI
+LAURENT CLAVIER (Senior Member, IEEE)
+received the Ph.D. degree in signal processing
+from TELECOM Bretagne (now IMT Atlantique),
+Brest, France, and the H.D.R. degree from Lille
+University, France, in 2009. Since October 2011,
+he has been a Professor with the Mines-Telecom
+Institute, IMT Nord Europe. His research interests
+include digital communications and the physical
+layer of wireless networks for IoT, more specifi-
+cally energy autonomous sensor networks, inter-
+ference models, and impact in ultra-dense wireless networks. He is also
+the Chair of CA20120 INTERACT ’Intelligence-Enabling Radio Commu-
+nications for Seamless Inclusive Interactions.’ He participated in several
+European and French-funded projects and has published more than 150
+papers and communications.
+VOLUME 11, 2023 13
+This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and
+content may change prior to final publication. Citation information: DOI 10.1109/ACCESS.2024.3380835
+This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/

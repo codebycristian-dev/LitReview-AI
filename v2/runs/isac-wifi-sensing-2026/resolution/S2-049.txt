@@ -1,0 +1,10 @@
+resolution attempt record for S2-049 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=arXiv year=2024 identifier=2406.05671
+record title: Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection
+route 1: arXiv API id_list=2406.05671 -> ok
+resolved metadata: year=2024 venue=arXiv doi=10.1109/LWC.2024.3410383 type=not reported
+abstract (retrieved):
+Wi-Fi sensing leveraging plain-text beamforming feedback information (BFI) in multiple-input-multiple-output (MIMO) systems attracts increasing attention. However, due to the implicit relationship between BFI and the channel state information (CSI), quantifying the sensing capability of BFI poses a challenge in building efficient BFI-based sensing algorithms. In this letter, we first derive a mathematical model of BFI, characterizing its relationship with CSI explicitly, and then develop a closed-form expression of BFI for 2x2 MIMO systems. To enhance the efficiency of BFI-based sensing by selecting only the most informative features, we quantify the sensing capacity of BFI using the Cramer-Rao bound (CRB) and then propose an efficient CRB-based BFI feature selection algorithm. Simulation results verify that BFI and CSI exhibit comparable sensing capabilities and that the proposed algorithm halves the number of features, reducing 20% more parameters than baseline methods, at the cost of only slightly increasing positioning errors.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

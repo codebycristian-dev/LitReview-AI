@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-539",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tmc.2026.3668636?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:40Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/tmc.2026.3668636",
+  "title": "DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Li, Jiawei",
+   "Chu, Shicheng",
+   "Huang, Zhao",
+   "Cao, Xiaowen",
+   "Yao, Zongmao",
+   "Yang, Furong",
+   "Song, Chaoyun"
+  ],
+  "title": "DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing",
+  "year": "2026",
+  "venue": "IEEE Transactions on Mobile Computing",
+  "volume": "25",
+  "issue": "8",
+  "pages": "11949-11964",
+  "doi": "10.1109/tmc.2026.3668636",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7131860319",
+   "doi": "https://doi.org/10.1109/tmc.2026.3668636",
+   "title": "DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing",
+   "display_name": "DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "25",
+    "issue": "8",
+    "first_page": "11949",
+    "last_page": "11964"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jiawei Li"
+     },
+     "raw_author_name": "Jiawei Li"
+    },
+    {
+     "author": {
+      "display_name": "Shicheng Chu"
+     },
+     "raw_author_name": "Shicheng Chu"
+    },
+    {
+     "author": {
+      "display_name": "Zhao Huang"
+     },
+     "raw_author_name": "Zhao Huang"
+    },
+    {
+     "author": {
+      "display_name": "Xiaowen Cao"
+     },
+     "raw_author_name": "Xiaowen Cao"
+    },
+    {
+     "author": {
+      "display_name": "Zongmao Yao"
+     },
+     "raw_author_name": "Zongmao Yao"
+    },
+    {
+     "author": {
+      "display_name": "Furong Yang"
+     },
+     "raw_author_name": "Furong Yang"
+    },
+    {
+     "author": {
+      "display_name": "Chaoyun Song"
+     },
+     "raw_author_name": "Chaoyun Song"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Mobile Computing",
+     "id": "https://openalex.org/S69141925"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7131860319",
+    "doi": "https://doi.org/10.1109/tmc.2026.3668636"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7131860319",
+  "doi": "https://doi.org/10.1109/tmc.2026.3668636",
+  "title": "DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing",
+  "display_name": "DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "25",
+   "issue": "8",
+   "first_page": "11949",
+   "last_page": "11964"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jiawei Li"
+    },
+    "raw_author_name": "Jiawei Li"
+   },
+   {
+    "author": {
+     "display_name": "Shicheng Chu"
+    },
+    "raw_author_name": "Shicheng Chu"
+   },
+   {
+    "author": {
+     "display_name": "Zhao Huang"
+    },
+    "raw_author_name": "Zhao Huang"
+   },
+   {
+    "author": {
+     "display_name": "Xiaowen Cao"
+    },
+    "raw_author_name": "Xiaowen Cao"
+   },
+   {
+    "author": {
+     "display_name": "Zongmao Yao"
+    },
+    "raw_author_name": "Zongmao Yao"
+   },
+   {
+    "author": {
+     "display_name": "Furong Yang"
+    },
+    "raw_author_name": "Furong Yang"
+   },
+   {
+    "author": {
+     "display_name": "Chaoyun Song"
+    },
+    "raw_author_name": "Chaoyun Song"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Mobile Computing",
+    "id": "https://openalex.org/S69141925"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7131860319",
+   "doi": "https://doi.org/10.1109/tmc.2026.3668636"
+  }
+ }
+}

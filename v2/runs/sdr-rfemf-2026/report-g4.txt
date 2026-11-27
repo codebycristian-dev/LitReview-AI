@@ -1,0 +1,27 @@
+enforce_state.py 1.0.0
+boundary: Mechanical checks only: this validator checks state structure, reconciliation arithmetic, accounting identities and recorded gate evidence. It performs no retrieval, no screening judgment, no factual verification and no independent review (R-3.1-65/66).
+
+C01  R-3.1-02, R-3.1-65       PASS            state satisfies state.schema.json (validated subset: type, required, enum, properties, items, additionalProperties, anyOf, minimum/minItems)
+C02  R-7-33                   PASS            R-7-33: retrieved_hits=384, expected duplicate_hits_merged=31 + unique_studies_identified=353 = 384
+C03  R-7-34                   PASS            R-7-34: unique_studies_identified=353, expected unscreened_unique_studies=0 + stage1_screened=353 = 353
+C04  R-7-35                   PASS            R-7-35: stage1_screened=353, expected stage1_excluded=229 + advanced_to_stage2=124 = 353
+C05  R-7-36                   PASS            R-7-36 without pending_stage2_assessment: advanced_to_stage2=124, expected fulltext_excluded=4 + unresolved=91 + eligible_before_cap=29 = 124
+C06  R-7-37                   PASS            R-7-37: eligible_before_cap=29, expected included=29 + cap_not_selected=0 = 29
+C07  R-7-30                   PASS            R-7-30: fulltext_exclusions_by_clause totals 4 = fulltext_excluded
+C08  R-7-38, R-4.4-14         PASS            R-7-38: no study ID carries two terminal dispositions and records agree with counts (included=29, stage1_excluded=229, fulltext_excluded=4, unresolved=91, cap_not_selected=0, unscreened=0, pending_stage2=0)
+C09  R-3.1-13, R-3.1-14       PASS            R-3.1-13/14: ratio 91/353 = 0.2578 exceeds max_fraction 0.1 (operational ceiling only, no rounding before comparison)
+C10  R-3.1-38, R-3.1-41, R-7-39 NOT_APPLICABLE  R-3.1-38/46: reconciliation_base is observed, so no unobservable-pool carve-out applies
+C11  R-3.1-42                 PASS            G0 recorded passed and supported by state
+C12  R-3.1-43, R-3.1-44       PASS            G1 recorded passed and supported by state
+C13  R-3.1-45, R-3.1-46       PASS            G2 recorded passed and supported by state
+C14  R-3.1-47                 PASS            G3 recorded passed and supported by state (SI-01 hashes, DELTA values and E-T-A rationales are not carried by state.schema.json; the recorded gate outcome is accepted and R-3.1-67 leaves that recomputation to the model)
+C15  R-3.1-48                 PASS            G4 recorded passed and supported by state (the section 5.3 tree, [E]/[X] placements and claim assessments are not carried by state.schema.json; mechanical scope is the recorded gate outcome (R-3.1-67))
+C16  R-3.1-49, R-3.1-50       PASS            G5 recorded NOT passed although state supports it; effective outcome not passed (output-level items (required sections, citations, bibliography, publisher-family distribution) are not carried by state.schema.json)
+C17  R-3.1-27..R-3.1-35       PASS            R-3.1-27..35: derived PROTOCOL_PARTIAL (effort obligations=12, open bounded items=1, exceeded=0; recorded=none); state-derived effort facts: G5 not passed, bounded_limits ratio 0.2578 exceeds max_fraction 0.1; bounded facts: 91 unresolved study/studies within the operational limit
+C18  R-3.1-22, R-3.1-26, R-7-42 PASS            R-3.1-22/26: state_valid recorded=True derived=True from C02,C03,C04,C05,C06,C07,C08,C09
+
+summary: 17 pass, 0 fail, 1 not_applicable
+state_valid: recorded=True derived=True
+completion_status: derived=PROTOCOL_PARTIAL recorded=none
+delivery: blocked -- G5 delivery has not passed on the recorded state: the gates do not support delivering an output document (R-3.1-49, R-3.1-50)
+exit: 0

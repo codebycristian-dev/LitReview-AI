@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-671",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/percomworkshops68308.2026.11585336?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:52Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/percomworkshops68308.2026.11585336",
+  "title": "CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand"
+ },
+ "extracted": {
+  "authors": [
+   "Jain, Shreyans",
+   "Robinson, Thomas",
+   "Ghosh, Surjya",
+   "Pierson, Timothy J.",
+   "Sen, Sougata"
+  ],
+  "title": "CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand",
+  "year": "2026",
+  "venue": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/percomworkshops68308.2026.11585336",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7167045840",
+   "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585336",
+   "title": "CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand",
+   "display_name": "CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Shreyans Jain"
+     },
+     "raw_author_name": "Shreyans Jain"
+    },
+    {
+     "author": {
+      "display_name": "Thomas Robinson"
+     },
+     "raw_author_name": "Thomas Robinson"
+    },
+    {
+     "author": {
+      "display_name": "Surjya Ghosh"
+     },
+     "raw_author_name": "Surjya Ghosh"
+    },
+    {
+     "author": {
+      "display_name": "Timothy J. Pierson"
+     },
+     "raw_author_name": "Timothy J. Pierson"
+    },
+    {
+     "author": {
+      "display_name": "Sougata Sen"
+     },
+     "raw_author_name": "Sougata Sen"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+     "id": "https://openalex.org/S7407086849"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7167045840",
+    "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585336"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7167045840",
+  "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585336",
+  "title": "CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand",
+  "display_name": "CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Shreyans Jain"
+    },
+    "raw_author_name": "Shreyans Jain"
+   },
+   {
+    "author": {
+     "display_name": "Thomas Robinson"
+    },
+    "raw_author_name": "Thomas Robinson"
+   },
+   {
+    "author": {
+     "display_name": "Surjya Ghosh"
+    },
+    "raw_author_name": "Surjya Ghosh"
+   },
+   {
+    "author": {
+     "display_name": "Timothy J. Pierson"
+    },
+    "raw_author_name": "Timothy J. Pierson"
+   },
+   {
+    "author": {
+     "display_name": "Sougata Sen"
+    },
+    "raw_author_name": "Sougata Sen"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+    "id": "https://openalex.org/S7407086849"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7167045840",
+   "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585336"
+  }
+ }
+}

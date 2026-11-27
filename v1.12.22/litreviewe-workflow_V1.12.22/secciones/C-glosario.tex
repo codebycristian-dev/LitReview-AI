@@ -1,0 +1,50 @@
+\section{Glosario de identificadores literales}\label{ap:glosario}
+
+Estas cadenas se conservan exactamente como en la fuente: son las que un lector o un validador compara.
+
+{\small
+\begin{longtable}{@{}P{0.215\linewidth}P{0.100\linewidth}P{0.610\linewidth}@{}}
+\toprule
+Grupo & Ancla & Valores y significado\\
+\midrule
+\endhead
+Estado de completitud & \S3.1 \lin{97} & \id{PROTOCOL_MET} (protocolo ejecutado, toda obligación aplicable cumplida, sin
+ítems acotados abiertos); \id{PROTOCOL_MET_BOUNDED} (solo ítems acotados dentro de sus límites); \id{PROTOCOL_PARTIAL}
+(al menos una obligación de esfuerzo incumplida, o un ítem acotado que excede su límite).\\
+Validez del estado & \S3.1 \lin{97} & \id{state_valid} verdadero o falso, independiente de la completitud.\\
+Verificación estructural & \S3.1 \lin{110} & \id{structural_verification}: \id{machine} o \id{manual}.\\
+Chequeo de afirmaciones & \S3.1 \lin{110} & \id{source_claim_check}: \id{performed} (con IDs y localizadores),
+\id{partial}, \id{not_independently_checked}.\\
+Interpretación científica & \S3.1 \lin{110} & \id{scientific_interpretation_check}: \id{independent_review} (con revisor y
+método) o \id{not_independently_checked}.\\
+Evaluación semántica & \S5.1.2 \lin{282} & \id{semantic_assessment}: \id{not_run}, \id{model_assessed},
+\id{human_assessed}.\\
+Soporte SI-01 & \S5.1.2 \lin{276} & \id{SUPPORTED}, \id{PARTIALLY_SUPPORTED}, \id{CONTRADICTED}, \id{INSUFFICIENT},
+\id{NOT_ASSESSED}.\\
+Vías de evaluación & \S5.1.2 \lin{278} & \id{MODEL_ASSESSED} (solo \id{SUPPORTED} y parciales aceptadas y calificadas) y
+\id{REVIEWED} (vía humana, separada).\\
+Tiers del árbol & \S5.3 \lin{306}--\lin{313} & \texttt{[E]} evidencia, \texttt{[A]} ancla, \texttt{[X]} adyacente,
+\texttt{[G]} literatura gris.\\
+Estado de acceso & \S1 \lin{33} & \id{FULL_TEXT}, \id{ABSTRACT_ONLY}, \id{METADATA_ONLY}.\\
+Marcadores de ausencia & \S5.1 \lin{250} & \id{Not reported}, \id{Not accessed}, \id{Not applicable}.\\
+Marcadores del árbol & \S5.3 \lin{326}--\lin{330} & \marker{eligible evidence not selected (cap)};
+\marker{not assessed (incomplete coverage)}; \marker{no included evidence (bounded search)}; y, para una rama sin categoría
+dibujada, \marker{included studies not drawn (see note)}.\\
+Motivos de parada de consulta & \S4.2 \lin{159}--\lin{161} & \id{no_yield_limit}, \id{source_exhausted},
+\id{source_window_end}, \id{budget-stopped}, \id{redundant}.\\
+Modos de persecución & \S4.6 \lin{211}--\lin{213} & \id{off} (\id{not required (off)}), \id{on}
+(\id{not feasible (no included seed)} cuando no hay semilla), \id{conditional} (\id{not triggered},
+\id{triggered and executed}, \id{triggered but incomplete}, \id{triggered without seed}).\\
+Resultado de retracción & \S4.3 \lin{176} & \id{clear}, \id{retracted}, \id{unchecked}.\\
+Ledger de cláusulas & \S4.4 \lin{185} & \id{established_pass}, \id{established_fail}, \id{unresolved}.\\
+Juicios E--T--A & \S5.1.1 \lin{264} & \id{Adequate}, \id{Limited}, \id{Inadequate}, \id{Not reported}, \id{Not accessed},
+\id{Not applicable}.\\
+Impacto de no resueltos & \S3.1 \lin{95} & \id{potentially consequential}, \id{not shown consequential},
+\id{indeterminate}.\\
+Medio de estado & \S3.1 \lin{91} & \id{state: file}, \id{state: context}.\\
+Anotaciones de evidencia & \S5.3 \lin{334} & \texttt{\{analytic\}}, \texttt{\{sim\}}, \texttt{\{testbed\}},
+\texttt{\{field\}}, \texttt{\{mixed\}}, y combinaciones con \texttt{+}.\\
+Claves BibTeX de tier & \S7 \lin{378} & \texttt{keywords = \{evidence|anchor|adjacent|grey\}}.\\
+\bottomrule
+\end{longtable}
+}

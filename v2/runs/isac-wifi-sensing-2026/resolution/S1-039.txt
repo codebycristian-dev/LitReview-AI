@@ -1,0 +1,10 @@
+resolution attempt record for S1-039 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2022 identifier=10.1016/j.apacoust.2022.108821
+record title: Direction-of-arrival estimation by asymmetric amplitude interpolation
+route 1: Crossref works/10.1016/j.apacoust.2022.108821 -> ok
+route 2: OpenAlex works/doi:10.1016/j.apacoust.2022.108821 -> no abstract (none returned)
+resolved metadata: year=2022 venue=Applied Acoustics doi=10.1016/j.apacoust.2022.108821 type=journal-article
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: Applied Acoustics DoA interpolation paper; no abstract retrievable, no communication component shown
+unresolved_impact: not_shown_consequential

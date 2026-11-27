@@ -1,0 +1,89 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2014	Microsoft COCO: Common Objects in Context	10.1007/978-3-319-10602-1_48	yes	stage1_excluded	window	backward
+2015	Precise Power Delay Profiling with Commodity WiFi	10.1145/2789168.2790124	no	duplicate_hit	dup_of=S2-228	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2015	ImageNet Large Scale Visual Recognition Challenge	10.1007/s11263-015-0816-y	yes	stage1_excluded	window	backward
+2017	PhaseBeat: Exploiting CSI Phase Data for Vital Sign Monitoring with Commodity WiFi Devices	10.1109/icdcs.2017.206	no	duplicate_hit	dup_of=S2-236	backward
+2018	A Tutorial on IEEE 802.11ax High Efficiency WLANs	10.1109/comst.2018.2871099	yes	stage1_excluded	window	backward
+2018	A Ubiquitous WiFi-Based Fine-Grained Gesture Recognition System	10.1109/tmc.2018.2879075	yes	stage1_excluded	window	backward
+2019	3D Human Pose Estimation in Video With Temporal Convolutions and Semi-Supervised Training	10.1109/cvpr.2019.00794	yes	stage1_excluded	window	backward
+2019	Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi	10.1145/3307334.3326081	no	duplicate_hit	dup_of=S2-444	backward
+2019	WiFi Sensing with Channel State Information: A Survey	10.1145/3310194	no	duplicate_hit	dup_of=S2-099	backward
+2014	Microsoft COCO: Common Objects in Context	10.48550/arxiv.1405.0312	no	duplicate_hit	dup_of=S2-617	backward
+2019	WiDeep: WiFi-based Accurate and Robust Indoor Localization System using Deep Learning	10.1109/percom.2019.8767421	yes	stage1_excluded	window	backward
+2019	From Real to Complex: Enhancing Radio-based Activity Recognition Using Complex-Valued CSI	10.1145/3338026	yes	stage1_excluded	window	backward
+2019	Wiar: A Public Dataset for Wifi-Based Activity Recognition	10.1109/access.2019.2947024	no	duplicate_hit	dup_of=S2-192	backward
+2019	Free Your CSI: A Channel State Information Extraction Platform For Modern Wi-Fi Chipsets	10.1145/3349623.3355477	no	duplicate_hit	dup_of=S2-346	backward
+2013	See through walls with WiFi!	10.1145/2534169.2486039	no	duplicate_hit	dup_of=S2-148	backward
+2020	Passive WiFi Radar for Human Sensing Using a Stand-Alone Access Point	10.1109/tgrs.2020.3006387	yes	stage1_excluded	window	backward
+2020	MultiSense: Enabling Multi-person Respiration Sensing with Commodity WiFi	10.1145/3411816	no	duplicate_hit	dup_of=S2-561	backward
+2021	Deep Learning for Radio-Based Human Sensing: Recent Advances and Future Directions	10.1109/comst.2021.3058333	no	duplicate_hit	dup_of=S2-597	backward
+2020	Multiple People Identification Through Walls Using Off-the-Shelf WiFi	10.1109/jiot.2020.3037945	yes	stage1_excluded	window	backward
+2020	Robust and Practical WiFi Human Sensing Using On-device Learning with a Domain Adaptive Model	10.1145/3408308.3427983	no	duplicate_hit	dup_of=S2-198	backward
+2020	RF-net: a unified meta-learning framework for RF-enabled one-shot human activity recognition	10.1145/3384419.3430735	yes	stage1_excluded	window	backward
+2020	Teaching RF to Sense without RF Training Measurements	10.1145/3432224	yes	stage1_excluded	window	backward
+2021	Location- and Person-Independent Activity Recognition with WiFi, Deep Neural Networks, and Reinforcement Learning	10.1145/3424739	no	duplicate_hit	dup_of=S2-452	backward
+2021	IEEE 802.11bf: Toward Ubiquitous Wi-Fi Sensing	10.48550/arxiv.2103.14918	no	duplicate_hit	dup_of=S2-203	backward
+2021	Eliminating the Barriers: Demystifying Wi-Fi Baseband Design and Introducing the PicoScenes Wi-Fi Sensing Platform	10.1109/jiot.2021.3104666	yes	stage1_excluded	window	backward
+2021	AX-CSI: Enabling CSI Extraction on Commercial 802.11ax Wi-Fi Platforms	10.1145/3477086.3480833	yes	stage1_excluded	window	backward
+2021	Tracking free-form activity using wifi signals	10.1145/3447993.3482857	yes	stage1_excluded	window	backward
+2021	OneFi: One-Shot Recognition for Unseen Gesture via COTS WiFi	10.1145/3485730.3485936	yes	stage1_excluded	window	backward
+2021	Winect: 3D Human Pose Tracking for Free-form Activity Using Commodity WiFi	10.1145/3494973	yes	stage1_excluded	window	backward
+2021	Environment-independent In-baggage Object Identification Using WiFi Signals	10.1109/mass52906.2021.00018	yes	stage1_excluded	window	backward
+2021	IEEE Standard for Information Technology--Telecommunications and Information Exchange between Systems Local and Metropolitan Area Networks--Specific Requirements Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications Amendment 1: Enhancements for High-Efficiency WLAN	10.1109/ieeestd.2021.9442429	yes	stage1_excluded	window	backward
+2016	WiWho: WiFi-Based Person Identification in Smart Spaces	10.1109/ipsn.2016.7460727	yes	stage1_excluded	window	backward
+2022	SHARP: Environment and Person Independent Activity Recognition With Commodity IEEE 802.11 Access Points	10.1109/tmc.2022.3185681	no	duplicate_hit	dup_of=S2-219	backward
+2022	ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning	10.1109/wowmom54355.2022.00027	no	duplicate_hit	dup_of=S2-014	backward
+2022	Wi-Fi Sensing Based on IEEE 802.11bf	10.1109/mcom.004.2200347	no	duplicate_hit	dup_of=S2-065	backward
+2023	Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks	10.1109/mcom.001.2200806	no	duplicate_hit	dup_of=S2-065	backward
+	(metadata not retrievable: W6792466328)	W6792466328	no	not_observable	metadata_unavailable_after_retry	backward
+2024	Vision Transformers for Human Activity Recognition Using WiFi Channel State Information	10.1109/jiot.2024.3375337	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2023	Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks	10.1109/mcom.001.2200806	no	duplicate_hit	dup_of=S2-065	forward
+2024	Wi-Fi CSI fingerprinting-based indoor positioning using deep learning and vector embedding for temporal stability	10.1016/j.eswa.2024.125802	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Review of few-shot learning application in CSI human sensing	10.1007/s10462-024-10812-4	no	duplicate_hit	dup_of=S2-079	forward
+2024	Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years	10.3390/s24227195	no	duplicate_hit	dup_of=S2-071	forward
+2026	A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility	10.1016/j.comcom.2026.108431	no	duplicate_hit	dup_of=S2-008	forward
+2024	Continuous Multi-user Activity Tracking via Room-Scale mmWave Sensing	10.1109/ipsn61024.2024.00018	no	duplicate_hit	dup_of=S2-414	forward
+2025	Time matters: Empirical insights into the limits and challenges of temporal generalization in CSI-based Wi-Fi sensing	10.1016/j.iot.2025.101634	no	duplicate_hit	dup_of=S2-423	forward
+2025	Slim-Sense: A Resource Efficient WiFi Sensing Framework towards Integrated Sensing and Communication	10.1145/3712271	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2023	Accurate Passive Radar via an Uncertainty-Aware Fusion of Wi-Fi Sensing Data	10.23919/fusion52260.2023.10224098	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Neuro-Symbolic Fusion of Wi-Fi Sensing Data for Passive Radar with Inter-Modal Knowledge Transfer	10.23919/fusion59988.2024.10706320	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Towards a Quantitative Analysis of CSI for AI/ML Based Sensing	10.1109/wcnc61545.2025.10978183	no	duplicate_hit	dup_of=S2-442	forward
+2025	Deciphering Micro-Scale, Sub-Hertz Mechanical Vibrations in Industry 4.0: A Battery-Free Sensing Approach	10.1109/percom64205.2025.00043	yes	stage1_excluded	not_question	forward
+2026	FuseFi: Combining Irregularly Sampled CSI From Diverse Communication Packets and Frequency Bands for Wi-Fi Sensing	10.1109/jiot.2026.3731514	no	duplicate_hit	dup_of=S2-051	forward
+2024	DEWS: A Distributed Measurement Scheme for Efficient Wireless Sensing	10.1145/3699728	yes	stage1_excluded	not_question	forward
+2025	FineSat: Enhancing GNSS Signals for High-precision Sensing	10.1109/percom64205.2025.00022	yes	stage1_excluded	not_question	forward
+2025	Implementing Wi-Fi CSI-based room-level occupancy Estimation: an experimental study in multi-zone residential environments	10.1016/j.jobe.2025.113155	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	MU-SHOT-Fi: Self-Supervised Multiuser Wi-Fi Sensing With Source-Free Unsupervised Domain Adaptation	10.1109/jiot.2026.3686090	no	duplicate_hit	dup_of=S2-248	forward
+2023	Efficient Sub-Carrier Relationship Extraction for Human Activity Recognition via EEGNet in Wireless Sensing	10.1109/iccke60553.2023.10326282	yes	stage1_excluded	not_question	forward
+2024	Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems	10.1109/globecom52923.2024.10901597	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Scalable Multi-Modal Learning for Cross-Link Channel Prediction in Massive IoT Networks	10.1109/ton.2025.3553023	yes	stage1_excluded	not_question	forward
+2025	Preliminary Insights Into Resource-Constrained Neuro-Symbolic Causal Complex Event Processing	10.23919/fusion65864.2025.11123929	yes	stage1_excluded	not_question	forward
+2026	Leveraging Mutual Information in Stochastic CSI Analysis for Wi-Fi Sensing	10.23919/wons68803.2026.11501829	no	duplicate_hit	dup_of=S2-037	forward
+2026	Channel state information–based object detection: Techniques, performance trade-offs, and open challenges	10.1016/j.phycom.2026.103154	no	duplicate_hit	dup_of=S2-101	forward
+2024	Toward Hybrid Wi-Fi HaLow Radar CSI Coverage Estimation in Collapsed Structures	10.1109/tce.2024.3416166	yes	included	all clauses pass (Wi-Fi HaLow radar CSI coverage)	forward
+2025	Hybrid Inception-BiLSTM and SVM for Enhanced CSI-Based Human Activity Recognition	10.1109/wd67713.2025.11302741	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2023	Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring	10.1109/milcom58377.2023.10356277	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits	10.1109/percomworkshops65533.2025.00164	yes	included	all clauses pass (single-antenna Wi-Fi CSI eating detection)	forward
+2025	Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data	10.1109/dcoss-iot65416.2025.00083	no	duplicate_hit	dup_of=S2-013	forward
+2026	Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer	10.1109/percomworkshops68308.2026.11585338	yes	included	all clauses pass (Wi-Fi indoor positioning)	forward
+2026	WiZeCSi: Toward Wi-Fi-Based Single-Link Zero-Effort Cross-Domain Gesture Recognition	10.1109/access.2026.3677814	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction	10.23919/fusion67272.2026.11726698	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2023	PRIVAtE: Passive Radar Interpretability using Variational Auto Encoders	10.1109/techdefense59795.2023.10380847	yes	included	all clauses pass (Wi-Fi passive radar interpretability)	forward
+2024	Visualizing the Invisible: Object Detection via Wi-Fi Signal Mapping Emulation	10.18260/1-2--45648	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	WirelessEye - Seeing over WiFi Made Accessible	10.1109/percomworkshops59983.2024.10503162	yes	included	all clauses pass (Wi-Fi sensing tool (WirelessEye))	forward
+2025	For Your Eyes Only: Bridging Privacy and Sensing in Wi-Fi Networks Through CSI Obfuscation	10.1109/medcomnet65822.2025.11103523	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	A Dataset for Multi-intensity Continuous Human Activity Recognition through Passive Sensing	10.48550/arxiv.2407.21125	yes	stage1_excluded	not_question	forward
+2025	Transforming Decoder-Only Transformers for Accurate WiFi-Telemetry Based Indoor Localization	10.48550/arxiv.2505.15835	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Scale What Counts, Mask What Matters: Evaluating Foundation Models for Zero-Shot Cross-Domain Wi-Fi Sensing	10.48550/arxiv.2511.18792	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Human Walking Sensing and Pose Estimation in the 6 GHz Band Using Amplitude and Phase CSI	10.48550/arxiv.2606.10048	no	duplicate_hit	dup_of=S2-168	forward
+2024	Detecção de pessoas e dispositivos utilizando Channel State Information: IDS com features de camada física	10.5753/sbrc.2024.1544	yes	stage1_excluded	language	forward
+2025	Human flow detection using CSI technology combined with STFT and machine learning	10.6703/ijase.202503_22(1).001	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	CSI-Cro: A Cross-Domain Sign Language Recognition System Based on Dual-Attention Feature Decoupled Network	10.1007/978-981-96-8728-2_2	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model	10.1109/etcc65847.2025.11108539	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Robotic Surveillance with Channel State Information for Object Tracking and Counting	10.1109/pimrc62392.2025.11275155	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Wireless Sensing Technology Empowers Fall Protection for the Elderly	10.54097/cszw2v77	yes	stage1_excluded	not_question	forward
+2025	A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs	10.1109/elticom67568.2025.11335859	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Station Behavior Recognition Method Based on Rssi Multi-Dimensional Feature Knowledge Graph	10.1109/icvrv67992.2025.00045	yes	stage1_excluded	not_question	forward
+2026	CSIWatch: Detecting Eating Activity Using CSI Data From a Smartwatch Worn on the Non-Dominant hand	10.1109/percomworkshops68308.2026.11585336	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation	10.1109/percomworkshops68308.2026.11585447	no	duplicate_hit	dup_of=S2-262	forward

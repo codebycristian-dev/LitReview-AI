@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-267",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2608.23995?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:19Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2608.23995",
+  "title": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings"
+ },
+ "extracted": {
+  "authors": [
+   "Huang, Kaixuan",
+   "Chen, Yuanbo",
+   "Pan, Guangjin",
+   "Mu, Shiyi",
+   "Yu, Tao",
+   "Zheng, Guhan",
+   "Zhang, Shunqing"
+  ],
+  "title": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2608.23995",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7204249537",
+   "doi": "https://doi.org/10.48550/arxiv.2608.23995",
+   "title": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings",
+   "display_name": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kaixuan Huang"
+     },
+     "raw_author_name": "Huang, Kaixuan"
+    },
+    {
+     "author": {
+      "display_name": "Yuanbo Chen"
+     },
+     "raw_author_name": "Chen, Yuanbo"
+    },
+    {
+     "author": {
+      "display_name": "Guangjin Pan"
+     },
+     "raw_author_name": "Pan, Guangjin"
+    },
+    {
+     "author": {
+      "display_name": "Shiyi Mu"
+     },
+     "raw_author_name": "Mu, Shiyi"
+    },
+    {
+     "author": {
+      "display_name": "Tao Yu"
+     },
+     "raw_author_name": "Yu, Tao"
+    },
+    {
+     "author": {
+      "display_name": "Guhan Zheng"
+     },
+     "raw_author_name": "Zheng, Guhan"
+    },
+    {
+     "author": {
+      "display_name": "Shunqing Zhang"
+     },
+     "raw_author_name": "Zhang, Shunqing"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7204249537",
+    "doi": "https://doi.org/10.48550/arxiv.2608.23995"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7204249537",
+  "doi": "https://doi.org/10.48550/arxiv.2608.23995",
+  "title": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings",
+  "display_name": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Kaixuan Huang"
+    },
+    "raw_author_name": "Huang, Kaixuan"
+   },
+   {
+    "author": {
+     "display_name": "Yuanbo Chen"
+    },
+    "raw_author_name": "Chen, Yuanbo"
+   },
+   {
+    "author": {
+     "display_name": "Guangjin Pan"
+    },
+    "raw_author_name": "Pan, Guangjin"
+   },
+   {
+    "author": {
+     "display_name": "Shiyi Mu"
+    },
+    "raw_author_name": "Mu, Shiyi"
+   },
+   {
+    "author": {
+     "display_name": "Tao Yu"
+    },
+    "raw_author_name": "Yu, Tao"
+   },
+   {
+    "author": {
+     "display_name": "Guhan Zheng"
+    },
+    "raw_author_name": "Zheng, Guhan"
+   },
+   {
+    "author": {
+     "display_name": "Shunqing Zhang"
+    },
+    "raw_author_name": "Zhang, Shunqing"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7204249537",
+   "doi": "https://doi.org/10.48550/arxiv.2608.23995"
+  }
+ }
+}

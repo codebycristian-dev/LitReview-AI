@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-653",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/percomworkshops68308.2026.11585338?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:49Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/percomworkshops68308.2026.11585338",
+  "title": "Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer"
+ },
+ "extracted": {
+  "authors": [
+   "Bhatia, Nayan Sanjay",
+   "Kocheta, Pranay",
+   "Elliott, Russell",
+   "Kuttivelil, Harikrishna",
+   "Obraczka, Katia"
+  ],
+  "title": "Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer",
+  "year": "2026",
+  "venue": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+  "volume": "",
+  "issue": "",
+  "pages": "600-603",
+  "doi": "10.1109/percomworkshops68308.2026.11585338",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4415257112",
+   "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585338",
+   "title": "Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer",
+   "display_name": "Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "600",
+    "last_page": "603"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nayan Sanjay Bhatia"
+     },
+     "raw_author_name": "Nayan Sanjay Bhatia"
+    },
+    {
+     "author": {
+      "display_name": "Pranay Kocheta"
+     },
+     "raw_author_name": "Pranay Kocheta"
+    },
+    {
+     "author": {
+      "display_name": "Russell Elliott"
+     },
+     "raw_author_name": "Russell Elliott"
+    },
+    {
+     "author": {
+      "display_name": "Harikrishna Kuttivelil"
+     },
+     "raw_author_name": "Harikrishna S. Kuttivelil"
+    },
+    {
+     "author": {
+      "display_name": "Katia Obraczka"
+     },
+     "raw_author_name": "Katia Obraczka"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+     "id": "https://openalex.org/S7407086849"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4415257112",
+    "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585338"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4415257112",
+  "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585338",
+  "title": "Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer",
+  "display_name": "Indoor Localization using Compact, Telemetry-Agnostic, Transfer-Learning Enabled Decoder-Only Transformer",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "600",
+   "last_page": "603"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Nayan Sanjay Bhatia"
+    },
+    "raw_author_name": "Nayan Sanjay Bhatia"
+   },
+   {
+    "author": {
+     "display_name": "Pranay Kocheta"
+    },
+    "raw_author_name": "Pranay Kocheta"
+   },
+   {
+    "author": {
+     "display_name": "Russell Elliott"
+    },
+    "raw_author_name": "Russell Elliott"
+   },
+   {
+    "author": {
+     "display_name": "Harikrishna Kuttivelil"
+    },
+    "raw_author_name": "Harikrishna S. Kuttivelil"
+   },
+   {
+    "author": {
+     "display_name": "Katia Obraczka"
+    },
+    "raw_author_name": "Katia Obraczka"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+    "id": "https://openalex.org/S7407086849"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4415257112",
+   "doi": "https://doi.org/10.1109/percomworkshops68308.2026.11585338"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "study_id": "S1-057",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2207.10748",
+ "fetched_at": "2026-11-18T16:23:26Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "2207.10748",
+  "title": "STARS Enabled Integrated Sensing and Communications"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Zhaolin",
+   "Mu, Xidong",
+   "Liu, Yuanwei"
+  ],
+  "title": "STARS Enabled Integrated Sensing and Communications",
+  "year": "2022",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1109/TWC.2023.3245297",
+  "arxiv_id": "2207.10748",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2207.10748v3</id>\n    <title>STARS Enabled Integrated Sensing and Communications</title>\n    <updated>2023-02-24T01:39:37Z</updated>\n    <link href=\"https://arxiv.org/abs/2207.10748v3\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2207.10748v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>A simultaneously transmitting and reflecting intelligent surface (STARS) enabled integrated sensing and communications (ISAC) framework is proposed, where the whole space is divided by STARS into a sensing space and a communication space. A novel sensing-at-STARS structure, where dedicated sensors are installed at the STARS, is proposed to address the significant path loss and clutter interference for sensing. The Cramer-Rao bound (CRB) of the 2-dimension (2D) direction-of-arrivals (DOAs) estimation of the sensing target is derived, which is then minimized subject to the minimum communication requirement. A novel approach is proposed to transform the complicated CRB minimization problem into a trackable modified Fisher information matrix (FIM) optimization problem. Both independent and coupled phase-shift models of STARS are investigated: 1) For the independent phase-shift model, to address the coupling of ISAC waveform and STARS coefficient in the modified FIM, an efficient double-loop iterative algorithm based on the penalty dual decomposition (PDD) framework is conceived; 2) For the coupled phase-shift model, based on the PDD framework, a low complexity alternating optimization algorithm is proposed to tackle coupled phase-shift constants by alternatively optimizing amplitude and phase-shift coefficients in closed-form. Finally, the numerical results demonstrate that: 1) STARS significantly outperforms the conventional RIS in CRB under the communication constraints; 2) The coupled phase-shift model achieves comparable performance to the independent one for low communication requirements or sufficient STARS elements; 3) It is more efficient to increase the number of passive elements of STARS rather than the active elements of the sensor; 4) High sensing accuracy can be achieved by STARS using the practical 2D maximum likelihood estimator compared with the conventional RIS.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2022-07-21T20:47:53Z</published>\n    <arxiv:comment>16 pages, 8 figures</arxiv:comment>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Zhaolin Wang</name>\n    </author>\n    <author>\n      <name>Xidong Mu</name>\n    </author>\n    <author>\n      <name>Yuanwei Liu</name>\n    </author>\n    <arxiv:doi>10.1109/TWC.2023.3245297</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/TWC.2023.3245297\" title=\"doi\"/>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2207.10748v3</id>\n    <title>STARS Enabled Integrated Sensing and Communications</title>\n    <updated>2023-02-24T01:39:37Z</updated>\n    <link href=\"https://arxiv.org/abs/2207.10748v3\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2207.10748v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>A simultaneously transmitting and reflecting intelligent surface (STARS) enabled integrated sensing and communications (ISAC) framework is proposed, where the whole space is divided by STARS into a sensing space and a communication space. A novel sensing-at-STARS structure, where dedicated sensors are installed at the STARS, is proposed to address the significant path loss and clutter interference for sensing. The Cramer-Rao bound (CRB) of the 2-dimension (2D) direction-of-arrivals (DOAs) estimation of the sensing target is derived, which is then minimized subject to the minimum communication requirement. A novel approach is proposed to transform the complicated CRB minimization problem into a trackable modified Fisher information matrix (FIM) optimization problem. Both independent and coupled phase-shift models of STARS are investigated: 1) For the independent phase-shift model, to address the coupling of ISAC waveform and STARS coefficient in the modified FIM, an efficient double-loop iterative algorithm based on the penalty dual decomposition (PDD) framework is conceived; 2) For the coupled phase-shift model, based on the PDD framework, a low complexity alternating optimization algorithm is proposed to tackle coupled phase-shift constants by alternatively optimizing amplitude and phase-shift coefficients in closed-form. Finally, the numerical results demonstrate that: 1) STARS significantly outperforms the conventional RIS in CRB under the communication constraints; 2) The coupled phase-shift model achieves comparable performance to the independent one for low communication requirements or sufficient STARS elements; 3) It is more efficient to increase the number of passive elements of STARS rather than the active elements of the sensor; 4) High sensing accuracy can be achieved by STARS using the practical 2D maximum likelihood estimator compared with the conventional RIS.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2022-07-21T20:47:53Z</published>\n    <arxiv:comment>16 pages, 8 figures</arxiv:comment>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Zhaolin Wang</name>\n    </author>\n    <author>\n      <name>Xidong Mu</name>\n    </author>\n    <author>\n      <name>Yuanwei Liu</name>\n    </author>\n    <arxiv:doi>10.1109/TWC.2023.3245297</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/TWC.2023.3245297\" title=\"doi\"/>\n  </entry>"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-510",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/lwc.2023.3262280?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:38Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1109/lwc.2023.3262280",
+  "title": "CSI-Based NOMA for Integrated Sensing and Communication"
+ },
+ "extracted": {
+  "authors": [
+   "Memişoğlu, Ebubekir",
+   "Türkmen, Halise",
+   "Özbakış, Başak Ak",
+   "Arslan, Hüseyin"
+  ],
+  "title": "CSI-Based NOMA for Integrated Sensing and Communication",
+  "year": "2023",
+  "venue": "IEEE Wireless Communications Letters",
+  "volume": "12",
+  "issue": "6",
+  "pages": "1086-1090",
+  "doi": "10.1109/lwc.2023.3262280",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4360995280",
+   "doi": "https://doi.org/10.1109/lwc.2023.3262280",
+   "title": "CSI-Based NOMA for Integrated Sensing and Communication",
+   "display_name": "CSI-Based NOMA for Integrated Sensing and Communication",
+   "publication_year": 2023,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": "6",
+    "first_page": "1086",
+    "last_page": "1090"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ebubekir Memişoğlu"
+     },
+     "raw_author_name": "Ebubekir Memisoglu"
+    },
+    {
+     "author": {
+      "display_name": "Halise Türkmen"
+     },
+     "raw_author_name": "Halise Türkmen"
+    },
+    {
+     "author": {
+      "display_name": "Başak Ak Özbakış"
+     },
+     "raw_author_name": "Basak Ak Ozbakis"
+    },
+    {
+     "author": {
+      "display_name": "Hüseyin Arslan"
+     },
+     "raw_author_name": "Hüseyin Arslan"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Wireless Communications Letters",
+     "id": "https://openalex.org/S2500830676"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4360995280",
+    "doi": "https://doi.org/10.1109/lwc.2023.3262280"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4360995280",
+  "doi": "https://doi.org/10.1109/lwc.2023.3262280",
+  "title": "CSI-Based NOMA for Integrated Sensing and Communication",
+  "display_name": "CSI-Based NOMA for Integrated Sensing and Communication",
+  "publication_year": 2023,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": "6",
+   "first_page": "1086",
+   "last_page": "1090"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Ebubekir Memişoğlu"
+    },
+    "raw_author_name": "Ebubekir Memisoglu"
+   },
+   {
+    "author": {
+     "display_name": "Halise Türkmen"
+    },
+    "raw_author_name": "Halise Türkmen"
+   },
+   {
+    "author": {
+     "display_name": "Başak Ak Özbakış"
+    },
+    "raw_author_name": "Basak Ak Ozbakis"
+   },
+   {
+    "author": {
+     "display_name": "Hüseyin Arslan"
+    },
+    "raw_author_name": "Hüseyin Arslan"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Wireless Communications Letters",
+    "id": "https://openalex.org/S2500830676"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4360995280",
+   "doi": "https://doi.org/10.1109/lwc.2023.3262280"
+  }
+ }
+}

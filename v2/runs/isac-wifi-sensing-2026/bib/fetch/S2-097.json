@@ -1,0 +1,343 @@
+{
+ "study_id": "S2-097",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Comparing+reference-free+WiFi+radar+sensing+approaches+for+monitoring+people+and+drones&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:08Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "Comparing reference-free WiFi radar sensing approaches for monitoring people and drones"
+ },
+ "extracted": {
+  "authors": [
+   "Di Seglio, Marco",
+   "Filippini, Francesca",
+   "Bongioanni, Carlo",
+   "Colone, Fabiola"
+  ],
+  "title": "Comparing reference‐free WiFi radar sensing approaches for monitoring people and drones",
+  "year": "2024",
+  "venue": "IET Radar, Sonar & Navigation",
+  "volume": "18",
+  "issue": "1",
+  "pages": "107-124",
+  "doi": "10.1049/rsn2.12506",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1049/rsn2.12506",
+   "title": [
+    "Comparing reference‐free WiFi radar sensing approaches for monitoring people and drones"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-2900-297X",
+     "authenticated-orcid": false,
+     "given": "Marco",
+     "family": "Di Seglio",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Rome La Sapienza Department of Information Engineering, Electronics and Telecommunications  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7821-0065",
+     "authenticated-orcid": false,
+     "given": "Francesca",
+     "family": "Filippini",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Rome La Sapienza Department of Information Engineering, Electronics and Telecommunications  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-5537-5211",
+     "authenticated-orcid": false,
+     "given": "Carlo",
+     "family": "Bongioanni",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Advanced Defence Studies  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6694-7534",
+     "authenticated-orcid": false,
+     "given": "Fabiola",
+     "family": "Colone",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Rome La Sapienza Department of Information Engineering, Electronics and Telecommunications  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      1
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      1
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      1,
+      22
+     ]
+    ]
+   },
+   "container-title": [
+    "IET Radar, Sonar &amp; Navigation"
+   ],
+   "event": null,
+   "volume": "18",
+   "issue": "1",
+   "page": "107-124",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Comparing reference-free WiFi radar sensing approaches for monitoring people and drones",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1049/rsn2.12506",
+   "title": [
+    "Comparing reference‐free WiFi radar sensing approaches for monitoring people and drones"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-2900-297X",
+     "authenticated-orcid": false,
+     "given": "Marco",
+     "family": "Di Seglio",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Rome La Sapienza Department of Information Engineering, Electronics and Telecommunications  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7821-0065",
+     "authenticated-orcid": false,
+     "given": "Francesca",
+     "family": "Filippini",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Rome La Sapienza Department of Information Engineering, Electronics and Telecommunications  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-5537-5211",
+     "authenticated-orcid": false,
+     "given": "Carlo",
+     "family": "Bongioanni",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Advanced Defence Studies  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6694-7534",
+     "authenticated-orcid": false,
+     "given": "Fabiola",
+     "family": "Colone",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Rome La Sapienza Department of Information Engineering, Electronics and Telecommunications  Rome Italy"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      1
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      1
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      1,
+      22
+     ]
+    ]
+   },
+   "container-title": [
+    "IET Radar, Sonar &amp; Navigation"
+   ],
+   "event": null,
+   "volume": "18",
+   "issue": "1",
+   "page": "107-124",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1049/rsn2.12506",
+    "title": [
+     "Comparing reference‐free WiFi radar sensing approaches for monitoring people and drones"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       1
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/radarconf2351548.2023.10149694",
+    "title": [
+     "OFDM based WiFi Passive Sensing: a reference-free non-coherent approach"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       1
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1049/icp.2022.2302",
+    "title": [
+     "Reference-free WiFi PHY preamble based passive radar for human sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       2
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1049/cp.2017.0423",
+    "title": [
+     "Detection and 3D localization of ultralight aircrafts and drones with a WiFi-based Passive Radar"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1049/cp.2017.0401",
+    "title": [
+     "Automatic vehicles classification approaches for WiFi-based Passive Forward Scatter Radar"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

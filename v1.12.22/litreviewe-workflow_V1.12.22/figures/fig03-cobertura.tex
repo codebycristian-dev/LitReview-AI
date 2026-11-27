@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Latex,font=\scriptsize]
+% --- matriz subtópico x fuente (celdas obligatorias) ---
+\foreach \x/\n/\c in {1/{arXiv}/\texttt{P},2/{IEEE}/\texttt{P},3/{Sci.Direct}/\texttt{P},4/{MDPI}/\texttt{P},5/{Sem.Sch.}/\texttt{I},6/{ITU/ETSI}/\texttt{G}}{
+  \node[align=center] at ({3.5+(\x-1)*2.0},5.55) {\n\\ (\c)};
+}
+\node[align=right,anchor=east] at (2.45,4.55) {Stochastic\\Resonance};
+\node[align=right,anchor=east] at (2.45,3.55) {POMDP-based\\methods};
+
+\foreach \x in {1,...,5}{
+  \fill[verdec,draw=verde] ({3.5+(\x-1)*2.0-0.92},4.55-0.40) rectangle ({3.5+(\x-1)*2.0+0.92},4.55+0.40);
+  \node[verde] at ({3.5+(\x-1)*2.0},4.55) {$\checkmark$};
+  \fill[verdec,draw=verde] ({3.5+(\x-1)*2.0-0.92},3.55-0.40) rectangle ({3.5+(\x-1)*2.0+0.92},3.55+0.40);
+  \node[verde] at ({3.5+(\x-1)*2.0},3.55) {$\checkmark$};
+}
+\fill[grism,draw=gris!35] (12.58,4.15) rectangle (14.42,4.95);
+\node[gris] at (13.5,4.55) {no planificada};
+\fill[verdec,draw=verde] (12.58,3.15) rectangle (14.42,3.95);
+\node[verde] at (13.5,3.55) {$\checkmark$};
+
+\node[nota,text width=12.6cm] at (8.2,2.65)
+  {cobertura (\S4.2, \lin{153}): cada subtópico se consulta al menos una vez en \textbf{cada fuente planificada que le aplique};
+   una fuente de clase G se planifica por subtópico (aquí, solo POMDP).};
+
+% --- panel de contextos ---
+\node[font=\scriptsize\bfseries,text width=12.8cm,align=center] at (8.2,1.90)
+  {contextos: cada par subtópico $\times$ contexto, en \textbf{al menos una} fuente};
+\node[anchor=east] at (2.45,1.15) {Stoch.\ Res.};
+\node[anchor=east] at (2.45,0.55) {POMDP};
+\foreach \x/\ctx in {4.3/{IoT},6.3/{UAV}}{
+  \node at (\x,1.52) {\ctx};
+  \fill[azulc,draw=azul!60] (\x-0.80,1.15-0.26) rectangle (\x+0.80,1.15+0.26);
+  \fill[azulc,draw=azul!60] (\x-0.80,0.55-0.26) rectangle (\x+0.80,0.55+0.26);
+  \node[azul] at (\x,1.15) {$\geq 1$};
+  \node[azul] at (\x,0.55) {$\geq 1$};
+}
+\node[nota,text width=6.4cm,anchor=west] at (8.2,0.85)
+  {no es un producto triple: el contexto no se exige en cada fuente, solo en una.
+   Una celda se cumple en la corrida o por reutilización aprobada (\S3.1, \lin{93}).};
+\end{tikzpicture}

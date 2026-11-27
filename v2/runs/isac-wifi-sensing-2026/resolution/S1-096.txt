@@ -1,0 +1,11 @@
+resolution attempt record for S1-096 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Springer Nature year=2025 identifier=none on record
+record title: Resolution-aware beam scanning for joint detection and communication
+route 1: Crossref bibliographic title search -> failed (best title match 0.90 below 0.90 (Resolution-aware beam scanning for joint detection and communication in ISAC systems))
+route 2: OpenAlex works/doi:10.1007/s11432-024-4375-4 -> no abstract (none returned)
+title-search identification accepted: 10.1007/s11432-024-4375-4
+resolved metadata: year=2025 venue=Science China Information Sciences doi=10.1007/s11432-024-4375-4 type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: resolution-aware beam scanning for ISAC identified at title level; no abstract retrievable
+unresolved_impact: potentially_consequential

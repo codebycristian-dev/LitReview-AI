@@ -1,0 +1,11 @@
+resolution attempt record for S1-020 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2023 identifier=10.1109/globecom54140.2023.10437147
+record title: Joint Transmit/Receive Antenna Selection and Beamforming Design for ISAC Systems
+route 1: Crossref works/10.1109/globecom54140.2023.10437147 -> ok
+route 2: OpenAlex works/doi:10.1109/globecom54140.2023.10437147 -> abstract present
+resolved metadata: year=2023 venue=GLOBECOM 2023 - 2023 IEEE Global Communications Conference doi=10.1109/globecom54140.2023.10437147 type=proceedings-article
+abstract (retrieved):
+Integrated sensing and communication (ISAC) has been envisioned as a key enabling technique for future wireless communication networks. In order to realize a better performance trade-off between multiuser communications and radar sensing, in this paper we focus on the transmit/receive antenna selection problem in mono-static ISAC systems. Unlike conventional fixed and evenly divided antenna allocation strategy, we propose to jointly optimize antenna selection and transmit beamforming according to different communication requirements and available resources. In particular, we aim to minimize the root-mean-square-error (RMSE) of direction-of-arrival (DoA) estimation, while satisfying the communication signal-to-interference-plus-noise ratio (SINR) requirements, the transmit power budget, and the inherent constraints on antenna selection. An efficient alternating algorithm based on alternative direction method of multipliers (ADMM) and majorization-minimization (MM) methods and matrix transformations/derivations is developed to solve the resulting problem. Simulation results confirm that flexible antenna allocation enables lower RMSE of DoA estimation in ISAC systems and demonstrate the effectiveness of the proposed joint antenna selection and beamforming design algorithm.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

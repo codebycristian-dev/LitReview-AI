@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-166",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/main71116.2026.11622374?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:10Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/main71116.2026.11622374",
+  "title": "Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM"
+ },
+ "extracted": {
+  "authors": [
+   "Tonini, Elena",
+   "Cigno, Renato Lo",
+   "Viterbo, Emanuele"
+  ],
+  "title": "Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM",
+  "year": "2026",
+  "venue": "Mediterranean Artificial Intelligence and Networking Conference (MAIN)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-9",
+  "doi": "10.1109/main71116.2026.11622374",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7171925142",
+   "doi": "https://doi.org/10.1109/main71116.2026.11622374",
+   "title": "Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM",
+   "display_name": "Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "9"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Elena Tonini"
+     },
+     "raw_author_name": "Elena Tonini"
+    },
+    {
+     "author": {
+      "display_name": "Renato Lo Cigno"
+     },
+     "raw_author_name": "Renato Lo Cigno"
+    },
+    {
+     "author": {
+      "display_name": "Emanuele Viterbo"
+     },
+     "raw_author_name": "Emanuele Viterbo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Mediterranean Artificial Intelligence and Networking Conference (MAIN)",
+     "id": "https://openalex.org/S7407120230"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7171925142",
+    "doi": "https://doi.org/10.1109/main71116.2026.11622374"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7171925142",
+  "doi": "https://doi.org/10.1109/main71116.2026.11622374",
+  "title": "Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM",
+  "display_name": "Delay-Doppler Domain Feature Extraction for Explainable Wi-Fi Activity Recognition via SVM",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "9"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Elena Tonini"
+    },
+    "raw_author_name": "Elena Tonini"
+   },
+   {
+    "author": {
+     "display_name": "Renato Lo Cigno"
+    },
+    "raw_author_name": "Renato Lo Cigno"
+   },
+   {
+    "author": {
+     "display_name": "Emanuele Viterbo"
+    },
+    "raw_author_name": "Emanuele Viterbo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Mediterranean Artificial Intelligence and Networking Conference (MAIN)",
+    "id": "https://openalex.org/S7407120230"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7171925142",
+   "doi": "https://doi.org/10.1109/main71116.2026.11622374"
+  }
+ }
+}

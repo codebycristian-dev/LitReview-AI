@@ -1,0 +1,144 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm,top=2.3cm,bottom=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{ragged2e}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,shapes.geometric,backgrounds}
+\usepackage{fancyvrb}
+\usepackage{fvextra}
+\usepackage{pmboxdraw}
+\usepackage{caption}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+
+% ---------- apariencia ----------
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false,skip=4pt}
+\setlist{itemsep=1pt,topsep=3pt,parsep=0pt,leftmargin=1.4em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.2pt}
+\emergencystretch=4em
+\renewcommand{\arraystretch}{1.12}
+
+\definecolor{azul}{HTML}{1F4E79}
+\definecolor{azulc}{HTML}{DCE9F5}
+\definecolor{naranja}{HTML}{A8540A}
+\definecolor{naranjac}{HTML}{FBE6C8}
+\definecolor{verde}{HTML}{1B6B3A}
+\definecolor{verdec}{HTML}{DCEEE2}
+\definecolor{rojo}{HTML}{96201F}
+\definecolor{rojoc}{HTML}{F7DCDC}
+\definecolor{gris}{HTML}{46505C}
+\definecolor{grism}{HTML}{E9ECF0}
+\definecolor{viol}{HTML}{55306B}
+\definecolor{violc}{HTML}{EADFF0}
+
+% ---------- estilos tikz compartidos ----------
+\tikzset{
+  caja/.style={draw=gris!65,fill=grism,rounded corners=2.5pt,align=center,inner sep=3.2pt,font=\scriptsize},
+  fase/.style={caja,draw=azul,fill=azulc,thick},
+  gate/.style={draw=naranja,fill=naranjac,rounded corners=1.5pt,align=center,inner sep=1.4pt,
+               font=\scriptsize\bfseries,minimum width=0.95cm,minimum height=0.52cm},
+  ok/.style={caja,draw=verde,fill=verdec},
+  mal/.style={caja,draw=rojo,fill=rojoc},
+  avis/.style={caja,draw=naranja,fill=naranjac},
+  nota/.style={caja,draw=gris!45,fill=white,font=\scriptsize\itshape,align=center},
+  lvl/.style={caja,draw=azul!70,fill=azul!5},
+  fle/.style={-{Latex[length=1.5mm]},semithick,draw=gris!85},
+  fle2/.style={fle,dashed},
+  fle3/.style={-{Latex[length=1.5mm]},semithick,draw=verde},
+}
+
+% ---------- macros ----------
+\ExplSyntaxOn
+\NewDocumentCommand{\id}{m}
+  {
+    \tl_set:Nx \l_tmpa_tl { \detokenize {#1} }
+    \tl_replace_all:Nnn \l_tmpa_tl { \c_underscore_str } { \c_underscore_str \allowbreak }
+    \texttt { \tl_use:N \l_tmpa_tl }
+  }
+\ExplSyntaxOff
+\newcommand{\lin}[1]{L#1}
+\newcommand{\src}{\texttt{LitReviewE\_v1.12.22.md}}
+\newcommand{\marker}[1]{\textemdash\ \texttt{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+
+\newcommand{\ancla}[1]{\S#1}
+
+\title{\textbf{Flujo de trabajo de revisión bibliográfica protocolizada}\\[4pt]
+\large Derivación en español de la especificación \id{literature-review-engine} v1.12.22}
+\author{Documento derivado --- no ejecutable}
+\date{}
+
+\raggedbottom
+\sloppy
+
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{2.2cm}
+{\LARGE\bfseries Flujo de trabajo de\\[4pt] revisión bibliográfica protocolizada\par}
+\vspace{10pt}
+{\large Derivación en español de la especificación\\[3pt]
+\id{literature-review-engine} v1.12.22 (snapshot de 478 líneas)\par}
+\vspace{1.6cm}
+\begin{minipage}{0.86\linewidth}
+\small
+\begin{tabularx}{\linewidth}{@{}P{0.24\linewidth}Y@{}}
+\toprule
+Fuente normativa & \src\\
+Versión & 1.12.22\\
+Integridad & SHA-256 \texttt{c12b0231\,42e4c6b2\,\allowbreak bf5975e2\,afb7e62f\,\allowbreak f78e0f50\,a820bf1d\,\allowbreak 839a0875\,056093b3}\\
+Extensión & 478 líneas; 18 parámetros de entrada; 6 invariantes; 6 compuertas; 28 verificaciones finales; 5 ecuaciones de reconciliación\\
+Idioma & Español; los identificadores y marcadores normativos se conservan en su forma original\\
+\bottomrule
+\end{tabularx}
+\end{minipage}
+
+\vspace{1.2cm}
+\begin{minipage}{0.86\linewidth}
+\small
+\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\textbf{Aviso de derivación.}
+Este documento describe el flujo de trabajo que define la fuente; \emph{no} es una ejecución de ese flujo.
+No registra un protocolo aprobado, no registra búsquedas ejecutadas, no incluye estudios y no certifica
+verificación científica alguna. Los archivos \texttt{.tex} y \texttt{.pdf} son documentos explicativos y
+distintos del único entregable que el flujo produce cuando se ejecuta de verdad:
+\id{InputGatedEvidence.md} (\S7 de la fuente).}}
+\end{minipage}
+
+\vfill
+{\small Todas las anclas de línea (\lin{1}--\lin{478}) se refieren al snapshot con el SHA-256 indicado.}
+\vspace{1cm}
+\end{titlepage}
+
+\tableofcontents
+\clearpage
+
+\input{secciones/01-proposito}
+\input{secciones/02-convenciones}
+\input{secciones/03-entradas}
+\input{secciones/04-fase0}
+\input{secciones/05-fase1}
+\input{secciones/06-fase2}
+\input{secciones/07-fase3}
+\input{secciones/08-salida}
+\input{secciones/09-garantias}
+\input{secciones/10-ejemplo}
+\input{secciones/11-integracion}
+
+\appendix
+\input{secciones/A-checklist}
+\input{secciones/B-matriz}
+\input{secciones/C-glosario}
+\input{secciones/D-limites}
+
+\end{document}
