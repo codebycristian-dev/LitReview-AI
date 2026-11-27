@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-714",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3641512.3686361?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:55Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1145/3641512.3686361",
+  "title": "BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Siyu",
+   "Jiang, Hongbo",
+   "Xiong, Jie",
+   "Hu, Jingyang",
+   "Wang, Penghao",
+   "Liu, Chao",
+   "Xiao, Zhu Qiang",
+   "Li, Bo"
+  ],
+  "title": "BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information",
+  "year": "2024",
+  "venue": "ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-10",
+  "doi": "10.1145/3641512.3686361",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4403018580",
+   "doi": "https://doi.org/10.1145/3641512.3686361",
+   "title": "BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information",
+   "display_name": "BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "10"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Siyu Chen"
+     },
+     "raw_author_name": "Siyu Chen"
+    },
+    {
+     "author": {
+      "display_name": "Hongbo Jiang"
+     },
+     "raw_author_name": "Hongbo Jiang"
+    },
+    {
+     "author": {
+      "display_name": "Jie Xiong"
+     },
+     "raw_author_name": "Jie Xiong"
+    },
+    {
+     "author": {
+      "display_name": "Jingyang Hu"
+     },
+     "raw_author_name": "Hu Jingyang"
+    },
+    {
+     "author": {
+      "display_name": "Penghao Wang"
+     },
+     "raw_author_name": "Penghao Wang"
+    },
+    {
+     "author": {
+      "display_name": "Chao Liu"
+     },
+     "raw_author_name": "Chao Liu"
+    },
+    {
+     "author": {
+      "display_name": "Zhu Qiang Xiao"
+     },
+     "raw_author_name": "Zhu Xiao"
+    },
+    {
+     "author": {
+      "display_name": "Bo Li"
+     },
+     "raw_author_name": "Bo Li"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)",
+     "id": "https://openalex.org/S7407089234"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4403018580",
+    "doi": "https://doi.org/10.1145/3641512.3686361"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4403018580",
+  "doi": "https://doi.org/10.1145/3641512.3686361",
+  "title": "BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information",
+  "display_name": "BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "10"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Siyu Chen"
+    },
+    "raw_author_name": "Siyu Chen"
+   },
+   {
+    "author": {
+     "display_name": "Hongbo Jiang"
+    },
+    "raw_author_name": "Hongbo Jiang"
+   },
+   {
+    "author": {
+     "display_name": "Jie Xiong"
+    },
+    "raw_author_name": "Jie Xiong"
+   },
+   {
+    "author": {
+     "display_name": "Jingyang Hu"
+    },
+    "raw_author_name": "Hu Jingyang"
+   },
+   {
+    "author": {
+     "display_name": "Penghao Wang"
+    },
+    "raw_author_name": "Penghao Wang"
+   },
+   {
+    "author": {
+     "display_name": "Chao Liu"
+    },
+    "raw_author_name": "Chao Liu"
+   },
+   {
+    "author": {
+     "display_name": "Zhu Qiang Xiao"
+    },
+    "raw_author_name": "Zhu Xiao"
+   },
+   {
+    "author": {
+     "display_name": "Bo Li"
+    },
+    "raw_author_name": "Bo Li"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)",
+    "id": "https://openalex.org/S7407089234"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4403018580",
+   "doi": "https://doi.org/10.1145/3641512.3686361"
+  }
+ }
+}

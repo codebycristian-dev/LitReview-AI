@@ -1,0 +1,10 @@
+resolution attempt record for S1-062 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=arXiv year=2026 identifier=2611.09263
+record title: Model-based learning for DoA estimation and array calibration via continuous sparse recovery
+route 1: arXiv API id_list=2611.09263 -> ok
+resolved metadata: year=2026 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+Direction of arrival (DoA) estimation, a classical signal processing problem, has experienced renewed interest with the advent of integrated sensing and communication (ISAC). While decades of research have yielded highly accurate DoA estimators, hardware impairments have frequently been neglected, despite degrading both DoA estimation accuracy and downstream communication performance in ISAC systems. This work introduces a joint array calibration and DoA estimation method based on the simultaneous orthogonal matching pursuit (SOMP) algorithm, following the model-based machine learning paradigm. The proposed method enables the calibration of antenna arrays subject to severe gain-phase and antenna location impairments through projected gradient descent (PGD), with either supervised or unsupervised objectives. Additionally, DoA estimation is enhanced by extending SOMP to continuous dictionaries via PGD refinement steps. Simulation results demonstrate that the proposed method enables efficient hardware impairment compensation, even without labeled samples, while outperforming conventional sparse recovery and subspace-based DoA estimation baselines.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: unchecked (no DOI resolvable: best title match 0.62 below 0.90 (Model-Based Learning for DOA Estimation with One-Bit Single-Snapshot Sparse Arrays_supp1-3))

@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-568",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/electronics14152965?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:42Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.3390/electronics14152965",
+  "title": "KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier"
+ },
+ "extracted": {
+  "authors": [
+   "Koo, Minseok",
+   "Park, Jaesung"
+  ],
+  "title": "KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier",
+  "year": "2025",
+  "venue": "Electronics",
+  "volume": "14",
+  "issue": "15",
+  "pages": "2965-2965",
+  "doi": "10.3390/electronics14152965",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4412629121",
+   "doi": "https://doi.org/10.3390/electronics14152965",
+   "title": "KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier",
+   "display_name": "KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "14",
+    "issue": "15",
+    "first_page": "2965",
+    "last_page": "2965"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Minseok Koo"
+     },
+     "raw_author_name": "Minseok Koo"
+    },
+    {
+     "author": {
+      "display_name": "Jaesung Park"
+     },
+     "raw_author_name": "Jaesung Park"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Electronics",
+     "id": "https://openalex.org/S4210202905"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4412629121",
+    "doi": "https://doi.org/10.3390/electronics14152965"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4412629121",
+  "doi": "https://doi.org/10.3390/electronics14152965",
+  "title": "KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier",
+  "display_name": "KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "14",
+   "issue": "15",
+   "first_page": "2965",
+   "last_page": "2965"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Minseok Koo"
+    },
+    "raw_author_name": "Minseok Koo"
+   },
+   {
+    "author": {
+     "display_name": "Jaesung Park"
+    },
+    "raw_author_name": "Jaesung Park"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Electronics",
+    "id": "https://openalex.org/S4210202905"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4412629121",
+   "doi": "https://doi.org/10.3390/electronics14152965"
+  }
+ }
+}

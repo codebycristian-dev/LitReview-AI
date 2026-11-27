@@ -1,0 +1,11 @@
+resolution attempt record for S2-015 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2022 identifier=10.48550/arxiv.2201.03005
+record title: Using Wi-Fi Signal as Sensing Medium: Passive Radar, Channel State Information and Followups
+route 1: Crossref works/10.48550/arxiv.2201.03005 -> failed (HTTPError: HTTP Error 404: Not Found)
+route 2: OpenAlex works/doi:10.48550/arxiv.2201.03005 -> abstract present
+resolved metadata: year=2022 venue=arXiv (Cornell University) doi=10.48550/arxiv.2201.03005 type=not reported
+abstract (retrieved):
+The idea of exploiting the Wi-Fi bursts as the medium for sensing purposes, particularly for the human targets in the indoor environment, was cultivated in both radar and computer science communities and it has became a noticeable research genre with cross-disciplinary impact in security, healthcare, human-machine interaction etc.This article comparatively introduces passive radar based and channel state information (CSI) based approaches. For each means, the primary design principles, signal processing and representative applications scenarios are shown. At last, some opportunities and challenges of Wi-Fi sensing are pointed out for the sake of stepping closer to the practitioners and end-users.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: unchecked (Crossref metadata unavailable: HTTPError: HTTP Error 404: Not Found; Crossref bibliographic title search found no accepted match (best title match 0.49 below 0.90 (Fall detection method using Wi-Fi channel state information)))

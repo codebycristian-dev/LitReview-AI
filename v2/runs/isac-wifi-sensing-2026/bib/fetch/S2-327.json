@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-327",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icassp55912.2026.11464773?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:22Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/icassp55912.2026.11464773",
+  "title": "Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments"
+ },
+ "extracted": {
+  "authors": [
+   "Koo, Rod",
+   "Mishra, Deepak",
+   "Gharakheili, Hassan Habibi",
+   "Seneviratne, Aruna"
+  ],
+  "title": "Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments",
+  "year": "2026",
+  "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+  "volume": "",
+  "issue": "",
+  "pages": "2906-2910",
+  "doi": "10.1109/icassp55912.2026.11464773",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7155066655",
+   "doi": "https://doi.org/10.1109/icassp55912.2026.11464773",
+   "title": "Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments",
+   "display_name": "Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "2906",
+    "last_page": "2910"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rod Koo"
+     },
+     "raw_author_name": "Rod Koo"
+    },
+    {
+     "author": {
+      "display_name": "Deepak Mishra"
+     },
+     "raw_author_name": "Deepak Mishra"
+    },
+    {
+     "author": {
+      "display_name": "Hassan Habibi Gharakheili"
+     },
+     "raw_author_name": "Hassan Habibi Gharakheili"
+    },
+    {
+     "author": {
+      "display_name": "Aruna Seneviratne"
+     },
+     "raw_author_name": "Aruna Seneviratne"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Acoustics Speech and Signal Processing",
+     "id": "https://openalex.org/S4363607879"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7155066655",
+    "doi": "https://doi.org/10.1109/icassp55912.2026.11464773"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7155066655",
+  "doi": "https://doi.org/10.1109/icassp55912.2026.11464773",
+  "title": "Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments",
+  "display_name": "Layout Robust Zero Shot Learning for Human Activity Recognition Using Wi-Fi Sensing in Unseen Environments",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "2906",
+   "last_page": "2910"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Rod Koo"
+    },
+    "raw_author_name": "Rod Koo"
+   },
+   {
+    "author": {
+     "display_name": "Deepak Mishra"
+    },
+    "raw_author_name": "Deepak Mishra"
+   },
+   {
+    "author": {
+     "display_name": "Hassan Habibi Gharakheili"
+    },
+    "raw_author_name": "Hassan Habibi Gharakheili"
+   },
+   {
+    "author": {
+     "display_name": "Aruna Seneviratne"
+    },
+    "raw_author_name": "Aruna Seneviratne"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "id": "https://openalex.org/S4363607879"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7155066655",
+   "doi": "https://doi.org/10.1109/icassp55912.2026.11464773"
+  }
+ }
+}

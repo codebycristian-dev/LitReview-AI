@@ -1,0 +1,11 @@
+resolution attempt record for S1-011 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2026 identifier=10.48550/arxiv.2611.01694
+record title: Direct Covariance-to-Beamformer Mapping for Low-Latency Hybrid ISAC Beamforming with Subsequent DoA Estimation
+route 1: Crossref works/10.48550/arxiv.2611.01694 -> failed (HTTPError: HTTP Error 404: Not Found)
+route 2: OpenAlex works/doi:10.48550/arxiv.2611.01694 -> abstract present
+resolved metadata: year=2026 venue=arXiv (Cornell University) doi=10.48550/arxiv.2611.01694 type=not reported
+abstract (retrieved):
+Integrated sensing and communication (ISAC) systems typically employ a two-stage beamforming pipeline, in which target directions are first estimated from the received covariance matrix and then used to compute the beamforming weights by solving non-convex optimization problems. Although effective, this approach introduces processing latency that can limit beam adaptation in dynamic environments. This letter proposes a beamforming deep neural network (BFDNN) for direct covariance-to-beamformer learning in ISAC systems. BFDNN is a compact regression network that maps covariance-matrix features directly to the hybrid beamforming weights produced by a hybrid ISAC beamformer, eliminating the direction-of-arrival (DoA) estimation stage during inference. Compared with MUSIC, classification-DNN, and regression-DNN based beamforming pipelines, BFDNN generates comparable beam patterns and higher effective spectral efficiencies while reducing the beamforming prediction latency by 25-30 times on the evaluated platform, demonstrating the potential of direct covariance-to-beamformer learning for low-latency ISAC beam updates. Moreover, the target directions can be inferred indirectly from the generated radiation pattern, yielding DoA accuracy competitive with that of dedicated learning-based methods in the evaluated scenario.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: unchecked (Crossref metadata unavailable: HTTPError: HTTP Error 404: Not Found; Crossref bibliographic title search found no accepted match (best title match 0.45 below 0.90 (Robust Beamforming and DOA Estimation)))

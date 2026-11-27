@@ -1,0 +1,11 @@
+resolution attempt record for S1-014 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/trs.2025.3645386
+record title: System Concept and Demonstration of Bistatic MIMO-OFDM-Based ISAC
+route 1: Crossref works/10.1109/trs.2025.3645386 -> ok
+route 2: OpenAlex works/doi:10.1109/trs.2025.3645386 -> abstract present
+resolved metadata: year=2026 venue=IEEE Transactions on Radar Systems doi=10.1109/trs.2025.3645386 type=journal-article
+abstract (retrieved):
+In future sixth-generation (6G) mobile networks, radar sensing is expected to be offered as an additional service to its original purpose of communication. Merging these two functions results in integrated sensing and communication (ISAC) systems. In this context, bistatic ISAC appears as a possibility to exploit the distributed nature of cellular networks while avoiding highly demanding hardware requirements such as full-duplex operation. Recent studies have introduced strategies to perform required synchronization and data exchange between nodes for bistatic ISAC operation, based on orthogonal frequency-division multiplexing (OFDM), however, only for single-input single-output architectures. In this article, a system concept for a bistatic multiple-input multiple-output (MIMO)-OFDM-based ISAC system with beamforming at both transmitter and receiver is proposed, and a distributed synchronization concept to ensure coherence among the different receive channels for direction-of-arrival estimation is presented. After a discussion on the ISAC processing chain, including relevant aspects for practical deployments such as transmitter digital pre-distortion and receiver calibration, a 4 × 8 MIMO measurement setup at 27.5GHz and results are presented to validate the proposed system and distribution synchronization concepts.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

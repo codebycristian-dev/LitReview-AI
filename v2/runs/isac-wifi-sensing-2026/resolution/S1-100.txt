@@ -1,0 +1,12 @@
+resolution attempt record for S1-100 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Wiley/IET year=not reported identifier=none on record
+record title: A RIS-Based Single-Channel Direction-of-Arrival Estimation
+route 1: Crossref bibliographic title search -> failed (best title match 0.80 below 0.90 (A RIS-Assisted MUSIC-Like Single-Channel Blind Direction-of-Arrival Estimation Method))
+route 2: Crossref bibliographic search record for 10.1049/cmu2.70012 -> abstract present
+title-search identification accepted: 10.1049/cmu2.70012
+resolved metadata: year=2025 venue=IET Communications doi=10.1049/cmu2.70012 type=not reported
+abstract (retrieved):
+ABSTRACT The development of reconfigurable intelligent surface (RIS) makes direction‐of‐arrival (DOA) estimation possible for single‐antenna receivers. However, non‐ideal situations such as spectral aliasing occur when facing communication signals using orthogonal frequency division multiplexing modulation. This paper proposes a RIS‐based single‐channel DOA estimation method for communication signals. Specifically, by extending the time intervals to dynamically reduce the RIS state change rate, a real‐time DOA estimation is achieved while mitigating the impact of non‐ideal spectral shifts on communication. Then, based on the compressed sensing and mutual incoherence property, the method exploits the sparse property of the signal in space to reduce the estimation time while improving the estimation accuracy. Simulation results show an reduction in computation time for the proposed method compared to the traditional CVX tool. Additionally, the estimation accuracy is as low as . To verify the practicality and robustness, we develop a prototype system and conduct extensive experiments. The results are consistent with our theoretical analysis, and the method proposed in this paper can realize single‐path DOA estimation with an accuracy of less than within . More excitingly, the presented experimental platform achieves DOA estimation for two coherent paths.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

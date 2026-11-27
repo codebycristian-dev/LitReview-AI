@@ -1,0 +1,142 @@
+{
+ "study_id": "S1-149",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/wcnc65185.2026.11555234?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:03Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/wcnc65185.2026.11555234",
+  "title": "CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation"
+ },
+ "extracted": {
+  "authors": [
+   "Zhang, Wenjie",
+   "Dai, Qianglong",
+   "Xu, Xiaoli",
+   "Li, Ruoguang",
+   "Zeng, Yong"
+  ],
+  "title": "CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation",
+  "year": "2026",
+  "venue": "IEEE Wireless Communications and Networking Conference",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/wcnc65185.2026.11555234",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7164923446",
+   "doi": "https://doi.org/10.1109/wcnc65185.2026.11555234",
+   "title": "CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation",
+   "display_name": "CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Wenjie Zhang"
+     },
+     "raw_author_name": "Wenjie Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Qianglong Dai"
+     },
+     "raw_author_name": "Qianglong Dai"
+    },
+    {
+     "author": {
+      "display_name": "Xiaoli Xu"
+     },
+     "raw_author_name": "Xiaoli Xu"
+    },
+    {
+     "author": {
+      "display_name": "Ruoguang Li"
+     },
+     "raw_author_name": "Ruoguang Li"
+    },
+    {
+     "author": {
+      "display_name": "Yong Zeng"
+     },
+     "raw_author_name": "Yong Zeng"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Wireless Communications and Networking Conference",
+     "id": "https://openalex.org/S4210195247"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7164923446",
+    "doi": "https://doi.org/10.1109/wcnc65185.2026.11555234"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7164923446",
+  "doi": "https://doi.org/10.1109/wcnc65185.2026.11555234",
+  "title": "CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation",
+  "display_name": "CRLB and Parameter Estimation for OFDM-ISAC with Non-Uniform Sparse Resource Allocation",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Wenjie Zhang"
+    },
+    "raw_author_name": "Wenjie Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Qianglong Dai"
+    },
+    "raw_author_name": "Qianglong Dai"
+   },
+   {
+    "author": {
+     "display_name": "Xiaoli Xu"
+    },
+    "raw_author_name": "Xiaoli Xu"
+   },
+   {
+    "author": {
+     "display_name": "Ruoguang Li"
+    },
+    "raw_author_name": "Ruoguang Li"
+   },
+   {
+    "author": {
+     "display_name": "Yong Zeng"
+    },
+    "raw_author_name": "Yong Zeng"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Wireless Communications and Networking Conference",
+    "id": "https://openalex.org/S4210195247"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7164923446",
+   "doi": "https://doi.org/10.1109/wcnc65185.2026.11555234"
+  }
+ }
+}

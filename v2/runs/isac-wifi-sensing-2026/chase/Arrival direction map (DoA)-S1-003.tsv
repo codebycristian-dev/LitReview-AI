@@ -1,0 +1,40 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2008	MIMO Radar Signal Processing	10.1002/9780470391488	yes	stage1_excluded	window	backward
+2004	MIMO radar: an idea whose time has come	10.1109/nrc.2004.1316398	no	duplicate_hit	dup_of=S1-115	backward
+2015	SpotFi: Decimeter Level Localization Using WiFi	10.1145/2785956.2787487	yes	stage1_excluded	window	backward
+2013	Joint TOA/AOA Positioning Scheme with IP-OFDM Systems	10.1007/s11277-013-1361-z	yes	stage1_excluded	window	backward
+2012	OFDM Radar Space-Time Adaptive Processing by Exploiting Spatio-Temporal Sparsity	10.1109/tsp.2012.2222387	yes	stage1_excluded	window	backward
+2008	OFDM and Its Wireless Applications: A Survey	10.1109/tvt.2008.2004555	yes	stage1_excluded	window	backward
+2011	Sparsity-Based Multi-Target Tracking Using OFDM Radar	10.1109/tsp.2010.2103064	yes	stage1_excluded	window	backward
+1998	Estimation of multipath parameters in wireless communications	10.1109/78.661335	yes	stage1_excluded	window	backward
+2015	Joint Range and Angle Estimation Using MIMO Radar With Frequency Diverse Array	10.1109/tsp.2015.2422680	yes	stage1_excluded	window	backward
+2016	Multifunctional Transceiver for Future Radar Sensing and Radio Communicating Data-Fusion Platform	10.1109/access.2016.2530979	yes	stage1_excluded	window	backward
+2016	Synthetic aperture processing for passive co-prime linear sensor arrays	10.1016/j.dsp.2016.07.021	yes	stage1_excluded	window	backward
+2017	Joint 2-D DOA and TOA Estimation for Multipath OFDM Signals Based on Three Antennas	10.1109/lcomm.2017.2769678	yes	stage1_excluded	window	backward
+2018	Comparison of DoA Algorithms for MIMO OFDM Radar	10.23919/eurad.2018.8546582	yes	stage1_excluded	window	backward
+2019	Systematic Phase Correction for Direction-of-Arrival Estimation in Spectrally Interleaved OFDM MIMO Radar	10.1109/tmtt.2019.2921321	yes	stage1_excluded	window	backward
+2019	Low-Complexity Joint 2-D DOA and TOA Estimation for Multipath OFDM Signals	10.1109/lsp.2019.2936292	yes	stage1_excluded	window	backward
+2019	A Vision of 6G Wireless Systems: Applications, Trends, Technologies, and Open Research Problems	10.1109/mnet.001.1900287	yes	stage1_excluded	window	backward
+2020	A Novel Method for DOA and Time Delay Joint Estimation in Multipath OFDM Environment	10.1155/2020/3952175	yes	stage1_excluded	window	backward
+2015	Joint for time of arrival and direction of arrival estimation algorithm based on the subspace of extended hadamard product	10.7498/aps.64.078403	yes	stage1_excluded	window	backward
+2020	Multiple emitters localization by UAV with nested linear array: System scheme and 2D-DOA estimation algorithm	10.23919/jcc.2020.03.010	yes	stage1_excluded	window	backward
+2020	Super Resolution DOA Based on Relative Motion for FMCW Automotive Radar	10.1109/tvt.2020.2999640	yes	stage1_excluded	window	backward
+2020	Low-Complexity-Based RD-MUSIC with Extrapolation for Joint TOA and DOA at Automotive FMCW Radar Systems	10.1155/2020/7342385	yes	stage1_excluded	window	backward
+2025	Off-Grid Sparse Bayesian Learning for Channel Estimation and Localization in RIS-Assisted MIMO-OFDM Under NLoS	10.3390/s25134140	yes	stage1_excluded	not_question	forward
+2025	Near-Field Channel Parameter Estimation and Localization for mmWave Massive MIMO-OFDM ISAC Systems via Tensor Analysis	10.3390/s25165050	no	duplicate_hit	dup_of=S1-081	forward
+2025	Uninformed-to-Informed Estimation: A Ping-Pong Positioning Method for Multi-User Wideband mmWave Systems	10.1109/tcomm.2025.3604317	yes	stage1_excluded	not_question	forward
+2025	Joint Convex Estimation of Target Position and Association Using TOA-Based Positioning Strategy	10.1109/trs.2025.3649396	yes	stage1_excluded	not_question	forward
+2025	A Lightweight SparkLink-Based Framework for Indoor Vehicle Sensing via Channel-Spliced Estimation and Compact RF Architecture	10.1109/tnse.2025.3637289	yes	stage1_excluded	not_question	forward
+2026	The IEEE Signal Processing Society’s Leading Role in Developing Standards for Computational Imaging and Sensing: Part II [SP Applications]	10.1109/msp.2026.3680073	yes	stage1_excluded	not_question	forward
+2025	An unbiased DOA estimation algorithm in the phased array radar Regime	10.1007/s11235-025-01354-3	yes	included	all clauses pass (DOA estimation, phased array)	forward
+2025	Vehicular Multistatic OTFS-ISAC: A Geometry-Aware Deployment and Kalman-Based Tracking	10.48550/arxiv.2509.16700	yes	stage1_excluded	not_question	forward
+2025	Optimal Design of Orthogonal Phase-Coded Waveforms for MIMO Radar Based on an Improved Genetic Algorithm	10.1109/iai68403.2025.11277233	yes	stage1_excluded	not_question	forward
+2026	Optimally Deployed Multistatic OTFS-ISAC DesignWith Kalman-Based Tracking of Targets	W7127552601	yes	stage1_excluded	not_question	forward
+2026	Optimally Deployed Multistatic OTFS-ISAC Design With Kalman-Based Tracking of Targets	10.48550/arxiv.2602.09776	no	duplicate_hit	dup_of=S1-347	forward
+2026	Parametric Modeling and Localization of Spatially Distributed Targets in OFDM-MIMO Radar Systems	10.1109/icassp55912.2026.11462937	yes	stage1_excluded	not_question	forward
+2026	A Gradual-Trust-Mechanism-Directed TOA Localization Under Impulsive Noise Environment	10.1109/tvt.2026.3690814	yes	stage1_excluded	not_question	forward
+2026	Three-Dimensional Decoupled Atomic Norm Minimization for NLoS Target Localization in RIS-Aided FDA-MIMO Radar Systems	10.1109/tvt.2026.3698636	yes	stage1_excluded	not_question	forward
+2026	Optimally Deployed Multistatic OTFS-ISAC Design With Kalman-Based Tracking of Targets	10.1109/icc59461.2026.11587453	no	duplicate_hit	dup_of=S1-347	forward
+2026	A Robust DOA Estimation Method of Vortex Electromagnetic Waves for ISAC Systems	10.1109/iccc70295.2026.11680413	no	duplicate_hit	dup_of=S1-017	forward
+2026	Fractal MIMO Array Design for Improving DOA Estimation Performance in Static and Moving Scenes	10.1007/s00034-026-03782-1	yes	included	all clauses pass (DOA estimation, fractal MIMO array)	forward
+2026	Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems	10.3390/s26196221	no	duplicate_hit	dup_of=S1-316	forward

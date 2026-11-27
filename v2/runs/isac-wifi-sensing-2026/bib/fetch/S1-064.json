@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-064",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2607.08108",
+ "fetched_at": "2026-11-18T16:23:45Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "2607.08108",
+  "title": "Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC"
+ },
+ "extracted": {
+  "authors": [
+   "Cao, Ruoxiao",
+   "Yu, Wentao",
+   "Gong, Yi",
+   "Letaief, Khaled B."
+  ],
+  "title": "Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC",
+  "year": "2026",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2607.08108",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2607.08108v1</id>\n    <title>Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC</title>\n    <updated>2026-07-09T04:48:17Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.08108v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2607.08108v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Reconfigurable antenna arrays can provide enhanced spatial Degrees of Freedom (DoFs) for Integrated Sensing And Communication (ISAC) systems, enabling high-resolution Direction of Arrival (DoA) estimation. In highly dynamic scenarios, however, DoA estimation must be performed within short coherence intervals, which often restricts processing to a single snapshot. Conventional subspace methods then suffer from rank deficiency, while Hankel-based spatial smoothing incurs high computational cost when the array size is large. This paper proposes a low-complexity gridless Truncated Hankel NewtonMUSIC framework for single-snapshot DoA estimation. The proposed method constructs a truncated Hankel matrix with a fixed row dimension to recover an effective signal subspace while reducing the cost of correlation construction and subspace decomposition. When the truncation length is independent of the array size, the dominant complexity scales linearly with the number of antenna ports. To reduce grid-induced quantization errors, coarse grid estimates are further refined by a secondorder Newton update in the continuous angular domain. Simulation results show that the proposed method achieves DoA estimation accuracy close to square Hankel Newton-MUSIC while substantially reducing runtime. For large arrays, it provides more than two orders of magnitude runtime reduction compared with conventional square Hankel MUSIC, making it suitable for realtime sensing in reconfigurable antenna-enabled ISAC systems.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-07-09T04:48:17Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ruoxiao Cao</name>\n    </author>\n    <author>\n      <name>Wentao Yu</name>\n    </author>\n    <author>\n      <name>Yi Gong</name>\n    </author>\n    <author>\n      <name>Khaled B. Letaief</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2607.08108v1</id>\n    <title>Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC</title>\n    <updated>2026-07-09T04:48:17Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.08108v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2607.08108v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Reconfigurable antenna arrays can provide enhanced spatial Degrees of Freedom (DoFs) for Integrated Sensing And Communication (ISAC) systems, enabling high-resolution Direction of Arrival (DoA) estimation. In highly dynamic scenarios, however, DoA estimation must be performed within short coherence intervals, which often restricts processing to a single snapshot. Conventional subspace methods then suffer from rank deficiency, while Hankel-based spatial smoothing incurs high computational cost when the array size is large. This paper proposes a low-complexity gridless Truncated Hankel NewtonMUSIC framework for single-snapshot DoA estimation. The proposed method constructs a truncated Hankel matrix with a fixed row dimension to recover an effective signal subspace while reducing the cost of correlation construction and subspace decomposition. When the truncation length is independent of the array size, the dominant complexity scales linearly with the number of antenna ports. To reduce grid-induced quantization errors, coarse grid estimates are further refined by a secondorder Newton update in the continuous angular domain. Simulation results show that the proposed method achieves DoA estimation accuracy close to square Hankel Newton-MUSIC while substantially reducing runtime. For large arrays, it provides more than two orders of magnitude runtime reduction compared with conventional square Hankel MUSIC, making it suitable for realtime sensing in reconfigurable antenna-enabled ISAC systems.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-07-09T04:48:17Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ruoxiao Cao</name>\n    </author>\n    <author>\n      <name>Wentao Yu</name>\n    </author>\n    <author>\n      <name>Yi Gong</name>\n    </author>\n    <author>\n      <name>Khaled B. Letaief</name>\n    </author>\n  </entry>"
+ }
+}

@@ -1,0 +1,963 @@
+                    This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                              content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                    1
+
+
+
+
+ High Noon for Mobile Networks: Short-Time EMF
+     Measurements to Capture Daily Exposure
+                Sara Adda, Luca Chiaraviglio, Senior Member, IEEE, Daniele Franci, Chiara Lodovisi,
+           Nicola Pasquino, Senior Member, IEEE, Settimio Pavoncello, Chiara Pedroli, and Renata Pelosini
+
+
+
+   Abstract—Exposure from radio base stations is often only                                  EMF RATEL system [7,8], for example, is a nationwide long-
+monitored over short periods, typically during the daily hours of                            term monitoring system including about 100 probes covering
+working days. However, base station exposure can vary through-                               most cities, although short-term monitoring campaigns are
+out the day and even between working days and weekends or
+holidays. The objective of this study is to determine to what                                more widely adopted because they allow covering a wider
+extent short-term exposure measurements taken during daily                                   area with the same number of probes.
+hours are representative of daily average exposure levels. To                                   One relevant aspect of exposure monitoring is the averaging
+achieve this goal, we analyzed a set of long-term measurements                               time. While RF monitoring usually relies on the root mean
+taken by monitoring units located in sensitive areas, which
+are characterized by a homogeneous distribution of users over                                square (rms) value of the electric field as the main quantity
+working hours, such as hospitals, train stations, and university                             for large-scale environmental monitoring, different averaging
+centers. Our results reveal that 6-minute measurements taken on                              times are used to assess the field strength. European guidelines
+working days can overestimate the average exposure level over                                [2] and the Recommendation by the European Council issued
+24 hours if taken over a wider time interval than that commonly                              in 1999 [9] suggest 6 min averaging, while the updated version
+considered for peak traffic and, therefore, higher exposure. Based
+on the common pattern of exposure over time in various locations,                            issued in 2020 [1] suggest that 30 min are used. National
+an extrapolation factor is proposed to predict daily exposure                                laws may introduce additional reference intervals. As an
+levels from short-time measurements.                                                         example, Italy requires that exposure limits are averaged over
+   Index Terms—4G LTE; 5G NR; Measurements; EMF Moni-                                        6 minutes [10], while attention values and quality objectives
+toring; Extrapolation Factor; Human Exposure; Wideband Mon-                                  are evaluated over 24 hour [11].
+itoring                                                                                         The issue of time variability and averaging time is of
+                                                                                             particular importance in case of exposure to EMFs emitted
+                                                                                             by Base Stations (BSs), due to the variability of emitted
+                           I. I NTRODUCTION
+                                                                                             power related to network loads management [12]–[15] and,
+      UMAN exposure to radio frequency (RF) electromag-                                      for 5G New Radio (NR) systems, also to the temporal beam
+H     netic field (EMF) is the topic of specific guidelines that
+suggest frequency-based limits for both general public and
+                                                                                             management functionalities [16,17]. Furthermore, 5G pilot
+                                                                                             signals can show temporal variations, mainly due to changes
+occupational exposure. In 2020, the International Commission                                 introduced in the propagation conditions [18].
+on Non-Ionizing Radiation Protection (ICNIRP) has released                                      Because of variability, short-time measurements of exposure
+a revision [1] of its guidelines first published in 1998 [2],                                levels near BS sites could be not representative of long-term
+focusing on the RF range between 100 kHz and 300 GHz.                                        exposure, which is an important parameter in epidemiological
+   Various monitoring activities are carried out worldwide to                                studies [19]. In addition, the comparison of EMF levels to
+assess compliance of exposure with limits set by national and                                exposure limits in case of averaging over time intervals longer
+international guidelines and regulations [3]–[6]. The Serbian                                than 6 minutes is a mandatory step for different exposure reg-
+                                                                                             ulations [19]. Surprisingly, a few studies have investigated the
+   Manuscript received XX XX, 2023; revised YY YY, 2023.
+   This work was supported by the PLAN-EMF Project (KAUST-CNIT) under                        relationship between short-term and long-term measurements
+Award OSR-2020-CRG9-4377.                                                                    and exposure parameters, performing some analysis on signals
+   Sara Adda, Chiara Pedroli, and Renata Pelosini are with ARPA Piemonte,                    radiated by pre-5G systems [20,21] and/or in a limited number
+Dipartimento Rischi Fisici e Tecnologici, Via Jervis 30, 10015 Ivrea (Turin),
+Italy. Email: sara.adda@arpa.piemonte.it; chiara.pedroli@arpa.piemonte.it; re-               of exposure contexts [22].
+nata.pelosini@arpa.piemonte.it.                                                                 The goal of this work is to introduce a method to investigate
+   Luca Chiaraviglio and Chiara Lodovisi are with National Inter-University
+Consortium for Telecommunications (CNIT), Viale G.P. Usberti, n. 181/A,
+                                                                                             the relationship between short-time measurements and daily
+43124 Parma, and with the University of Rome Tor Vergata, Via                                exposure levels, over measurement sites subject to variegate
+del Politecnico, 00133 Rome, Italy. Email: luca.chiaraviglio@uniroma2.it;                    exposure conditions. Based on the results of the analysis, we
+chiara.lodovisi@uniroma2.it.
+   Daniele Franci and Settimio Pavoncello are with ARPA Lazio, Via
+                                                                                             introduce an extrapolation factor to predict daily exposure
+G. Saredo 52, 00173 Rome, Italy. Email: daniele.franci@arpalazio.it; set-                    levels from short-time measurements for urban environments
+timio.pavoncello@arpalazio.it.                                                               characterized by a homogeneous distribution of users over the
+   Nicola Pasquino is with the Dipartimento di Ingegneria Elettrica e delle
+Tecnologie dell’Informazione, Università degli Studi di Napoli Federico II,
+                                                                                             daily hours.
+Via Claudio 21, 80125 Naples, Italy. Email: nicola.pasquino@unina.it.                           The paper is organized as follows. Sec. II sheds light on the
+                                                                     0000–0000/00$00.00 © 2023 IEEE
+
+
+                    This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                 This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                           content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                 2
+
+
+
+positioning of our work, by analyzing the relevant literature.                                                           Table I
+In Sec. III, the measurement system and methodology are                                              M EASUREMENT SITES AND NUMBER OF DAYS SAMPLED .
+presented. Sec. IV details the experimental results. Sec. V
+                                                                                            Country         ID      City       Location                                   no. days
+formally defines the extrapolation factor to correlate 6 min and
+30 min (i.e., short-term) measurements with 24 h (i.e., long-                                               1                  Dept. of Electronic Engineering                61
+                                                                                                                   Rome
+term) averages. Sec.VI briefly discusses the applications of                                                2                  University Hospital                            61
+                                                                                                IT
+our work. Finally, conclusions and future work are drawn in                                                 3                  Polytechnic of Turin                           60
+                                                                                                                    Turin
+Sec. VII.                                                                                                   4                  Train Station                                  23
+
+
+                      II. R ELATED W ORK
+                                                                                          of monitoring units has an impact on the exposure assessment,
+   The analysis of the temporal exposure variations is a central                          for two main reasons: i) each environmental protection agency
+aspect of EMF monitoring in mobile networks. Several EMF                                  owns a limited set of monitoring units; ii) each monitoring unit
+monitoring initiatives are currently ongoing across Europe                                has to be controlled by an operator during the measurements,
+[7,8,23], mainly lead by the agencies in charge of controlling                            to protect the equipment from damage.
+the EMF levels over the territory. The observation of such                                   Moreover, a further point of discontinuity of our work
+trends over different time scales (hour, day, week) allows                                compared to [24]–[28] is the scope of temporal monitoring.
+for ensuring that the measured exposure levels are always                                 In this work, we aim to develop and test an innovative
+within the maximum EMF limits imposed by law. Our work                                    methodology to estimate the average exposure over a given
+is instrumental for the activities performed by environmental                             time period, by collecting exposure data over shorter time
+protection agencies because we aim at reducing the amount                                 scales than the period selected for the average.
+of time needed to perform a continuous measurement in a                                      The second taxonomy of research includes the monitoring
+single location while increasing the set of locations that can                            of control signals for network troubleshooting. For example,
+be monitored over a given temporal window.                                                the work of Raida et al. [29] covers comprehensively the
+   At a research level, the temporal variation of exposure is                             measurements of control signals (like the Reference Signal
+tackled by works deploying exposimeters over the territory                                Received Power (RSRP)) over a long period of time. Obvi-
+to retrieve EMF measurements [24]–[28]. More concretely,                                  ously, the variation of RSRP is mainly due to a change in
+Frei et al. [24] collect exposure information with exposimeters                           the propagation conditions, an aspect deeply covered also by
+kept by volunteers for one week. The collected data are then                              the work of Chiaraviglio et al. [30]. Therefore, stability in the
+instrumental to compute average exposure values over specific                             RSRP values is observed when the propagation conditions are
+intervals of time (weekly, daily, nighttime, daytime). Birks et                           kept unchanged [29]. Although we recognize the importance
+al. [25] target the EMF assessment over children, by extracting                           of monitoring control channels, our work is different in terms
+median exposure values from different micro-environments                                  of scope because we focus on the exposure assessment of
+and different periods over the whole temporal measurement                                 the whole spectrum used by mobile operators. In particular,
+windows. Aerts et al. [26] analyze over one year of mea-                                  the adopted monitoring units can measure the total exposure
+surements collected from an exposimeter-based network, by                                 over a given location, which includes both the contributions of
+computing maximum and 90% variability of the exposure le-                                 control channels (likely not varying over time) plus the traffic
+vels. More in depth, the proposed variability metric is extracted                         channels, which instead naturally exhibit strong variations
+from the EMF temporal variation and the daily average. Velghe                             between the different hours and the different days.
+et al. [27] evaluate personal measurements with exposimeters
+from different micro-environments and from different cities,
+                                                                                                        III. M EASUREMENT SYSTEM AND SETUP
+by comparing exposure computed over rush hours against
+the other periods of time. In addition, a comparison between                                 Measurement sites were chosen in the urban areas of Rome
+night hours and working hours is performed. Aerts et al. [28]                             and Turin, Italy (see Tab. I), characterized by the presence of
+report the outcomes from a low-cost sensor network deployed                               BSs with different mobile technologies. The chosen sites also
+over one year and a half. The considered metrics include the                              represent various spatial and temporal distributions of mobile
+temporal variability, as well as more refined indicators like                             users: the monitoring stations were installed in a University
+maximum exposure and the difference between maximum and                                   Department and a hospital in Rome and two areas close to a
+minimum exposure over periods of time. In addition, daily and                             University and a railway station in Turin. All locations are,
+weekly EMF patterns are extracted, by considering also the                                however, characterized by a similar exposure time trend over
+effect of temporal smoothing.                                                             daily hours.
+   Compared to [24]–[28], our work is different in terms of                                  Measurement setups are shown in Fig. 1. In more detail,
+methodology and scope. First, we employ monitoring units                                  locations 1 and 2 are placed inside a building, close to the
+(not exposimeters), which are used by the environmental                                   thin glass of the window, in line-of-sight, and at a distance
+agencies appearing in this work to ensure legal compliance                                of around 570 m from the closest radiating site. On the other
+against the limits. A monitoring unit is a more complex device                            hand, locations 3 and 4 are in the Turin urban area in the open
+compared to an exposimeter and allows for obtaining more                                  air: the first one is in the city center on a terrace on the 7th
+detailed and reliable exposure data. In addition, the adoption                            floor in the same building where the BS is installed and the
+
+
+                 This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                  This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                            content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                  3
+
+
+
+                                                                                           Each 6 min trace is then post-processed to compute the expo-
+                                                                                           sure average over 30 min intervals. In this way, we investigate
+                                                                                           the behavior of exposure according to the averaging time
+                                                                                           introduced by ICNIRP 2020 guidelines [1].
+
+                                                                                              The narrow-band monitoring units employed in locations
+                                                                                           1 and 2 work in a different way than the wideband stations
+                                                                                           of locations 3 and 4. More in depth, each monitoring unit
+                                                                                           is controlled by custom software running on an external unit,
+                                                                                           which is connected to the monitoring unit through an Ethernet
+  (a) Location 1: Department of          (b) Location 2: University Hospital
+  Electronic Engineering (Rome).         (Rome).
+                                                                                           connection, updating the measurement data on the cloud
+                                                                                           storage through an Internet connection. We refer the interested
+                                                                                           reader to [31] for the details of the measurement procedure,
+                                                                                           while here we provide a concise summary. In brief, the
+                                                                                           program synthesizes the measurement procedure as a sequence
+                                                                                           of Standard Commands for Programmable Instruments (SCPI),
+                                                                                           with the goal of sequentially monitoring a set of spectrum
+                                                                                           portions that is provided as input. The following operations
+                                                                                           are performed for each monitored band: i) setting of spectrum
+                                                                                           analyzer commands, ii) sensing of the signal intensity to tune
+                                                                                           the reference level, iii) Channel Power (CP) recording, iv)
+                                                                                           time-stamp association to each CP measurement and data
+                                                                                           logging. In this work, the monitored bands include all the
+                                                                                           spectrum portions in use by the main telecom operators in
+                                                                                           Italy (TIM, Vodafone, W3, Iliad, Opnet, Fastweb) up to the
+                                                                                           N78 band included.
+
+  (c) Location 3: Polytechnic of         (d) Location 4: Train station                        A natural question here is: How much data was collected
+  Turin (Turin).                         (Turin).                                          by the monitoring units? Actually, in our scenarios, the overall
+Figure 1. Measurement setups.                                                              size of measured data is thin, i.e., less than 2 MB per month,
+                                                                                           mainly because the whole iteration over the set of bandwidths
+                                                                                           requires 4-5 minutes to complete, yielding around 1-2 samples
+second one is on a balcony at 6th floor at a distance of about                             per band over each 6-minute interval. Consequently, the size
+22 m from the nearest BS.                                                                  of each trace does not exceed 5 MB. The small size of the
+   Time series n. 1, 2, and 4 were acquired during 2022, while                             data should not be considered as a potential cause for the
+time series n. 3 includes the beginning of the first pandemic                              reduced significance of the analysis. In fact, samples span over
+lockdown in Italy (March 2020). The total length of each                                   a number of days (see Table I) that is large enough for the
+monitoring is shown in Tab. I.                                                             results to be statistically significant.
+   Measurements were taken with two types of instruments:
+   1) in locations 1 and 2 (Rome), narrow-band monitoring                                     As a post-processing step, we need to extract the total
+      stations were used. An Anritsu MS27102A Remote                                       6 min exposure from the CP-plus-timestamp measurement log
+      Spectrum Monitor working in the frequency range from                                 of locations 1 and 2. To meet such a goal, we perform the
+      9 kHz to 6 GHz was connected through a type-N low-                                   following steps: i) conversion from dBm to Watt of each CP
+      loss cable to a Keysight N6850A passive broadband                                    sample; ii) data cleaning (i.e., removal of NaN or out-of-
+      omnidirectional antenna, with an operational band from                               scale values); iii) data resampling with sampling rate set to 6
+      20 MHz to 6 GHz;                                                                     minutes for each band (with data aggregation type set as mean
+   2) in locations 3 and 4 (Turin), a Narda 8059 wideband                                  value); iv) data filling in case a 6-minute interval does not have
+      monitoring station with an electric field sensor working                             a value, in which case the filled data is expressed as the linear
+      in the frequency band from 100 kHz to 7 GHz was used.                                average between the two consecutive available data in the
+   The wideband stations employed in locations 3 and 4                                     considered band; v) data conversion from W to V/m to obtain
+measure the total rms electric field level every 3 s and return                            the EMF exposure in each band and each 6-minute interval
+as output the average value every 6 min. Data are saved on a                               (by applying the antenna effective area for the considered
+remote FTP server once a day, by activating a modem for a                                  frequency band); vi) root sum square of the EMF exposure
+short time interval (less than one minute). Validation of the                              samples from all monitored bands in a given 6-minute interval
+collected time series is then performed: data corresponding                                in each band given an interval, to obtain the total exposure in
+to 6 min intervals during which the modem is transmitting is                               V/m. Finally, similarly to the post-processing step applied to
+removed and replaced by an interpolated value, to avoid the                                the wideband monitoring, an average over 30 min intervals is
+uplink contribution introduced by the modem transmission.                                  computed, again following the ICNIRP 2020 guidelines [1].
+
+
+                  This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                                       This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                                                                content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                                                                  4
+
+
+
+                                                1 − Department Electronic Engineering (Rome, IT)                                                                             ID        1      2      3     4
+
+                0.6                                                                                                                                                                        6 min
+                0.5                                                                                                                                 1.0
+                0.4
+                0.3                                                                                                                                 0.5
+
+                Oct 3, 2022          Oct 17, 2022               Oct 31, 2022                        Nov 14, 2022        Nov 28, 2022                0.0
+                                                       2 − University Hospital (Rome, IT)                                                          −0.5
+                                                                                                                                                          0   24   48   72        96         120     144       168   192   216   240
+               0.75
+               0.50                                                                                                                                                                        30 min
+                                                                                                                                                    1.0
+
+
+
+E6min [V/m]
+               0.25
+               Aug 29, 2022          Sep 12, 2022               Sep 26, 2022                            Oct 10, 2022    Oct 24, 2022                0.5
+
+                                                         3 − Polytechnic Turin (Turin, IT)
+                                                                                                                                             acf    0.0
+
+                1.0                                                                                                                                −0.5
+                0.8                                                                                                                                       0   24   48   72        96         120     144       168   192   216   240
+                0.6
+                                                                                                                                                                                           24 hour
+               Feb 10, 2020          Feb 24, 2020                Mar 9, 2020                             Mar 23, 2020     Apr 6, 2020               1.0
+
+                                                           4 − Train Station (Turin, IT)                                                            0.5
+               1.75
+               1.50                                                                                                                                 0.0
+               1.25                                                                                                                                −0.5
+               1.00
+                                                                                                                                                          0   24   48   72        96         120     144       168   192   216   240
+               0.75
+                Feb 7, 2022                                                              Feb 21, 2022                                                                                      lag [h]
+
+                                              (a) Whole-period monitoring.
+                                                                                                                                             Figure 3. Autocorrelation plots of time series.
+                                                     Averaging time             6 min          24 hour
+
+                                               1 − Department Electronic Engineering (Rome, IT)
+                0.6
+                0.5
+                0.4
+                                                                                                                                             rms average (blue dashed line). The daily pattern in Fig. 2c
+                0.3
+                      Oct 3, 2022                                     Oct 10, 2022                                            Oct 17, 2022
+                                                                                                                                             confirms the expected behavior with high values during the
+                                                       2 − University Hospital (Rome, IT)                                                    day and low values at night, following the BS load. The figure
+                0.8
+                0.6                                                                                                                          also reveals that some locations have more significant short-
+                                                                                                                                             term variations than others, like, for example, the University
+                0.4
+                0.2
+
+E [V/m]
+                      Aug 29, 2022                                    Sep 5, 2022                                             Sep 12, 2022
+
+                                                        3 − Polytechnic Turin (Turin, IT)                                                    Hospital in Rome (location 2) compared to the Train Station
+                1.0
+                0.8
+                                                                                                                                             in Turin (location 4).
+                0.6
+                      Feb 10, 2020                                    Feb 17, 2020                                            Feb 24, 2020
+
+                                                           4 − Train Station (Turin, IT)
+               1.75
+               1.50
+                                                                                                                                             B. Autocorrelation
+               1.25
+               1.00
+               0.75
+                                                                                                                                                Time patterns have been explored through the autocorrela-
+                      Feb 7, 2022                                     Feb 14, 2022                                            Feb 21, 2022
+                                                                                                                                             tion [33] plots shown in Fig. 3. Concerning 6 min and 30 min
+                                                      (b) Weekly pattern.                                                                    averaging, all locations have peaks at multiples of 24 h, which
+                                                1 − Department Electronic Engineering (Rome, IT)
+                                                                                                                                             confirms the presence of a daily pattern. Peaks keep higher
+                0.6                                                                                                                          than 0.5 for over 10 days, which reveals a strong daily pattern.
+                0.5
+                0.4
+                0.3
+                                                                                                                                             Negative peaks at −0.5 at multiples of 12 h show that the signal
+                      Oct 3, 2022                                              Oct 4, 2022                                                   and its 12 h-delayed version are almost opposite in phase – a
+                0.8
+                                                       2 − University Hospital (Rome, IT)
+                                                                                                                                             behavior that can be grasped also by observing Fig. 2c.
+                0.6
+                0.4
+                                                                                                                                                Two peculiar situations occur. Autocorrelation of location 1
+
+E6 min [V/m]
+                0.2
+                      Aug 29, 2022                                             Aug 30, 2022                                                  after one week reaches a higher peak (ρ = 0.75) than other
+                                                         3 − Polytechnic Turin (Turin, IT)                                                   locations (ρ = 0.5), which means that the similarity between
+                                                                                                                                             two weeks is higher than that of other locations. This clearly
+                1.0
+                0.8
+                0.6
+                      Feb 10, 2020                                             Feb 11, 2020
+                                                                                                                                             shows also in the 24 h-averaging autocorrelation plot, where ρ
+               1.75
+                                                           4 − Train Station (Turin, IT)                                                     of location 1 at lag equal to 168 h (i.e., 7 days) is the highest
+               1.50
+               1.25
+                                                                                                                                             of all (ρ = 0.75). As a second key point, we can note that
+               1.00                                                                                                                          the periodicity of autocorrelation of location 2 is slightly less
+                                                                                                                                             than 1 day. This is possibly due to a flaw in the clock of the
+                      Feb 7, 2022                                              Feb 8, 2022
+
+
+
+                                                       (c) Daily pattern.
+                                                                                                                                             measurement instrument used at that location, which caused a
+Figure 2. Exposure patterns.                                                                                                                 measured interval of 1 h to represent a slightly longer interval.
+
+
+                                     IV. E XPERIMENTAL R ESULTS                                                                              C. Sample distribution
+                                                                                                                                                Boxplots [34] of samples averaged over 6 min, 30 min and
+A. Time Series
+                                                                                                                                             24 h are shown in Fig. 4. Minor differences characterize the
+   Fig. 2a shows the time series of the 6 min samples through-                                                                               mean value of the three averaging times, while the variability
+out the monitoring period at the four locations listed in Tab. I.                                                                            of the 24 h samples is smaller than that of the other averaging
+A weekly (Fig. 2b) pattern shows in all time series [32], where                                                                              intervals, as expected. A larger variance characterizes location
+weekdays usually reach higher peaks than weekends, although                                                                                  4 (i.e., Train Station in Turin, Italy).
+the difference is more relevant in some locations than in others:                                                                               In the considered locations, the maximum exposure limit is
+see, for example, the apparent variations at location 1 (Rome,                                                                               set to 6 V/m, which has to be compared against the average
+Department of Electronic Engineering) as opposed to location                                                                                 exposure over 24 hours. This information can be retrieved
+3 (Turin, Polytechnic of Turin). Fig. 2b also shows the daily                                                                                from the blue boxplots of Fig. 4, which report the 24-hour
+
+
+                                       This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                                     This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                                               content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                                     5
+
+
+
+                                                                                                                                         Table II
+                Averaging time
+                                                                                                               ANOVA OF EXPOSURE FOR 6 MIN , 30 MIN , AND 24 H AVERAGING TIME .
+                      6 min
+          1.5
+                      30 min
+                      24 hour                                                                                               Term          DoF           SS          MSS          F -stat        p-value
+
+                                                                                                                            ID             3        2586.05        862.02      36953.80        < 10−6
+
+
+                                                                                                               6 minutes
+                                                                                                                            Holiday        1         34.92          34.92       1497.03        < 10−6
+E [V/m]
+          1.0
+                                                                                                                            ID:Holiday     3         4.15           1.38         59.30         < 10−6
+                                                                                                                            Residuals    49017      1143.41         0.02
+
+                                                                                                                            ID             3         516.70        172.23       7917.77        < 10−6
+
+
+                                                                                                               30 minutes
+          0.5
+                                                                                                                            Holiday       1           6.96          6.96        320.08         < 10−6
+                                                                                                                            ID:Holiday    3           0.83          0.28         12.71         < 10−6
+                                                                                                                            Residuals    9832        213.87         0.02
+                          1                       2                    3                       4
+                                                                                                                            ID             3          10.97        3.66         2047.96        < 10−6
+
+                                                                                                               24 hours
+Figure 4. 6 min, 30 min, and 24 h samples distribution throughout the                                                       Holiday        1           0.17         0.17         96.20         < 10−6
+monitoring period.                                                                                                          ID:Holiday     3          0.021        0.007         3.94           10−2
+                                                                                                                            Residuals     197          0.35        0.002
+                                 Working day                                     Holiday
+                                                                                                              DoF: degrees of freedom; SS: Sum of Squares; MSS: Mean Sum of Squares;
+                Averaging time                                                                                F -stat: experimental value of the F statistic.
+                      6 min
+                      30 min
+          1.5
+                      24 hour
+
+
+                                                                                                              (p = 10−2 ).
+
+
+E [V/m]
+          1.0
+                                                                                                              D. Relative variation over 24 hours
+                                                                                                                 The Italian law about the exposure of the general public to
+                                                                                                              radio-frequency electromagnetic fields [10] sets the exposure
+          0.5
+                                                                                                              limit at 6 V/m at all places where people could stay longer
+                                                                                                              than 4 hours, and requires that the rms value over 24 h is
+                                                                                                              checked against that limit [11]. Consequently, the monitoring
+                 1               2          3         4            1         2             3       4
+                                                                                                              must be run for 24 h at each location to be checked for
+                                                                                                              compliance, which is a time-consuming task. To speed up this
+Figure 5. 6 min, 30 min, and 24 h samples distribution for working days and
+holidays.                                                                                                     evaluation, shorter measurements, typically performed over
+                                                                                                              6 min or 30 min [1] intervals, can be done. Therefore, it is
+                                                                                                              meaningful to compare short-term 6 min or 30 min samples to
+sample distributions. The maximum 24 h exposure is always                                                     the daily (24 h) average exposure. More formally, we introduce
+lower than 1.3 V/m, corresponding to 21% of the maximum                                                       ∆Eavg , defined as:
+permissible exposure.
+                                                                                                                                                           Eavg − E24h
+   To investigate further the weekly pattern observed in Fig. 2b,                                                                          ∆Eavg =                     ,                               (1)
+                                                                                                                                                              E24h
+Fig. 5 presents a comparison of the distributions of exposure
+samples for working days and holidays, where the latter                                                       where ‘avg’ can be equal to 6 min or 30 min.
+includes both weekends and national holidays, given the                                                          Fig. 6a shows boxplots of ∆E6min by the hour of the day
+similar behavior of the population during those days. The                                                     and by location, grouped by working days and holidays. Some
+figure confirms that there is a decrease in the values of the                                                 interesting patterns can be observed:
+distribution during holidays, at all locations.                                                                  • despite a significant data dispersion and many outliers for
+   To study the statistical significance of the observed differ-                                                   each time series, there is a clear day/night trend in the
+ences we run an ANalysis Of VAriance (ANOVA) test, whose                                                           distribution of ∆E6min . This trend confirms that during
+results are shown in Tab. II. The reader is referred to [34] for a                                                 peak hours (10 a.m. to 3 p.m.) of working days, the 6-
+detailed explanation of all terms used in the Table and all other                                                  minute average tends to overestimate the 24-hour average.
+statistical quantities appearing in the paper. The test indicates                                                  The overestimation indeed persists from about 9 a.m. to
+that variations at different locations (ID term) are indeed                                                        5 p.m. which is the period during which the first quartile
+significant (p < 10−6 ) for all averaging times, confirming the                                                    of the distribution remains over zero. During holidays
+intuition from the figure. ANOVA also highlights that whether                                                      overestimation tends to shift in time to later hours, being
+a day is a holiday or a working day (Holiday term) changes                                                         present from noon to about 10 p.m., which is consistent
+the mean exposure significantly (p < 10−6 ) and that there is a                                                    with the increased mobile traffic at night hours;
+strong interaction (p < 10−6 ) between ID and Holiday, which                                                     • the four time series show a different distribution of
+means that the entity of variations due to the different type of                                                   ∆E6min values during evening and night hours. In con-
+day depends on the specific location. The significance of the                                                      trast, boxplots are more comparable during the day (and
+interaction is slightly smaller for the 24 hour averaging time                                                     in particular during peak hours). Since the chosen time
+
+
+                                     This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                   This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                             content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                                                                                              6
+
+
+
+                                                                                                                                                                           mean            median           mode
+
+                                                                                                                                                Working day                                                            Holiday
+
+
+                                                                                                                   6
+
+
+
+                                                                                                                                                                                                                                                          6 min
+                                                                                                                   4
+
+
+
+
+                                                                                            Experimental density
+                                                                                                                   2
+
+
+                                                                                                                   0
+
+
+
+                                                                                                                   6
+
+
+
+                                                                                                                                                                                                                                                          30 min
+                                                                                                                   4
+
+
+                                                                                                                   2
+
+
+                                                                                                                   0
+                                                                                                                        −25             0                 25              50                −25              0              25             50
+                                                                                                                                                                                      ∆ E [%]
+
+
+                                                                                            Figure 7. Distribution of 6-minute and 30-minute samples of ∆E at 11 a.m.
+                       (a) 6-minute averaging time.                                         for working and non-working days.
+
+                                                                                                                                                                               mean         median          mode
+
+                                                                                                                                                    Working day                                                        Holiday
+                                                                                                                       25
+
+
+
+                                                                                                                       0
+
+                                                                                                                                                                                                                                                          6 min
+
+                                                                                                                   −25
+
+
+
+
+                                                                                            F [%]                      25
+
+
+
+                                                                                                                       0
+
+                                                                                                                                                                                                                                                          30 min
+                                                                                                                   −25
+
+
+
+
+                                                                                                                            0   2   4       6   8    10    12   14   16   18    20    22     0      2   4    6     8   10   12   14   16   18   20   22
+                                                                                                                                                                                        Hour
+
+
+                                                                                            Figure 8. Extrapolation factor for 6-minute and 30-minute measurements on
+                      (b) 30-minute averaging time.                                         working and non-working days.
+Figure 6. Distribution of ∆E6min and ∆E30min by the hour of day.
+
+                                                                                            based on an experimental approach. For example, if we make
+     series have been measured in different urban scenarios of                              a 6 min measurement at a specific time of the day, we can
+     very different cities, this behavior seems to denote that                              extrapolate the 24 h value from that measurement by picking
+     the exposure levels during day hours tend to overestimate                              the value of Fmo (i.e., the value of F calculated through the
+     24-hour average exposure quite independently of the                                    mode of ∆E6min ) corresponding to that hour and using the
+     propagation scenario, the type of mobile service, and the                              inverse formula of eq. (1):
+     parameters connected to traffic load of the BSs in the
+     measurement area.                                                                                                                                                                      E6min
+                                                                                                                                                                     E24h =                        .                                                      (2)
+Boxplots of ∆E30min shown in Fig. 6b show similar behavior,                                                                                                                                1 + Fmo
+although the overall spanned interval of values is tighter.
+                                                                                            A. Validation of F
+                  V. E XTRAPOLATION FACTOR                                                     To validate the use of the extrapolation factor, we applied F
+   Given the similar behavior over different locations, ∆E can                              to one week of 6 min measurements extracted from the long-
+be profitably used to determine an appropriate extrapolation                                term time series in Fig. 2a. The results of the extrapolation are
+factor F which may serve to extrapolate 24 h measurements                                   reported in Fig. 9, where the solid red line is the actual 24 h
+from 6 min samples. Such extrapolation factor F is therefore                                average while the dashed lines show the extrapolated value Ep
+unique and it does not depend on the specific location.                                     from each 6 min measurement according to the mean, median,
+   Fig. 7 shows the sample distribution of ∆E6min and ∆E30min                               and mode of F .
+at 11 a.m. for both working days and holidays, obtained by                                     Then, we defined the extrapolation error ϵ:
+grouping all available values of ∆E without distinction among                                                                                                         ϵ = Ep − E24h ,                                                                     (3)
+locations. In the same figure, the distribution mean, median,
+and mode [34] are shown. By extracting those values for every                               and the relative extrapolation error ϵr :
+hour of the day under different averaging times and types of                                                                                                                      Ep − E24h
+day, we obtain the curves shown in Fig. 8, which define F                                                                                                            ϵr =                   ,                                                             (4)
+                                                                                                                                                                                    E24h
+
+                   This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                          This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                                     content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                          7
+
+
+
+                                                                            measured            mean            median           mode
+
+                                 1 − Department Electronic Engineering (Rome, IT)                                       2 − University Hospital (Rome, IT)
+
+                          0.6                                                                      1.0
+
+
+                                                                                                   0.8
+                          0.5
+
+                                                                                                   0.6
+
+                          0.4
+                                                                                                   0.4
+
+
+
+
+                E [V/m]
+                                Oct 3, 2022                                                              Aug 29, 2022
+
+                                               3 − Polytechnic Turin (Turin, IT)                                           4 − Train Station (Turin, IT)
+
+
+                          1.2                                                                      1.6
+
+
+                          1.0                                                                      1.4
+
+
+                          0.8                                                                      1.2
+
+
+                          0.6                                                                      1.0
+                                Feb 10, 2020                                                             Feb 7, 2022
+
+
+
+Figure 9. Validation of extrapolation factor F .
+
+
+
+where Ep is the exposure extrapolated from the 6 min measure                                       trend over daily hours, although they are characterized by the
+by application of eq. (2) and E24h is the actual 24 h average                                      E24h average higher than that of the time series used for the
+exposure. The boxplots for both quantities measured in the                                         estimation of the extrapolation factor estimation. We calculated
+time interval between 10 am and 3 pm of working days (the                                          the extrapolation error ϵ and the relative extrapolation error ϵr
+time interval when 6 min measurements are usually made)                                            defined by eqs. (3) and (4). The distribution ϵr , considering
+are presented in Fig. 10. Focusing on the range between the                                        the time interval between 10 am and 3 pm of working days, is
+first and third quartile, besides location 1 which overestimates                                   reported in Fig. 11. In this context, ϵr shows average values
+between 0% and +10%, boxplots show that ϵr is on average                                           (8.5%, 1.7%, and 2.5%, respectively) that are larger than the
+equal to zero and spans at most the range from -10% to +10%                                        reference values in Fig. 10, with extreme values spanning from
+(location 2).                                                                                      -17% to 24%. Focusing on the range between the first and
+   By comparing ϵr in Fig. 10b with ∆E6min for working days                                        third quartile, values span at most the range from -4.75% to
+shown in Fig. 6a (which spans from +5% to + 30%), we can                                           8% (location B). These results show a general overestimation
+observe that Ep is a better estimate of E24h than E6min .                                          of the E24h average, with the positive mean value distribution.
+                                                                                                   Even if the lower quartile is negative for locations B and C,
+B. Independent validation of F                                                                     ϵr is mostly toward positive values.
+   To validate the use of the extrapolation factor to estimate                                        The behavior of the relative extrapolation error seems to be
+the E24h average in a context similar to the operational                                           related to the E24h average over the whole period: where the
+ones, we applied the factor F (mean value, due to its better                                       value is higher (location A) also the relative error is higher
+performance in the validation as shown in Fig. 10b) to three                                       with all positive distribution values.
+recent independent series of 6 min measurements in the city                                           The independent validation carries out a reliable range of
+of Turin, Italy. The location and context features of the three                                    variability of the E24h estimation, confirming that it can be
+series are similar to those used in the statistical analysis.                                      applied to get the E24h preliminary estimation from single 6-
+The first series (A) covers seven days in September 2022,                                          minute measurements.
+on an open terrace on the top of a seven-floor building in
+the city center, characterized by E24h average of 4.45 V/m                                                                          VI. D ISCUSSION
+over the whole period. The second monitoring (B), carried                                            Operators typically perform EMF measurements to mea-
+out in early 2022, refers to a similar location but in an                                          sure the baseline exposure during the planning of new sites.
+area devoted to commercial activities and registered a E24h                                        These measurements are typically run over critical points in
+average of 3.28 V/m. The last one (C) covers six days in                                           the neighborhood of the location that is selected to install
+March 2023; the monitoring unit was located on the roof of                                         the new antennas, which commonly already hosts radiating
+an eight-floor building in the city center overlooking a quite                                     antennas from other operators and different technologies. In
+wide square and registered a E24h average of 2.57 V/m. All                                         many authorization procedures, the baseline exposure level
+locations are characterized by a comparable exposure time                                          measured over the critical points is then added (in quadrature)
+
+
+                          This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                          This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                                      content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                          8
+
+
+
+                                        mean        median    mode                                                                           mean      median   mode
+
+
+
+
+     4                                                                                                   4
+
+
+
+
+     3                                                                                                   3
+
+
+ID                                                                                                  ID
+
+     2                                                                                                   2
+
+
+
+
+     1                                                                                                   1
+
+
+
+
+             −0.1                      0.0                     0.1                     0.2                      −20                      0                       20                    40
+                                                 ε [V/m]                                                                                            εr [%]
+
+                                             (a) Error.                                                                                 (b) Relative error.
+Figure 10. Extrapolation error and relative error.
+
+
+
+                                                                                                    spanning from a few weeks to two months. The four lo-
+                                                                                                    cations show similar statistics for 6 min and 24 h averages,
+     C
+                                                                                                    with slightly larger variance in one case. Mean values differ
+                                                                                                    significantly with the location and the type of the day (i.e.,
+                                                                                                    working day or holiday), with a strong interaction between the
+ID   B
+                                                                                                    two terms. The comparison between 6 min and 24 h averages
+                                                                                                    shows that the shorter time averaging typically overestimates
+                                                                                                    the daily average in a wider interval than the usual peak-hours
+                                                                                                    interval. This behavior is typical to all four locations sampled
+     A                                                                                              and is used to propose a correction factor to extrapolate daily
+                                                                                                    averages from shorter-term measurements. The validation of
+                    −10                      0                 10                 20
+                                                                                                    the extrapolation factor performed on different time series
+                                                 εr [%]                                             confirms its suitability for the E24h preliminary estimation.
+                                                                                                       In future work, we plan to extend our analysis to multiple
+Figure 11. Relative error distribution for location A, B, and C.                                    domains. Firstly, a further validation process, based on a
+                                                                                                    higher number of independent measures, will be performed, to
+                                                                                                    assess the validity of the estimation method in the operational
+to the estimated exposure level derived from simulations of
+                                                                                                    measurement routine. Secondly, being a large number of
+the antennas to be installed. The total resulting exposure level
+                                                                                                    shorter time series available, a statistical analysis will be
+is the value that is compared against the maximum exposure
+                                                                                                    carried on, to understand the influence of location metrics (e.g.,
+limit defined by law. Our work provides a new tool in this
+                                                                                                    geographical, urbanization level, distance from the BSs, etc.)
+direction, although we point out that the EMF levels observed
+                                                                                                    on the extrapolation factor. Thirdly, long-term monitoring in
+in this work are always largely lower than the maximum
+                                                                                                    rural areas will be carried out, to analyze the different behavior
+EMF imposed by law. Intuitively, an operator may perform
+                                                                                                    and define a specific extrapolation factor. Fourthly, a further in-
+a measurement over a short time scale, and then refine such
+                                                                                                    depth analysis considering only the 5G monitored bands will
+measurement by adopting our methodology to re-scale the
+                                                                                                    be taken into account. This step can, for example, include the
+measured EMF over the time interval used for comparison
+                                                                                                    parameters that are connected to the BS traffic load in the
+against the limit. This step allows a better estimation of the
+                                                                                                    measurement area.
+baseline exposure, and hence a more correct evaluation of the
+total exposure resulting from the measured and the simulated
+                                                                                                                                        R EFERENCES
+components.
+                                                                                                      [1] International Commission on Non-Ionizing Radiation Protection (IC-
+                                                                                                          NIRP), “Guidelines for Limiting Exposure to Electromagnetic Fields
+           VII. C ONCLUSIONS AND F UTURE W ORK                                                            (100 kHz to 300 GHz),” Health Phys., vol. 118, no. 5, pp. 483–524,
+                                                                                                          may 2020.
+   In this paper, we have focused on the problem of evalu-                                            [2] A. Ahlbom, U. Bergqvist, J. Bernhardt, J. Cesarini, L. Court,
+ating the average exposure over long intervals (e.g., 24 h) by                                            M. Grandolfo, M. Hietanen, A. McKinlay, M. Repacholi, D. Sliney,
+measuring the EMF over shorter-time scales (e.g., 6 min and                                               J. Stolwijk, M. Swicord, L. Szabo, M. Taki, T. Tenforde, H. Jammet, and
+                                                                                                          R. Matthes, “Guidelines for limiting exposure to time-varying electric,
+30 min). To this aim, we have followed an experimental-based                                              magnetic, and electromagnetic fields (up to 300 GHz),” Health Physics,
+approach, starting from the analysis of EMF measurement                                                   vol. 74, no. 4, pp. 494–521, 1998.
+campaigns in the frequency range from 100 kHz to 7 GHz.                                               [3] C. Apostolidis, A. Manassas, S. Iakovidis, and T. Samaras, “Electro-
+                                                                                                          magnetic fields in the environment: An update of monitoring networks
+Exposure levels were sampled at various locations in two                                                  in europe,” in 2022 3rd URSI Atlantic and Asia Pacific Radio Science
+different cities in Italy over medium-to-long-term intervals                                              Meeting, AT-AP-RASC 2022, 2022.
+
+
+                          This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                     This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                               content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                     9
+
+
+
+ [4] P. Gajšek, P. Ravazzani, J. Wiart, J. Grellier, T. Samaras, and                          [23] C. Apostolidis, A. Manassas, S. Iakovidis, and T. Samaras, “Electromag-
+     G. Thuroczy, “Electromagnetic field exposure assessment in europe                             netic Fields in the Environment: An Update of Monitoring Networks in
+     radiofrequency fields (10 mhz-6 ghz),” J. Exposure Sci. Environ. Epi-                         Europe,” in 2022 3rd URSI Atlantic and Asia Pacific Radio Science
+     demiol., pp. 1–8, 01 2013.                                                                    Meeting (AT-AP-RASC). IEEE, 2022, pp. 1–3.
+ [5] A. Manassas, A. Boursianis, T. Samaras, and J. Sahalos, “Hermes                          [24] P. Frei, E. Mohler, G. Neubauer, G. Theis, A. Bürgi, J. Fröhlich,
+     program: the greek experience of an electromagnetic radiation mon-                            C. Braun-Fahrländer, J. Bolte, M. Egger, and M. Röösli, “Temporal
+     itoring system,” in Management Committee Meeting & Workshop on                                and spatial variability of personal exposure to radio frequency electro-
+     “Antenna Systems & Sensors for Information Society Technologies”,                             magnetic fields,” Environmental research, vol. 109, no. 6, pp. 779–785,
+     COST IC0603, Apr. 2008.                                                                       2009.
+ [6] C. Oliveira, D. Sabastiao, G. Carpinteiro, L. M. Correia, C. A. Fernan-                  [25] L. E. Birks, B. Struchen, M. Eeftens, L. van Wel, A. Huss, P. Gajšek,
+     des, A. Serralha, and N. Marques, “The monit project: Electromagnetic                         L. Kheifets, M. Gallastegi, A. Dalmau-Bueno, M. Estarlich et al., “Spa-
+     radiation exposure assessment in mobile communications,” IEEE Anten-                          tial and temporal variability of personal environmental exposure to radio
+     nas and Propagation Magazine, vol. 49, no. 1, pp. 44–53, 2007.                                frequency electromagnetic fields in children in Europe,” Environment
+ [7] N. Djuric, D. Kljajic, T. Gavrilov, V. Otasevic, and S. Djuric, “The EMF                      international, vol. 117, pp. 204–214, 2018.
+     Exposure Monitoring in Cellular Networks by Serbian EMF RATEL                            [26] S. Aerts, J. Wiart, L. Martens, and W. Joseph, “Assessment of long-
+     System,” in 2022 IEEE International Symposium on Measurements &                               term spatio-temporal radiofrequency electromagnetic field exposure,”
+     Networking (M&N). Padua, Italy: IEEE, Jul. 2022, pp. 1–6.                                     Environmental research, vol. 161, pp. 136–143, 2018.
+ [8] D. Kljajic and N. Djuric, “Comparative analysis of emf monitoring cam-                   [27] M. Velghe, W. Joseph, S. Debouvere, R. Aminzadeh, L. Martens, and
+     paigns in the campus area of the university of novi sad,” Environmental                       A. Thielens, “Characterisation of spatial and temporal variability of
+     Science and Pollution Research, vol. 27, no. 13, pp. 14 735–14 750,                           RF-EMF exposure levels in urban environments in Flanders, Belgium,”
+     2020.                                                                                         Environmental research, vol. 175, pp. 351–366, 2019.
+ [9] European Council, “Council Recommendation of 12 July 1999 on the                         [28] S. Aerts, G. Vermeeren, M. Van den Bossche, R. Aminzadeh, L. Ver-
+     limitation of exposure of the general public to electromagnetic fields                        loock, A. Thielens, P. Leroux, J. Bergs, B. Braem, A. Philippron et al.,
+     (0 Hz to 300 GHz) (1999/519/EC),” Official Journal of the European                            “Lessons learned from a distributed RF-EMF sensor network,” Sensors,
+     Communities, vol. 199, pp. 59–70, 1999.                                                       vol. 22, no. 5, p. 1715, 2022.
+[10] DPCM 8 July 2003, “Fissazione dei limiti di esposizione, dei valori di                   [29] V. Raida, P. Svoboda, M. Koglbauer, and M. Rupp, “On the Stability
+     attenzione e degli obiettivi di qualità per la protezione della popolazione                   of RSRP and Variability of Other KPIs in LTE Downlink-An Open
+     dalle esposizioni a campi elettrici, magnetici ed elettromagnetici generati                   Dataset,” in 2020 IEEE Global Communications Conference, GLOBE-
+     a frequenze comprese tra 100 kHz e 300 GHz,” Official Gazette of the                          COM 2020 - Proceedings, 12 2020.
+     Italian Republic, n. 199, 28 August 2003, in Italian.                                    [30] L. Chiaraviglio, C. Lodovisi, D. Franci, S. Pavoncello, T. Aureli,
+[11] L 221/2012, “Conversione in legge, con modificazioni, del decreto-legge                       N. Blefari-Melazzi, and M.-S. Alouini, “Massive measurements of 5G
+     18 ottobre 2012, n. 179, recante ulteriori misure urgenti per la crescita                     exposure in a town: Methodology and results,” IEEE Open Journal of
+     del Paese.” Official Gazette of the Italian Republic, n. 294, 18 December                     the Communications Society, vol. 2, pp. 2029–2048, 2021.
+     2012, in Italian.                                                                        [31] L. Chiaraviglio, C. Lodovisi, D. Franci, S. Pavoncello, and T. Aureli,
+[12] D. Colombi, B. Thors, T. Persson, N. Wirén, L.-E. Larsson, and                                “Six Months in the Life of a Cellular Tower: Is 5G Exposure Higher than
+     C. Törnevik, “Output power distributions of mobile radio base stations                        pre-5G One?” in 2022 IEEE International Symposium on Measurements
+     based on network measurements,” IOP Conference Series: Materials                              & Networking (M&N). IEEE, 2022, pp. 1–6.
+     Science and Engineering, vol. 44, p. 012016, 4 2013.                                     [32] P. De Lellis, F. Lo Iudice, and N. Pasquino, “Time-Series-Based Model
+[13] V. Bottura, M. Cappio, S. Adda, S. D’Elia, and D. Vaccarono, “Mea-                            and Validation for Prediction of Exposure to Wideband Radio Frequency
+     surements of electromagnetic field strength in urban environment from                         Electromagnetic Radiation,” IEEE Transactions on Instrumentation and
+     UMTS radio base stations and analysis of the relation with the radiated                       Measurement, vol. 69, pp. 3198–3205, June 2020.
+     power,” in International Symposium on Electromagnetic Compatibility -                    [33] J. A. Gubner, Probability and Random Processes for Electrical and
+     EMC EUROPE. IEEE, 9 2012, pp. 1–4.                                                            Computer Engineers. Cambridge University Press, 2006.
+[14] N. Pasquino and R. Schiano Lo Moriello, “A critical note to the                          [34] D. Montgomery, Statistical Quality Control: A Modern Introduction,
+     standard procedure for assessing exposure to GSM electromagnetic                              7th ed. John Wiley & Sons Inc., 2012.
+     field,” Measurement, vol. 73, pp. 563–575, 2015.
+[15] N. Pasquino, “Measurement and analysis of human exposure to
+     electromagnetic fields in the GSM band,” Measurement, vol. 109, pp.
+     373–383, oct 2017. [Online]. Available: https://linkinghub.elsevier.com/
+     retrieve/pii/S0263224117303858
+[16] D. Colombi, P. Joshi, B. Xu, F. Ghasemifard, V. Narasaraju, and
+     C. Törnevik, “Analysis of the Actual Power and EMF Exposure from                                                   Sara Adda received the M.Sc. (cum laude) degree
+     Base Stations in a Commercial 5G Network,” Applied Sciences, vol. 10,                                              in physics and the postgraduate specialization degree
+     no. 15, p. 5280, 7 2020.                                                                                           in health physics from Turin University, Italy, in
+[17] A. Schiavoni, S. Bastonero, R. Lanzo, and R. Scotti, “Methodology                                                  1998 and 2003 respectively. She worked for one year
+     for Electromagnetic Field Exposure Assessment of 5G Massive MIMO                                                   (1998-1999) at ENEA Casaccia (Rome) within the
+     Antennas Accounting for Spatial Variability of Radiated Power,” IEEE                                               Interdepartmental Computing and High-Performance
+     Access, vol. 10, pp. 70 572–70 580, 2022.                                                                          Networks Project, implementing a system for the
+[18] G. Betta, D. Capriglione, G. Cerro, G. Miele, M. D. Migliore, and                                                  simulation of electromagnetic field dynamics in
+     D. Suka, “Experimental analysis of 5G pilot signals’ variability in urban                                          complex environments through the use of massively
+     scenarios,” in 2022 IEEE International Symposium on Measurements                                                   parallel architectures.
+     and Networking, M and N 2022 - Proceedings, 2022.                                                                     Since 1999 she has been working in ARPA Pied-
+[19] L. Chiaraviglio, A. Elzanaty, and M.-S. Alouini, “Health risks associ-                   mont, in the Physical and Technological Risk Department, dealing with the
+     ated with 5G exposure: A view from the communications engineering                        control and monitoring of non-ionizing radiation and the development of
+     perspective,” IEEE Open Journal of the Communications Society, vol. 2,                   theoretical forecasting/numerical calculation methods, both in the low and
+     pp. 2131–2179, 2021.                                                                     high-frequency ranges. She also participates in the CEI (Italian Electrotech-
+[20] P. Bienkowski and B. Zubrzak, “Electromagnetic fields from mobile                        nical Committee) working groups, for the drafting of technical standards on
+     phone base station – variability analysis,” Electromagnetic Biology and                  measurement and evaluation methods for human emf exposure, and she deals
+     Medicine, vol. 34, no. 3, pp. 257–261, Jul. 2015.                                        with the theoretical and practical aspects related to the measurement of elec-
+[21] D. Šuka, P. Pejović, and M. Simić-Pejović, “Application of Time-                      tromagnetic fields in the workplace. In this context, she is the representative
+     Averaged and Integral-Based Measure for Measurement Results Vari-                        of the Piedmont Region in the interregional technical coordination group. She
+     ability Reduction in GSM/DCS/UMTS Systems,” Radiation Protection                         participates in European (Twinning Italy-Poland project) and international
+     Dosimetry, vol. 187, no. 2, pp. 191–214, Dec. 2019.                                      collaborative projects (Arpa Piemonte - Beijing Municipal Environmental
+[22] A. B. Olorunsola, O. M. Ikumapayi, B. I. Oladapo, A. O. Alimi, and                       Protection Bureau), on methods and techniques for measuring and evaluating
+     A. O. Adeoye, “Temporal variation of exposure from radio-frequency                       human exposure to emf both in the workplace and in the living environment.
+     electromagnetic fields around mobile communication base stations,”
+     Scientific African, vol. 12, p. e00724, Jul. 2021.
+
+
+                     This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                     This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                               content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                    10
+
+
+
+                           Luca Chiaraviglio (M’09-SM’16) received the                                                   Nicola Pasquino (AM‘99–M‘02–SM‘13) was born
+                           Ph.D. Degree in Telecommunication and Electron-                                               in Naples, Italy, in 1973. He received his M.Sc. de-
+                           ics Engineering from the Polytechnic University of                                            gree (magna cum laude) in Electronics Engineering
+                           Turin, Italy. He is currently an Associate Professor                                          and his Ph.D. in Information Engineering from the
+                           with the University of Rome “Tor Vergata”, Italy,                                             Università degli Studi di Napoli Federico II, Naples,
+                           teaching the courses of “Internet of Things” and                                              in 1998 and 2002, respectively.
+                           “Networking and Internet”. He has co-authored more                                               He was a Fulbright Scholar at the University
+                           than 160 articles published in international journals,                                        of Pennsylvania, Philadelphia, PA, USA, in 2000–
+                           books, and conferences. His current research in-                                              01. He is currently a Professor of Electrical and
+                           terests include 6G networks, electromagnetic fields                                           Electronic Measurements at the Department of Elec-
+                           assessments of 5G networks, and health risks assess-                                          trical Engineering and Information Technologies,
+ment of 5G communications. He received the Best Paper Award at the IEEE                       Università degli Studi di Napoli Federico II. He is the Chief Scientist
+Vehicular Technology Conference (VTC Spring), in 2020 and 2016, and at the                    at the Electromagnetic Compatibility Laboratory, Department of Electrical
+Conference on Innovation in Clouds, Internet and Networks (ICIN), in 2018,                    Engineering and Information Technologies. His research interests include
+all of them appearing as the first author. Some of his papers are listed as                   electromagnetic compatibility measurements and measurements of human
+the Best Readings on Green Communications by the IEEE. Moreover, he has                       exposure to high-frequency electromagnetic fields, with the application of
+been recognized as an author in the top 1% most highly cited papers in the                    machine learning methodologies to measurement data analysis.
+Information and Communication Technology (ICT) field worldwide and top                           Prof. Pasquino was the President of Rotary Club Napoli Angioino (D2101,
+2% world scientists according to the 2021 and 2022 updates of the science-                    Italy), in 2019–20. He has been a member of Rotary, since 2005. He is
+wide author databases of standardized citation indicators. He serves as Chief                 the Chair of the TC106 “Human exposure to electromagnetic fields” of CEI
+Editor for the Frontiers in Communications and Networks Journal - Networks                    (Italian Electrotechnical Committee). He is also the Chair of the Committee on
+section, dean’s delegate at the CNIT shareholders assembly, TPC member for                    “Human exposure to electromagnetic fields” within the Engineering Register
+IEEE INFOCOM conference (since 2019), coordinator of activities for the                       of Naples. He is a member of the Editorial Board for the Measurement Science
+RESTART Project at the research unit of University of Rome Tor Vergata                        Review journal. He serves as an Editor for the Journal of Electrical and
+and co-principal investigator for the CNIT-KAUST bilateral project PLAN-                      Computer Engineering and a Section Editor for the Acta IMEKO journal.
+EMF.
+
+
+
+
+                                                                                                                       Settimio Pavoncello was born in Rome, Italy in
+                                                                                                                       1973. He received the M.Sc. degree in telecom-
+                                                                                                                       munication engineering from Sapienza University
+                                                                                                                       of Rome, Italy, in 2001. Since 2002, he has been
+                                                                                                                       working for the Regional Environmental Agency of
+                                                                                                                       Lazio in Rome EMF Department. He is specialized
+                         Daniele Franci received the M.Sc. degree (magna
+                                                                                                                       in electromagnetic field measurements and EMF
+                         cum laude) and the Ph.D. degree in nuclear and
+                                                                                                                       projects evaluation related to radio, TV, and mobile
+                         subnuclear physics from Sapienza University, Rome,
+                                                                                                                       communications systems maturing huge experience
+                         Italy, in 2007 and 2011 respectively. From 2009
+                                                                                                                       in the use of broadband and selective instruments. In
+                         to 2011, he was an Analyst Technologist with the
+                                                                                                                       the last years he has deepened the issues related to
+                         Nucleco SPA involved in radiological characteriza-
+                                                                                              measurements on LTE and NB-IoT signals. Since 2018 he has been actively
+                         tion of radioactive wastes from the decommissioning
+                                                                                              involved in the Working Group “Mobile Base Stations” within the Technical
+                         of former Italian nuclear power plants. He joined
+                                                                                              Committee 106 of the Italian Electrotechnical Committee (CEI) aimed at
+                         ARPA Lazio in 2011, being involved in RF EMF
+                                                                                              defining measurement procedures for mobile communications signals and is
+                         human exposure assessment. Since 2017 he has been
+                                                                                              currently engaged in various projects concerning measurement on 5G signals.
+                         involved in activities of CEI for the definition of
+technical procedures for EMF measurement from 4G/5G MIMO sources.
+
+
+
+
+                                                                                                                       Chiara Pedroli received the M.Sc. (cum laude) de-
+                                                                                                                       gree in environmental and biomedical physics from
+                                                                                                                       Turin University, Italy, in 2010. She worked some
+                                                                                                                       years in startups dealing with temporary manage-
+                                                                                                                       ment and local development projects. Since 2018
+                                                                                                                       she has been working in ARPA Piedmont, in the
+                          Chiara Lodovisi received the Ph.D. degree in en-                                             Physical and Technological Risk Department. She is
+                          gineering electronics from the University of Rome                                            involved in electromagnetic field measurements and
+                          Tor Vergata, Italy. She worked for five years as a RF                                        in the human exposure assessment, related to mobile
+                          Engineer Consultant for H3G mobile operator and                                              communications systems and low frequency sources.
+                          then as a Research Associate at the University of                                            She is also in charge of data public dissemination
+                          Rome Tor Vergata, focusing on optical communica-                    related to electromagnetic field monitoring and control, through a dedicated
+                          tions, submarine and satellite optical links, and radio             geographic information system.
+                          over fiber. She is currently a Researcher with CNIT,
+                          Italy. Her research interests include 5G networks,
+                          health risk assessment of 5G communications, inter-
+                          operability over fiber between TETRA/LTE systems,
+and 5G networks.
+
+
+                     This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+                    This article has been accepted for publication in IEEE Transactions on Instrumentation and Measurement. This is the author's version which has not been fully edited and
+                                              content may change prior to final publication. Citation information: DOI 10.1109/TIM.2023.3324354
+
+IEEE TRANSACTIONS ON INSTR, VOL. XX, NO. X, JULY 2023                                                                                                                                   11
+
+
+
+                         Renata Pelosini got her M.Sc. degree in physics at
+                         the University of Milan in 1990. She worked many
+                         years in the weather forecasting field, developing
+                         an excellent expertise on meteorological modelling
+                         and data statistical analysis. Since 2021 she is she
+                         has been working in the Physical and Technological
+                         Risk Department of the Regional Agency for Envi-
+                         ronmental Protection of Piedmont (Arpa Piemonte),
+                         dealing with the control and monitoring of non-
+                         ionizing radiation and the measure of individual
+                         exposure to RF electromagnetic fields, dealing with
+projects aimed to evaluate their health impacts.
+
+
+
+
+                    This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License. For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+

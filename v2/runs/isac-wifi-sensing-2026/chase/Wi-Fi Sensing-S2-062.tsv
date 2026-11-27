@@ -1,0 +1,45 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	WiG: WiFi-Based Gesture Recognition System	10.1109/icccn.2015.7288485	yes	stage1_excluded	window	backward
+2014	CSI-MIMO: Indoor Wi-Fi fingerprinting system	10.1109/lcn.2014.6925773	yes	stage1_excluded	window	backward
+1985	A Learning Algorithm for Boltzmann Machines*	10.1207/s15516709cog0901_7	yes	stage1_excluded	window	backward
+2012	FIFS: Fine-Grained Indoor Fingerprinting System	10.1109/icccn.2012.6289200	yes	stage1_excluded	window	backward
+2012	A Survey on Human Activity Recognition using Wearable Sensors	10.1109/surv.2012.110112.00192	yes	stage1_excluded	window	backward
+2015	Device-free Human Activity Recognition using CSI	10.1145/2820716.2820727	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2015	Understanding and Modeling of WiFi Signal Based Human Activity Recognition	10.1145/2789168.2790093	no	duplicate_hit	dup_of=S2-146	backward
+1964	Smoothing and Differentiation of Data by Simplified Least Squares Procedures.	10.1021/ac60214a047	yes	stage1_excluded	window	backward
+2006	Extreme learning machine: Theory and applications	10.1016/j.neucom.2005.12.126	yes	stage1_excluded	window	backward
+2008	Mitigation of Multipath Fading Effects to Improve Indoor RSSI Performance	10.1109/jsen.2008.2006453	yes	stage1_excluded	window	backward
+2003	KNN Model-Based Approach in Classification	10.1007/978-3-540-39964-3_62	yes	stage1_excluded	window	backward
+2002	SMOTE: Synthetic Minority Over-sampling Technique	10.1613/jair.953	yes	stage1_excluded	window	backward
+2009	Multiobjective Evolutionary Algorithm With Controllable Focus on the Knees of the Pareto Front	10.1109/tevc.2009.2017515	yes	stage1_excluded	window	backward
+2016	CSI-Based Fingerprinting for Indoor Localization: A Deep Learning Approach	10.1109/tvt.2016.2545523	no	duplicate_hit	dup_of=S1-198	backward
+2016	WiFall: Device-Free Fall Detection by Wireless Networks	10.1109/tmc.2016.2557792	yes	stage1_excluded	window	backward
+2016	RT-Fall: A Real-Time and Contactless Fall Detection System with Commodity WiFi Devices	10.1109/tmc.2016.2557795	no	duplicate_hit	dup_of=S2-151	backward
+2010	Modulation and Coding Techniques in Wireless Communications	10.1002/9780470976777	yes	stage1_excluded	window	backward
+2016	Gait recognition using wifi signals	10.1145/2971648.2971670	yes	stage1_excluded	window	backward
+2016	When CSI Meets Public WiFi: Inferring Your Mobile Phone Password via WiFi Signals	10.1145/2976749.2978397	yes	stage1_excluded	window	backward
+2016	WFID: Passive Device-free Human Identification Using WiFi Signal	10.1145/2994374.2994377	yes	stage1_excluded	window	backward
+2016	A Device-Free Number Gesture Recognition Approach Based on Deep Learning	10.1109/cis.2016.0022	yes	stage1_excluded	window	backward
+2017	Device-Free Human Activity Recognition Using Commercial WiFi Devices	10.1109/jsac.2017.2679658	no	duplicate_hit	dup_of=S2-155	backward
+2017	Inferring Motion Direction using Commodity Wi-Fi for Interactive Exergames	10.1145/3025453.3025678	yes	stage1_excluded	window	backward
+2017	Position and Orientation Agnostic Gesture Recognition Using WiFi	10.1145/3081333.3081340	no	duplicate_hit	dup_of=S2-156	backward
+2017	Wi-chase: A WiFi based human activity recognition system for sensorless environments	10.1109/wowmom.2017.7974315	yes	stage1_excluded	window	backward
+2026	Reliability-governed scaling of mobile crowdsensing-based 3D radio mapping for ubiquitous indoor positioning: An uncertainty-aware lifecycle review and deployment-oriented pipeline	10.1016/j.inffus.2026.104459	yes	stage1_excluded	not_question	forward
+2026	WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware	10.1109/iccworkshops63917.2026.11586719	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	From User Recognition to Activity Counting: An Identity-Agnostic Approach to Multi-User WiFi Sensing	10.48550/arxiv.2604.16572	no	duplicate_hit	dup_of=S2-167	forward
+2026	A Comprehensive Survey of Wireless Foundation Models for AI-Native 6G Networks	10.48550/arxiv.2608.14694	yes	stage1_excluded	not_question	forward
+2026	Hybrid-DP Diffusion for Privacy-Preserving Wi-Fi CSI Sensing and Biometric Template Generation	10.1109/jsen.2026.3690368	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Physics-Guided Attention in a Lightweight TCN for Efficient WiFi CSI-Based Human Activity Recognition	10.48550/arxiv.2606.01834	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Resilient Cooperative Localisation for EVs Using V2X Sidelink Measurements Under Hybrid Cyber-Attacks: A Deep Learning-Based Physical-Layer Security Framework	10.3390/electronics15112437	yes	stage1_excluded	not_question	forward
+2026	Multimodal Stress Detection Using Bio signals And Wireless Signals	10.64643/ijirtv12i12-201819-459	yes	stage1_excluded	not_question	forward
+2026	Wi-CSNet: A Spatio-Temporal Model for CSI-Based Human Activity Recognition	10.3390/fi18080417	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A transformer-based framework for device-free human activity recognition using Wi-Fi CSI	10.1007/s12243-026-01207-3	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Low-Data Cross-Environment Transfer Learning for Wi-Fi CSI-Based Human Activity Recognition: An Inductive Bias Perspective	10.1109/access.2026.3724418	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning	10.1109/cisat71030.2026.11682587	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Improved Soft Rough Set Covering Model for Wireless Indoor Localization: Modeling and Accuracy Analysis	10.3390/network6040083	yes	stage1_excluded	not_question	forward
+2026	Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers	10.1109/access.2026.3738941	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Indoor Robot Localization Model Based on Supervised Learning Approach	10.1109/icsgrc69436.2026.11711006	yes	stage1_excluded	not_question	forward
+2026	Human Trajectory Tracking with Wi-Fi Integrating Machine Learning and Radio Feature Extraction	10.1109/pimrc69400.2026.11711942	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Toward an Explainable Machine Learning Method for Wi-Fi CSI-Based Human Activity Recognition	10.1109/access.2026.3748318	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Cross-Environment WiFi CSI Gesture Recognition Using a Domain-Generalized Multi-Scale Attention Residual Network with Robust Feature Learning	10.21203/rs.3.rs-11571996/v1	no	duplicate_hit	dup_of=S2-179	forward

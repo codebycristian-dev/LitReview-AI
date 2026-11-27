@@ -1,0 +1,296 @@
+{
+ "study_id": "S2-075",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=High-Resolution+Indoor+Sensing+Using+Channel+State+Information+of+WiFi+Networks&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:05Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "",
+  "title": "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks"
+ },
+ "extracted": {
+  "authors": [
+   "Zhou, Hongjian",
+   "Zhang, Yongwei",
+   "Temiz, Murat"
+  ],
+  "title": "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks",
+  "year": "2023",
+  "venue": "Electronics",
+  "volume": "12",
+  "issue": "18",
+  "pages": "3931",
+  "doi": "10.3390/electronics12183931",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.3390/electronics12183931",
+   "title": [
+    "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0003-0867-8123",
+     "authenticated-orcid": false,
+     "given": "Hongjian",
+     "family": "Zhou",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Transportation and Civil Engineering, Nantong University, Nantong 226019, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9201-4511",
+     "authenticated-orcid": false,
+     "given": "Yongwei",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Transportation and Civil Engineering, Nantong University, Nantong 226019, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5002-8728",
+     "authenticated-orcid": false,
+     "given": "Murat",
+     "family": "Temiz",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic and Electrical Engineering, University College London, London WC1E 7JE, UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      18
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics"
+   ],
+   "event": null,
+   "volume": "12",
+   "issue": "18",
+   "page": "3931",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/electronics12183931",
+   "title": [
+    "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0003-0867-8123",
+     "authenticated-orcid": false,
+     "given": "Hongjian",
+     "family": "Zhou",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Transportation and Civil Engineering, Nantong University, Nantong 226019, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9201-4511",
+     "authenticated-orcid": false,
+     "given": "Yongwei",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Transportation and Civil Engineering, Nantong University, Nantong 226019, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5002-8728",
+     "authenticated-orcid": false,
+     "given": "Murat",
+     "family": "Temiz",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic and Electrical Engineering, University College London, London WC1E 7JE, UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      18
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics"
+   ],
+   "event": null,
+   "volume": "12",
+   "issue": "18",
+   "page": "3931",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.3390/electronics12183931",
+    "title": [
+     "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       18
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.14711/thesis-991012554167503412",
+    "title": [
+     "Promoting WiFi-based motion sensing using channel state information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "dissertation"
+   },
+   {
+    "DOI": "10.36227/techrxiv.14134262.v1",
+    "title": [
+     "Decimeter Level Indoor Localization Using WiFi Channel State Information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       3,
+       5
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.36227/techrxiv.14134262",
+    "title": [
+     "Decimeter Level Indoor Localization Using WiFi Channel State Information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       3,
+       5
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/ipsn.2018.00023",
+    "title": [
+     "Poster Abstract: Fast Indoor Localization Using WiFi Channel State Information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       4
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

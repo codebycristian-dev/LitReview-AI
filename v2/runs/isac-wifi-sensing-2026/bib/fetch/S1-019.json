@@ -1,0 +1,129 @@
+{
+ "study_id": "S1-019",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tgcn.2026.3650899?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:04Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/tgcn.2026.3650899",
+  "title": "Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network"
+ },
+ "extracted": {
+  "authors": [
+   "Yu, Puxi",
+   "Ma, Dingyou",
+   "Zhang, Qixun",
+   "Feng, Zhiyong"
+  ],
+  "title": "Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network",
+  "year": "2026",
+  "venue": "IEEE Transactions on Green Communications and Networking",
+  "volume": "10",
+  "issue": "",
+  "pages": "1705-1719",
+  "doi": "10.1109/tgcn.2026.3650899",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7118180563",
+   "doi": "https://doi.org/10.1109/tgcn.2026.3650899",
+   "title": "Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network",
+   "display_name": "Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "10",
+    "issue": null,
+    "first_page": "1705",
+    "last_page": "1719"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Puxi Yu"
+     },
+     "raw_author_name": "Puxi Yu"
+    },
+    {
+     "author": {
+      "display_name": "Dingyou Ma"
+     },
+     "raw_author_name": "Dingyou Ma"
+    },
+    {
+     "author": {
+      "display_name": "Qixun Zhang"
+     },
+     "raw_author_name": "Qixun Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Zhiyong Feng"
+     },
+     "raw_author_name": "Zhiyong Feng"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Green Communications and Networking",
+     "id": "https://openalex.org/S4210192662"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7118180563",
+    "doi": "https://doi.org/10.1109/tgcn.2026.3650899"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7118180563",
+  "doi": "https://doi.org/10.1109/tgcn.2026.3650899",
+  "title": "Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network",
+  "display_name": "Parameter Estimation for Energy-Efficient 1-bit Bi-Static ISAC Network",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "10",
+   "issue": null,
+   "first_page": "1705",
+   "last_page": "1719"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Puxi Yu"
+    },
+    "raw_author_name": "Puxi Yu"
+   },
+   {
+    "author": {
+     "display_name": "Dingyou Ma"
+    },
+    "raw_author_name": "Dingyou Ma"
+   },
+   {
+    "author": {
+     "display_name": "Qixun Zhang"
+    },
+    "raw_author_name": "Qixun Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Zhiyong Feng"
+    },
+    "raw_author_name": "Zhiyong Feng"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Green Communications and Networking",
+    "id": "https://openalex.org/S4210192662"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7118180563",
+   "doi": "https://doi.org/10.1109/tgcn.2026.3650899"
+  }
+ }
+}

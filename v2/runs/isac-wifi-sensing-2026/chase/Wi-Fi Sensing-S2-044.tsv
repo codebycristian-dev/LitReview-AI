@@ -1,0 +1,60 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	Bidirectional LSTM-CRF Models for Sequence Tagging	10.48550/arxiv.1508.01991	yes	stage1_excluded	window	backward
+2007	Data Preprocessing For Supervised Leaning	10.5281/zenodo.1082414	yes	stage1_excluded	window	backward
+2015	Tracking Vital Signs During Sleep Leveraging Off-the-shelf WiFi	10.1145/2746285.2746303	yes	stage1_excluded	window	backward
+2013	On IEEE 802.11: Wireless Lan Technology	10.5121/ijmnct.2013.3405	yes	stage1_excluded	window	backward
+2014	We can hear you with Wi-Fi!	10.1145/2639108.2639112	yes	stage1_excluded	window	backward
+2015	Precise Power Delay Profiling with Commodity WiFi	10.1145/2789168.2790124	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2015	Understanding and Modeling of WiFi Signal Based Human Activity Recognition	10.1145/2789168.2790093	no	duplicate_hit	dup_of=S2-146	backward
+1986	Multiple emitter location and signal parameter estimation	10.1109/tap.1986.1143830	yes	stage1_excluded	window	backward
+2005	Noise identification with the k-means algorithm	10.1109/ictai.2004.93	yes	stage1_excluded	window	backward
+2010	Noise-contrastive estimation: A new estimation principle for unnormalized statistical models	W2152790380	yes	stage1_excluded	window	backward
+2015	Sensorless sensing with WiFi	10.1109/tst.2015.7040509	yes	stage1_excluded	window	backward
+2016	A Trained-once Crowd Counting Method Using Differential WiFi Channel State Information	10.1145/2935651.2935657	yes	stage1_excluded	window	backward
+2016	WiFinger: leveraging commodity WiFi for fine-grained finger gesture recognition	10.1145/2942358.2942393	yes	stage1_excluded	window	backward
+2017	Efficient Processing of Deep Neural Networks: A Tutorial and Survey	10.1109/jproc.2017.2761740	yes	stage1_excluded	window	backward
+2017	PhaseBeat: Exploiting CSI Phase Data for Vital Sign Monitoring with Commodity WiFi Devices	10.1109/icdcs.2017.206	yes	stage1_excluded	window	backward
+2017	A Survey on Behavior Recognition Using WiFi Channel State Information	10.1109/mcom.2017.1700082	no	duplicate_hit	dup_of=S2-061	backward
+2018	Recent Advances in Recurrent Neural Networks	10.48550/arxiv.1801.01078	yes	stage1_excluded	window	backward
+2018	FallDeFi: Ubiquitous Fall Detection using Commodity Wi-Fi Devices	10.1145/3161183	no	duplicate_hit	dup_of=S2-160	backward
+2018	SignFi: Sign Language Recognition Using WiFi	10.1145/3191755	no	duplicate_hit	dup_of=S2-163	backward
+2018	Unsupervised Feature Learning via Non-parametric Instance Discrimination	10.1109/cvpr.2018.00393	yes	stage1_excluded	window	backward
+2017	WiCount: A Deep Learning Approach for Crowd Counting Using WiFi Signals	10.1109/ispa/iucc.2017.00148	yes	stage1_excluded	window	backward
+2018	WiBot! In-Vehicle Behaviour and Gesture Recognition Using Wireless Network Edge	10.1109/icdcs.2018.00045	yes	stage1_excluded	window	backward
+2018	Device-Free Localization Based on CSI Fingerprints and Deep Neural Networks	10.1109/sahcn.2018.8397121	yes	stage1_excluded	window	backward
+2020	Fundamentals of Recurrent Neural Network (RNN) and Long Short-Term Memory (LSTM) network	10.1016/j.physd.2019.132306	yes	stage1_excluded	window	backward
+2026	A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning	10.3390/en19020573	no	duplicate_hit	dup_of=S2-074	forward
+2026	Autoencoder-Based Self-Supervised Anomaly Detection in Wireless Sensor Networks: A Taxonomy-Driven Meta-Synthesis	10.3390/app16031448	yes	stage1_excluded	not_question	forward
+2026	Neural Approaches to Wi-Fi CSI-Based Human Activity Recognition: Architectures and Generalization	10.1109/tccn.2026.3683215	no	duplicate_hit	dup_of=S2-060	forward
+2025	A Deep Learning-Enhanced CSI-Based System for High-Precision Indoor Positioning	10.1109/tim.2025.3636629	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A Self-Supervised Masked Autoencoder Leveraging Temporal-Frequency Representation for CSI Localization	10.1109/tnse.2026.3667788	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	A Survey on Deep Multi-Task Learning in Connected Autonomous Vehicles	10.1109/comst.2026.3699223	yes	stage1_excluded	not_question	forward
+2025	Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI	10.1109/camsap66162.2025.11423973	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	MU-SHOT-Fi: Self-Supervised Multiuser Wi-Fi Sensing With Source-Free Unsupervised Domain Adaptation	10.1109/jiot.2026.3686090	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Generative AI for Wireless Communication and Sensing: Toward Unified Foundation Models	10.1109/tcomm.2026.3704192	no	duplicate_hit	dup_of=S1-221	forward
+2026	CIG-MAE: Cross-Modal Information-Guided Masked Autoencoder for Self-Supervised Wi-Fi Sensing	10.1109/jiot.2026.3696504	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Classroom-HAR: A Study on Generalization in Wi-Fi CSI Sensing Using Deep Learning	10.1109/access.2026.3693596	no	duplicate_hit	dup_of=S2-165	forward
+2026	Doppler Radiance Field-Guided Antenna Selection for Improved Generalization in Multi-Antenna Wi-Fi-Based Human Activity Recognition	10.1109/icassp55912.2026.11462336	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Parameter-Efficient Domain Adaptation for CSI Crowd-Counting via Self-Supervised Learning With Adapter Modules	10.1109/jiot.2026.3728259	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition	10.1109/ucom67224.2025.11336877	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models	10.1109/chase69719.2026.00037	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	AmbientFM: A Foundation Model for Ambient Sensing	10.48550/arxiv.2602.11200	yes	stage1_excluded	not_question	forward
+2026	CSI-JEPA: Towards Foundation Representations for Ubiquitous Wi-Fi Sensing with Minimal Supervision	10.48550/arxiv.2605.14171	no	duplicate_hit	dup_of=S2-016	forward
+2026	Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data	10.48550/arxiv.2603.11858	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	JEPA for AI-Native 6G: Predictive Representations and Open Challenges	10.48550/arxiv.2607.09798	yes	stage1_excluded	not_question	forward
+2025	Privacy-Preserving Device Counting Using Wi-Fi Channel State Information and Deep Learning	10.1109/mswim67937.2025.11308743	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Attention-Enhanced CNN Framework for WiFi CSI-based Cross-Domain Gait Recognition	10.1109/iccbdai66607.2025.11388599	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Enabling Efficient RF Sensing With Small Language Models via Functional Data Analysis and Parameter Efficient Tuning	10.1109/jiot.2026.3672036	yes	stage1_excluded	not_question	forward
+2026	Fusion of AI and cloud in human activity recognition: potential and future directions	10.7717/peerj-cs.3746	yes	stage1_excluded	not_question	forward
+2026	SALxO: Semantic Augmentation via Latent-Space Exploration	10.1109/wcncw67598.2026.11555215	yes	stage1_excluded	not_question	forward
+2026	Robust Movement Detection via Wi-Fi Channel State Information: Real-World Long-Term Validation and Cross-Dataset Generalisation	10.1109/percomworkshops68308.2026.11585447	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	MoCoNet: Motion-Aware Convolution for Wi-Fi-Based Multi-User Activity Recognition	10.1109/lcomm.2026.3715770	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Toward Robust and Deployable Representation Learning for AI-Native Wireless Sensing	W7171276276	yes	stage1_excluded	publication_type:dissertation	forward
+2026	WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features	10.48550/arxiv.2608.00642	yes	included	all clauses pass (Wi-Fi CSI HAR (fused amplitude/delay-Doppler))	forward
+2026	Path to Diversity: A Primer on ISAC-izing Commodity Wi-Fi for Practical Deployments	10.1109/comst.2026.3720687	yes	included	all clauses pass (primer on ISAC-ising commodity Wi-Fi)	forward
+2026	DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing	10.48550/arxiv.2608.08381	no	duplicate_hit	dup_of=S2-048	forward
+2026	Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings	10.48550/arxiv.2608.23995	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Physics-Informed Wi-Fi Channel State Information Sensing for Device-Free Human Activity Recognition: A Survey	10.1109/access.2026.3736191	no	duplicate_hit	dup_of=S2-040	forward
+2026	Architecting Intelligent Connectivity: Foundational Perspectives on Artificial Intelligence (AI) and Machine Learning (ML) for Next-Generation Wireless Networks	10.1007/978-3-032-19883-9_2	yes	stage1_excluded	not_question	forward
+2026	Chiral flexible sensing: from material design and characterization to device innovation and diversified applications	10.1016/j.ccr.2026.218697	yes	stage1_excluded	not_question	forward

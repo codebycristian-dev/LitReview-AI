@@ -1,0 +1,36 @@
+{
+ "study_id": "S2-058",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2407.06154",
+ "fetched_at": "2026-11-18T16:24:55Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "2407.06154",
+  "title": "Enhancing Robotic Arm Activity Recognition with Vision Transformers and Wavelet-Transformed Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Zandi, Rojin",
+   "Behzad, Kian",
+   "Motamedi, Elaheh",
+   "Salehinejad, Hojjat",
+   "Siami, Milad"
+  ],
+  "title": "Enhancing Robotic Arm Activity Recognition with Vision Transformers and Wavelet-Transformed Channel State Information",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2407.06154",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2407.06154v1</id>\n    <title>Enhancing Robotic Arm Activity Recognition with Vision Transformers and Wavelet-Transformed Channel State Information</title>\n    <updated>2024-07-08T17:28:16Z</updated>\n    <link href=\"https://arxiv.org/abs/2407.06154v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2407.06154v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Vision-based methods are commonly used in robotic arm activity recognition. These approaches typically rely on line-of-sight (LoS) and raise privacy concerns, particularly in smart home applications. Passive Wi-Fi sensing represents a new paradigm for recognizing human and robotic arm activities, utilizing channel state information (CSI) measurements to identify activities in indoor environments. In this paper, a novel machine learning approach based on discrete wavelet transform and vision transformers for robotic arm activity recognition from CSI measurements in indoor settings is proposed. This method outperforms convolutional neural network (CNN) and long short-term memory (LSTM) models in robotic arm activity recognition, particularly when LoS is obstructed by barriers, without relying on external or internal sensors or visual aids. Experiments are conducted using four different data collection scenarios and four different robotic arm activities. Performance results demonstrate that wavelet transform can significantly enhance the accuracy of visual transformer networks in robotic arms activity recognition.</summary>\n    <category term=\"cs.RO\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-07-08T17:28:16Z</published>\n    <arxiv:comment>Accepted at 2024 IEEE International Symposium on Personal, Indoor and Mobile Radio Communications</arxiv:comment>\n    <arxiv:primary_category term=\"cs.RO\"/>\n    <author>\n      <name>Rojin Zandi</name>\n    </author>\n    <author>\n      <name>Kian Behzad</name>\n    </author>\n    <author>\n      <name>Elaheh Motamedi</name>\n    </author>\n    <author>\n      <name>Hojjat Salehinejad</name>\n    </author>\n    <author>\n      <name>Milad Siami</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2407.06154v1</id>\n    <title>Enhancing Robotic Arm Activity Recognition with Vision Transformers and Wavelet-Transformed Channel State Information</title>\n    <updated>2024-07-08T17:28:16Z</updated>\n    <link href=\"https://arxiv.org/abs/2407.06154v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2407.06154v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Vision-based methods are commonly used in robotic arm activity recognition. These approaches typically rely on line-of-sight (LoS) and raise privacy concerns, particularly in smart home applications. Passive Wi-Fi sensing represents a new paradigm for recognizing human and robotic arm activities, utilizing channel state information (CSI) measurements to identify activities in indoor environments. In this paper, a novel machine learning approach based on discrete wavelet transform and vision transformers for robotic arm activity recognition from CSI measurements in indoor settings is proposed. This method outperforms convolutional neural network (CNN) and long short-term memory (LSTM) models in robotic arm activity recognition, particularly when LoS is obstructed by barriers, without relying on external or internal sensors or visual aids. Experiments are conducted using four different data collection scenarios and four different robotic arm activities. Performance results demonstrate that wavelet transform can significantly enhance the accuracy of visual transformer networks in robotic arms activity recognition.</summary>\n    <category term=\"cs.RO\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-07-08T17:28:16Z</published>\n    <arxiv:comment>Accepted at 2024 IEEE International Symposium on Personal, Indoor and Mobile Radio Communications</arxiv:comment>\n    <arxiv:primary_category term=\"cs.RO\"/>\n    <author>\n      <name>Rojin Zandi</name>\n    </author>\n    <author>\n      <name>Kian Behzad</name>\n    </author>\n    <author>\n      <name>Elaheh Motamedi</name>\n    </author>\n    <author>\n      <name>Hojjat Salehinejad</name>\n    </author>\n    <author>\n      <name>Milad Siami</name>\n    </author>\n  </entry>"
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "study_id": "S2-091",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=CSI+based+physical+layer+authentication+for+Wi-Fi+sensing+systems+using+deep+learning&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:07Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "CSI based physical layer authentication for Wi-Fi sensing systems using deep learning"
+ },
+ "extracted": {
+  "authors": [
+   "Roopak, Monika",
+   "Ran, Yachao",
+   "Chen, Xiaotian",
+   "Tian, Gui Yun",
+   "Parkinson, Simon"
+  ],
+  "title": "Channel state information based physical layer authentication for Wi‐Fi sensing systems using deep learning in Internet of things networks",
+  "year": "2024",
+  "venue": "IET Wireless Sensor Systems",
+  "volume": "14",
+  "issue": "6",
+  "pages": "441-450",
+  "doi": "10.1049/wss2.12093",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.76",
+  "raw": {
+   "DOI": "10.1049/wss2.12093",
+   "title": [
+    "Channel state information based physical layer authentication for Wi‐Fi sensing systems using deep learning in Internet of things networks"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3654-6035",
+     "authenticated-orcid": false,
+     "given": "Monika",
+     "family": "Roopak",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Bedfordshire  Luton UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0007-0805-4803",
+     "authenticated-orcid": false,
+     "given": "Yachao",
+     "family": "Ran",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Newcastle University  Newcastle upon Tyne UK"
+      },
+      {
+       "name": "Sichuan University  Chengdu China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xiaotian",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Sichuan University  Chengdu China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Gui Yun",
+     "family": "Tian",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Newcastle University  Newcastle upon Tyne UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1747-9914",
+     "authenticated-orcid": false,
+     "given": "Simon",
+     "family": "Parkinson",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Huddersfield  Huddersfield UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "IET Wireless Sensor Systems"
+   ],
+   "event": null,
+   "volume": "14",
+   "issue": "6",
+   "page": "441-450",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "CSI based physical layer authentication for Wi-Fi sensing systems using deep learning",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1049/wss2.12093",
+   "title": [
+    "Channel state information based physical layer authentication for Wi‐Fi sensing systems using deep learning in Internet of things networks"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3654-6035",
+     "authenticated-orcid": false,
+     "given": "Monika",
+     "family": "Roopak",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Bedfordshire  Luton UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0007-0805-4803",
+     "authenticated-orcid": false,
+     "given": "Yachao",
+     "family": "Ran",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Newcastle University  Newcastle upon Tyne UK"
+      },
+      {
+       "name": "Sichuan University  Chengdu China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xiaotian",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Sichuan University  Chengdu China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Gui Yun",
+     "family": "Tian",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Newcastle University  Newcastle upon Tyne UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1747-9914",
+     "authenticated-orcid": false,
+     "given": "Simon",
+     "family": "Parkinson",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Huddersfield  Huddersfield UK"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "IET Wireless Sensor Systems"
+   ],
+   "event": null,
+   "volume": "14",
+   "issue": "6",
+   "page": "441-450",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.76,
+  "candidates": [
+   {
+    "DOI": "10.1049/wss2.12093",
+    "title": [
+     "Channel state information based physical layer authentication for Wi‐Fi sensing systems using deep learning in Internet of things networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       10
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.2139/ssrn.4611921",
+    "title": [
+     "Wi-Fi Csi Fingerprinting-Based Indoor Positioning Using Deep Learning and Vector Embedding"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.3390/s21175776",
+    "title": [
+     "Deep-Learning-Based Wi-Fi Indoor Positioning System Using Continuous CSI of Trajectories"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       8,
+       27
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/icmoce64100.2025.11077065",
+    "title": [
+     "Wi-Fi CSI based Human Activity Monitoring using Machine Learning and Deep Learning algorithms"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       23
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/j.eswa.2024.125802",
+    "title": [
+     "Wi-Fi CSI fingerprinting-based indoor positioning using deep learning and vector embedding for temporal stability"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       3
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

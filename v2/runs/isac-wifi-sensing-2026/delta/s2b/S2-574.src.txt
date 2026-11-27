@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Y62Y+vFsJ8a5Xb6Eii4e0UUuVf4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2605.04570&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-18T15:03:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2605.04570" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04570v2</id>
+    <title>PINsight: Systematic Threat Assessment of Cross-Domain Wi-Fi-based PIN Inference</title>
+    <updated>2026-08-27T09:18:06Z</updated>
+    <link href="https://arxiv.org/abs/2605.04570v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04570v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi signals can be repurposed as radar-like sensors, exposing a side channel for inferring sensitive information. A particularly concerning example is PIN inference, where an attacker recovers typed digits by mapping Wi-Fi channel estimations back to individual keystrokes. While effective in a fixed setting, such attacks typically fail once physical conditions change, e.g., a new room, a different person, or a repositioned device. The state-of-the-art attack WiKI-Eve tackles this domain generalization problem with deep learning, reporting high PIN inference accuracy regardless of physical conditions - suggesting a significant real-world threat. However, the actual threat potential remains unclear: isolated success cases cannot substantiate general performance, and no systematic method exists to evaluate attacks under unseen conditions. We close this gap with PINsight, a methodology that separates the effects of changing physical conditions from those of PIN typing itself, enabling a rigorous threat assessment that attributes performance degradation to specific condition changes. PINsight leverages a robotic typing platform that produces highly repeatable keystrokes under systematically varied conditions, such as room and device placement. Using this setup, we record over one million typed digits across over one thousand controlled combinations of physical conditions, yielding the first benchmark for cross-domain generalization in Wi-Fi PIN inference, which we release publicly. On this benchmark, we revisit WiKI-Eve, address several reproducibility gaps in its evaluation, and construct a stronger variant as an attack baseline. We find that attacks generalize reliably across background changes but degrade substantially once devices are repositioned. We conclude that domain generalization is partially feasible, but prior results overstate the real-world threat.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-06T07:16:29Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Johannes Kortz</name>
+    </author>
+    <author>
+      <name>Christof Paar</name>
+    </author>
+    <author>
+      <name>Christian Zenger</name>
+    </author>
+    <author>
+      <name>Paul Staat</name>
+    </author>
+  </entry>
+</feed>

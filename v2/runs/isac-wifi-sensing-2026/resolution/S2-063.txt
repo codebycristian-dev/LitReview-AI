@@ -1,0 +1,9 @@
+resolution attempt record for S2-063 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE Xplore year=2022 identifier=none on record
+record title: Wi-Fi sensing concepts, principles and deployment
+route 1: Crossref bibliographic title search -> failed (best title match 0.58 below 0.90 (Low-Cost Wi-Fi Sensing: Challenges, Advances, and a Framework for Edge Deployment))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: web record without identifier; Crossref bibliographic search found no title match above 0.90
+unresolved_impact: potentially_consequential

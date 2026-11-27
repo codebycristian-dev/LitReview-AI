@@ -1,0 +1,10 @@
+resolution attempt record for S1-036 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2022 identifier=10.21437/interspeech.2022-979
+record title: Small Footprint Neural Networks for Acoustic Direction of Arrival Estimation
+route 1: Crossref works/10.21437/interspeech.2022-979 -> ok
+route 2: OpenAlex works/doi:10.21437/interspeech.2022-979 -> no abstract (none returned)
+resolved metadata: year=2022 venue=Interspeech 2022 doi=10.21437/interspeech.2022-979 type=proceedings-article
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: Interspeech acoustic DoA paper; no abstract retrievable and the venue/title show an acoustic source, not a communication signal
+unresolved_impact: not_shown_consequential

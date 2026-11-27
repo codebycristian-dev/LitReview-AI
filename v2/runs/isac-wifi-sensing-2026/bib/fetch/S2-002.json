@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-002",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/percom56429.2023.10099368?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:08Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1109/percom56429.2023.10099368",
+  "title": "Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations"
+ },
+ "extracted": {
+  "authors": [
+   "Cominelli, Marco",
+   "Gringoli, Francesco",
+   "Restuccia, Francesco"
+  ],
+  "title": "Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations",
+  "year": "2023",
+  "venue": "IEEE International Conference on Pervasive Computing and Communications",
+  "volume": "",
+  "issue": "",
+  "pages": "81-90",
+  "doi": "10.1109/percom56429.2023.10099368",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4366251083",
+   "doi": "https://doi.org/10.1109/percom56429.2023.10099368",
+   "title": "Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations",
+   "display_name": "Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "81",
+    "last_page": "90"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Marco Cominelli"
+     },
+     "raw_author_name": "Marco Cominelli"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Gringoli"
+     },
+     "raw_author_name": "Francesco Gringoli"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Restuccia"
+     },
+     "raw_author_name": "Francesco Restuccia"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Pervasive Computing and Communications",
+     "id": "https://openalex.org/S4306418699"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4366251083",
+    "doi": "https://doi.org/10.1109/percom56429.2023.10099368"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4366251083",
+  "doi": "https://doi.org/10.1109/percom56429.2023.10099368",
+  "title": "Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations",
+  "display_name": "Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "81",
+   "last_page": "90"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Marco Cominelli"
+    },
+    "raw_author_name": "Marco Cominelli"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Gringoli"
+    },
+    "raw_author_name": "Francesco Gringoli"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Restuccia"
+    },
+    "raw_author_name": "Francesco Restuccia"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Pervasive Computing and Communications",
+    "id": "https://openalex.org/S4306418699"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4366251083",
+   "doi": "https://doi.org/10.1109/percom56429.2023.10099368"
+  }
+ }
+}

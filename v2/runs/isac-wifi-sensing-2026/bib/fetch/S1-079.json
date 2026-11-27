@@ -1,0 +1,295 @@
+{
+ "study_id": "S1-079",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=A+Roadmap+for+NF-ISAC+in+6G%3A+Overview+and+Tutorial&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:00Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "A Roadmap for NF-ISAC in 6G: Overview and Tutorial"
+ },
+ "extracted": {
+  "authors": [
+   "Hakimi, Azar",
+   "Galappaththige, Diluka",
+   "Tellambura, Chintha"
+  ],
+  "title": "A Roadmap for NF-ISAC in 6G: A Comprehensive Overview and Tutorial",
+  "year": "2024",
+  "venue": "Entropy",
+  "volume": "26",
+  "issue": "9",
+  "pages": "773",
+  "doi": "10.3390/e26090773",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.85",
+  "raw": {
+   "DOI": "10.3390/e26090773",
+   "title": [
+    "A Roadmap for NF-ISAC in 6G: A Comprehensive Overview and Tutorial"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-2987-3721",
+     "authenticated-orcid": false,
+     "given": "Azar",
+     "family": "Hakimi",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9644-9547",
+     "authenticated-orcid": false,
+     "given": "Diluka",
+     "family": "Galappaththige",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9419-7195",
+     "authenticated-orcid": false,
+     "given": "Chintha",
+     "family": "Tellambura",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Entropy"
+   ],
+   "event": null,
+   "volume": "26",
+   "issue": "9",
+   "page": "773",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "A Roadmap for NF-ISAC in 6G: Overview and Tutorial",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/e26090773",
+   "title": [
+    "A Roadmap for NF-ISAC in 6G: A Comprehensive Overview and Tutorial"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-2987-3721",
+     "authenticated-orcid": false,
+     "given": "Azar",
+     "family": "Hakimi",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9644-9547",
+     "authenticated-orcid": false,
+     "given": "Diluka",
+     "family": "Galappaththige",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9419-7195",
+     "authenticated-orcid": false,
+     "given": "Chintha",
+     "family": "Tellambura",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      9,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Entropy"
+   ],
+   "event": null,
+   "volume": "26",
+   "issue": "9",
+   "page": "773",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.851,
+  "candidates": [
+   {
+    "DOI": "10.20944/preprints202408.0834.v1",
+    "title": [
+     "A Roadmap for NF ISAC in 6G: A Comprehensive Overview and Tutorial"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       12
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.3390/e26090773",
+    "title": [
+     "A Roadmap for NF-ISAC in 6G: A Comprehensive Overview and Tutorial"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       10
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/global6g69473.2026.11566931",
+    "title": [
+     "Near-Field Computational Sensing for 6G ISAC Systems at 140 GHz"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       21
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.3030/101281998",
+    "title": null,
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ]
+    },
+    "type": "grant"
+   },
+   {
+    "DOI": "10.17760/d20859558",
+    "title": [
+     "Indoor target detection in 6G ISAC using MIMO over sub-THz bands"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "dissertation"
+   }
+  ]
+ }
+}

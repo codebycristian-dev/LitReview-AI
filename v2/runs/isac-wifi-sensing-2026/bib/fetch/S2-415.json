@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-415",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1016/j.pmcj.2023.101850?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:28Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1016/j.pmcj.2023.101850",
+  "title": "DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Sheng, Long",
+   "Chen, Yue",
+   "Ning, Shuli",
+   "Wang, Shengpeng",
+   "Lian, Bin",
+   "Wei, Zhongcheng"
+  ],
+  "title": "DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition",
+  "year": "2023",
+  "venue": "Pervasive and Mobile Computing",
+  "volume": "96",
+  "issue": "",
+  "pages": "101850-101850",
+  "doi": "10.1016/j.pmcj.2023.101850",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4387952894",
+   "doi": "https://doi.org/10.1016/j.pmcj.2023.101850",
+   "title": "DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition",
+   "display_name": "DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition",
+   "publication_year": 2023,
+   "type": "article",
+   "biblio": {
+    "volume": "96",
+    "issue": null,
+    "first_page": "101850",
+    "last_page": "101850"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Long Sheng"
+     },
+     "raw_author_name": "Long Sheng"
+    },
+    {
+     "author": {
+      "display_name": "Yue Chen"
+     },
+     "raw_author_name": "Yue Chen"
+    },
+    {
+     "author": {
+      "display_name": "Shuli Ning"
+     },
+     "raw_author_name": "Shuli Ning"
+    },
+    {
+     "author": {
+      "display_name": "Shengpeng Wang"
+     },
+     "raw_author_name": "Shengpeng Wang"
+    },
+    {
+     "author": {
+      "display_name": "Bin Lian"
+     },
+     "raw_author_name": "Bin Lian"
+    },
+    {
+     "author": {
+      "display_name": "Zhongcheng Wei"
+     },
+     "raw_author_name": "Zhongcheng Wei"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Pervasive and Mobile Computing",
+     "id": "https://openalex.org/S140982614"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4387952894",
+    "doi": "https://doi.org/10.1016/j.pmcj.2023.101850"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4387952894",
+  "doi": "https://doi.org/10.1016/j.pmcj.2023.101850",
+  "title": "DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition",
+  "display_name": "DA-HAR: Dual adversarial network for environment-independent WiFi human activity recognition",
+  "publication_year": 2023,
+  "type": "article",
+  "biblio": {
+   "volume": "96",
+   "issue": null,
+   "first_page": "101850",
+   "last_page": "101850"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Long Sheng"
+    },
+    "raw_author_name": "Long Sheng"
+   },
+   {
+    "author": {
+     "display_name": "Yue Chen"
+    },
+    "raw_author_name": "Yue Chen"
+   },
+   {
+    "author": {
+     "display_name": "Shuli Ning"
+    },
+    "raw_author_name": "Shuli Ning"
+   },
+   {
+    "author": {
+     "display_name": "Shengpeng Wang"
+    },
+    "raw_author_name": "Shengpeng Wang"
+   },
+   {
+    "author": {
+     "display_name": "Bin Lian"
+    },
+    "raw_author_name": "Bin Lian"
+   },
+   {
+    "author": {
+     "display_name": "Zhongcheng Wei"
+    },
+    "raw_author_name": "Zhongcheng Wei"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Pervasive and Mobile Computing",
+    "id": "https://openalex.org/S140982614"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4387952894",
+   "doi": "https://doi.org/10.1016/j.pmcj.2023.101850"
+  }
+ }
+}

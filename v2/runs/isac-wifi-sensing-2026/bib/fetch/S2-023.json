@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-023",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tencon61640.2024.10903007?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:13Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/tencon61640.2024.10903007",
+  "title": "Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments"
+ },
+ "extracted": {
+  "authors": [
+   "Sothyrajah, Prarththanan",
+   "Ravichandran, Ragavan",
+   "Gunasekaran, Dilagshan",
+   "Neminathan, Nerththiga",
+   "Días, Dileeka",
+   "Gayan, Samiru"
+  ],
+  "title": "Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments",
+  "year": "2024",
+  "venue": "IEEE Region 10 Conference (TENCON)",
+  "volume": "",
+  "issue": "",
+  "pages": "1006-1009",
+  "doi": "10.1109/tencon61640.2024.10903007",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4408258480",
+   "doi": "https://doi.org/10.1109/tencon61640.2024.10903007",
+   "title": "Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments",
+   "display_name": "Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1006",
+    "last_page": "1009"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Prarththanan Sothyrajah"
+     },
+     "raw_author_name": "Prarththanan Sothyrajah"
+    },
+    {
+     "author": {
+      "display_name": "Ragavan Ravichandran"
+     },
+     "raw_author_name": "Ragavan Ravichandran"
+    },
+    {
+     "author": {
+      "display_name": "Dilagshan Gunasekaran"
+     },
+     "raw_author_name": "Dilagshan Gunasekaran"
+    },
+    {
+     "author": {
+      "display_name": "Nerththiga Neminathan"
+     },
+     "raw_author_name": "Nerththiga Neminathan"
+    },
+    {
+     "author": {
+      "display_name": "Dileeka Días"
+     },
+     "raw_author_name": "Dileeka Dias"
+    },
+    {
+     "author": {
+      "display_name": "Samiru Gayan"
+     },
+     "raw_author_name": "Samiru Gayan"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Region 10 Conference (TENCON)",
+     "id": "https://openalex.org/S4363607986"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4408258480",
+    "doi": "https://doi.org/10.1109/tencon61640.2024.10903007"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4408258480",
+  "doi": "https://doi.org/10.1109/tencon61640.2024.10903007",
+  "title": "Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments",
+  "display_name": "Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1006",
+   "last_page": "1009"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Prarththanan Sothyrajah"
+    },
+    "raw_author_name": "Prarththanan Sothyrajah"
+   },
+   {
+    "author": {
+     "display_name": "Ragavan Ravichandran"
+    },
+    "raw_author_name": "Ragavan Ravichandran"
+   },
+   {
+    "author": {
+     "display_name": "Dilagshan Gunasekaran"
+    },
+    "raw_author_name": "Dilagshan Gunasekaran"
+   },
+   {
+    "author": {
+     "display_name": "Nerththiga Neminathan"
+    },
+    "raw_author_name": "Nerththiga Neminathan"
+   },
+   {
+    "author": {
+     "display_name": "Dileeka Días"
+    },
+    "raw_author_name": "Dileeka Dias"
+   },
+   {
+    "author": {
+     "display_name": "Samiru Gayan"
+    },
+    "raw_author_name": "Samiru Gayan"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Region 10 Conference (TENCON)",
+    "id": "https://openalex.org/S4363607986"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408258480",
+   "doi": "https://doi.org/10.1109/tencon61640.2024.10903007"
+  }
+ }
+}

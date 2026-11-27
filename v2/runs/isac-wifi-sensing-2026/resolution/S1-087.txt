@@ -1,0 +1,11 @@
+resolution attempt record for S1-087 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Springer Nature year=2023 identifier=none on record
+record title: Robust DOA estimation and tracking for ISAC massive MIMO-OFDM
+route 1: Crossref bibliographic title search -> failed (best title match 0.73 below 0.90 (Robust DOA estimation and tracking for integrated sensing and communication massive MIMO O))
+route 2: OpenAlex works/doi:10.1007/s11432-022-3661-0 -> no abstract (none returned)
+title-search identification accepted: 10.1007/s11432-022-3661-0
+resolved metadata: year=2023 venue=Science China Information Sciences doi=10.1007/s11432-022-3661-0 type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: ISAC massive MIMO-OFDM DoA tracking paper identified at title level; neither Crossref nor OpenAlex carries an abstract
+unresolved_impact: potentially_consequential

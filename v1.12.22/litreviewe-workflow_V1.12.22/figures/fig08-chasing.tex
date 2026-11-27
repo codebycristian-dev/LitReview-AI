@@ -1,0 +1,53 @@
+\begin{tikzpicture}[>=Latex,font=\scriptsize]
+\node[caja,text width=10.8cm] (st) at (7.3,0)
+  {\textbf{punto de decisión}: tras la recuperación inicial por palabras clave y el cribado de elegibilidad,
+   y \textbf{antes} de perseguir. Se evalúa \textbf{una sola vez} por subtópico (\lin{213}, \lin{222}).};
+
+\node[caja,text width=4.4cm] (off) at (2.45,-1.75) {\id{off}: se registra \id{not required (off)};\\ sin ejecución};
+\node[caja,text width=4.2cm] (cond) at (7.30,-1.75) {\id{conditional}: evaluar los cuatro\\ disparadores};
+\node[caja,text width=4.0cm] (on) at (12.30,-1.75) {\id{on}: una ronda exigida\\ si hay semilla elegible};
+
+\draw[fle] (st.south) -- ++(0,-0.35) -| (off.north);
+\draw[fle] (st.south) -- (cond.north);
+\draw[fle] (st.south) -- ++(0,-0.35) -| (on.north);
+
+\node[avis,text width=6.2cm] (trig) at (7.30,-3.45)
+  {(1) rendimiento bajo · (2) familia de métodos aprobada sin cobertura ·
+   (3) fragmentación terminológica · (4) linaje histórico exigido por el protocolo.
+   Nada post hoc (\lin{215}--\lin{220}).};
+\node[nota,text width=2.9cm] (undet) at (12.90,-3.45)
+  {un \id{undetermined} por sí solo no activa; si falta el estado inicial: obligación de esfuerzo (\lin{222})};
+\draw[fle] (cond.south) -- (trig.north);
+
+\node[caja,text width=4.6cm] (notrig) at (3.00,-5.55)
+  {ninguno verdadero (solo falsos\\ o \id{undetermined}): \id{not triggered};\\ sin ejecución};
+\node[caja,text width=4.6cm] (seed) at (9.90,-5.55)
+  {al menos uno verdadero\\ (o modo \id{on}): comprobar\\ semilla incluida elegible};
+
+\draw[fle] (trig.south) -- ++(0,-0.55) -| node[pos=0.22,left,font=\tiny,fill=white,inner sep=1pt]{ninguno} (notrig.north);
+\draw[fle] (trig.south) -- ++(0,-0.35) -| node[pos=0.22,right,font=\tiny,fill=white,inner sep=1pt]{verdadero} (seed.north);
+\draw[fle] (on.east) -- (15.05,-1.75) -- (15.05,-5.55) -- (seed.east);
+
+\node[caja,text width=4.4cm] (none) at (4.20,-7.95)
+  {sin semilla incluida:\\ \id{triggered without seed} o\\ \id{not feasible (no included seed)};\\ límite registrado, sin ejecución};
+\node[caja,text width=5.4cm] (round) at (11.00,-8.40)
+  {con semilla: una ronda atrás $+$ adelante\\ dentro de la ventana (\lin{227})\\
+   semillas: revisiones panorámicas (surveys) y revisiones incluidas $+$ hasta 3 estudios incluidos en orden de
+   inclusión (\lin{226})\\
+   \id{per_query_stop} por semilla};
+
+\draw[fle] (seed.south) -- ++(0,-0.45) -| node[pos=0.22,left,font=\tiny,fill=white,inner sep=1pt]{no} (none.north);
+\draw[fle] (seed.south) -- ++(0,-0.25) -| node[pos=0.22,right,font=\tiny,fill=white,inner sep=1pt]{sí} (round.north);
+
+\node[ok,text width=5.0cm] (succ) at (6.00,-11.05) {ejecutada y registrada:\\ \id{triggered and executed} en \id{conditional}};
+\node[mal,text width=4.4cm] (bnd) at (12.40,-11.05) {lista inaccesible tras un reintento aprobado:\\ ítem acotado};
+
+\draw[fle] (round.south west) -- ++(0,-0.55) -| node[pos=0.25,left,font=\tiny,fill=white,inner sep=1pt]{ejecutada} (succ.north);
+\draw[fle] (round.south east) -- ++(0,-0.35) -| node[pos=0.25,right,font=\tiny,fill=white,inner sep=1pt]{lista ilegible} (bnd.north);
+
+\node[nota,text width=12.8cm] at (7.60,-12.35)
+  {\id{off}, \id{not triggered} y la ausencia de semilla no degradan la completitud por sí mismos (\lin{230}).
+   Una semilla requerida, accesible y no ejecutada es obligación de esfuerzo (\lin{229}). La persecución no cambia
+   el alcance (I1), no mide calidad ni completitud, y los incluidos por esta vía reciben el mismo registro DELTA y la
+   misma apreciación (\lin{232}).};
+\end{tikzpicture}

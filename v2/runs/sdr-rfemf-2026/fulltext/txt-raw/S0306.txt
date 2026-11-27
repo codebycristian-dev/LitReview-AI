@@ -1,0 +1,615 @@
+B-ExposNet: Bayesian Deep Learning for EMF
+Exposure Mapping with Uncertainty Quantification
+Yukun Liu∗, Shanshan Wang∗, Paul Lagouanelle∗, Yarui Zhang†, Joe Wiart∗
+∗Chair C2M, LTCI, Télécom Paris, Polytechnic Institute of Paris, Palaiseau, France
+†SATIE, ENS Paris-Saclay, CNRS, Université Paris-Saclay, Gif-sur-Yvette, France
+Corresponding Author: yukun.liu@telecom-paris.fr
+Abstract—Electromagnetic field exposure in urban environ-
+ments is highly variable, and conventional exposure maps provide
+a deterministic estimate, without considering its uncertainty. To
+address the gap, this paper proposes B-ExposNet, a Bayesian
+neural network for spatial exposure estimation with uncertainty
+quantification. B-ExposNet extends ExposNet by treating the
+weights of regression head as random variables, inferred by
+variational inference, so that the model provides probabilistic
+estimates from posterior predictive distribution. The method is
+evaluated on drive-test measurement campaigns conducted in
+three French cities, and compared with conventional method such
+as universal Kriging, in both predictive accuracy and the quality
+of the estimated uncertainty. On the test region, B-ExposNet
+achieves a mean absolute percentage error of 28.19% and a
+continuous ranked probability score of 0.198 V/m, improving
+on canonical methods in both accuracy and uncertainty quan-
+tification.
+Index Terms—EMF exposure, Bayesian neural networks, un-
+certainty quantification, exposure mapping.
+I. INTRODUCTION
+The densification of mobile networks and the continued
+expansion of network infrastructure have raised public concern
+about electromagnetic field (EMF) exposure. The International
+Commission on Non-Ionizing Radiation Protection published
+guidelines for compliance assessment [1] in response to pub-
+lic concerns. Although current research has not established
+adverse health effects from EMF exposure below guideline
+limits, EMF exposure remains an environmental factor that
+requires continuous monitoring. However, measurement cam-
+paigns are costly and provide only limited spatial coverage,
+making measurement-only monitoring impractical for an en-
+tire urban area [2]. Reliable models are therefore needed to
+estimate exposure where direct measurements are unavailable.
+This need has motivated the development of data-driven
+methods for EMF exposure estimation. Deep learning, in
+particular, has been increasingly adopted, offering a data-
+driven approach to learning the non-linear relationships be-
+tween environmental inputs and exposure levels. In [3], an
+artificial neural network performs spatial extrapolation with
+features manually extracted from public datasets, while [4]
+proposes a convolutional architecture that takes city images
+as environmental input and thereby avoids explicit feature
+engineering. Recurrent models have also been applied to
+temporal exposure forecasting [5]. These studies establish the
+applicability of deep learning to EMF exposure prediction.
+One aspect that remains insufficiently addressed is the
+variability of exposure, resulting from user activity and from
+the complexity of the surrounding urban environment. A single
+deterministic prediction provides only a partial description of
+EMF exposure, making uncertainty quantification as important
+as estimating the exposure level itself.
+As deep learning has become prevalent, uncertainty quan-
+tification (UQ) techniques adapted to neural architectures
+have emerged alongside it. Monte Carlo dropout randomly
+deactivates neurons at each forward pass, generating multiple
+stochastic outputs whose dispersion is used to estimate pre-
+dictive uncertainty [6]. Deep ensembles train several networks
+from independent initializations and quantify uncertainty from
+the variability among their predictions [7]. Bayesian neural
+networks (BNN) treat the weights as random variables whose
+posterior distribution is inferred from the observed data [8].
+Nevertheless, these UQ techniques remains insufficiently
+explored for spatial EMF exposure estimation. This paper
+therefore proposes an uncertainty-aware framework for spatial
+EMF exposure estimation, named B-ExposNet. Building on
+the BNN approach, B-ExposNet keeps the convolutional back-
+bone of ExposNet [4] deterministic and replaces its regression
+head by Bayesian layers. This hybrid architecture preserves
+the predictive capability of the original model and addi-
+tionally provides location-dependent uncertainty estimates. B-
+ExposNet is trained and evaluated on drive-test measurements
+collected in Lyon, Massy and Paris, and compared with
+universal kriging [9] in terms of point-prediction accuracy,
+interval sharpness, empirical coverage and probabilistic pre-
+dictive performance.
+The remainder of this paper is organized as follows.
+Section II formulates the spatial EMF exposure estimation
+problem, presents the B-ExposNet architecture and defines
+the evaluation metrics. Section III describes the measurement
+campaigns and the data preparation. Section IV reports the
+experimental results and compares B-ExposNet with a con-
+ventional benchmark method. Section V summerizes the main
+findings and concludes the paper.
+II. METHODOLOGY
+A. Problem Formulation
+Let Ω ⊂ R2
+denote the spatial domain, ℓ ∈ Ω denote an
+arbitrary location, y(ℓ) ∈ R+ denote the exposure level at
+ℓ, in V/m, and let X(ℓ) collect the auxiliary environmental
+arXiv:2610.41913v1 [eess.SP] 30 Oct 2026and network information associated with that location. The
+objective is to learn a predictive framework M that maps the
+auxiliary information at any location to an exposure estimate
+ŷ(ℓ) together with an associated uncertainty estimate û(ℓ) ∈
+R+:
+ŷ(ℓ), û(ℓ)
+
+= M X(ℓ)
+
+(1)
+This formulation defines the general spatial exposure-
+estimation with uncertainty quantification problem. Under a
+data-driven approach, M is learned from a training set of N
+locations, D = {(X(ℓi), yi)}N
+i=1, with the measured levels
+yi = y(ℓi) as targets.
+B. Environmental Feature Engineering
+The design of the context tensor X(ℓ) follows [4]. Each
+location ℓ is described by a multi-channel image patch:
+X(ℓ) ∈ RC×H×W
+(2)
+obtained by rasterizing a square context window centered on
+ℓ: the center pixel corresponds to the prediction location, while
+the surrounding pixels encode the local environmental and
+physical context. Here C is the number of input channels and
+H ×W the pixel resolution where each channel is rasterised,
+and the resolution determines how finely the local context is
+resolved. In practice, C = 11 and H = W = 128. The eleven
+channels [4] comprise
+• two trajectory-related maps — the drive-test trajectory
+and the trajectory–antenna relation map;
+• two environmental maps — land cover and building
+height;
+• seven frequency-specific antenna-influence maps, for the
+700, 800, 900, 1800, 2100, 2600 and 3500 MHz bands,
+derived from the locations, azimuths and types of the
+declared base-station antennas.
+The geographic and network layers are built from the French
+National Institute of Geographic and Forest Information (IGN)
+[10] and the ANFR Cartoradio database [11].
+C. Bayesian Formulation
+The surrogate model M of (1) is realized as a Bayesian
+neural network. Let fw denote the network mapping a context
+tensor to a scalar E-field level, where w collects the weights
+treated as random variables; the remaining weights are de-
+terministic and are suppressed from the notation. In contrast
+to a deterministic regressor, the BNN defines a probability
+distribution over the exposure, normally through a likelihood
+that places a Gaussian of variance σ2
+n around its output:
+p y | X(ℓ),w
+
+= N y; fw(X(ℓ)), σ2
+n
+
+(3)
+so that p(D | w) =
+Q
+i p(yi | X(ℓi),w) measures how well
+the weights w explain the observed exposure levels.
+Rather than fitting a single value of w, the Bayesian
+formulation assigns a prior π(w) to the weights and updates
+it with the evidence provided by the data through Bayes’ rule:
+p w | D
+
+=
+p D | w
+
+π(w)
+p(D)
+(4)
+The prediction at a new location ℓ is then not a single
+output but the posterior predictive distribution obtained by
+marginalizing the weights:
+p y | X(ℓ),D
+
+=
+Z
+p y | X(ℓ),w
+
+p w | D
+
+dw (5)
+The estimation problem (1) is thereby transformed into
+the characterization of this distribution, whose expectation
+provides the exposure estimate and whose standard deviation
+provides the associated uncertainty:
+ŷ(ℓ) = E
+
+y | X(ℓ),D
+
+û(ℓ) =
+q
+Var
+
+y | X(ℓ),D
+ (6)
+D. B-ExposNet
+The rest of this section describes the architecture of B-
+ExposNet, the variational approximation, and the Monte Carlo
+evaluation.
+1) Architecture: The predictive model follows the Expos-
+Net architecture [4], and is illustrated in Fig. 1. Each of the
+C = 11 input channels is first processed by a 2D convolution
+layer with parallel 5 × 5 and 7 × 7 kernels, so that fine local
+variations and broader spatial patterns are captured separately
+for each heterogeneous input map. The channel-wise repre-
+sentations are then concatenated and encoded by a sequence
+of convolution–BatchNormalization–ReLU blocks interleaved
+with max pooling, which expand the channel dimension while
+reducing the spatial resolution, so that deeper layers integrate
+context from a progressively larger neighborhood of ℓ. Adap-
+tive average pooling finally produces a feature vector that a
+fully connected head 128 → 64 → 32 → 1 maps to the E-field
+level at the central location. In B-ExposNet this head becomes
+the Bayesian head shown on the right of Fig. 1, whose neurons
+are probabilistic.
+Concretely, w collects the weights of the 128 → 64 → 32
+part of the bayesian head; all remaining weights of the network
+are deterministic. Variational inference over the convolutional
+kernels would be computationally demanding and unstable to
+train, whereas this partially stochastic design keeps the training
+cost close to that of the deterministic model: the convolutional
+trunk acts as a learned embedding of the environmental
+context, on top of which a Bayesian regressor operates.
+2) Variational inference: The posterior (4) is approximated
+by a mean-field Gaussian qθ(w) =
+Q
+k N(wk;µk,σ2
+k), with
+variational parameters θ = {(µk,σk)}k. The variational pa-
+rameters are obtained by minimizing the negative evidence
+lower bound (ELBO):
+L(θ) = KL
+
+qθ(w)∥π(w)
+
+− Eqθ(w)
+
+logp D | w
+
+(7)
+where KL denotes the Kullback–Leibler divergence [12]. The
+two terms balance proximity to the prior against fidelity to the
+data. The objective and its gradients are estimated using Monte
+Carlo weight samples and the reparameterization procedure
+employed in Bayes-by-Backprop [13].Kernel
+5 × 5
+Kernel
+7 × 7
+Channel-wise branch
++
+64
+H/2
+128
+H/4
+256
+H/8
+256
+H/16
+Adaptive
+AvgPool
+128 64 32 1
+Bayesian regression head
+w ∼ qθ(w)
+ŷ(ℓ)
+û(ℓ)
+Deterministic convolutional trunk
+X(ℓ) ∈ RC×H×W
+: Channel-wise 2D convolution layer :
+
+Conv2D → BatchNorm → ReLU
+
+× 2 : Bayesian neuron
+Fig. 1. B-ExposNet architecture. The convolutional trunk on the left is deterministic; Bayesian regression head on the right contains weights w as random
+variables, with posterior approximated by qθ(w).
+3) Predictive distribution: After the variational posterior
+qθ(w) has been learned, it is used to construct the posterior
+predictive distribution at an unobserved location. Specifically,
+to estimate the exposure at a new location ℓ, T weight samples
+w(t)
+∼ qθ(w) are propagated through the network, yielding
+ŷ(t)
+(ℓ) = fw(t) X(ℓ)
+
+, whose mean and standard deviation
+are:
+ŷ(ℓ) =
+1
+T
+T X
+t=1
+ŷ(t)
+(ℓ)
+û(ℓ) =
+v
+u
+u
+t 1
+T − 1
+T X
+t=1
+
+ŷ(t)(ℓ) − ŷ(ℓ)
+2
+(8)
+This is the Monte Carlo approximation of (5), with qθ in
+place of the exact posterior. Consequently, the estimates in
+(8) approximate the predictive moments in (6) and provide a
+practical probabilistic realization of the surrogate M.
+E. Evaluation Metrics
+To evaluate the model performance, point-prediction accu-
+racy, interval quality, and probabilistic accuracy are assessed
+jointly over the Nt test locations using the metrics defined
+below.
+a) Point-prediction accuracy: The root mean squared
+error (RMSE) and the mean absolute percentage error (MAPE)
+are:
+RMSE =
+v
+u
+u
+t 1
+Nt
+Nt X
+i=1
+yi − ŷi
+2
+MAPE =
+100
+Nt
+Nt X
+i=1
+yi − ŷi
+yi
+(9)
+b) Interval quality: Under the Gaussian assumption, the
+predictive distribution is summarized by an interval Ii(τ) at
+nominal coverage level τ:
+Ii(τ) =
+
+ŷi − z(1+τ)/2 ûi, ŷi + z(1+τ)/2 ûi
+
+(10)
+where z(1+τ)/2 is the standard-normal quantile at level (1 +
+τ)/2, equal to 1.96 for τ = 0.95. Validity and sharpness
+are measured by the empirical coverage c Cr(τ) and the mean
+prediction interval width (MPIW) at nominal level τ:
+c Cr(τ) =
+1
+Nt
+Nt X
+i=1
+I yi ∈ Ii(τ)
+
+(11)
+MPIW(τ) =
+1
+Nt
+Nt X
+i=1
+2z(1+τ)/2 ûi (12)
+The empirical coverage measures the proportion of observa-
+tions that fall inside the predicted intervals and should be close
+to the nominal level τ for well-calibrated model, whereas the
+MPIW measures the sharpness of those intervals. The two are
+complementary: a predictive distribution is preferred when it
+attains the smallest MPIW at a coverage close to the nominal
+level.
+c) Probabilistic accuracy: The continuous ranked prob-
+ability score (CRPS) [14] evaluates the whole predictive
+distribution against the observation:
+CRPS(Fi,yi) =
+Z +∞
+−∞
+
+Fi(t) − I(t ≥ yi)
+2
+dt (13)
+where Fi is the predictive cumulative distribution function; for
+a Gaussian predictive distribution a closed form is available:
+CRPS(Fi,yi) = ûi
+h
+ξi 2Φ(ξi) − 1
+
++ 2φ(ξi) − 1 √
+π
+i
+(14)
+with ξi = (yi − ŷi)/ûi, where Φ and φ are the standard-
+normal cumulative distribution and density. Lower values
+indicate predictive distributions that are both well centred and
+appropriately dispersed.
+III. EXPERIMENTAL SETUP
+A. Measurement Campaigns
+The data used in this work were collected during drive-test
+campaigns conducted in three French cities: Lyon, Massy and
+Paris. The vehicle moves at an average speed of approximately
+30 km/h. The hardware setup comprised a Tektronix RSA306B
+real-time spectrum analyzer interfaced with a tri-axial antenna
+probe, an RF switch, and an on-board computer for data
+logging. The probe was positioned on top of the vehicle
+for isotropic E-field measurement over a frequency range of         
+     
+     
+            
+ / \ R Q
+         
+     
+     
+              
+ 3 D U L V
+         
+     
+     
+            
+ 0 D V V \
+ / R Q J L W X G H    ( 
+ / D W L W X G H      1 
+ 7 U D L Q  9 D O L G D W L R Q  7 H V W
+Fig. 2. Training / validation / test partition of the sample locations, with the
+per-city counts given below each sub-figure.
+9 kHz to 6.2 GHz. To capture the full three-dimensional vector,
+the switch sequentially toggled between the three orthogonal
+axes of the antenna, routing the measurement from each axis
+to the real-time spectrum analyzer for processing. A more
+comprehensive description of the calibration and measurement
+protocols can be found in [4].
+The routes were planned to encompass a diverse range of
+urban and suburban environments across the three cities. The
+total trajectory lengths span approximately on 64 km in Lyon,
+26 km in Massy and 22 km in Paris, and traverse residential,
+commercial and industrial districts as well as public facilities
+and open spaces. The three campaigns contain 19062 E-field
+measurement samples in Lyon, 6373 in Massy and 7516 in
+Paris.
+B. Data Preparation and Splits
+The preprocessing follows [4]. Drive-test measurements are
+dense along the routes and adjacent samples are strongly
+correlated, so individual samples are not used directly as
+targets. Instead, spatial-support centers are placed every 50 m
+along each route, giving 1271 centers in Lyon, 532 in Massy
+and 418 in Paris, and the target at each center is the root-mean-
+square of all drive-test measurements falling inside a square
+window of side 400 m centered on it.
+The centers are assigned to the training, validation and
+test sets in their original order along the routes, without
+random point-level shuffling, so that held-out segments remain
+geographically contiguous and neighboring centers are not
+split across subsets. As shown in Fig. 2, the partition is
+deliberately asymmetric across cities: all 1271 Lyon centers
+are used for training, Massy contributes 479 training and 53
+validation centers, and Paris is divided into 82 training, 168
+validation and 168 test centers. The resulting dataset therefore
+contains 1832 training, 221 validation and 168 test instances,
+and the evaluation is carried out on a contiguous portion of
+the Paris campaign.
+IV. RESULTS AND DISCUSSION
+B-ExposNet was implemented in PyTorch and trained on
+an NVIDIA A100 GPU for 50 epochs using Adam optimizer
+with a learning rate of 10−4
+, a weight decay of 10−3
+and
+a batch size of 64, the ELBO being estimated from three
+TABLE I
+MODEL PERFORMANCE.
+Metric B-ExposNet Kriging
+RMSE (V/m) 0.357 0.670
+MAPE (%) 28.19 80.01
+Coverage (%) 79.17 92.26
+MPIW (V/m) 0.854 2.194
+CRPS (V/m) 0.1979 0.3902
+               
+ 7 H V W  V D P S O H  L Q G H [
+ 
+ 
+ 
+ ( [ S R V X U H     9   P  
+     3 ,  0 H D Q  0 H D V X U H G
+Fig. 3. Predictive mean and nominal 95% interval against the measured
+exposure on the test route.
+stochastic weight samples per batch. The checkpoint achieving
+the best validation score was retained for the evaluation.
+The prior over the stochastic weights is zero-mean Gaussian,
+π(w) = N(0,σ2
+pI), with σp = 0.1. At inference, T = 100
+stochastic forward passes per location give the predictive mean
+and standard deviation of (8). All intervals are reported at the
+nominal level τ = 0.95, for which z1−α/2 = 1.96 and (10)
+becomes ŷ(ℓ) ± 1.96û(ℓ).
+Table I reports B-ExposNet on the Paris test region, against
+universal Kriging with an exponential covariance. B-ExposNet
+reaches an RMSE of 0.357 V/m and a MAPE of 28.19%,
+against 0.670 V/m and 80.01% for universal Kriging. Kriging
+relies on measurements and their spatial correlation alone
+for prediction, whereas B-ExposNet exploits the environmen-
+tal and network maps. The gap between the two therefore
+indicates that spatial correlation alone is not sufficient to
+reconstruct the exposure field at this resolution, and that the
+urban structure and the network configuration are necessary
+inputs.
+Kriging requires sparse measurements as inputs, which are
+expensive to acquire. While BNN uses pure environmental
+inputs.
+In terms of uncertainty quantification, Kriging reaches an
+empirical coverage of 92.26%, above the 79.17% of B-
+ExposNet, but does so with intervals 2.6 times wider, its
+MPIW reaching 2.194 V/m against 0.854 V/m. Coverage and
+MPIW are complementary as either can be improved at the
+expense of the other by widening or narrowing the intervals.
+The CRPS scores the full predictive distribution against the
+observation and therefore penalizes miscalibration and lack
+of sharpness jointly, and B-ExposNet attains a CRPS of
+0.1979 V/m against 0.3902 V/m for Kriging, which indicates 0 H D V X U H P H Q W  3 U H G L F W L R Q
+ $ E V R O X W H  H U U R U  3 U H G L F W L Y H  V W G 
+ 
+ 
+ 
+ ( [ S R V X U H     9  P 
+ 
+ 
+ 
+ ( U U R U       V  W G       9  P 
+Fig. 4. B-ExposNet outputs over the test region. Top: measured exposure (left)
+and predicted exposure (right). Bottom: absolute error (left) and predictive
+standard deviation σ̂ (right).
+that it provides the better-resolved predictive distribution of
+the two.
+The predictive envelope in Fig. 3 tracks the principal spatial
+pattern of the measurements and the width of the envelope re-
+mains stable over most of the route. It widens markedly around
+samples 80 and 160, where the model is least confident, and
+these are also the locations at which the measured exposure is
+highest. The posterior spread therefore increases in the high-
+exposure regions, which are the ones least represented in the
+training set.
+Fig. 4 provides a complementary spatial view of the model
+performance. It maps the measured exposure, predicted ex-
+posure, absolute error, and predictive standard deviation along
+the test route. The predicted exposure reproduces the principal
+spatial variations observed in the measurements: moderate ex-
+posure levels are generally well recovered, whereas the highest
+values tend to be underestimated. Consequently, the largest
+errors are concentrated at a limited number of high-exposure
+locations rather than being uniformly distributed along the
+route, indicating that the overall RMSE is strongly influenced
+by these samples. The predictive standard deviation exhibits
+a similar spatial pattern, remaining low over well-predicted
+segments and increasing in regions associated with larger
+errors. This spatial correspondence suggests that B-ExposNet
+can identify locations at which its predictions are less reliable,
+providing useful information for prioritizing complementary
+measurements.
+V. CONCLUSION
+This paper introduced B-ExposNet, a Bayesian extension
+of ExposNet for uncertainty-aware spatial EMF exposure
+estimation. The convolutional feature extractor remains de-
+terministic, as in the original ExposNet architecture, while a
+mean-field Gaussian posterior is learned over the weights of
+the regression head using Bayes-by-Backprop. EMF exposure
+is subsequently estimated from the posterior predictive distri-
+bution, which provides both a point prediction and a location-
+dependent measure of uncertainty.
+The proposed framework was validated using real-world
+drive-test measurements. On the test set, B-ExposNet achieved
+an RMSE of 0.357 V/m, a MAPE of 28.19%, and a CRPS of
+0.1979 V/m, outperforming universal Kriging in both point-
+prediction accuracy and probabilistic scoring. The predictive
+uncertainty was spatially associated with regions of larger
+error, providing useful information for prioritizing additional
+measurements. However, the empirical coverage of 79.17% for
+the nominal 95% interval reveals substantial under-coverage.
+Future work will investigate validation-based interval recali-
+bration and input-dependent aleatoric uncertainty.
+REFERENCES
+[1] International Commission on Non-Ionizing Radiation Protection,
+“Guidelines for limiting exposure to electromagnetic fields (100 kHz
+to 300 GHz),” Health Physics, vol. 118, no. 5, pp. 483–524, 2020.
+[2] S. Wang, Y. Zhang, Y. Liu, J. Liu, E. Conil, O. Jawad, T. Samaras,
+L. Ourak, and J. Wiart, “Comprehensive measurement-based assessment
+of downlink rf-emf exposure in urban environments: Multi-method
+analysis and intercomparison,” Bioelectromagnetics, vol. 46, no. 8, p.
+e70033, 2025.
+[3] W. B. Chikha, S. Wang, and J. Wiart, “An extrapolation approach for
+RF-EMF exposure prediction in an urban area using artificial neural
+network,” IEEE Access, vol. 11, pp. 52686–52694, 2023.
+[4] Y. Zhang, S. Wang, and J. Wiart, “ExposNet: A deep learning framework
+for EMF exposure prediction in complex urban environments,” IEEE
+Transactions on Machine Learning in Communications and Networking,
+vol. 4, pp. 1229–1243, 2026.
+[5] Z. Pala, “Examining EMF time series using prediction algorithms with
+R,” IEEE Canadian Journal of Electrical and Computer Engineering,
+vol. 44, no. 2, pp. 223–227, 2021.
+[6] N. Srivastava, G. Hinton, A. Krizhevsky, I. Sutskever, and R. Salakhut-
+dinov, “Dropout: a simple way to prevent neural networks from overfit-
+ting,” J. Mach. Learn. Res., vol. 15, no. 1, p. 1929–1958, Jan. 2014.
+[7] B. Lakshminarayanan, A. Pritzel, and C. Blundell, “Simple and scalable
+predictive uncertainty estimation using deep ensembles,” in Advances
+in Neural Information Processing Systems, I. Guyon, U. V. Luxburg,
+S. Bengio, H. Wallach, R. Fergus, S. Vishwanathan, and R. Garnett,
+Eds., vol. 30. Curran Associates, Inc., 2017.
+[8] E. Goan and C. Fookes, Bayesian Neural Networks: An Introduction and
+Survey. Cham: Springer International Publishing, 2020, pp. 45–87.
+[9] G. Matheron, “Kriging or polynomial interpolation procedures,” CIMM
+Transactions, vol. 70, no. 1, pp. 240–244, 1967.
+[10] Institut national de l’information géographique et forestière (IGN),
+“Portail IGN: Données géographiques et forestières,” 2026. [Online].
+Available: https://www.ign.fr/
+[11] Agence nationale des fréquences (ANFR), “Cartoradio: Carte des
+antennes et des mesures d’exposition,” 2026. [Online]. Available:
+https://www.cartoradio.fr/
+[12] S. Kullback and R. A. Leibler, “On information and sufficiency,” The
+Annals of Mathematical Statistics, vol. 22, no. 1, pp. 79–86, 1951.
+[13] C. Blundell, J. Cornebise, K. Kavukcuoglu, and D. Wierstra, “Weight
+uncertainty in neural networks,” in Proceedings of the 32nd International
+Conference on Machine Learning - Volume 37, ser. ICML’15.
+JMLR.org, 2015, p. 1613–1622.
+[14] J. E. Matheson and R. L. Winkler, “Scoring rules for continuous
+probability distributions,” Management Science, vol. 22, no. 10, pp.
+1087–1096, 1976.

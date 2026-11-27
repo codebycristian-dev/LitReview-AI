@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-427",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3680207.3723459?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:30Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1145/3680207.3723459",
+  "title": "Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning"
+ },
+ "extracted": {
+  "authors": [
+   "Hu, Jingzhi",
+   "Li, Xin",
+   "Gan, Jin",
+   "Luo, Jun"
+  ],
+  "title": "Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning",
+  "year": "2025",
+  "venue": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "volume": "",
+  "issue": "",
+  "pages": "47-62",
+  "doi": "10.1145/3680207.3723459",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4416477920",
+   "doi": "https://doi.org/10.1145/3680207.3723459",
+   "title": "Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning",
+   "display_name": "Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "47",
+    "last_page": "62"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jingzhi Hu"
+     },
+     "raw_author_name": "Jingzhi Hu"
+    },
+    {
+     "author": {
+      "display_name": "Xin Li"
+     },
+     "raw_author_name": "Xin Li"
+    },
+    {
+     "author": {
+      "display_name": "Jin Gan"
+     },
+     "raw_author_name": "Jin Gan"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+     "id": "https://openalex.org/S4363608994"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4416477920",
+    "doi": "https://doi.org/10.1145/3680207.3723459"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4416477920",
+  "doi": "https://doi.org/10.1145/3680207.3723459",
+  "title": "Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning",
+  "display_name": "Poison to Cure: Privacy-preserving Wi-Fi Multi-User Sensing via Data Poisoning",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "47",
+   "last_page": "62"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jingzhi Hu"
+    },
+    "raw_author_name": "Jingzhi Hu"
+   },
+   {
+    "author": {
+     "display_name": "Xin Li"
+    },
+    "raw_author_name": "Xin Li"
+   },
+   {
+    "author": {
+     "display_name": "Jin Gan"
+    },
+    "raw_author_name": "Jin Gan"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+    "id": "https://openalex.org/S4363608994"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4416477920",
+   "doi": "https://doi.org/10.1145/3680207.3723459"
+  }
+ }
+}

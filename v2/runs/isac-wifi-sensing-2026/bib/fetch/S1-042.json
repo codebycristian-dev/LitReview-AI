@@ -1,0 +1,103 @@
+{
+ "study_id": "S1-042",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icoin63865.2025.10993167?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:06Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/icoin63865.2025.10993167",
+  "title": "Direction of Arrival Estimation Through Joint Phase-Time Arrays"
+ },
+ "extracted": {
+  "authors": [
+   "Ueda, Kyohei",
+   "Adachi, Koichi"
+  ],
+  "title": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
+  "year": "2025",
+  "venue": "International Conference on Information Networking",
+  "volume": "",
+  "issue": "",
+  "pages": "251-255",
+  "doi": "10.1109/icoin63865.2025.10993167",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4410359051",
+   "doi": "https://doi.org/10.1109/icoin63865.2025.10993167",
+   "title": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
+   "display_name": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "251",
+    "last_page": "255"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kyohei Ueda"
+     },
+     "raw_author_name": "Kyohei Ueda"
+    },
+    {
+     "author": {
+      "display_name": "Koichi Adachi"
+     },
+     "raw_author_name": "Koichi Adachi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Information Networking",
+     "id": "https://openalex.org/S4306419553"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4410359051",
+    "doi": "https://doi.org/10.1109/icoin63865.2025.10993167"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4410359051",
+  "doi": "https://doi.org/10.1109/icoin63865.2025.10993167",
+  "title": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
+  "display_name": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "251",
+   "last_page": "255"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Kyohei Ueda"
+    },
+    "raw_author_name": "Kyohei Ueda"
+   },
+   {
+    "author": {
+     "display_name": "Koichi Adachi"
+    },
+    "raw_author_name": "Koichi Adachi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Information Networking",
+    "id": "https://openalex.org/S4306419553"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4410359051",
+   "doi": "https://doi.org/10.1109/icoin63865.2025.10993167"
+  }
+ }
+}

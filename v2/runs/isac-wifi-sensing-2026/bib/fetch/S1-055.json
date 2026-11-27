@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-055",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2410.22532",
+ "fetched_at": "2026-11-18T16:23:19Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "2410.22532",
+  "title": "Multi-Target Integrated Sensing and Communications in Massive MIMO Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Topal, Ozan Alp",
+   "Demir, Özlem Tuğfe",
+   "Björnson, Emil",
+   "Cavdar, Cicek"
+  ],
+  "title": "Multi-Target Integrated Sensing and Communications in Massive MIMO Systems",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2410.22532",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2410.22532v1</id>\n    <title>Multi-Target Integrated Sensing and Communications in Massive MIMO Systems</title>\n    <updated>2024-10-29T20:54:13Z</updated>\n    <link href=\"https://arxiv.org/abs/2410.22532v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2410.22532v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Integrated sensing and communications (ISAC) allows networks to perform sensing alongside data transmission. While most ISAC studies focus on single-target, multi-user scenarios, multi-target sensing is scarcely researched. This letter examines the monostatic sensing performance of a multi-target massive MIMO system, aiming to minimize the sum of Cramér-Rao lower bounds (CRLBs) for target direction-of-arrival estimates while meeting user equipment (UE) rate requirements. We propose several precoding schemes, comparing sensing performance and complexity, and find that sensing-focused precoding with power allocation for communication achieves near-optimal performance with 20 times less complexity than joint precoding. Additionally, time-sharing between communication and sensing outperforms simple time division, highlighting the benefits of resource-sharing for ISAC.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-10-29T20:54:13Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ozan Alp Topal</name>\n    </author>\n    <author>\n      <name>Özlem Tuğfe Demir</name>\n    </author>\n    <author>\n      <name>Emil Björnson</name>\n    </author>\n    <author>\n      <name>Cicek Cavdar</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2410.22532v1</id>\n    <title>Multi-Target Integrated Sensing and Communications in Massive MIMO Systems</title>\n    <updated>2024-10-29T20:54:13Z</updated>\n    <link href=\"https://arxiv.org/abs/2410.22532v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2410.22532v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Integrated sensing and communications (ISAC) allows networks to perform sensing alongside data transmission. While most ISAC studies focus on single-target, multi-user scenarios, multi-target sensing is scarcely researched. This letter examines the monostatic sensing performance of a multi-target massive MIMO system, aiming to minimize the sum of Cramér-Rao lower bounds (CRLBs) for target direction-of-arrival estimates while meeting user equipment (UE) rate requirements. We propose several precoding schemes, comparing sensing performance and complexity, and find that sensing-focused precoding with power allocation for communication achieves near-optimal performance with 20 times less complexity than joint precoding. Additionally, time-sharing between communication and sensing outperforms simple time division, highlighting the benefits of resource-sharing for ISAC.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-10-29T20:54:13Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ozan Alp Topal</name>\n    </author>\n    <author>\n      <name>Özlem Tuğfe Demir</name>\n    </author>\n    <author>\n      <name>Emil Björnson</name>\n    </author>\n    <author>\n      <name>Cicek Cavdar</name>\n    </author>\n  </entry>"
+ }
+}

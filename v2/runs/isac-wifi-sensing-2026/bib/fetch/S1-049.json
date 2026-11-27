@@ -1,0 +1,34 @@
+{
+ "study_id": "S1-049",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2201.05240",
+ "fetched_at": "2026-11-18T16:23:06Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "2201.05240",
+  "title": "Integrated Sensing and Communication with Millimeter Wave Full Duplex Hybrid Beamforming"
+ },
+ "extracted": {
+  "authors": [
+   "Islam, Md Atiqul",
+   "Alexandropoulos, George C.",
+   "Smida, Besma"
+  ],
+  "title": "Integrated Sensing and Communication with Millimeter Wave Full Duplex Hybrid Beamforming",
+  "year": "2022",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2201.05240",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2201.05240v1</id>\n    <title>Integrated Sensing and Communication with Millimeter Wave Full Duplex Hybrid Beamforming</title>\n    <updated>2022-01-13T23:02:02Z</updated>\n    <link href=\"https://arxiv.org/abs/2201.05240v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2201.05240v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Integrated Sensing and Communication (ISAC) has attracted substantial attraction in recent years for spectral efficiency improvement, enabling hardware and spectrum sharing for simultaneous sensing and signaling operations. In-band Full Duplex (FD) is being considered as a key enabling technology for ISAC applications due to its simultaneous transmission and reception capability. In this paper, we present an FD-based ISAC system operating at millimeter Wave (mmWave) frequencies, where a massive Multiple-Input Multiple-Output (MIMO) Base Station (BS) node employing hybrid Analog and Digital (A/D) beamforming is communicating with a DownLink (DL) multi-antenna user and the same waveform is utilized at the BS receiver for sensing the radar targets in its coverage environment. We develop a sensing algorithm that is capable of estimating Direction of Arrival (DoA), range, and relative velocity of the radar targets. A joint optimization framework for designing the A/D transmit and receive beamformers as well as the Self-Interference (SI) cancellation is presented with the objective to maximize the achievable DL rate and the accuracy of the radar target sensing performance. Our simulation results, considering fifth Generation (5G) Orthogonal Frequency Division Multiplexing (OFDM) waveforms, verify our approach's high precision in estimating DoA, range, and velocity of multiple radar targets, while maximizing the DL communication rate.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2022-01-13T23:02:02Z</published>\n    <arxiv:comment>6 pages, 4 figures, Submitted for publication in the Proceedings of IEEE ICC 2022, Seoul, South Korea</arxiv:comment>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Md Atiqul Islam</name>\n    </author>\n    <author>\n      <name>George C. Alexandropoulos</name>\n    </author>\n    <author>\n      <name>Besma Smida</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2201.05240v1</id>\n    <title>Integrated Sensing and Communication with Millimeter Wave Full Duplex Hybrid Beamforming</title>\n    <updated>2022-01-13T23:02:02Z</updated>\n    <link href=\"https://arxiv.org/abs/2201.05240v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2201.05240v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Integrated Sensing and Communication (ISAC) has attracted substantial attraction in recent years for spectral efficiency improvement, enabling hardware and spectrum sharing for simultaneous sensing and signaling operations. In-band Full Duplex (FD) is being considered as a key enabling technology for ISAC applications due to its simultaneous transmission and reception capability. In this paper, we present an FD-based ISAC system operating at millimeter Wave (mmWave) frequencies, where a massive Multiple-Input Multiple-Output (MIMO) Base Station (BS) node employing hybrid Analog and Digital (A/D) beamforming is communicating with a DownLink (DL) multi-antenna user and the same waveform is utilized at the BS receiver for sensing the radar targets in its coverage environment. We develop a sensing algorithm that is capable of estimating Direction of Arrival (DoA), range, and relative velocity of the radar targets. A joint optimization framework for designing the A/D transmit and receive beamformers as well as the Self-Interference (SI) cancellation is presented with the objective to maximize the achievable DL rate and the accuracy of the radar target sensing performance. Our simulation results, considering fifth Generation (5G) Orthogonal Frequency Division Multiplexing (OFDM) waveforms, verify our approach's high precision in estimating DoA, range, and velocity of multiple radar targets, while maximizing the DL communication rate.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2022-01-13T23:02:02Z</published>\n    <arxiv:comment>6 pages, 4 figures, Submitted for publication in the Proceedings of IEEE ICC 2022, Seoul, South Korea</arxiv:comment>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Md Atiqul Islam</name>\n    </author>\n    <author>\n      <name>George C. Alexandropoulos</name>\n    </author>\n    <author>\n      <name>Besma Smida</name>\n    </author>\n  </entry>"
+ }
+}

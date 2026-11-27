@@ -1,0 +1,11 @@
+resolution attempt record for S2-024 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2022 identifier=10.1109/jiot.2022.3190826
+record title: Multi-Band Wi-Fi Sensing With Matched Feature Granularity
+route 1: Crossref works/10.1109/jiot.2022.3190826 -> ok
+route 2: OpenAlex works/doi:10.1109/jiot.2022.3190826 -> abstract present
+resolved metadata: year=2022 venue=IEEE Internet of Things Journal doi=10.1109/jiot.2022.3190826 type=journal-article
+abstract (retrieved):
+Complementary to the fine-grained channel state information (CSI) and coarse-grained received signal strength indicator (RSSI) measurements, the mid-grained spatial beam attributes [i.e., beam SNR (bSNR)] during the millimeter-wave (mmWave) beam training phase were recently repurposed for Wi-Fi sensing applications, such as human activity recognition and indoor localization. This article proposes a multiband Wi-Fi sensing framework to fuse features from both CSI from 5-GHz bands and the mid-grained bSNR at 60 GHz with feature granularity matching (GM) that pairs feature maps from the CSI and bSNR at different granularity levels with learnable weights. To address the issue of limited labeled training data, we propose to pretrain an autoencoder-based multiband Wi-Fi fusion network in an unsupervised fashion. For specific sensing tasks, separate sensing heads can be attached to the pretrained fusion network with fine-tuning. The proposed framework is thoroughly validated for three sensing applications using in-house experimental data sets: 1) pose recognition; 2) occupancy sensing; and 3) indoor localization. Comparison to a list of baseline methods demonstrates the effectiveness of GM. An ablation study is performed as a function of the amount of labeled data, the latent space dimension, and learning rates.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

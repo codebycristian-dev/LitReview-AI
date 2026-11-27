@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-356",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3715130?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:24Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1145/3715130",
+  "title": "Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Xu, Ke Hu",
+   "Wang, Jiangtao",
+   "Zhu, Hongyuan",
+   "Zheng, Dingchang"
+  ],
+  "title": "Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition",
+  "year": "2025",
+  "venue": "ACM Transactions on Sensor Networks",
+  "volume": "21",
+  "issue": "2",
+  "pages": "1-38",
+  "doi": "10.1145/3715130",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4406874832",
+   "doi": "https://doi.org/10.1145/3715130",
+   "title": "Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition",
+   "display_name": "Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "21",
+    "issue": "2",
+    "first_page": "1",
+    "last_page": "38"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ke Hu Xu"
+     },
+     "raw_author_name": "Ke Xu"
+    },
+    {
+     "author": {
+      "display_name": "Jiangtao Wang"
+     },
+     "raw_author_name": "Jiangtao Wang"
+    },
+    {
+     "author": {
+      "display_name": "Hongyuan Zhu"
+     },
+     "raw_author_name": "Hongyuan Zhu"
+    },
+    {
+     "author": {
+      "display_name": "Dingchang Zheng"
+     },
+     "raw_author_name": "Dingchang Zheng"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM Transactions on Sensor Networks",
+     "id": "https://openalex.org/S170502224"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4406874832",
+    "doi": "https://doi.org/10.1145/3715130"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4406874832",
+  "doi": "https://doi.org/10.1145/3715130",
+  "title": "Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition",
+  "display_name": "Evaluating Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "21",
+   "issue": "2",
+   "first_page": "1",
+   "last_page": "38"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Ke Hu Xu"
+    },
+    "raw_author_name": "Ke Xu"
+   },
+   {
+    "author": {
+     "display_name": "Jiangtao Wang"
+    },
+    "raw_author_name": "Jiangtao Wang"
+   },
+   {
+    "author": {
+     "display_name": "Hongyuan Zhu"
+    },
+    "raw_author_name": "Hongyuan Zhu"
+   },
+   {
+    "author": {
+     "display_name": "Dingchang Zheng"
+    },
+    "raw_author_name": "Dingchang Zheng"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM Transactions on Sensor Networks",
+    "id": "https://openalex.org/S170502224"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4406874832",
+   "doi": "https://doi.org/10.1145/3715130"
+  }
+ }
+}

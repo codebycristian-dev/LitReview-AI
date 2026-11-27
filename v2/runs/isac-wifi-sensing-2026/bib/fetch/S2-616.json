@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-616",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1088/2631-8695/aeb9a8?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:45Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1088/2631-8695/aeb9a8",
+  "title": "STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Sijia",
+   "Yu, Xiaomin",
+   "Hu, Yi",
+   "M, Li"
+  ],
+  "title": "STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation",
+  "year": "2026",
+  "venue": "Engineering Research Express",
+  "volume": "8",
+  "issue": "21",
+  "pages": "215226-215226",
+  "doi": "10.1088/2631-8695/aeb9a8",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7223652306",
+   "doi": "https://doi.org/10.1088/2631-8695/aeb9a8",
+   "title": "STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation",
+   "display_name": "STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "8",
+    "issue": "21",
+    "first_page": "215226",
+    "last_page": "215226"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Sijia Wang"
+     },
+     "raw_author_name": "Sijia Wang"
+    },
+    {
+     "author": {
+      "display_name": "Xiaomin Yu"
+     },
+     "raw_author_name": "Xiaomin Yu"
+    },
+    {
+     "author": {
+      "display_name": "Yi Hu"
+     },
+     "raw_author_name": "Yong Hu"
+    },
+    {
+     "author": {
+      "display_name": "Li M"
+     },
+     "raw_author_name": "Mingxuan Li"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Engineering Research Express",
+     "id": "https://openalex.org/S4210221144"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7223652306",
+    "doi": "https://doi.org/10.1088/2631-8695/aeb9a8"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7223652306",
+  "doi": "https://doi.org/10.1088/2631-8695/aeb9a8",
+  "title": "STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation",
+  "display_name": "STEA-QGAMetaLoc: a method for indoor positioning based on dynamic network optimization and rapid environmental adaptation",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "8",
+   "issue": "21",
+   "first_page": "215226",
+   "last_page": "215226"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Sijia Wang"
+    },
+    "raw_author_name": "Sijia Wang"
+   },
+   {
+    "author": {
+     "display_name": "Xiaomin Yu"
+    },
+    "raw_author_name": "Xiaomin Yu"
+   },
+   {
+    "author": {
+     "display_name": "Yi Hu"
+    },
+    "raw_author_name": "Yong Hu"
+   },
+   {
+    "author": {
+     "display_name": "Li M"
+    },
+    "raw_author_name": "Mingxuan Li"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Engineering Research Express",
+    "id": "https://openalex.org/S4210221144"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7223652306",
+   "doi": "https://doi.org/10.1088/2631-8695/aeb9a8"
+  }
+ }
+}

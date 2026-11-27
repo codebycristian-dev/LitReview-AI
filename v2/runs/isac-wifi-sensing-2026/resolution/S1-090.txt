@@ -1,0 +1,10 @@
+resolution attempt record for S1-090 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Springer Nature year=2023 identifier=none on record
+record title: ISAC system assisted by RIS with sparse active elements
+route 1: Crossref bibliographic title search -> ok
+resolved metadata: year=2023 venue=EURASIP Journal on Advances in Signal Processing doi=10.1186/s13634-023-00977-5 type=journal-article
+abstract (retrieved):
+Abstract In this paper, we consider an integrated sensing and communications system assisted by a reconfigurable intelligent surface (RIS). A small number of sparsely placed active sensors are applied in the RIS to perform effective channels and, thereby, enable optimized beamforming for both communications and sensing objectives, namely, establishing reliable communication links with communication users (CUs) and effectively localize targets. The time-varying multipath channels between the RIS and the CU as well as the time-varying channel between the RIS and the targets are estimated by exploiting an interpolated Hermitian and Toeplitz covariance matrix followed by direction-of-arrival estimation using the MUSIC algorithm. Based on such results, we jointly optimize the transmit beamformer at the base station and the unit-modulus RIS passive beamformer. The RIS beamformer is optimized to maximize its minimum beam-pattern gain towards the desired sensing angles subject to the minimum signal-to-noise ratio requirement at the CU. Simulation results verify the effectiveness of the proposed approach, and the performance of different sparse array configurations is compared.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

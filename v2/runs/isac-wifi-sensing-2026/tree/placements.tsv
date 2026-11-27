@@ -1,0 +1,347 @@
+study_id	level1	level2	level3	tier	node_marker_or_empty
+S1-001	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	RIS- and STARS-enabled angular sensing	E	
+S1-002	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-003	Arrival direction map (DoA)	Array processing and angle estimation	Virtual-aperture construction from motion and waveform diversity	E	
+S1-004	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-005	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-006	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-007	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-008	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Waveform and subcarrier-domain design	E	
+S1-009	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-010	Arrival direction map (DoA)	Array processing and angle estimation	Measurement instrumentation and phase-coherence engineering	E	
+S1-011	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-012	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-013	Arrival direction map (DoA)	Array processing and angle estimation	Angular-domain channel-feature clustering	E	
+S1-014	Arrival direction map (DoA)	Array processing and angle estimation	Measurement instrumentation and phase-coherence engineering	E	
+S1-015	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-016	Arrival direction map (DoA)	Array processing and angle estimation	Sparse Bayesian learning with hierarchical priors	E	
+S1-017	Arrival direction map (DoA)	Array processing and angle estimation	Sparse Bayesian learning with hierarchical priors	E	
+S1-018	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-019	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-020	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-021	Arrival direction map (DoA)	Array processing and angle estimation	Detection-theoretic target counting and multi-source localisation	E	
+S1-022	Arrival direction map (DoA)	Array processing and angle estimation	Detection-theoretic target counting and multi-source localisation	E	
+S1-023	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	RIS- and STARS-enabled angular sensing	E	
+S1-024	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-028	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-029	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-034	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-042	Arrival direction map (DoA)	Array processing and angle estimation	Virtual-aperture construction from motion and waveform diversity	E	
+S1-043	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-049	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-051	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-053	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-054	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Generative models as ISAC physical-layer case studies	E	
+S1-055	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-056	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-057	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-058	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-059	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-061	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-062	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-063	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-064	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-065	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Beamforming, precoding and antenna-selection design	E	
+S1-068	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-069	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-070	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-071	Arrival direction map (DoA)	Array processing and angle estimation	Array-model and estimation-framework syntheses	E	
+S1-073	Arrival direction map (DoA)	(not drawn)	(not drawn: not applicable)	none	
+S1-074	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-075	Arrival direction map (DoA)	Learning-based sensing pipelines and spatial field maps	Learned and model-driven angular estimators	E	
+S1-079	Arrival direction map (DoA)	Array processing and angle estimation	Array-model and estimation-framework syntheses	E	
+S1-081	Arrival direction map (DoA)	Array processing and angle estimation	Tensor and structured-covariance array models	E	
+S1-084	Arrival direction map (DoA)	(not drawn)	(not drawn: not applicable)	none	
+S1-088	Arrival direction map (DoA)	Array processing and angle estimation	Virtual-aperture construction from motion and waveform diversity	E	
+S1-090	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-097	Arrival direction map (DoA)	Array processing and angle estimation	Measurement instrumentation and phase-coherence engineering	E	
+S1-098	Arrival direction map (DoA)	Array processing and angle estimation	Subspace spectrum estimation (MUSIC lineage)	E	
+S1-100	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	RIS- and STARS-enabled angular sensing	E	
+S1-138	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-149	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-168	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-177	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-291	Arrival direction map (DoA)	Array processing and angle estimation	Sparse Bayesian learning with hierarchical priors	E	
+S1-297	Arrival direction map (DoA)	ISAC signal, waveform and beamforming design	Cramer-Rao-bound-driven joint sensing and communication design	E	
+S1-298	Arrival direction map (DoA)	Array processing and angle estimation	Sparse Bayesian learning with hierarchical priors	E	
+S1-300	Arrival direction map (DoA)	Array processing and angle estimation	Detection-theoretic target counting and multi-source localisation	E	
+S1-301	Arrival direction map (DoA)	Array processing and angle estimation	Sparse recovery and gridless atomic-norm estimation	E	
+S1-302	Arrival direction map (DoA)	Array processing and angle estimation	Sparse Bayesian learning with hierarchical priors	E	
+S1-310	Arrival direction map (DoA)	(not drawn)	(not drawn: not accessed)	none	
+S1-314	Arrival direction map (DoA)	Array processing and angle estimation	Sparse Bayesian learning with hierarchical priors	E	
+S1-315	Arrival direction map (DoA)	Array processing and angle estimation	Virtual-aperture construction from motion and waveform diversity	E	
+S1-316	Arrival direction map (DoA)	Array processing and angle estimation	Virtual-aperture construction from motion and waveform diversity	E	
+S1-317	Arrival direction map (DoA)	Array processing and angle estimation	Virtual-aperture construction from motion and waveform diversity	E	
+S1-318	Arrival direction map (DoA)	(not drawn)	(not drawn: not accessed)	none	
+S1-344	Arrival direction map (DoA)	(not drawn)	(not drawn: not accessed)	none	
+S1-351	Arrival direction map (DoA)	(not drawn)	(not drawn: not accessed)	none	
+S2-001	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-002	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-004	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-005	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-006	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI acquisition tooling and firmware platforms	E	
+S2-007	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-008	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-009	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-010	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-011	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-012	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-013	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-014	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-015	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-016	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-017	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-018	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Foundation models, LLMs and agent pipelines	E	
+S2-019	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-020	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-021	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-022	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Foundation models, LLMs and agent pipelines	E	
+S2-023	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-024	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-025	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-028	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-029	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-030	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-031	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-032	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-033	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-034	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-035	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-036	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-037	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-039	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-040	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-041	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-044	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-046	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-047	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-048	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-049	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-050	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-051	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-052	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI acquisition tooling and firmware platforms	E	
+S2-053	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-054	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-055	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-057	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-058	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-059	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-060	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-062	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-065	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-066	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	802.11bf standardisation, BFI and WLAN-sensing protocol design	E	
+S2-067	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI acquisition tooling and firmware platforms	E	
+S2-071	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-073	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI acquisition tooling and firmware platforms	E	
+S2-074	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-075	Wi-Fi Sensing	Array processing and angle estimation	MUSIC-style and spatial-smoothing AoA from CSI	E	
+S2-076	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-077	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-079	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-085	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-091	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-095	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-097	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-098	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-100	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-102	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-103	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-164	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-165	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI acquisition tooling and firmware platforms	E	
+S2-166	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-167	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-168	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-169	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-171	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	802.11bf standardisation, BFI and WLAN-sensing protocol design	E	
+S2-172	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-173	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Edge, federated and on-device deployment	E	
+S2-174	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Explainability of sensing models	E	
+S2-177	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-178	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-179	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-197	Wi-Fi Sensing	Array processing and angle estimation	MUSIC-style and spatial-smoothing AoA from CSI	E	
+S2-212	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Edge, federated and on-device deployment	E	
+S2-214	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-215	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-216	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-217	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-219	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-221	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-222	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-244	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Localisation and positioning	E	
+S2-245	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-247	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-248	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-249	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-250	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-251	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-252	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-253	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Foundation models, LLMs and agent pipelines	E	
+S2-255	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-257	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-258	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-262	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-263	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-265	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-266	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-267	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-291	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-293	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-294	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-297	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-298	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-299	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-300	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-302	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-304	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-305	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-326	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-327	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-328	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-329	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Edge, federated and on-device deployment	E	
+S2-330	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-333	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Edge, federated and on-device deployment	E	
+S2-355	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-356	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-359	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-362	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-366	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-367	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-369	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-373	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-376	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-378	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-379	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Foundation models, LLMs and agent pipelines	E	
+S2-402	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-403	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Localisation and positioning	E	
+S2-404	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-406	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-407	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-408	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-409	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-415	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-416	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-417	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-418	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-421	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-422	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-423	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-424	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Localisation and positioning	E	
+S2-425	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-426	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-427	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-429	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-430	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-432	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-433	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-434	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-435	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-438	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-439	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-440	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-441	Wi-Fi Sensing	Array processing and angle estimation	MUSIC-style and spatial-smoothing AoA from CSI	E	
+S2-442	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-443	Wi-Fi Sensing	Array processing and angle estimation	MUSIC-style and spatial-smoothing AoA from CSI	E	
+S2-463	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Phase/amplitude calibration, sanitisation and preprocessing	E	
+S2-464	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-466	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-467	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-468	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-469	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Datasets, benchmarks and reproducibility audits	E	
+S2-470	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-472	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-473	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-474	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-475	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-476	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-477	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-478	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-479	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-480	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-503	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-504	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-505	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-510	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	OFDM WLAN-sensing waveform and channel-estimation design	E	
+S2-521	Wi-Fi Sensing	Array processing and angle estimation	Multi-AP and multi-link angle fusion	E	
+S2-526	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-527	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Deceptive jamming of WLAN sensing	E	
+S2-532	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	802.11bf standardisation, BFI and WLAN-sensing protocol design	E	
+S2-533	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-534	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-538	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-539	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-540	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	OFDM WLAN-sensing waveform and channel-estimation design	E	
+S2-542	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	802.11bf standardisation, BFI and WLAN-sensing protocol design	E	
+S2-543	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-544	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-568	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-571	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-572	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-574	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-578	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Domain-adversarial and feature-alignment adaptation	E	
+S2-581	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-584	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-600	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-604	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-607	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-609	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-610	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-611	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-613	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-614	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-616	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Localisation and positioning	E	
+S2-636	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Attention and transformer backbones	E	
+S2-637	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-638	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Edge, federated and on-device deployment	E	
+S2-639	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-640	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-644	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-646	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-649	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Environmental and non-human physical sensing	E	
+S2-650	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	CNN-RNN hybrid sequence backbones	E	
+S2-651	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-652	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-653	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Foundation models, LLMs and agent pipelines	E	
+S2-654	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Few-shot, open-set and prototype transfer	E	
+S2-655	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-656	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Generative models for augmentation, translation and compression	E	
+S2-657	Wi-Fi Sensing	(not drawn)	(not drawn: not reported)	none	
+S2-658	Wi-Fi Sensing	(not drawn)	(not drawn: not reported)	none	
+S2-659	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-661	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Foundation models, LLMs and agent pipelines	E	
+S2-662	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Self-supervised and contrastive representation learning	E	
+S2-664	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-665	Wi-Fi Sensing	(not drawn)	(not drawn: not accessed)	none	
+S2-666	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	Classical ranging and RSSI-based positioning	E	
+S2-667	Wi-Fi Sensing	(not drawn)	(not drawn: not reported)	none	
+S2-669	Wi-Fi Sensing	(not drawn)	(not drawn: not reported)	none	
+S2-671	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Engineered-feature pipelines with shallow classifiers	E	
+S2-693	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-694	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-695	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Spectrum-agile bandwidth and channel-hopping design	E	
+S2-696	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-697	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-698	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI acquisition tooling and firmware platforms	E	
+S2-701	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-703	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-704	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Pose, gait and vital-sign estimation	E	
+S2-705	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-708	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-713	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	OFDM WLAN-sensing waveform and channel-estimation design	E	
+S2-714	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Multi-user, counting and occupancy recognition	E	
+S2-717	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Spectrum-agile bandwidth and channel-hopping design	E	
+S2-718	Wi-Fi Sensing	Array processing and angle estimation	Multi-AP and multi-link angle fusion	E	
+S2-720	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Spectrum-agile bandwidth and channel-hopping design	E	
+S2-721	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Spectrum-agile bandwidth and channel-hopping design	E	
+S2-722	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Metasurface-assisted sensing and beam control	E	
+S2-723	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-724	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Imaging, radiance-field and spatial-map reconstruction	E	
+S2-727	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Metasurface-assisted sensing and beam control	E	
+S2-728	Wi-Fi Sensing	ISAC signal, waveform and beamforming design	Metasurface-assisted sensing and beam control	E	
+S2-731	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	802.11bf standardisation, BFI and WLAN-sensing protocol design	E	
+S2-732	Wi-Fi Sensing	(not drawn)	(not drawn: not applicable)	none	
+S2-733	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Supervised convolutional backbones	E	
+S2-734	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	CSI channel, noise and propagation modelling	E	
+S2-735	Wi-Fi Sensing	Wi-Fi CSI-based sensing and 802.11bf standardisation	802.11bf standardisation, BFI and WLAN-sensing protocol design	E	
+S2-736	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Adversarial and defensive sensing security	E	
+S2-737	Wi-Fi Sensing	Learning-based sensing pipelines and spatial field maps	Edge, federated and on-device deployment	E	

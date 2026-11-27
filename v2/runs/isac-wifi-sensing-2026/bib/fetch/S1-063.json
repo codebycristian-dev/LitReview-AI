@@ -1,0 +1,36 @@
+{
+ "study_id": "S1-063",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2203.10231",
+ "fetched_at": "2026-11-18T16:23:42Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "2203.10231",
+  "title": "SDOA-Net: An Efficient Deep Learning-Based DOA Estimation Network for Imperfect Array"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Peng",
+   "Chen, Zhimin",
+   "Liu, Liang",
+   "Chen, Yun",
+   "Wang, Xianbin"
+  ],
+  "title": "SDOA-Net: An Efficient Deep Learning-Based DOA Estimation Network for Imperfect Array",
+  "year": "2022",
+  "venue": "IEEE Transactions on Instrumentation and Measurement, 2024",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2203.10231",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2203.10231v3</id>\n    <title>SDOA-Net: An Efficient Deep Learning-Based DOA Estimation Network for Imperfect Array</title>\n    <updated>2024-03-20T06:55:35Z</updated>\n    <link href=\"https://arxiv.org/abs/2203.10231v3\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2203.10231v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>The estimation of direction of arrival (DOA) is a crucial issue in conventional radar, wireless communication, and integrated sensing and communication (ISAC) systems. However, low-cost systems often suffer from imperfect factors, such as antenna position perturbations, mutual coupling effect, inconsistent gains/phases, and non-linear amplifier effect, which can significantly degrade the performance of DOA estimation. This paper proposes a DOA estimation method named super-resolution DOA network (SDOA-Net) based on deep learning (DL) to characterize the realistic array more accurately. Unlike existing DL-based DOA methods, SDOA-Net uses sampled received signals instead of covariance matrices as input to extract data features. Furthermore, SDOA-Net produces a vector that is independent of the DOA of the targets but can be used to estimate their spatial spectrum. Consequently, the same training network can be applied to any number of targets, reducing the complexity of implementation. The proposed SDOA-Net with a low-dimension network structure also converges faster than existing DL-based methods. The simulation results demonstrate that SDOA-Net outperforms existing DOA estimation methods for imperfect arrays. The SDOA-Net code is available online at https://github.com/chenpengseu/SDOA-Net.git.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2022-03-19T03:20:04Z</published>\n    <arxiv:comment>11 pages, 15 figures</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <arxiv:journal_ref>IEEE Transactions on Instrumentation and Measurement, 2024</arxiv:journal_ref>\n    <author>\n      <name>Peng Chen</name>\n    </author>\n    <author>\n      <name>Zhimin Chen</name>\n    </author>\n    <author>\n      <name>Liang Liu</name>\n    </author>\n    <author>\n      <name>Yun Chen</name>\n    </author>\n    <author>\n      <name>Xianbin Wang</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2203.10231v3</id>\n    <title>SDOA-Net: An Efficient Deep Learning-Based DOA Estimation Network for Imperfect Array</title>\n    <updated>2024-03-20T06:55:35Z</updated>\n    <link href=\"https://arxiv.org/abs/2203.10231v3\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2203.10231v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>The estimation of direction of arrival (DOA) is a crucial issue in conventional radar, wireless communication, and integrated sensing and communication (ISAC) systems. However, low-cost systems often suffer from imperfect factors, such as antenna position perturbations, mutual coupling effect, inconsistent gains/phases, and non-linear amplifier effect, which can significantly degrade the performance of DOA estimation. This paper proposes a DOA estimation method named super-resolution DOA network (SDOA-Net) based on deep learning (DL) to characterize the realistic array more accurately. Unlike existing DL-based DOA methods, SDOA-Net uses sampled received signals instead of covariance matrices as input to extract data features. Furthermore, SDOA-Net produces a vector that is independent of the DOA of the targets but can be used to estimate their spatial spectrum. Consequently, the same training network can be applied to any number of targets, reducing the complexity of implementation. The proposed SDOA-Net with a low-dimension network structure also converges faster than existing DL-based methods. The simulation results demonstrate that SDOA-Net outperforms existing DOA estimation methods for imperfect arrays. The SDOA-Net code is available online at https://github.com/chenpengseu/SDOA-Net.git.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2022-03-19T03:20:04Z</published>\n    <arxiv:comment>11 pages, 15 figures</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <arxiv:journal_ref>IEEE Transactions on Instrumentation and Measurement, 2024</arxiv:journal_ref>\n    <author>\n      <name>Peng Chen</name>\n    </author>\n    <author>\n      <name>Zhimin Chen</name>\n    </author>\n    <author>\n      <name>Liang Liu</name>\n    </author>\n    <author>\n      <name>Yun Chen</name>\n    </author>\n    <author>\n      <name>Xianbin Wang</name>\n    </author>\n  </entry>"
+ }
+}

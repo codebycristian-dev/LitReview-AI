@@ -1,0 +1,10 @@
+resolution attempt record for S1-035 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2023 identifier=10.2139/ssrn.4611062
+record title: A Modified Puma/Epuma for Direction-of-Arrival Estimation of Coherent Sources
+route 1: Crossref works/10.2139/ssrn.4611062 -> ok
+route 2: OpenAlex works/doi:10.2139/ssrn.4611062 -> no abstract (none returned)
+resolved metadata: year=2023 venue=Digital Signal Processing doi=10.2139/ssrn.4611062 type=posted-content
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: SSRN preprint of a PUMA/EPUMA DoA method for coherent sources; no abstract retrievable, ISAC framing unverified
+unresolved_impact: potentially_consequential

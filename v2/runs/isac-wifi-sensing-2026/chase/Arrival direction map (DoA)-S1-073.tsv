@@ -1,0 +1,41 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2014	Successive Convex Approximation: Analysis and Applications	W79131877	yes	stage1_excluded	window	backward
+2014	Deep Unfolding: Model-Based Inspiration of Novel Deep Architectures	10.48550/arxiv.1409.2574	yes	stage1_excluded	window	backward
+2011	Robustness and generalization	10.1007/s10994-011-5268-1	yes	stage1_excluded	window	backward
+2015	MUSIC and improved MUSIC algorithm to estimate direction of arrival	10.1109/iccsp.2015.7322593	yes	stage1_excluded	window	backward
+2012	Multiple-gradient descent algorithm (MGDA) for multiobjective optimization	10.1016/j.crma.2012.03.014	yes	stage1_excluded	window	backward
+1997	Extending MUSIC to single snapshot and on line direction finding applications	10.1049/cp:19971783	yes	stage1_excluded	window	backward
+1991	Nonlinear principal component analysis using autoassociative neural networks	10.1002/aic.690370209	yes	stage1_excluded	window	backward
+2004	An Accurate Algebraic Solution for Moving Source Location Using TDOA and FDOA Measurements	10.1109/tsp.2004.831921	yes	stage1_excluded	window	backward
+2009	High-Resolution Radar via Compressed Sensing	10.1109/tsp.2009.2014277	yes	stage1_excluded	window	backward
+2015	Human-level control through deep reinforcement learning	10.1038/nature14236	yes	stage1_excluded	window	backward
+2013	Representation Learning: A Review and New Perspectives	10.1109/tpami.2013.50	yes	stage1_excluded	window	backward
+2015	Continuous control with deep reinforcement learning	10.48550/arxiv.1509.02971	yes	stage1_excluded	window	backward
+2015	Dueling Network Architectures for Deep Reinforcement Learning	10.48550/arxiv.1511.06581	yes	stage1_excluded	window	backward
+2015	Inner Bounds on Performance of Radar and Communications Co-Existence	10.1109/tsp.2015.2483485	yes	stage1_excluded	window	backward
+2015	Wi-Fi Fingerprint-Based Indoor Positioning: Recent Advances and Comparisons	10.1109/comst.2015.2464084	yes	stage1_excluded	window	backward
+2016	CSI-Based Fingerprinting for Indoor Localization: A Deep Learning Approach	10.1109/tvt.2016.2545523	yes	stage1_excluded	window	backward
+2016	Learning to learn by gradient descent by gradient descent	10.48550/arxiv.1606.04474	yes	stage1_excluded	window	backward
+2015	Heuristic and Meta-Heuristic Algorithms and Their Relevance to the Real World: A Survey	W2511498629	yes	stage1_excluded	window	backward
+2016	Distributed Hybrid Particle/FIR Filtering for Mitigating NLOS Effects in TOA-Based Localization Using Wireless Sensor Networks	10.1109/tie.2016.2608897	yes	stage1_excluded	window	backward
+2016	An overview on data representation learning: From traditional feature learning to recent deep learning	10.1016/j.jfds.2017.05.001	yes	stage1_excluded	window	backward
+2026	The Role of ISAC in 6G Networks: Enabling Next-Generation Wireless Systems	10.1109/tnse.2026.3666665	yes	stage1_excluded	not_question	forward
+2026	Flexible Intelligent Metasurfaces in High-Mobility MIMO Integrated Sensing and Communications	10.1109/twc.2026.3668992	yes	stage1_excluded	not_question	forward
+2026	Integration of TinyML and LargeML: A Survey of 6G and Beyond	10.1109/jiot.2026.3674358	yes	stage1_excluded	not_question	forward
+2026	Integrated Radio Sensing Capabilities for 6G Networks: AI/ML Perspective	10.1109/comst.2026.3668458	yes	stage1_excluded	not_question	forward
+2025	Robust Multi-Agent Reinforcement Learning for Physical Layer Security Communication in RIS-Assisted UAV-Enabled ISAC Networks	10.1109/tnse.2025.3645894	yes	stage1_excluded	not_question	forward
+2026	RIS-Enabled Joint Communications and Sensing in 6G NTNs: Opportunities and Challenges	10.1109/ojcoms.2026.3655070	yes	stage1_excluded	not_question	forward
+2026	FD-RAN Empowered Multiple Base Stations Cooperative ISAC for Low-Altitude Networks	10.1109/tnse.2026.3663391	yes	stage1_excluded	not_question	forward
+2026	A Comprehensive Survey on 6G and Beyond for Climate Action: Toward Sustainable Connectivity	10.1109/access.2026.3671825	yes	stage1_excluded	not_question	forward
+2026	Doubly-Dispersive Continuous MIMO Systems: Channel Modeling and Beamforming Design	10.1109/twc.2026.3682880	yes	stage1_excluded	not_question	forward
+2026	SynthSoM-Twin: A Framework to Generate Multi-Modal Sensing-Communication Digital-Twin Dataset for Sim2Real Transfer	10.1109/tmlcn.2026.3754388	yes	stage1_excluded	not_question	forward
+2026	Optical integrated sensing and communication: Fundamentals, applications, challenges and future aspects	10.1016/j.osn.2026.100854	yes	stage1_excluded	not_question	forward
+2025	Integrated Sensing and Communication for 6G: A Review of 3GPP Standardization, OFDM-based Waveform, and Signal Processing Advances	10.1109/ismsit67332.2025.11267980	yes	stage1_excluded	not_question	forward
+2025	A Circular Fitting Clutter Suppression Algorithm Based on ISAC for Low Altitude UAVs	10.3390/s25206285	yes	stage1_excluded	not_question	forward
+2025	Sensing-Error-Aware UAV Scheduling Based on Generative Diffusion-Driven MADRL for ISAC-Enabled Multi-UAV Systems	10.1109/twc.2025.3638787	yes	stage1_excluded	not_question	forward
+2026	Visual Question Answering for Intelligent Communication Systems: A Systematic Review	10.1109/access.2026.3654676	yes	stage1_excluded	not_question	forward
+2026	Toward 6G Networks: A Survey on Integrated Sensing and Communication in Cell-Free Massive MIMO	10.1109/jiot.2026.3693228	yes	stage1_excluded	not_question	forward
+2026	AI-Native Resource Orchestration for Collaborative Sensing, Communication and Computing in UAV-Enabled Space–Air Networks	10.1109/tvt.2026.3694488	yes	stage1_excluded	not_question	forward
+2026	Advancing integrated sensing and communications with RL/DRL in 6 G networks: a survey	10.1007/s10462-026-11610-w	yes	stage1_excluded	not_question	forward
+2026	Generative AI for Wireless Communication and Sensing: Toward Unified Foundation Models	10.1109/tcomm.2026.3704192	yes	stage1_excluded	not_question	forward
+2026	Semi-Supervised Open-Set Through-Wall User Identification via MIMO Radar Respiratory Signals	10.1109/tccn.2026.3676024	yes	stage1_excluded	not_question	forward

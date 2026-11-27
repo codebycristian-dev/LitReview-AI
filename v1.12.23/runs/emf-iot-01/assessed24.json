@@ -1,0 +1,106 @@
+[
+ {
+  "doi": "10.1109/access.2025.3602263",
+  "year": 2025,
+  "type": "article",
+  "title": "Assessment of 5G RF-EMF Exposure During Large-Scale Public Events via Field Measurements",
+  "authors": [
+   "Alvaro Villaescusa‐Tebar",
+   "Concepcion Garcia‐Pardo"
+  ],
+  "venue": "IEEE Access",
+  "pages": "150489-150497",
+  "abstract": "The development of Fifth-Generation (5G) mobile networks has raised public concern regarding human exposure to radiofrequency electromagnetic fields (RF-EMF). Key 5G featuressuch as higher operating frequencies, broader bandwidths, beamforming, and traffic-dependent signal variabilitysignificantly influence RF-EMF exposure dynamics. Although many studies have assessed EMF levels induced by specific base stations under controlled user traffic, little empirical data are available on population-wide 5G environmental exposure across diverse scenarios. This study addresses this gap through field measurements conducted during a large public festival in Valencia, Spain and a baseline day prior to the event. Downlink signals from the 700 MHz and 3500 MHz 5G bands were measured across Spain’s three main network operators. Five locations surrounding the event venue were selected to capture the influence of the measurement location, and two measurement durations (6 and 30 min) were compared to assess temporal dynamics. The results showed that during the event, the power density in the 3500 MHz band increased by up to a factor of eight compared to the baseline conditions. However, even the highest recorded exposure levels remained well below the international safety limits. Additionally, a 30-minute continuous measurement revealed an approximately 30% increase in average power density compared to a 6-minute snapshot. These findings confirm that 5G environmental RF-EMF exposure remains within safe limits, even under high-demand conditions, and underscore the relevance of considering measurement location and temporal variability in exposure assessments."
+ },
+ {
+  "doi": "10.1002/bem.70033",
+  "year": 2025,
+  "type": "article",
+  "title": "Comprehensive Measurement‐Based Assessment of Downlink RF‐EMF Exposure in Urban Environments: Multi‐Method Analysis and Intercomparison",
+  "authors": [
+   "Shanshan Wang",
+   "Yarui Zhang",
+   "Yukun Liu"
+  ],
+  "venue": "Bioelectromagnetics",
+  "pages": "e70033-e70033",
+  "abstract": "This paper presents a comprehensive measurement-based assessment of radio-frequency (RF) electromagnetic field (EMF) exposure level in a French city. Three types of assessment methods are used to collect measurement data: drive test (DT), spot measurements, and sensor networks. The DT measurements were conducted by a portable spectrum analyzer, i.e., Tektronix RSA 306B, connected to a 3-axis antenna mounted on the roof of the vehicle. DT system continuously recorded frequency-dependent electric field (E-field) values on a pre-defined outdoor route. The spot measurements were done in the same region, covered by DT, with both broadband and frequency-selective systems. Additionally, 19 sensors were installed on streetlamps in the same part of the city to measure the broadband E-field level. The overall statistical analysis on raw data shows good agreement on RF-EMF exposure level from three types of measurements. Then a distance-based moving average method was carried out to remove the random noise in the DT data, where the optimized window size is explored using Kolmogorov-Smirnov test. The smoothed DT data show a good correlation with nearby spot measurement values, as well as with base station antenna (BSA) density. Specific fifth-generation (5G) spot measurements, performed with and without traffic-attracting downloads, demonstrate the impact of beamforming on exposure levels in 5G new radio (NR) bands. Then spot measurements were used to build the exposure map using the kriging method, where the kriging prediction from the trained model is further compared with DT. Furthermore, the temporal variations observed in the sensor network were analyzed in relation to distance from the nearest BSA, revealing an inverse proportional relationship between E-field level and proximity to the nearest BSA. This study shows good reliability in assessing the RF-EMF exposure level using different systems. The advantages and limitations of different systems are also demonstrated by performing the intercomparison between data sets."
+ },
+ {
+  "doi": "10.1088/1742-6596/1852/4/042094",
+  "year": 2021,
+  "type": "conference-paper",
+  "title": "A Brief Review of Machine Learning Algorithms for Cooperative Spectrum Sensing",
+  "authors": [
+   "Jingting Wang",
+   "Bao Liu"
+  ],
+  "venue": "Journal of Physics Conference Series",
+  "pages": "042094-042094",
+  "abstract": "Abstract With the development of wireless communication services, spectrum resources become more and more scarce. Cognitive radio technology is widely considered as a feasible solution to the problem of spectrum sharing. The introduction of machine learning has greatly promoted the cooperative spectrum sensing of cognitive radio. In particular, this paper brief reviews the cooperative schemes in three machine learning algorithms, including support vector machine, Convolutional Neural Network, and deep reinforcement learning. It is worth summarizing and discussing these machine learning cooperative spectrum sensing algorithms."
+ },
+ {
+  "doi": "10.62110/sciencein.jist.2024.v12.778",
+  "year": 2024,
+  "type": "article",
+  "title": "Deep Learning approach for Co-operative Spectrum Sensing under Congested Cognitive IoT networks",
+  "authors": [
+   "Yogesh Mishra",
+   "Virendra Singh Chaudhary"
+  ],
+  "venue": "Journal of Integrated Science and Technology",
+  "pages": "None-None",
+  "abstract": "Cognitive radio technology enables intelligent wireless communication systems to learn from their surroundings, allowing secondary users to reuse available radio resources while avoiding interference with licensed users. Spectrum sensing is a critical component, and machine learning approaches are gaining interest for improving performance and predicting spectrum availability. Supporting multiple secondary users simultaneously enhances spectrum sensing speed and data transfer efficiency. The research's second phase introduces a hybrid learning algorithm for Cooperative Spectrum Sensing in congested Cognitive IoT Networks. It evaluates the performance of BPSK, QPSK, and 64-QAM modulation schemes under varying Signal-to-Noise Ratios (SNRs) in a simulated network environment. The hybrid model, incorporating ResNet-50 architecture, adapts to network congestion levels, providing insights for optimizing digital communication systems in diverse congestion scenarios. URN:NBN:sciencein.jist.2024.v12.778"
+ },
+ {
+  "doi": "10.3390/s26051406",
+  "year": 2026,
+  "type": "article",
+  "title": "Eigenbased Multi-Antenna Spectrum Sensing: Experimental Validation on a Software-Defined Radio Testbed",
+  "authors": [
+   "Daniel Gaetano Riviello",
+   "Giusi Alfano"
+  ],
+  "venue": "Sensors",
+  "pages": "1406-1406",
+  "abstract": "Spectrum Sensing (SS) is expected to play a crucial role in forthcoming 6G Cognitive Radio Networks (CRNs), where unlicensed users will be able to dynamically access the spectrum and perform opportunistic transmissions without generating interference for licensed users. In this work, we investigate multiple-antenna SS techniques by analyzing the performance of several widely used detection schemes-namely, Roy's Largest Root Test (RLRT), the Generalized Likelihood Ratio Test (GLRT), the Eigenvalue Ratio Detector (ERD), and the Energy Detector (ED)-under varying false-alarm probabilities and signal-to-noise ratios (SNRs). We assume there are a fixed number of sensors at the secondary-user receiver, namely, four. To evaluate the behavior of these detectors in realistic conditions, we developed a software-defined radio (SDR) testbed using Universal Software Radio Peripherals (USRPs), enabling both primary-user signal transmission and secondary-user data acquisition. The experimental results, illustrated through Receiver Operating Characteristic (ROC) and performance curves, are compared with simulation outcomes. The analysis is complemented by a detailed state-of-the-art listing of the available analytical characterizations of the false-alarm probabilities for the considered SS schemes. In particular, the GLRT false-alarm probability, previously unavailable in explicit form for a four-antenna equipped receiver, is computed as well. These results validate the superior detection capability of RLRT over the other schemes tested, confirming its effectiveness not only in theoretical analysis but also in practical SDR-based implementations."
+ },
+ {
+  "doi": "10.1109/comm48946.2020.9142024",
+  "year": 2020,
+  "type": "conference-paper",
+  "title": "Comparative Analysis of Software Defined Radio Platforms for Spectrum Sensing Applications",
+  "authors": [
+   "Alexandru Marţian",
+   "Florin-Lucian Chiper",
+   "Omer Mohammed Khodayer Al-Dulaimi"
+  ],
+  "venue": "International Conference on Communications (COMM)",
+  "pages": "369-374",
+  "abstract": "In the context of trying to obtain a solution for using the limited radio spectrum resources in an efficient way, the design of equipment having flexible RF front ends arose as a necessity. The software defined radio (SDR) approach offered such characteristics and several producers developed such platforms in recent years. In the current paper, several SDR platforms are compared from a RF front end receive performance point of view. Several measurements were performed in different frequency bands using the SDR platforms, using a spectrum analyzer as a reference. The results are analyzed and discussed having in mind the use of such a platform for performing spectrum sensing applications, which is a key necessity for the design of dynamic spectrum access (DSA) capable equipment."
+ },
+ {
+  "doi": "10.1109/access.2023.3293642",
+  "year": 2023,
+  "type": "article",
+  "title": "Impact of Indoor Distributed Antenna System on RF-EMF Global Exposure",
+  "authors": [
+   "Taghrid Mazloum",
+   "Shanshan Wang",
+   "Joe Wiart"
+  ],
+  "venue": "IEEE Access",
+  "pages": "70587-70597",
+  "abstract": "The deployment of Distributed Antenna Systems (DAS) in poorly covered indoor areas has been a strategy to improve and extend radio-frequency (RF) coverage. However, this may imply a rise in the risk perception related to human exposure to electromagnetic fields (EMF), despite the existence of protection limits. Therefore, the objective of the current study is to analyze the overall impact of the installation of indoor DAS on the global human exposure. This analysis takes into account both downlink exposure, which includes exposure from outdoor base stations and indoor DAS, as well as uplink exposure induced by mobile phones. To this end, we carried out measurement campaigns in the premises of an organization and two subway stations in France, with the capability to selectively activate or deactivate the DAS antennas. The global exposure is evaluated using the ‘Exposure Index (EI)’ metric, which was developed as part of the European project LEXNET. The EI metric takes into consideration the exposure induced by both base stations and mobile devices, as well as the specific usage service (such as data or voice calls). The results have shown that deploying indoor DAS implies a reduction in the global EMF exposure while improving the quality of the cellular network connectivity. In addition to the impact of the usage service of mobile phones, the extent of EMF decrease is heavily influenced by the presence of additional RF sources. Specifically, significant reductions in EMF exposure have been observed in locations with minimal additional RF sources, whereas relatively lower reduction factors have been observed in locations with additional RF sources."
+ },
+ {
+  "doi": "10.58257/ijprems43008",
+  "year": 2025,
+  "type": "article",
+  "title": "COMPARATIVE ANALYSIS AND INTERPOLATION MODELING OF MEASURED AND SIMULATED ELECTROMAGNETIC POWER DENSITIES IN URBAN BTS DEPLOYMENTS",
+  "authors": [],
+  "venue": "International Journal of Progressive Research in Engineering Management and Science",
+  "pages": "None-None",
+  "abstract": "This study introduces a comprehensive framework that combines empirical measurements and computational modeling to evaluate electromagnetic field (EMF) exposure from Base Transceiver Stations (BTS) in three Nigerian urban centers: Akure, Ado-Ekiti, and Osogbo.Power density (PD) measurements were conducted at 150 BTS locations using a calibrated Narda NBM-550 EMF meter at standardized radial distances (25 m, 50 m, 75 m, and 100 m) and observer heights (1.1 m, 1.5 m, and 1.7 m).To complement the field data, simulations were performed using radio frequency propagation models-COST-231 Hata and Free Space Path Loss-incorporating terrain-aware adjustments via MATLAB, Python, and OpenEMS.Geospatial interpolation through the Inverse Distance Weighting (IDW) technique in ArcGIS facilitated the creation of continuous EMF exposure maps and identification of hotspot zones.The results showed a strong correlation between measured and simulated PD values (R² > 0.998), with slight discrepancies observed in areas with complex terrain, particularly in Ado-Ekiti.Linear regression analysis indicated that antenna height and environmental factors contributed modestly to PD variability.Although all observed exposure levels were within the safety thresholds set by the International Commission on Non-Ionizing Radiation Protection (ICNIRP), spatial mapping revealed localized peaks in high-traffic urban areas.This highlights the influence of urban structure and fluctuating BTS load on real-time exposure dynamics.By integrating field measurements, simulation, and geospatial analysis, this study addresses limitations in previous research that relied solely on static modeling without empirical validation or terrain considerations.It provides a robust and holistic approach to assessing EMF exposure in urban environments."
+ }
+]

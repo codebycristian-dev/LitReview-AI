@@ -1,0 +1,607 @@
+{
+ "study_id": "S2-103",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=An+Overview+on+IEEE+802.11bf%3A+WLAN+Sensing&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:09Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "",
+  "title": "An Overview on IEEE 802.11bf: WLAN Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Du, Rui",
+   "Hua, Haocheng",
+   "Xie, Hailiang",
+   "Song, Xianxin",
+   "Lyu, Zhonghao",
+   "Hu, Mengshi",
+   "Narengerile",
+   "Xin, Yan",
+   "McCann, Stephen",
+   "Montemurro, Michael",
+   "Han, Tony Xiao",
+   "Xu, Jie"
+  ],
+  "title": "An Overview on IEEE 802.11bf: WLAN Sensing",
+  "year": "2025",
+  "venue": "IEEE Communications Surveys & Tutorials",
+  "volume": "27",
+  "issue": "1",
+  "pages": "184-217",
+  "doi": "10.1109/comst.2024.3408899",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1109/comst.2024.3408899",
+   "title": [
+    "An Overview on IEEE 802.11bf: WLAN Sensing"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-8053-8609",
+     "authenticated-orcid": false,
+     "given": "Rui",
+     "family": "Du",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9136-7067",
+     "authenticated-orcid": false,
+     "given": "Haocheng",
+     "family": "Hua",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9081-4790",
+     "authenticated-orcid": false,
+     "given": "Hailiang",
+     "family": "Xie",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Future Network of Intelligence Institute, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8016-9954",
+     "authenticated-orcid": false,
+     "given": "Xianxin",
+     "family": "Song",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0980-1395",
+     "authenticated-orcid": false,
+     "given": "Zhonghao",
+     "family": "Lyu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8889-4149",
+     "authenticated-orcid": false,
+     "given": "Mengshi",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0008-7859-5821",
+     "authenticated-orcid": false,
+     "family": "Narengerile",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yan",
+     "family": "Xin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Stephen",
+     "family": "McCann",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0000-4737-9861",
+     "authenticated-orcid": false,
+     "given": "Michael",
+     "family": "Montemurro",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Tony Xiao",
+     "family": "Han",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4854-8839",
+     "authenticated-orcid": false,
+     "given": "Jie",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Surveys &amp; Tutorials"
+   ],
+   "event": null,
+   "volume": "27",
+   "issue": "1",
+   "page": "184-217",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "An Overview on IEEE 802.11bf: WLAN Sensing",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/comst.2024.3408899",
+   "title": [
+    "An Overview on IEEE 802.11bf: WLAN Sensing"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-8053-8609",
+     "authenticated-orcid": false,
+     "given": "Rui",
+     "family": "Du",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9136-7067",
+     "authenticated-orcid": false,
+     "given": "Haocheng",
+     "family": "Hua",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9081-4790",
+     "authenticated-orcid": false,
+     "given": "Hailiang",
+     "family": "Xie",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Future Network of Intelligence Institute, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8016-9954",
+     "authenticated-orcid": false,
+     "given": "Xianxin",
+     "family": "Song",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0980-1395",
+     "authenticated-orcid": false,
+     "given": "Zhonghao",
+     "family": "Lyu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8889-4149",
+     "authenticated-orcid": false,
+     "given": "Mengshi",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0008-7859-5821",
+     "authenticated-orcid": false,
+     "family": "Narengerile",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yan",
+     "family": "Xin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Stephen",
+     "family": "McCann",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0000-4737-9861",
+     "authenticated-orcid": false,
+     "given": "Michael",
+     "family": "Montemurro",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Tony Xiao",
+     "family": "Han",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wireless Technology Lab, Huawei Technologies Company Ltd., Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4854-8839",
+     "authenticated-orcid": false,
+     "given": "Jie",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Science and Engineering, the Future Network of Intelligent Institute, and the Guangdong Provincial Key Laboratory of Future Networks of Intelligence, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Surveys &amp; Tutorials"
+   ],
+   "event": null,
+   "volume": "27",
+   "issue": "1",
+   "page": "184-217",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.5120/21153-4151",
+    "title": [
+     "Performance Evaluation of MAC Protocol for IEEE 802. 11, 802. 11Ext. WLAN and IEEE 802. 15. 4 WPAN using NS-2"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       18
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/igarss.2005.1525229",
+    "title": [
+     "Breaker page"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2005
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/isscc.2004.1332607",
+    "title": [
+     "Session 5 Overview: WLAN Transceivers"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1007/springerreference_63158",
+    "title": [
+     "WLAN Location Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "reference-entry"
+   },
+   {
+    "DOI": "10.1109/comst.2024.3408899",
+    "title": [
+     "An Overview on IEEE 802.11bf: WLAN Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       2
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

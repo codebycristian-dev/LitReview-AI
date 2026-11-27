@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-408",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1007/978-3-031-63211-2_4?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:27Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1007/978-3-031-63211-2_4",
+  "title": "Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Strohmayer, Julian",
+   "Kampel, Martin"
+  ],
+  "title": "Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition",
+  "year": "2024",
+  "venue": "IFIP advances in information and communication technology",
+  "volume": "AICT-711",
+  "issue": "Part I",
+  "pages": "42-56",
+  "doi": "10.1007/978-3-031-63211-2_4",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4399856208",
+   "doi": "https://doi.org/10.1007/978-3-031-63211-2_4",
+   "title": "Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition",
+   "display_name": "Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": "AICT-711",
+    "issue": "Part I",
+    "first_page": "42",
+    "last_page": "56"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Julian Strohmayer"
+     },
+     "raw_author_name": "Julian Strohmayer"
+    },
+    {
+     "author": {
+      "display_name": "Martin Kampel"
+     },
+     "raw_author_name": "Martin Kampel"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IFIP advances in information and communication technology",
+     "id": "https://openalex.org/S4210185096"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4399856208",
+    "doi": "https://doi.org/10.1007/978-3-031-63211-2_4"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4399856208",
+  "doi": "https://doi.org/10.1007/978-3-031-63211-2_4",
+  "title": "Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition",
+  "display_name": "Data Augmentation Techniques for Cross-Domain WiFi CSI-Based Human Activity Recognition",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": "AICT-711",
+   "issue": "Part I",
+   "first_page": "42",
+   "last_page": "56"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Julian Strohmayer"
+    },
+    "raw_author_name": "Julian Strohmayer"
+   },
+   {
+    "author": {
+     "display_name": "Martin Kampel"
+    },
+    "raw_author_name": "Martin Kampel"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IFIP advances in information and communication technology",
+    "id": "https://openalex.org/S4210185096"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399856208",
+   "doi": "https://doi.org/10.1007/978-3-031-63211-2_4"
+  }
+ }
+}

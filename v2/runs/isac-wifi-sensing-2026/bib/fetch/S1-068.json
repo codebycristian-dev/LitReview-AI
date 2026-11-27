@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-068",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2602.02893",
+ "fetched_at": "2026-11-18T16:23:51Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "2602.02893",
+  "title": "Gridless Full-Space DOA Estimation for STAR-RIS-Assisted Wireless Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Liu, Ziming",
+   "Chen, Tao",
+   "Guo, Muran",
+   "Verde, Francesco"
+  ],
+  "title": "Gridless Full-Space DOA Estimation for STAR-RIS-Assisted Wireless Systems",
+  "year": "2026",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2602.02893",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2602.02893v2</id>\n    <title>Gridless Full-Space DOA Estimation for STAR-RIS-Assisted Wireless Systems</title>\n    <updated>2026-06-09T11:08:23Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.02893v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2602.02893v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Simultaneously transmitting and reflecting reconfigurable intelligent surfaces (STAR-RIS) enable full-space ($0^\\circ$--$360^\\circ$) signal coverage, making them a compelling platform for integrated sensing and communication in next-generation wireless networks. In this paper, we investigate gridless direction-of-arrival (DOA) estimation across the full spatial domain in STAR-RIS-assisted systems operating with a single RF sensing chain. We show that the coupled reflection-transmission mechanism of STAR-RIS induces a multichannel finite-rate-of-innovation (FRI) structure in the received signal, which enables casting DOA estimation as a structured low-rank recovery problem without angular grid discretization. Building on this observation, we develop a proximal gradient descent algorithm with alternating projections onto a block-Hankel matrix set, enabling robust angle retrieval from limited measurements. Two practically relevant STAR-RIS configurations are addressed: element-wise uniform and nonuniform energy-splitting designs, each handled through a dedicated lifting strategy that preserves the underlying algebraic structure. A Ziv-Zakai bound is derived for the coupled full-space sensing model as a performance benchmark across the full SNR range. Numerical results show that the proposed methods consistently outperform grid-based baselines, achieving sub-degree accuracy within $\\pm 60^\\circ$ of boresight at comparable or lower computational cost.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-02-02T22:58:27Z</published>\n    <arxiv:comment>13 pages, 7 figures, journal paper</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ziming Liu</name>\n    </author>\n    <author>\n      <name>Tao Chen</name>\n    </author>\n    <author>\n      <name>Muran Guo</name>\n    </author>\n    <author>\n      <name>Francesco Verde</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2602.02893v2</id>\n    <title>Gridless Full-Space DOA Estimation for STAR-RIS-Assisted Wireless Systems</title>\n    <updated>2026-06-09T11:08:23Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.02893v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2602.02893v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Simultaneously transmitting and reflecting reconfigurable intelligent surfaces (STAR-RIS) enable full-space ($0^\\circ$--$360^\\circ$) signal coverage, making them a compelling platform for integrated sensing and communication in next-generation wireless networks. In this paper, we investigate gridless direction-of-arrival (DOA) estimation across the full spatial domain in STAR-RIS-assisted systems operating with a single RF sensing chain. We show that the coupled reflection-transmission mechanism of STAR-RIS induces a multichannel finite-rate-of-innovation (FRI) structure in the received signal, which enables casting DOA estimation as a structured low-rank recovery problem without angular grid discretization. Building on this observation, we develop a proximal gradient descent algorithm with alternating projections onto a block-Hankel matrix set, enabling robust angle retrieval from limited measurements. Two practically relevant STAR-RIS configurations are addressed: element-wise uniform and nonuniform energy-splitting designs, each handled through a dedicated lifting strategy that preserves the underlying algebraic structure. A Ziv-Zakai bound is derived for the coupled full-space sensing model as a performance benchmark across the full SNR range. Numerical results show that the proposed methods consistently outperform grid-based baselines, achieving sub-degree accuracy within $\\pm 60^\\circ$ of boresight at comparable or lower computational cost.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-02-02T22:58:27Z</published>\n    <arxiv:comment>13 pages, 7 figures, journal paper</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Ziming Liu</name>\n    </author>\n    <author>\n      <name>Tao Chen</name>\n    </author>\n    <author>\n      <name>Muran Guo</name>\n    </author>\n    <author>\n      <name>Francesco Verde</name>\n    </author>\n  </entry>"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "study_id": "S2-055",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2504.09924",
+ "fetched_at": "2026-11-18T16:24:49Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "2504.09924",
+  "title": "Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Euchner, Florian",
+   "Kellner, David",
+   "Stephan, Phillip",
+   "Brink, Stephan ten"
+  ],
+  "title": "Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information",
+  "year": "2025",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2504.09924",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2504.09924v2</id>\n    <title>Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information</title>\n    <updated>2025-04-24T15:28:39Z</updated>\n    <link href=\"https://arxiv.org/abs/2504.09924v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2504.09924v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>We propose passive channel charting, an extension of channel charting to passive target localization. As in conventional channel charting, we follow a dimensionality reduction approach to reconstruct a physically interpretable map of target positions from similarities in high-dimensional channel state information. We show that algorithms and neural network architectures developed in the context of channel charting with active mobile transmitters can be straightforwardly applied to the passive case, where we assume a scenario with static transmitters and receivers and a mobile target. We evaluate our method on a channel state information dataset collected indoors with a distributed setup of ESPARGOS Wi-Fi sensing antenna arrays. This scenario can be interpreted as either a multi-static or passive radar system. We demonstrate that passive channel charting outperforms a baseline based on classical triangulation in terms of localization accuracy. We discuss our results and highlight some unsolved issues related to the proposed concept.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-04-14T06:33:07Z</published>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Florian Euchner</name>\n    </author>\n    <author>\n      <name>David Kellner</name>\n    </author>\n    <author>\n      <name>Phillip Stephan</name>\n    </author>\n    <author>\n      <name>Stephan ten Brink</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2504.09924v2</id>\n    <title>Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information</title>\n    <updated>2025-04-24T15:28:39Z</updated>\n    <link href=\"https://arxiv.org/abs/2504.09924v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2504.09924v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>We propose passive channel charting, an extension of channel charting to passive target localization. As in conventional channel charting, we follow a dimensionality reduction approach to reconstruct a physically interpretable map of target positions from similarities in high-dimensional channel state information. We show that algorithms and neural network architectures developed in the context of channel charting with active mobile transmitters can be straightforwardly applied to the passive case, where we assume a scenario with static transmitters and receivers and a mobile target. We evaluate our method on a channel state information dataset collected indoors with a distributed setup of ESPARGOS Wi-Fi sensing antenna arrays. This scenario can be interpreted as either a multi-static or passive radar system. We demonstrate that passive channel charting outperforms a baseline based on classical triangulation in terms of localization accuracy. We discuss our results and highlight some unsolved issues related to the proposed concept.</summary>\n    <category term=\"cs.IT\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-04-14T06:33:07Z</published>\n    <arxiv:primary_category term=\"cs.IT\"/>\n    <author>\n      <name>Florian Euchner</name>\n    </author>\n    <author>\n      <name>David Kellner</name>\n    </author>\n    <author>\n      <name>Phillip Stephan</name>\n    </author>\n    <author>\n      <name>Stephan ten Brink</name>\n    </author>\n  </entry>"
+ }
+}

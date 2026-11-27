@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-253",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/chase69719.2026.00037?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:17Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/chase69719.2026.00037",
+  "title": "Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models"
+ },
+ "extracted": {
+  "authors": [
+   "Sun, Yujie",
+   "Wang, Xuyu",
+   "Cao, Guanqun",
+   "Mao, Shiwen"
+  ],
+  "title": "Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models",
+  "year": "2026",
+  "venue": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+  "volume": "13",
+  "issue": "19",
+  "pages": "230-234",
+  "doi": "10.1109/chase69719.2026.00037",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7166833081",
+   "doi": "https://doi.org/10.1109/chase69719.2026.00037",
+   "title": "Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models",
+   "display_name": "Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": "13",
+    "issue": "19",
+    "first_page": "230",
+    "last_page": "234"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yujie Sun"
+     },
+     "raw_author_name": "Yujie Sun"
+    },
+    {
+     "author": {
+      "display_name": "Xuyu Wang"
+     },
+     "raw_author_name": "Xuyu Wang"
+    },
+    {
+     "author": {
+      "display_name": "Guanqun Cao"
+     },
+     "raw_author_name": "Guanqun Cao"
+    },
+    {
+     "author": {
+      "display_name": "Shiwen Mao"
+     },
+     "raw_author_name": "Shiwen Mao"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+     "id": "https://openalex.org/S4393919729"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7166833081",
+    "doi": "https://doi.org/10.1109/chase69719.2026.00037"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7166833081",
+  "doi": "https://doi.org/10.1109/chase69719.2026.00037",
+  "title": "Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models",
+  "display_name": "Uncertainty Aware and Scalable Wi-Fi CSI Sensing With Large Language Models",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": "13",
+   "issue": "19",
+   "first_page": "230",
+   "last_page": "234"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yujie Sun"
+    },
+    "raw_author_name": "Yujie Sun"
+   },
+   {
+    "author": {
+     "display_name": "Xuyu Wang"
+    },
+    "raw_author_name": "Xuyu Wang"
+   },
+   {
+    "author": {
+     "display_name": "Guanqun Cao"
+    },
+    "raw_author_name": "Guanqun Cao"
+   },
+   {
+    "author": {
+     "display_name": "Shiwen Mao"
+    },
+    "raw_author_name": "Shiwen Mao"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "id": "https://openalex.org/S4393919729"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7166833081",
+   "doi": "https://doi.org/10.1109/chase69719.2026.00037"
+  }
+ }
+}

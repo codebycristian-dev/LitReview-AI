@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-503",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jsen.2023.3296445?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:38Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1109/jsen.2023.3296445",
+  "title": "ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image"
+ },
+ "extracted": {
+  "authors": [
+   "Zhang, Changsheng",
+   "Jiao, Wanguo"
+  ],
+  "title": "ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image",
+  "year": "2023",
+  "venue": "IEEE Sensors Journal",
+  "volume": "23",
+  "issue": "18",
+  "pages": "21966-21977",
+  "doi": "10.1109/jsen.2023.3296445",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4385152001",
+   "doi": "https://doi.org/10.1109/jsen.2023.3296445",
+   "title": "ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image",
+   "display_name": "ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image",
+   "publication_year": 2023,
+   "type": "article",
+   "biblio": {
+    "volume": "23",
+    "issue": "18",
+    "first_page": "21966",
+    "last_page": "21977"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Changsheng Zhang"
+     },
+     "raw_author_name": "Changsheng Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Wanguo Jiao"
+     },
+     "raw_author_name": "Wanguo Jiao"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Sensors Journal",
+     "id": "https://openalex.org/S189694085"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4385152001",
+    "doi": "https://doi.org/10.1109/jsen.2023.3296445"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4385152001",
+  "doi": "https://doi.org/10.1109/jsen.2023.3296445",
+  "title": "ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image",
+  "display_name": "ImgFi: A High Accuracy and Lightweight Human Activity Recognition Framework Using CSI Image",
+  "publication_year": 2023,
+  "type": "article",
+  "biblio": {
+   "volume": "23",
+   "issue": "18",
+   "first_page": "21966",
+   "last_page": "21977"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Changsheng Zhang"
+    },
+    "raw_author_name": "Changsheng Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Wanguo Jiao"
+    },
+    "raw_author_name": "Wanguo Jiao"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Sensors Journal",
+    "id": "https://openalex.org/S189694085"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4385152001",
+   "doi": "https://doi.org/10.1109/jsen.2023.3296445"
+  }
+ }
+}

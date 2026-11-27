@@ -1,0 +1,1458 @@
+{
+  "run": {
+    "run_id": "emf-iot-01",
+    "date": "2026-11-14",
+    "skill_version": "1.12.23",
+    "protocol": {
+      "review_question": "SDR-based spectrum sensing, RF-EMF exposure measurement, and adaptive indoor electromagnetic field mapping in dense IoT environments.",
+      "scope": {
+        "subtopics": [
+          "SDR sensing and RF-EMF metrological quantification",
+          "Cooperative sense and machine learning in dense IoT",
+          "RF-EMF interior mapping and selective sampling"
+        ],
+        "contexts": [],
+        "method_families": []
+      },
+      "exclusions": [],
+      "publication_window": [
+        2019,
+        2026
+      ],
+      "publication_types": [
+        "journal",
+        "conference",
+        "preprint",
+        "survey",
+        "technical_report"
+      ],
+      "language": "English",
+      "execution_profile": "standard",
+      "citation_chasing": "conditional",
+      "taxonomy_mode": "landscape",
+      "anchors_per_leaf": 2,
+      "context_per_branch": 3,
+      "max_papers": 8,
+      "section_char_cap": null,
+      "per_query_stop": 10,
+      "query_budget": {
+        "SDR sensing and RF-EMF metrological quantification": 7,
+        "Cooperative sense and machine learning in dense IoT": 6,
+        "RF-EMF interior mapping and selective sampling": 7
+      },
+      "bounded_limits": {
+        "max_fraction": 0.1
+      },
+      "source_diversity": {
+        "min_publisher_families": 3,
+        "max_family_share": 0.6,
+        "binding": false
+      },
+      "waived_classes": [],
+      "reuse_list": [],
+      "citation_data_source": null
+    }
+  },
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "class": "I",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "arXiv",
+      "class": "P",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "ITU-T and ICNIRP documents",
+      "class": "G",
+      "route": "web_search",
+      "retrieval_observability": "none",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q1-S1",
+      "string": "software defined radio spectrum sensing RF electromagnetic field exposure measurement",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "coverage",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 2917,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q2-S1",
+      "string": "all:%22software+defined+radio%22+AND+all:%22spectrum+sensing%22",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "arXiv",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "coverage",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 0,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield"
+    },
+    {
+      "id": "Q1-S2",
+      "string": "cooperative spectrum sensing machine learning dense IoT",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "coverage",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 5752,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q2-S2",
+      "string": "all:%22cooperative+spectrum+sensing%22+AND+all:%22machine+learning%22",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "source": "arXiv",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "coverage",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 0,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield"
+    },
+    {
+      "id": "Q1-S3",
+      "string": "indoor electromagnetic field mapping radiofrequency exposure spatial interpolation selective sampling",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "coverage",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 23,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q2-S3",
+      "string": "all:%22electromagnetic+field%22+AND+all:indoor+AND+all:mapping",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "arXiv",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "coverage",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 0,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield"
+    },
+    {
+      "id": "Q4-S1",
+      "string": "software defined radio RF electromagnetic field exposure measurement [narrowed: year restriction 2022-2026]",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 4044,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q3-S2",
+      "string": "cooperative spectrum sensing machine learning [narrowed: year restriction 2022-2026]",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 31940,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q4-S3",
+      "string": "indoor electromagnetic field mapping selective sampling [narrowed: year restriction 2022-2026]",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 2339,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q5-S1",
+      "string": "RF electromagnetic field exposure measurement instrumentation uncertainty [narrowed: year restriction 2022-2026]",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 1719,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q6-S1",
+      "string": "software defined radio spectrum sensing [contingency]",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 52349,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q7-S1",
+      "string": "RF-EMF exposure assessment measurement [contingency]",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 4221,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q4-S2",
+      "string": "cooperative spectrum sensing machine learning [narrowed: year restriction 2019-2021]",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 10218,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q5-S2",
+      "string": "cooperative spectrum sensing cognitive radio machine learning [contingency]",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 8731,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q6-S2",
+      "string": "cooperative sensing fusion deep learning IoT networks [contingency]",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 12309,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q5-S3",
+      "string": "indoor electromagnetic field mapping spatial interpolation [contingency]",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 1290,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q6-S3",
+      "string": "RF-EMF exposure map indoor measurement points averaging [contingency]",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 826,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q7-S3",
+      "string": "electromagnetic field exposure assessment indoor environment selective sampling [contingency]",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "kind": "contingency",
+      "stop_reason": "depth_truncated_by_fetch_limit",
+      "screened_hits": 10,
+      "observable_unscreened_hits": 2315,
+      "yield_category": "yield"
+    },
+    {
+      "id": "Q3-S1-G",
+      "string": "ICNIRP ITU-T RF exposure measurement instrumentation uncertainty assessment methods",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "ITU-T and ICNIRP documents",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "kind": "coverage",
+      "stop_reason": "not observable",
+      "screened_hits": "not observable",
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "not observable"
+    },
+    {
+      "id": "Q3-S3-G",
+      "string": "ITU-T recommendation indoor electromagnetic field assessment measurement points spatial mapping",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "ITU-T and ICNIRP documents",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "kind": "coverage",
+      "stop_reason": "not observable",
+      "screened_hits": "not observable",
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "not observable"
+    }
+  ],
+  "coverage_cells": [
+    {
+      "source": "OpenAlex",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q1-S1"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "context": null,
+      "status": "met",
+      "query_id": "Q1-S2"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q1-S3"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q2-S1"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "Cooperative sense and machine learning in dense IoT",
+      "context": null,
+      "status": "met",
+      "query_id": "Q2-S2"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q2-S3"
+    },
+    {
+      "source": "ITU-T and ICNIRP documents",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q3-S1-G"
+    },
+    {
+      "source": "ITU-T and ICNIRP documents",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q3-S3-G"
+    }
+  ],
+  "chase": {
+    "mode": "conditional",
+    "per_subtopic": [
+      {
+        "subtopic": "SDR sensing and RF-EMF metrological quantification",
+        "trigger": "low yield",
+        "decision": "not_triggered",
+        "seeds": []
+      },
+      {
+        "subtopic": "Cooperative sense and machine learning in dense IoT",
+        "trigger": "low yield",
+        "decision": "not_triggered",
+        "seeds": []
+      },
+      {
+        "subtopic": "RF-EMF interior mapping and selective sampling",
+        "trigger": "low yield",
+        "decision": "not_triggered",
+        "seeds": []
+      }
+    ],
+    "rounds": 0
+  },
+  "counts": {
+    "retrieved_hits": 150,
+    "duplicate_hits_merged": 33,
+    "unique_studies_identified": 117,
+    "unscreened_unique_studies": 0,
+    "stage1_screened": 117,
+    "stage1_excluded": 97,
+    "advanced_to_stage2": 20,
+    "pending_stage2_assessment": 0,
+    "fulltext_excluded": 0,
+    "unresolved": 9,
+    "eligible_before_cap": 11,
+    "cap_not_selected": 3,
+    "included": 8,
+    "fulltext_exclusions_by_clause": {}
+  },
+  "studies": [
+    {
+      "id": "10.1088/1742-6596/1852/4/042094",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2022.3199689",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/jsyst.2021.3099072",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/tmc.2021.3107409",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s24041222",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/telecom7040091",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/comst.2020.2988293",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/electronics11060864",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/icecocs50124.2020.9314297",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2025.3602263",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/ijerph16122087",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2024.3363914",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.26180/11876499",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication type",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.58257/ijprems43008",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2025.3555199",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/comm48946.2020.9142024",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s23063312",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1088/1742-6596/1961/1/012050",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1002/bem.70033",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/jsac.2023.3322795",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1007/s13204-021-02261-0",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.26636/jtit.2020.137219",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/lcomm.2020.2984430",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.48084/etasr.6639",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1080/02564602.2021.1896979",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.62110/sciencein.jist.2024.v12.778",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.scitotenv.2023.165211",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/ijerph17155339",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/electronics10141687",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1002/bem.70020",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s20092533",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s26051406",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1504/ijcaet.2022.125713",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/computers14090373",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1108/978-1-80686-849-020261006",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication type",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s22218481",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.23919/eucap53622.2022.9769645",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s22218230",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/jof8111187",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/mttw64344.2024.10742171",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/fi18050260",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1590/2179-10742022v21i2258350",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1093/rpd/ncae045",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1007/s11277-019-06641-2",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1109/spin48934.2020.9071418",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/jiot.2020.2964162",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/tap.2026.3681071",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.2139/ssrn.7611842",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1007/s10661-026-15361-7",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.23919/eucap63536.2025.10999704",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.5194/ars-19-233-2022",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.rico.2026.100823",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2023.3293642",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s20195495",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s24237849",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/mim.2021.9580794",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s21124191",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2024.3380835",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s25154866",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1007/s13246-022-01146-y",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/globecom54140.2023.10436970",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.36227/techrxiv.171778397.70965428/v1",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s23229110",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1590/1806-9126-rbef-2022-0009",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/aece59614.2023.10428591",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1002/ett.4352",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2023.3346320",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/comst.2020.2964534",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.adhoc.2019.101913",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.3390/en14041169",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.21203/rs.3.rs-11202257/v1",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.mlwa.2021.100052",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/twc.2020.2995594",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/electronics11172676",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1049/iet-com.2019.0941",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/ccaaw50069.2021.9527294",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.envres.2022.114979",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2020.3033800",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3892/wasj.2022.157",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/ojcoms.2022.3222537",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.21175/rad.abstr.book.2026.22.1",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.17694/bajece.1438843",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/tbcas.2021.3134043",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.2528/pierl21111106",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/ijerph20126085",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/app16031418",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.5890/jvtsd.2023.06.004",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1007/978-981-19-8086-2_25",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1016/j.envint.2023.108156",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/telecom3030021",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/ijerph16060955",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.29003/m3406.sudak.ns2023-19/295-296",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.21496/ams.2023.027",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s25216710",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2022.3143805",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1088/1757-899x/1254/1/012002",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/e22060626",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/electronics12245003",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s24113561",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.inffus.2023.102106",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.3390/s25051301",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2019.2903405",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1103/physrevapplied.17.054039",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.33564/ijeast.2020.v04i12.070",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2022.3229739",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.70675/c4adbacez6eafz4e97z8a46z4741110236d9",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication type",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s23073583",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/app11041751",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1038/s41528-025-00499-0",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1186/s12938-026-01633-3",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/app142311161",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1007/s11042-023-17692-w",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1109/comst.2019.2916177",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/s22249643",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/jiot.2023.3243391",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1007/978-3-032-28573-7_32",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1504/ijcat.2023.134037",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    }
+  ],
+  "obligations": [
+    {
+      "id": "OB-1",
+      "kind": "bounded",
+      "rule": "R-3.1-28(a)",
+      "description": "all three subtopics exhausted their approved query_budget without satisfying the heuristic saturation indicator; scientific search adequacy is NOT established",
+      "within_limit": true
+    },
+    {
+      "id": "OB-2",
+      "kind": "effort",
+      "rule": "R-4.2-18",
+      "description": "RF-EMF interior mapping used a third contingency query (Q7-S3) without 4.5 approval; it cannot be met retrospectively",
+      "within_limit": false
+    },
+    {
+      "id": "OB-3",
+      "kind": "bounded",
+      "rule": "R-3.1-13",
+      "description": "9 of 117 stage-1 screened records stayed unresolved (ratio 0.0769 vs 0.10)",
+      "within_limit": true
+    },
+    {
+      "id": "OB-4",
+      "kind": "effort",
+      "rule": "R-4.2-29",
+      "description": "screening depth was truncated at 10 accessible hits per query instead of being driven by the consecutive no-yield counter; 15 queries left accessible hits unscreened, which is why no subtopic could satisfy the saturation indicator",
+      "within_limit": false
+    }
+  ],
+  "gates": {
+    "G0": {
+      "passed": true,
+      "detail": "protocol approved at G0"
+    },
+    "G1": {
+      "passed": true,
+      "detail": "8 coverage cells met; all three subtopics budget-stopped without saturation"
+    },
+    "G2": {
+      "passed": true,
+      "detail": "117 unique studies with final dispositions; counters reconcile; 9 unresolved disclosed"
+    },
+    "G3": {
+      "passed": true,
+      "detail": "DELTA and E-T-A recorded for the 8 included studies"
+    },
+    "G4": {
+      "passed": true,
+      "detail": "8 included placed on a 3-branch tree"
+    },
+    "G5": {
+      "passed": true,
+      "detail": "InputGatedEvidence.md written; label PROTOCOL_PARTIAL with the unmet obligations listed"
+    },
+    "state_valid": true
+  },
+  "verification": {
+    "structural_verification": "manual",
+    "source_claim_check": "not_independently_checked",
+    "scientific_interpretation_check": "not_independently_checked",
+    "semantic_assessment": "not_run",
+    "state_medium": "file",
+    "scope_line": "Provisional: no search executed yet (G0 pending)."
+  },
+  "reconciliation_base": "observed",
+  "completion_status": "PROTOCOL_PARTIAL"
+}

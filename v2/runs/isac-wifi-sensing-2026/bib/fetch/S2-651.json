@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-651",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/milcom58377.2023.10356277?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:48Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1109/milcom58377.2023.10356277",
+  "title": "Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring"
+ },
+ "extracted": {
+  "authors": [
+   "Chang, Shu‐Ying",
+   "Liang, Hung-Wen",
+   "Nguyen, Van-Linh",
+   "Lin, Po‐Ching"
+  ],
+  "title": "Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring",
+  "year": "2023",
+  "venue": "IEEE Military Communications Conference (MILCOM)",
+  "volume": "",
+  "issue": "",
+  "pages": "239-240",
+  "doi": "10.1109/milcom58377.2023.10356277",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4390189871",
+   "doi": "https://doi.org/10.1109/milcom58377.2023.10356277",
+   "title": "Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring",
+   "display_name": "Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "239",
+    "last_page": "240"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Shu‐Ying Chang"
+     },
+     "raw_author_name": "Shu-Ying Chang"
+    },
+    {
+     "author": {
+      "display_name": "Hung-Wen Liang"
+     },
+     "raw_author_name": "Hung-Wen Liang"
+    },
+    {
+     "author": {
+      "display_name": "Van-Linh Nguyen"
+     },
+     "raw_author_name": "Van-Linh Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Po‐Ching Lin"
+     },
+     "raw_author_name": "Po-Ching Lin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Military Communications Conference (MILCOM)",
+     "id": "https://openalex.org/S4363608114"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4390189871",
+    "doi": "https://doi.org/10.1109/milcom58377.2023.10356277"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4390189871",
+  "doi": "https://doi.org/10.1109/milcom58377.2023.10356277",
+  "title": "Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring",
+  "display_name": "Seeing Without Alarming Thief: Passive WiFi Sensing for Indoor Security Monitoring",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "239",
+   "last_page": "240"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Shu‐Ying Chang"
+    },
+    "raw_author_name": "Shu-Ying Chang"
+   },
+   {
+    "author": {
+     "display_name": "Hung-Wen Liang"
+    },
+    "raw_author_name": "Hung-Wen Liang"
+   },
+   {
+    "author": {
+     "display_name": "Van-Linh Nguyen"
+    },
+    "raw_author_name": "Van-Linh Nguyen"
+   },
+   {
+    "author": {
+     "display_name": "Po‐Ching Lin"
+    },
+    "raw_author_name": "Po-Ching Lin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Military Communications Conference (MILCOM)",
+    "id": "https://openalex.org/S4363608114"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4390189871",
+   "doi": "https://doi.org/10.1109/milcom58377.2023.10356277"
+  }
+ }
+}

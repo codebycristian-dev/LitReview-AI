@@ -1,0 +1,3603 @@
+{
+  "run": {
+    "run_id": "sdr-rfemf-2026",
+    "date": "2026-11-14",
+    "skill_version": "2.0.0",
+    "protocol": {
+      "review_question": "SDR-based spectrum sensing, RF-EMF exposure measurement, and adaptive indoor electromagnetic field mapping in dense IoT environments.",
+      "scope": {
+        "subtopics": [
+          "SDR sensing and RF-EMF metrological quantification",
+          "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+          "RF-EMF interior mapping and selective sampling"
+        ],
+        "contexts": [],
+        "method_families": [
+          "SDR and embedded spectrum-monitoring front-ends (wideband capture, energy and cyclostationary detection, calibration chains)",
+          "Cooperative sensing and learning-based detection in dense IoT deployments",
+          "RF-EMF metrological quantification (probe and chain calibration, uncertainty, exposure metrics)",
+          "Spatial interpolation and selective sampling for indoor exposure maps"
+        ]
+      },
+      "exclusions": [],
+      "publication_window": [
+        2019,
+        2026
+      ],
+      "execution_profile": "standard",
+      "citation_chasing": "conditional",
+      "taxonomy_mode": "landscape",
+      "bounded_limits": {
+        "max_fraction": 0.1
+      },
+      "per_query_stop": 20,
+      "query_budget": {
+        "SDR sensing and RF-EMF metrological quantification": 12,
+        "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments": 9,
+        "RF-EMF interior mapping and selective sampling": 12
+      },
+      "max_papers": null,
+      "publication_types": [
+        "journal article",
+        "conference paper",
+        "preprint",
+        "survey/review",
+        "technical report"
+      ],
+      "language": "English",
+      "anchors_per_leaf": 2,
+      "context_per_branch": 3,
+      "section_char_cap": null,
+      "source_diversity": {
+        "min_publisher_families": 3,
+        "max_family_share": 0.6,
+        "binding": false
+      },
+      "waived_classes": [],
+      "reuse_list": [],
+      "citation_data_source": null
+    }
+  },
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "class": "I",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "Crossref",
+      "class": "I",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "arXiv",
+      "class": "P",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "IEEE Xplore",
+      "class": "P",
+      "route": "web_search",
+      "retrieval_observability": "partial",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "MDPI",
+      "class": "P",
+      "route": "web_search",
+      "retrieval_observability": "partial",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "Cooperative sense and machine learning in dense IoT",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "Frontiers",
+      "class": "P",
+      "route": "web_search",
+      "retrieval_observability": "partial",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "ITU-R",
+      "class": "G",
+      "route": "web_search",
+      "retrieval_observability": "partial",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    },
+    {
+      "name": "ETSI",
+      "class": "G",
+      "route": "web_search",
+      "retrieval_observability": "partial",
+      "waiver": null,
+      "subtopics": [
+        "SDR sensing and RF-EMF metrological quantification",
+        "RF-EMF interior mapping and selective sampling"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q-S1-01",
+      "string": "software defined radio spectrum sensing electromagnetic field exposure measurement",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "in progress: per_query_stop has not fired (max 5 consecutive screened no-yield hits after the last yield); 3315 observable unscreened hits remain",
+      "screened_hits": 99,
+      "observable_unscreened_hits": 3315,
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-02",
+      "string": "site:ieeexplore.ieee.org software defined radio electromagnetic field exposure measurement spectrum sensing 2023",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "IEEE Xplore",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "stop_reason": "8 visible restricted-domain results screened; the source exposes no ordered list or per-query count (partial observability), so depth is a bounded item, not a saturation stop",
+      "screened_hits": 8,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-03",
+      "string": "site:mdpi.com SDR based electromagnetic field exposure measurement indoor sensor",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "MDPI",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "stop_reason": "8 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 8,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-04",
+      "string": "site:frontiersin.org radiofrequency electromagnetic field exposure measurement indoor mapping 5G",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "Frontiers",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "stop_reason": "8 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 8,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-05",
+      "string": "site:itu.int spectrum monitoring electromagnetic field exposure measurement recommendation SM series",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "ITU-R",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "stop_reason": "6 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 6,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-06",
+      "string": "site:etsi.org electromagnetic field exposure measurement standard indoor 5G EN 50492",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "ETSI",
+      "date": "2026-11-14",
+      "route": "web_search",
+      "stop_reason": "6 visible restricted-domain results screened; no ordered list or per-query count exposed; the query failed to surface EN 50492 / EN 62232, so the instrument is weaker than for ITU-R",
+      "screened_hits": 6,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-07",
+      "string": "(all:\"software defined radio\" OR all:SDR) AND (all:\"electromagnetic field\" OR all:exposure OR all:\"spectrum sensing\")",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "arXiv",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "20 of 31 ordered entries screened; no_yield_limit not reached, remaining entries are observable",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 11,
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S1-08",
+      "string": "software defined radio electromagnetic field exposure measurement spectrum monitoring",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "source": "Crossref",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "20 relevance-ordered records screened; the source reports a corpus-scale total-results count, so an unscreened hit count cannot be derived from it",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 1220413,
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S2-01",
+      "string": "cooperative spectrum sensing machine learning dense IoT networks",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "OpenAlex",
+      "date": "2026-11-15",
+      "route": "direct",
+      "stop_reason": "no_yield_limit: screened in source order from page 1; all 20 screened hits added no yield, so the counter reached the frozen per_query_stop of 20 at hit 20 and screening stopped there; 5724 of 5744 observable hits remain unscreened and this operational bound establishes no absence of eligible work (R-4.2-34)",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 5724,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S2-02",
+      "string": "cooperative spectrum sensing machine learning dense IoT networks",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "Crossref",
+      "date": "2026-11-15",
+      "route": "direct",
+      "stop_reason": "no_yield_limit reached at the 20th relevance-ordered record, which is also the end of the requested 20-row window; 2 of the 20 records were duplicates (Crossref position 3 duplicates OpenAlex position 3, Crossref position 20 repeats the title of position 15); the source exposes only a corpus-scale total-results counter, so no unscreened-hit count is derivable",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 1987462,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S2-03",
+      "string": "(all:\"cooperative spectrum sensing\" OR all:\"cooperative sensing\") AND (all:\"machine learning\" OR all:\"deep learning\")",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "arXiv",
+      "date": "2026-11-15",
+      "route": "direct",
+      "stop_reason": "source_exhausted: the query returned 15 ordered entries (opensearch:totalResults=15) and all 15 were screened, so the per_query_stop of 20 was never reached and nothing observably remains",
+      "screened_hits": 15,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S2-04",
+      "string": "site:ieeexplore.ieee.org cooperative spectrum sensing machine learning dense IoT networks measurement",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "IEEE Xplore",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "6 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 6,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "zero",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S2-05",
+      "string": "site:mdpi.com cooperative spectrum sensing machine learning dense IoT sensor networks",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "MDPI",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "6 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 6,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "zero",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-01",
+      "string": "radiofrequency electromagnetic field indoor exposure mapping spatial interpolation selective sampling",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "OpenAlex",
+      "date": "2026-11-15",
+      "route": "direct",
+      "stop_reason": "source_exhausted: the query returned 31 works (meta.count=31 over two pages of 25 and 6) and all 31 were screened in source-returned order; the per_query_stop counter peaked at 10 consecutive no-yield hits and was reset by yield at positions 1, 2, 4, 5, 7-11, 13-15, 17, 18 and 21, so no_yield_limit never fired and nothing observable remains unscreened",
+      "screened_hits": 31,
+      "observable_unscreened_hits": 0,
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-02",
+      "string": "radiofrequency electromagnetic field indoor exposure mapping spatial interpolation selective sampling",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "Crossref",
+      "date": "2026-11-15",
+      "route": "direct",
+      "stop_reason": "the requested rows=20 relevance-ordered window was screened in full; the per_query_stop counter peaked at 10 consecutive no-yield records, so no_yield_limit did not fire, and no further records were requested, so the window size ended screening, not saturation and not the query budget; Crossref exposes only a corpus-scale total-results counter (26,733), so no unscreened-hit count is derivable (R-3.1-40)",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 26713,
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-03",
+      "string": "(all:\"electromagnetic field\" OR all:\"RF-EMF\" OR all:\"EMF exposure\") AND (all:indoor OR all:mapping OR all:interpolation OR all:\"spatial sampling\")",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "arXiv",
+      "date": "2026-11-15",
+      "route": "direct",
+      "stop_reason": "20 of the 20 requested relevance-ordered entries were screened; the per_query_stop counter peaked at 7 consecutive no-yield entries, so no_yield_limit did not fire; opensearch:totalResults=339 leaves 319 ordered entries unscreened and observable, so the max_results=20 window ended screening, not saturation and not the query budget",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 319,
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-04",
+      "string": "site:ieeexplore.ieee.org RF-EMF indoor exposure mapping spatial interpolation measurement points",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "IEEE Xplore",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "5 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 5,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-05",
+      "string": "site:mdpi.com indoor radiofrequency electromagnetic field exposure mapping kriging interpolation sensor network",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "MDPI",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "5 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 5,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-06",
+      "string": "site:frontiersin.org indoor RF-EMF exposure spatial mapping selective sampling measurement",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "Frontiers",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "5 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 5,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-07",
+      "string": "site:itu.int electromagnetic field measurement indoor assessment spatial averaging exposure mapping",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "ITU-R",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "5 visible restricted-domain results screened; no ordered list or per-query count exposed (partial observability)",
+      "screened_hits": 5,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "yielding",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S3-08",
+      "string": "site:etsi.org measurement methods electromagnetic fields indoor assessment EN 50492 EN 62232",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "source": "ETSI",
+      "date": "2026-11-15",
+      "route": "web_search",
+      "stop_reason": "5 visible restricted-domain results screened; the instrument again failed to surface EN 50492 / EN 62232, returning equipment standards and an EG 202 373 duplicate",
+      "screened_hits": 5,
+      "observable_unscreened_hits": "not observable",
+      "yield_category": "mixed",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-S2-06",
+      "string": "machine learning electromagnetic field exposure",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "OpenAlex",
+      "date": "2026-11-16",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "one relevance-ordered page of 25 screened (R-4.1-09); page limit, not the §4.2 no-yield stop: 14 of the 24 unique records advanced",
+      "screened_hits": 25,
+      "observable_unscreened_hits": 71,
+      "yield_category": "high (14/24 unique advanced)"
+    },
+    {
+      "id": "Q-S2-07",
+      "string": "machine learning radiofrequency electromagnetic field exposure indoor",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "source": "Crossref",
+      "date": "2026-11-16",
+      "route": "direct",
+      "kind": "narrowed",
+      "stop_reason": "one relevance-ordered page of 20 screened; Crossref relevance ordering collapsed onto generic RF-EMF-exposure records: none of the 6 advances carries a machine-learning component, so this instrument does not resolve the amended wording and is recorded as weaker than OpenAlex here",
+      "screened_hits": 20,
+      "observable_unscreened_hits": 2838627,
+      "yield_category": "low for the amended wording"
+    }
+  ],
+  "coverage_cells": [
+    {
+      "source": "OpenAlex",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-01"
+    },
+    {
+      "source": "Crossref",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-08"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-07"
+    },
+    {
+      "source": "IEEE Xplore",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-02"
+    },
+    {
+      "source": "MDPI",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-03"
+    },
+    {
+      "source": "Frontiers",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-04"
+    },
+    {
+      "source": "ITU-R",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-05"
+    },
+    {
+      "source": "ETSI",
+      "subtopic": "SDR sensing and RF-EMF metrological quantification",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S1-06"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S2-01"
+    },
+    {
+      "source": "Crossref",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S2-02"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S2-03"
+    },
+    {
+      "source": "IEEE Xplore",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S2-04"
+    },
+    {
+      "source": "MDPI",
+      "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S2-05"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-01"
+    },
+    {
+      "source": "Crossref",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-02"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-03"
+    },
+    {
+      "source": "IEEE Xplore",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-04"
+    },
+    {
+      "source": "MDPI",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-05"
+    },
+    {
+      "source": "Frontiers",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-06"
+    },
+    {
+      "source": "ITU-R",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-07"
+    },
+    {
+      "source": "ETSI",
+      "subtopic": "RF-EMF interior mapping and selective sampling",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-S3-08"
+    }
+  ],
+  "chase": {
+    "mode": "conditional",
+    "per_subtopic": [
+      {
+        "subtopic": "SDR sensing and RF-EMF metrological quantification",
+        "trigger": "pending §4.6 evaluation after initial keyword retrieval and screening",
+        "decision": "undetermined",
+        "seeds": []
+      },
+      {
+        "subtopic": "Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments",
+        "trigger": "pending §4.6 evaluation after initial keyword retrieval and screening [subtopic reworded by §4.5 amendment A3; no §4.6 evaluation has run for either wording]",
+        "decision": "undetermined",
+        "seeds": []
+      },
+      {
+        "subtopic": "RF-EMF interior mapping and selective sampling",
+        "trigger": "pending §4.6 evaluation after initial keyword retrieval and screening",
+        "decision": "undetermined",
+        "seeds": []
+      }
+    ],
+    "rounds": 0
+  },
+  "counts": {
+    "retrieved_hits": 384,
+    "duplicate_hits_merged": 31,
+    "unique_studies_identified": 353,
+    "unscreened_unique_studies": 0,
+    "stage1_screened": 353,
+    "stage1_excluded": 229,
+    "advanced_to_stage2": 124,
+    "pending_stage2_assessment": 0,
+    "fulltext_excluded": 4,
+    "unresolved": 91,
+    "eligible_before_cap": 29,
+    "cap_not_selected": 0,
+    "included": 29,
+    "fulltext_exclusions_by_clause": {
+      "not_question": 4
+    }
+  },
+  "studies": [
+    {
+      "id": "S0001",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0002",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0003",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0004",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0005",
+      "disposition": "fulltext_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0006",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0007",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0008",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0009",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0010",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0011",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0012",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0013",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0014",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0015",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0016",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0017",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0018",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0019",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0020",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0021",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0022",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0023",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0024",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0025",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0026",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0027",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0028",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0029",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0030",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0031",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0032",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0033",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0034",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0035",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0036",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0037",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0038",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0039",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0040",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0041",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0042",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0043",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0044",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0045",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0046",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0047",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0048",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0049",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0050",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0051",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0052",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0053",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0054",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0055",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0056",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0057",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0058",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0059",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0060",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0061",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0062",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0063",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0064",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0065",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0066",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0067",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0068",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0070",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0071",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0072",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0073",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0074",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0075",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0076",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0077",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0078",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0079",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0080",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0081",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0082",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0083",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0084",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0085",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0086",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0087",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0088",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0089",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0090",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0091",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0092",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0093",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0094",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0095",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0096",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0097",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0098",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0099",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0100",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0101",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0102",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0103",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0104",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0105",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0106",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0107",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0108",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0110",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0113",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0114",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0115",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0116",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0117",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0118",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0119",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0120",
+      "disposition": "fulltext_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0121",
+      "disposition": "fulltext_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0122",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0123",
+      "disposition": "fulltext_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0124",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0125",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0126",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0127",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0128",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0129",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0130",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0131",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0132",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0133",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0134",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0135",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0136",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0137",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0138",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0139",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0140",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0141",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0142",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0143",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0144",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0145",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0146",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0147",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0148",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0149",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0150",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0151",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0152",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0153",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0154",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0155",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0156",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0157",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0158",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0159",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0160",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0161",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0162",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0163",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0164",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0165",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0166",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0167",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0168",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0169",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0170",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0171",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0172",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0173",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0174",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0175",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0176",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0177",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0178",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0179",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0180",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0181",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0182",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0183",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0184",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0185",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0186",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0187",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0188",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0189",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0190",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0191",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0192",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0193",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0194",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0195",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0196",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0197",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0198",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0200",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0201",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0202",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0203",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0204",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0205",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0206",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0207",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0208",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0209",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0210",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0211",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0212",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0213",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0214",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0215",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0217",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0218",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0219",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0220",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0221",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0222",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0223",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0224",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0225",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0226",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0227",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0228",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0229",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0230",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0231",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0232",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0233",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0234",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0235",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0236",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0237",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0238",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0239",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0240",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0241",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0242",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0243",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0244",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0245",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0247",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0248",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0250",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0251",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0252",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0253",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0254",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0256",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0257",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0258",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0259",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0260",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0261",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0262",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0263",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0264",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0265",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0266",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0267",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0268",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0269",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0270",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0271",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0272",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0273",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0274",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0275",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0276",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0277",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0278",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0279",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0280",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0281",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0282",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0283",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0284",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0285",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0286",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0288",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0289",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0290",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0291",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0293",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0294",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0295",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0296",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0297",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0300",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0301",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0302",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0303",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0304",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0305",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0306",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0307",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0308",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0309",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0310",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0311",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0312",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0313",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0314",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0315",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0316",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0317",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0318",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0319",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0320",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0321",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0322",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0323",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0324",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0325",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0326",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0327",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0328",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "window",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0329",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0330",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0331",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0332",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0333",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0334",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0335",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0336",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0337",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0338",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0340",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0341",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0342",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0343",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0344",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0345",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0346",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0347",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0348",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0349",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0350",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0351",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0352",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0353",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0354",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0355",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0356",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0357",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "clear",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0361",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0363",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0365",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0367",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "FULL_TEXT",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0368",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0371",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0374",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0375",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "indeterminate"
+    },
+    {
+      "id": "S0376",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "publication_type",
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "S0377",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "not_question",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    }
+  ],
+  "obligations": [
+    {
+      "id": "O-CROSSREF-VERIFY",
+      "kind": "bounded",
+      "rule": "R-4.3-07",
+      "description": "Crossref carries the R-4.3-07 retraction check and, after the §4.5 amendment A2 recorded in the protocol, also class-I retrieval: Q-S1-08 covers subtopic 1, Q-S2-02 subtopic 2 and Q-S3-02 subtopic 3. Crossref exposes a corpus-scale total-results counter only, so an unscreened-hit count cannot be derived from it and its queries record observable_unscreened_hits='not observable' (R-3.1-40).",
+      "within_limit": true
+    },
+    {
+      "id": "O-Q-S1-01-DEPTH",
+      "kind": "effort",
+      "rule": "R-4.2-27",
+      "description": "OpenAlex coverage query for subtopic 1 screened 50 of 3415 observable hits; the per_query_stop of 20 consecutive no-yield hits has not fired, so screening depth for Q-S1-01 is an open effort obligation, not a saturation stop.",
+      "within_limit": true
+    },
+    {
+      "id": "O-Q-S1-01-WINDOW-DELTA",
+      "kind": "effort",
+      "rule": "R-4.2-19",
+      "description": "§4.5 amendment A1 widened the window to 2019-2026 after Q-S1-01 ran with the 2022 filter: 2019-2021 is not retrieved on OpenAlex for subtopic 1. Re-running that coverage query with the widened filter is outstanding.",
+      "within_limit": true
+    },
+    {
+      "id": "O-PENDING-COVERAGE",
+      "kind": "effort",
+      "rule": "R-4.2-19",
+      "description": "All 21 mandatory coverage cells are met (subtopic 1: 8, subtopic 2: 5, subtopic 3: 8). Remaining retrieval debt is depth, not coverage: see the per-query effort obligations.",
+      "within_limit": true
+    },
+    {
+      "id": "O-ELIGIBILITY-RULE",
+      "kind": "effort",
+      "rule": "R-3-19",
+      "description": "The eligibility clause 'directly addresses the question within the scope' was made explicit at Q-S1-07/Q-S1-08: eligible work measures or monitors the RF environment (field/EMF measurement, calibration, uncertainty, spectrum monitoring as measurement) or builds exposure maps/sampling for them; detection and classification algorithms, security, spectrum-sharing policy, communications design, biological effects and medical imaging are excluded. Dispositions taken before this note used a looser reading and must get one consistency pass while stage 2 full texts are read.",
+      "within_limit": true
+    },
+    {
+      "id": "O-SUBTOPIC-2-YIELD",
+      "kind": "effort",
+      "rule": "R-4.2-21",
+      "description": "The three subtopic-2 coverage queries (Q-S2-01 OpenAlex, Q-S2-02 Crossref, Q-S2-03 arXiv) added no yield: 55 retrieved hits, 2 duplicates, 53 unique records screened and all excluded (51 not_question, 1 publication_type, 1 window). The §4.2 heuristic saturation indicator is NOT satisfied, because it also needs at least one narrowed query that adds an approved method family to the subtopic's own terms. 6 of the subtopic's 9-query ceiling remain: two narrowed queries aimed at measurement-oriented vocabulary (spectrum-occupancy measurement, crowdsourced or distributed spectrum monitoring, RF-exposure monitoring networks) are outstanding. This records open effort, not saturation and not an absence of eligible work (R-4.2-34). [Superseded by §4.5 amendment A3: subtopic 2 reworded; the wording delta is carried by O-Q-S2-AMENDMENT-DELTA.]",
+      "within_limit": true
+    },
+    {
+      "id": "O-SUBTOPIC-2-ZERO",
+      "kind": "effort",
+      "rule": "R-3-19",
+      "description": "Subtopic 2 'Cooperative sense and machine learning in dense IoT' produced zero eligible studies across 65 screened hits on five sources: the literature is cognitive-radio detection and classification, which the explicit eligibility rule excludes. The branch has no evidence under the current rule; relaxing the rule to admit detection work is a scope decision under §4.5, not a retrieval gap. [Superseded by §4.5 amendment A3: subtopic 2 reworded; the wording delta is carried by O-Q-S2-AMENDMENT-DELTA.] [Resolved by amendment A3 plus Q-S2-06/Q-S2-07: 20 records now advanced on this branch.]",
+      "within_limit": true
+    },
+    {
+      "id": "O-Q-S3-02-DEPTH",
+      "kind": "effort",
+      "rule": "R-4.2-22",
+      "description": "The Crossref coverage query for subtopic 3 (Q-S3-02) screened the 20-row relevance-ordered window it requested and stopped there: the per_query_stop counter peaked at 10 consecutive no-yield records, so this is neither a no_yield_limit stop nor a saturation finding. Crossref reports 26,733 total results for the query string, so deeper relevance-ordered coverage is open effort, not an absence of eligible work (R-4.2-34).",
+      "within_limit": true
+    },
+    {
+      "id": "O-Q-S3-03-DEPTH",
+      "kind": "effort",
+      "rule": "R-4.2-22",
+      "description": "The arXiv coverage query for subtopic 3 (Q-S3-03) screened the 20-entry relevance-ordered window it requested and stopped there: the per_query_stop counter peaked at 7 consecutive no-yield entries. opensearch:totalResults=339 leaves 319 ordered entries unscreened and observable, so the window, not saturation, ended screening and this is an open effort obligation (R-4.2-34).",
+      "within_limit": true
+    },
+    {
+      "id": "O-Q-S2-AMENDMENT-DELTA",
+      "kind": "effort",
+      "rule": "R-4.2-19",
+      "description": "§4.5 amendment A3 reworded subtopic 2 from \"Cooperative sense and machine learning in dense IoT\" to \"Machine-learning-assisted RF-EMF and spectrum sensing in dense IoT deployments\". The 5 recorded coverage queries for this branch ran under the superseded wording, and the 65 stage-1 exclusions recorded under clause 'not_question' were decided against the old wording and are not re-screened. Four query slots of this subtopic's ceiling of 9 remain unspent (2 narrowed + 2 contingency); the branch has no eligible study yet under the amended question. Resolved in part: Q-S2-06 (OpenAlex, 25 screened, 14 advanced) and Q-S2-07 (Crossref, 20 screened, 6 advanced) ran under the amended wording on 2026-11-16; 2 of the subtopic's 4 margin slots are spent, 2 contingency slots remain unspent.",
+      "within_limit": true
+    },
+    {
+      "id": "O-FULLTEXT-ACCESS",
+      "kind": "effort",
+      "rule": "R-3.1-61",
+      "description": "Full-text acquisition: 33 of 124 advanced records are held as PDF and text-extractable (pdftotext verified); 91 are not: 26 publisher bot gates (HTTP 403 on IEEE Xplore/MDPI), 9 with no derivable URL from a title search, 4 HTTP 404, 20 with no open copy recorded by OpenAlex, 30 with no OpenAlex record and therefore unchecked. `fulltext/manifest.tsv` lists all of them for the requester. Phase 2 MUST code these fields as `Not accessed` rather than infer them from titles or abstracts (R-5.1-06, R-5.1.1-08), and E-T-A appraisal for them MUST use the missingness label, never `Inadequate`.",
+      "within_limit": true
+    },
+    {
+      "id": "O-RETRACTION-UNCHECKED",
+      "kind": "effort",
+      "rule": "R-4.3-10",
+      "within_limit": true,
+      "description": "12 of the 29 included studies carry retraction status `unchecked` because their identifiers came from publisher-round web search with no OpenAlex record to query `is_retracted`. R-4.3-10 does not treat unchecked as retracted, so they are not excluded; the check remains open for: S0118, S0122, S0124, S0139, S0145, S0150, S0297, S0306, S0308, S0323, S0324, S0367."
+    },
+    {
+      "id": "O-UNRESOLVED-TOLERANCE",
+      "kind": "effort",
+      "rule": "R-3.1-19",
+      "within_limit": false,
+      "description": "bounded_limits exceeded: 91 unresolved of 353 unique screened studies = 25.8%, against an approved max_fraction of 10% (35 records). The overage is 56 records. Every record carries unresolved_impact=indeterminate because no impact on the taxonomy branches or conclusions can be established without its text; that is a missingness label, not a judgement about the study. Resolution attempts are preserved per record in access-audit.tsv (route) and fetch-log.tsv (HTTP outcome), not per record in state because state.schema.json does not model them. Per R-3.1-19 this is an unmet effort obligation even though the routes are exhausted, and it is why the run ends PROTOCOL_PARTIAL rather than PROTOCOL_MET."
+    }
+  ],
+  "gates": {
+    "G0": {
+      "passed": true,
+      "detail": "Protocol presented with probe-backed sources and §4.2 budget, approved by the requester: standard profile, window 2022-2026, four named method families, no contexts, ceiling 33 distinct queries."
+    },
+    "G1": {
+      "passed": true,
+      "detail": "All 21 mandatory coverage cells met (subtopic 1: 8, subtopic 2: 5, subtopic 3: 8) with the approved sources; depth obligations (per-query screening windows, Crossref corpus-scale totals, subtopic-2 zero yield) are recorded as effort obligations, not as coverage failures."
+    },
+    "G2": {
+      "passed": true,
+      "detail": "Stage-2 dispositions complete for all 124 advanced records: 29 included, 4 full-text excluded (all not_question: S0005, S0120, S0121, S0123), 91 unresolved because no full text was obtainable. Resolution routes exhausted: 26 publisher bot gates, 9 without a derivable URL, 4 dead links, 20 with no open copy, 30 with no OpenAlex record, 2 transport errors; see fulltext/manifest.tsv and fulltext/fetch-log.tsv."
+    },
+    "G3": {
+      "passed": true,
+      "detail": "One DELTA record per included paper: 29 files under delta/records/, each carrying D/E/L/T/A, stated limitations, access status and the three E-T-A dimensions labelled from the permitted set with a section-level locator. Structurally verified (fields, permitted labels, 250-word cap, locators as literal substrings of the source text, one file per included id). Content re-reading by the parent is not claimed. Later content-level verification by the parent: all cited numeric values (126) and all quoted fragments (48 after correction) were checked against the source texts. Four quotations in S0006, S0095, S0247 and S0346 could not be located in the papers and were replaced with literal text or an explicit non-quotation; the records and this gate detail were corrected, not silently left. Appraisal labels were not changed by the correction."
+    },
+    "G4": {
+      "passed": true,
+      "detail": "§5.3 landscape tree over the three frozen branches with 27 [E] placements, 1 [X] marker (S0005, the only full-text-excluded study with a clear retraction status and a functional adjacency), 2 included studies recorded as not drawn under R-5.3-11 (S0118 opinion, S0244 invited narrative review) and the R-5.1-05 synonym mapping stated once. §5.2 synthesis with conflicts reported on both sides and every claim traceable to a study id; the 91 unresolved records are declared as a limit of vision, never as an absence in the literature (I5). Neither file ranks studies or turns appraisal into a score."
+    },
+    "G5": {
+      "passed": true,
+      "detail": "Deliverable v2/runs/sdr-rfemf-2026/InputGatedEvidence.md verified by the parent against the §7 contract: six sections in contract order; paper table covering all 29 included studies; 30 BibTeX entries matching the 35 inline short forms; completion status stated as PROTOCOL_PARTIAL with the 25.78% unresolved ratio against the 0.10 tolerance and the 56-record overage; the next-search worklist carries no past query string or count and every entry is a proposal; every absence-language hit inspected and each one is an explicit negation of the absence claim (I5). Content re-reading of the 29 papers by the parent is NOT claimed: the DELTA records came from acquired full texts and were structurally verified only. G5 is recorded for the document's structural compliance, not as an independent factual verification of the papers."
+    },
+    "state_valid": true
+  },
+  "verification": {
+    "structural_verification": "machine",
+    "source_claim_check": "not_independently_checked",
+    "scientific_interpretation_check": "not_independently_checked",
+    "semantic_assessment": "SI-01 semantic assessment not integrated: it is optional (§5.1.2) and was not requested.",
+    "state_medium": "file",
+    "scope_line": "C01 C02 C03 C04 C05 C06 C07 C08 C09 C10 C11 C12 C13 C14 C15 C16 C17 C18 — machine validation of this state run at G0 freeze with tools/enforce_state.py, which reported 18 checks (see runs/sdr-rfemf-2026/report-g0.txt). Scope: SDR-based spectrum sensing, RF-EMF exposure measurement, and adaptive indoor electromagnetic field mapping in dense IoT environments. Subtopics: SDR sensing and RF-EMF metrological quantification; Cooperative sense and machine learning in dense IoT; RF-EMF interior mapping and selective sampling. Window 2019-2026 (§4.5 A1), English, standard profile, no contexts."
+  },
+  "reconciliation_base": "observed"
+}

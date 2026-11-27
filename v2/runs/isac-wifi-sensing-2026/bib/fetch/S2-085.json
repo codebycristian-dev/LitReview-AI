@@ -1,0 +1,282 @@
+{
+ "study_id": "S2-085",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=CSI-based+human+behavior+segmentation+and+recognition+using+commodity+Wi-Fi&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:06Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "",
+  "title": "CSI-based human behavior segmentation and recognition using commodity Wi-Fi"
+ },
+ "extracted": {
+  "authors": [
+   "Yang, Xiaolong",
+   "Cheng, Jinglong",
+   "Tang, Xinxing",
+   "Xie, Liangbo"
+  ],
+  "title": "CSI-based human behavior segmentation and recognition using commodity Wi-Fi",
+  "year": "2023",
+  "venue": "EURASIP Journal on Wireless Communications and Networking",
+  "volume": "2023",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1186/s13638-023-02252-5",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1186/s13638-023-02252-5",
+   "title": [
+    "CSI-based human behavior segmentation and recognition using commodity Wi-Fi"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Xiaolong",
+     "family": "Yang",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jinglong",
+     "family": "Cheng",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xinxing",
+     "family": "Tang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Liangbo",
+     "family": "Xie",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      6,
+      9
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      6,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "EURASIP Journal on Wireless Communications and Networking"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "CSI-based human behavior segmentation and recognition using commodity Wi-Fi",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1186/s13638-023-02252-5",
+   "title": [
+    "CSI-based human behavior segmentation and recognition using commodity Wi-Fi"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Xiaolong",
+     "family": "Yang",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jinglong",
+     "family": "Cheng",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xinxing",
+     "family": "Tang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Liangbo",
+     "family": "Xie",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      6,
+      9
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      6,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "EURASIP Journal on Wireless Communications and Networking"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.21203/rs.3.rs-2056118/v1",
+    "title": [
+     "CSI-based Human Behavior Segmentation and Recognition Using Commodity Wi-Fi"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       11,
+       17
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1186/s13638-023-02252-5",
+    "title": [
+     "CSI-based human behavior segmentation and recognition using commodity Wi-Fi"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       9
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.64558/bllp/198089vqcvah",
+    "title": [
+     "WI-FI-BASED HUMAN ACTIVITY RECOGNITION USING CSI AND MACHINE LEARNING TECHNIQUES"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.2139/ssrn.7293407",
+    "title": [
+     "ARCHER: Analytic Recursive Class-Incremental Hierarchical Expert Recognition for Wi-Fi CSI-Based Human Activity Recognition"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.2139/ssrn.4240446",
+    "title": [
+     "Human Activity Recognition from Wi-Fi Csi Data Using Principal Component-Based Wavelet Cnn"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

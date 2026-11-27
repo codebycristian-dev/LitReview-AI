@@ -1,0 +1,12 @@
+resolution attempt record for S1-074 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=IEEE Xplore year=2024 identifier=none on record
+record title: Wideband Near-Field ISAC With Sparse Transceiver Design
+route 1: Crossref bibliographic title search -> failed (best title match 0.76 below 0.90 (Wideband Near-Field Integrated Sensing and Communication With Sparse Transceiver Design))
+route 2: OpenAlex works/doi:10.1109/jstsp.2024.3394970 -> abstract present
+title-search identification accepted: 10.1109/jstsp.2024.3394970
+resolved metadata: year=2024 venue=IEEE Journal of Selected Topics in Signal Processing doi=10.1109/jstsp.2024.3394970 type=not reported
+abstract (retrieved):
+With the deployment of extremely large-scale array (XL-array) operating at the high frequency bands in future wireless systems, integrated sensing and communication (ISAC) is expected to function in the electromagnetic near-field region with a potential distance of hundreds of meters. Also, a wide signal bandwidth is employed to benefit both communication capacity and sensing resolution. However, most existing works assume a far-field narrowband model, which has prohibited their practical applications in future ISAC systems. In this paper, we propose a near-field wideband ISAC framework for concurrent multi-user downlink communications and multi-target localization. In particular, the expression of Cramer Rao Bound (CRB) of direction-of-arrival (DOA) and distance estimations for sensing multiple wideband sources is derived, which is minimized subject to the guaranteed communication quality of service (QoS) for each user. Based on the proposed ISAC framework, sparse transceiver array and the precoding matrix are jointly optimized to reduce mutual coupling and system overhead. The problem is relaxed to a convex optimization and solved iteratively. Simulation results demonstrate that the proposed wideband near-field ISAC framework can well support both modalities and that the sparse transceiver improves the sensing accuracy without sacrificing the communication performance.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

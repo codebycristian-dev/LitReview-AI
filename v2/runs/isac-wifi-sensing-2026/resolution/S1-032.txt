@@ -1,0 +1,10 @@
+resolution attempt record for S1-032 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2024 identifier=10.21437/interspeech.2024-2537
+record title: MSDET: Multitask Speaker Separation and Direction-of-Arrival Estimation Training
+route 1: Crossref works/10.21437/interspeech.2024-2537 -> ok
+route 2: OpenAlex works/doi:10.21437/interspeech.2024-2537 -> abstract present
+resolved metadata: year=2024 venue=Interspeech 2024 doi=10.21437/interspeech.2024-2537 type=proceedings-article
+abstract (retrieved):
+The information on the spatial location of speakers can be effectively used for multi-channel speaker separation. For example, Location-Based Training (LBT) uses the order of azimuth angles and distances of speakers to solve the permutation ambiguity problem. This location information can be used to improve the separation performance further. This paper proposes a multitask learning approach, Multitask Speaker Separation and Direction-of-Arrival Estimation Training (MSDET), jointly optimizing speaker separation and Direction-of-Arrival (DoA) estimation. In our evaluation using SMS-WSJ dataset, it outperforms LBT by 0.13 points in SI-SDR and 0.35 points in ESTOI.
+decision: disposition=stage1_excluded clause=not_question access_status=ABSTRACT_ONLY
+decision basis: abstract shows no ISAC/communication component (acoustic, speech or generic radar array processing)

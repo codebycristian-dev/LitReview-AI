@@ -1,0 +1,120 @@
+{
+ "study_id": "S2-422",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1371/journal.pone.0298888?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:29Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1371/journal.pone.0298888",
+  "title": "Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals"
+ },
+ "extracted": {
+  "authors": [
+   "Hassan, Muhammad Abul",
+   "Kelsey, Tom",
+   "Rahman, Fahrurrozi"
+  ],
+  "title": "Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals",
+  "year": "2024",
+  "venue": "PLoS ONE",
+  "volume": "19",
+  "issue": "4",
+  "pages": "e0298888-e0298888",
+  "doi": "10.1371/journal.pone.0298888",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4394933756",
+   "doi": "https://doi.org/10.1371/journal.pone.0298888",
+   "title": "Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals",
+   "display_name": "Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "19",
+    "issue": "4",
+    "first_page": "e0298888",
+    "last_page": "e0298888"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Muhammad Abul Hassan"
+     },
+     "raw_author_name": "Muhammad Hassan"
+    },
+    {
+     "author": {
+      "display_name": "Tom Kelsey"
+     },
+     "raw_author_name": "Tom Kelsey"
+    },
+    {
+     "author": {
+      "display_name": "Fahrurrozi Rahman"
+     },
+     "raw_author_name": "Fahrurrozi Rahman"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "PLoS ONE",
+     "id": "https://openalex.org/S202381698"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4394933756",
+    "doi": "https://doi.org/10.1371/journal.pone.0298888",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/38635837",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11025916"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4394933756",
+  "doi": "https://doi.org/10.1371/journal.pone.0298888",
+  "title": "Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals",
+  "display_name": "Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "19",
+   "issue": "4",
+   "first_page": "e0298888",
+   "last_page": "e0298888"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Muhammad Abul Hassan"
+    },
+    "raw_author_name": "Muhammad Hassan"
+   },
+   {
+    "author": {
+     "display_name": "Tom Kelsey"
+    },
+    "raw_author_name": "Tom Kelsey"
+   },
+   {
+    "author": {
+     "display_name": "Fahrurrozi Rahman"
+    },
+    "raw_author_name": "Fahrurrozi Rahman"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "PLoS ONE",
+    "id": "https://openalex.org/S202381698"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4394933756",
+   "doi": "https://doi.org/10.1371/journal.pone.0298888",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38635837",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11025916"
+  }
+ }
+}

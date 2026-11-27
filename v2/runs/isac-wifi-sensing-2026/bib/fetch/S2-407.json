@@ -1,0 +1,146 @@
+{
+ "study_id": "S2-407",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/s25061913?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:27Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.3390/s25061913",
+  "title": "A Survey on Secure WiFi Sensing Technology: Attacks and Defenses"
+ },
+ "extracted": {
+  "authors": [
+   "Liu, Xingyu",
+   "Meng, Xin",
+   "Duan, Hancong",
+   "Hu, Ze",
+   "Wang, Min"
+  ],
+  "title": "A Survey on Secure WiFi Sensing Technology: Attacks and Defenses",
+  "year": "2025",
+  "venue": "Sensors",
+  "volume": "25",
+  "issue": "6",
+  "pages": "1913-1913",
+  "doi": "10.3390/s25061913",
+  "arxiv_id": "",
+  "record_type": "review",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4408588754",
+   "doi": "https://doi.org/10.3390/s25061913",
+   "title": "A Survey on Secure WiFi Sensing Technology: Attacks and Defenses",
+   "display_name": "A Survey on Secure WiFi Sensing Technology: Attacks and Defenses",
+   "publication_year": 2025,
+   "type": "review",
+   "biblio": {
+    "volume": "25",
+    "issue": "6",
+    "first_page": "1913",
+    "last_page": "1913"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Xingyu Liu"
+     },
+     "raw_author_name": "Xingyu Liu"
+    },
+    {
+     "author": {
+      "display_name": "Xin Meng"
+     },
+     "raw_author_name": "Xin Meng"
+    },
+    {
+     "author": {
+      "display_name": "Hancong Duan"
+     },
+     "raw_author_name": "Hancong Duan"
+    },
+    {
+     "author": {
+      "display_name": "Ze Hu"
+     },
+     "raw_author_name": "Ze Hu"
+    },
+    {
+     "author": {
+      "display_name": "Min Wang"
+     },
+     "raw_author_name": "Min Wang"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Sensors",
+     "id": "https://openalex.org/S101949793"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4408588754",
+    "doi": "https://doi.org/10.3390/s25061913",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/40293025",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11946332"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4408588754",
+  "doi": "https://doi.org/10.3390/s25061913",
+  "title": "A Survey on Secure WiFi Sensing Technology: Attacks and Defenses",
+  "display_name": "A Survey on Secure WiFi Sensing Technology: Attacks and Defenses",
+  "publication_year": 2025,
+  "type": "review",
+  "biblio": {
+   "volume": "25",
+   "issue": "6",
+   "first_page": "1913",
+   "last_page": "1913"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Xingyu Liu"
+    },
+    "raw_author_name": "Xingyu Liu"
+   },
+   {
+    "author": {
+     "display_name": "Xin Meng"
+    },
+    "raw_author_name": "Xin Meng"
+   },
+   {
+    "author": {
+     "display_name": "Hancong Duan"
+    },
+    "raw_author_name": "Hancong Duan"
+   },
+   {
+    "author": {
+     "display_name": "Ze Hu"
+    },
+    "raw_author_name": "Ze Hu"
+   },
+   {
+    "author": {
+     "display_name": "Min Wang"
+    },
+    "raw_author_name": "Min Wang"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Sensors",
+    "id": "https://openalex.org/S101949793"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408588754",
+   "doi": "https://doi.org/10.3390/s25061913",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40293025",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11946332"
+  }
+ }
+}

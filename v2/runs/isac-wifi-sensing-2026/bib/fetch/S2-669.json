@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-669",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/elticom67568.2025.11335859?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:52Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/elticom67568.2025.11335859",
+  "title": "A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs"
+ },
+ "extracted": {
+  "authors": [
+   "Soeharwinto, Soeharwinto",
+   "Efendi, Syahril",
+   "Fahmi, Fahmi",
+   "Budiman, Mohammad Andri"
+  ],
+  "title": "A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs",
+  "year": "2025",
+  "venue": "International Conference on Electrical, Telecommunication and Computer Engineering (ELTICOM)",
+  "volume": "",
+  "issue": "",
+  "pages": "33-39",
+  "doi": "10.1109/elticom67568.2025.11335859",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7123723727",
+   "doi": "https://doi.org/10.1109/elticom67568.2025.11335859",
+   "title": "A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs",
+   "display_name": "A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "33",
+    "last_page": "39"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Soeharwinto Soeharwinto"
+     },
+     "raw_author_name": "Soeharwinto Soeharwinto"
+    },
+    {
+     "author": {
+      "display_name": "Syahril Efendi"
+     },
+     "raw_author_name": "Syahril Efendi"
+    },
+    {
+     "author": {
+      "display_name": "Fahmi Fahmi"
+     },
+     "raw_author_name": "Fahmi Fahmi"
+    },
+    {
+     "author": {
+      "display_name": "Mohammad Andri Budiman"
+     },
+     "raw_author_name": "Mohammad Andri Budiman"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Electrical, Telecommunication and Computer Engineering (ELTICOM)",
+     "id": "https://openalex.org/S7407087435"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7123723727",
+    "doi": "https://doi.org/10.1109/elticom67568.2025.11335859"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7123723727",
+  "doi": "https://doi.org/10.1109/elticom67568.2025.11335859",
+  "title": "A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs",
+  "display_name": "A Study of Spectrogram-based Convolutional Neural Network for Jamming Attack Detection in IEEE 802.11 WLANs",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "33",
+   "last_page": "39"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Soeharwinto Soeharwinto"
+    },
+    "raw_author_name": "Soeharwinto Soeharwinto"
+   },
+   {
+    "author": {
+     "display_name": "Syahril Efendi"
+    },
+    "raw_author_name": "Syahril Efendi"
+   },
+   {
+    "author": {
+     "display_name": "Fahmi Fahmi"
+    },
+    "raw_author_name": "Fahmi Fahmi"
+   },
+   {
+    "author": {
+     "display_name": "Mohammad Andri Budiman"
+    },
+    "raw_author_name": "Mohammad Andri Budiman"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Electrical, Telecommunication and Computer Engineering (ELTICOM)",
+    "id": "https://openalex.org/S7407087435"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7123723727",
+   "doi": "https://doi.org/10.1109/elticom67568.2025.11335859"
+  }
+ }
+}

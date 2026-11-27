@@ -1,0 +1,142 @@
+{
+ "study_id": "S1-010",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/sds59856.2023.10329093?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:01Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1109/sds59856.2023.10329093",
+  "title": "Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation"
+ },
+ "extracted": {
+  "authors": [
+   "Xhafa, Alda",
+   "Fabra, Fran",
+   "López-Salcedo, José A.",
+   "Seco‐Granados, Gonzalo",
+   "Lapin, Ivan"
+  ],
+  "title": "Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation",
+  "year": "2023",
+  "venue": "International Conference on Software Defined Systems (SDS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-8",
+  "doi": "10.1109/sds59856.2023.10329093",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4389296449",
+   "doi": "https://doi.org/10.1109/sds59856.2023.10329093",
+   "title": "Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation",
+   "display_name": "Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "8"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Alda Xhafa"
+     },
+     "raw_author_name": "Alda Xhafa"
+    },
+    {
+     "author": {
+      "display_name": "Fran Fabra"
+     },
+     "raw_author_name": "Fran Fabra"
+    },
+    {
+     "author": {
+      "display_name": "José A. López-Salcedo"
+     },
+     "raw_author_name": "José A. López-Salcedo"
+    },
+    {
+     "author": {
+      "display_name": "Gonzalo Seco‐Granados"
+     },
+     "raw_author_name": "Gonzalo Seco-Granados"
+    },
+    {
+     "author": {
+      "display_name": "Ivan Lapin"
+     },
+     "raw_author_name": "Ivan Lapin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Software Defined Systems (SDS)",
+     "id": "https://openalex.org/S7407087984"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4389296449",
+    "doi": "https://doi.org/10.1109/sds59856.2023.10329093"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4389296449",
+  "doi": "https://doi.org/10.1109/sds59856.2023.10329093",
+  "title": "Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation",
+  "display_name": "Pathway to Coherent Phase Acquisition in Multi-Channel USRP SDRs for Direction of Arrival Estimation",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "8"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Alda Xhafa"
+    },
+    "raw_author_name": "Alda Xhafa"
+   },
+   {
+    "author": {
+     "display_name": "Fran Fabra"
+    },
+    "raw_author_name": "Fran Fabra"
+   },
+   {
+    "author": {
+     "display_name": "José A. López-Salcedo"
+    },
+    "raw_author_name": "José A. López-Salcedo"
+   },
+   {
+    "author": {
+     "display_name": "Gonzalo Seco‐Granados"
+    },
+    "raw_author_name": "Gonzalo Seco-Granados"
+   },
+   {
+    "author": {
+     "display_name": "Ivan Lapin"
+    },
+    "raw_author_name": "Ivan Lapin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Software Defined Systems (SDS)",
+    "id": "https://openalex.org/S7407087984"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4389296449",
+   "doi": "https://doi.org/10.1109/sds59856.2023.10329093"
+  }
+ }
+}

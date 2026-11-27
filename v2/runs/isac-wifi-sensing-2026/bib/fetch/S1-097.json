@@ -1,0 +1,411 @@
+{
+ "study_id": "S1-097",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Over-the-Air+Beam-Sweeping+ISAC+in+5G-NR+FR1%3A+Multi-Receiver+Angle+Estimation&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:02Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "",
+  "title": "Over-the-Air Beam-Sweeping ISAC in 5G-NR FR1: Multi-Receiver Angle Estimation"
+ },
+ "extracted": {
+  "authors": [
+   "Liu, Yuyang",
+   "Sardis, Marios",
+   "Zou, Jiaqi",
+   "Ropokis, George A.",
+   "Sun, Songlin",
+   "Papadias, Constantinos B."
+  ],
+  "title": "Over‐the‐Air Beam‐Sweeping ISAC in the 5G‐NR FR1 Band: From Single‐Receiver Detection to Multi‐Receiver Angle Estimation",
+  "year": "2026",
+  "venue": "Electronics Letters",
+  "volume": "62",
+  "issue": "1",
+  "pages": "",
+  "doi": "10.1049/ell2.70671",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.78",
+  "raw": {
+   "DOI": "10.1049/ell2.70671",
+   "title": [
+    "Over‐the‐Air Beam‐Sweeping ISAC in the 5G‐NR FR1 Band: From Single‐Receiver Detection to Multi‐Receiver Angle Estimation"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6801-3444",
+     "authenticated-orcid": false,
+     "given": "Yuyang",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering Beijing University of Posts and Telecommunications Beijing China"
+      },
+      {
+       "name": "Key Laboratory of Trustworthy Distributed Computing and Service (BUPT) Ministry of Education Beijing China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marios",
+     "family": "Sardis",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart Wireless Future Technologies (SWIFT) Lab Research, Technology and Innovation Network The American College of Greece Athens Greece"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jiaqi",
+     "family": "Zou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic Engineering Tsinghua University Beijing China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "George A.",
+     "family": "Ropokis",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart Wireless Future Technologies (SWIFT) Lab Research, Technology and Innovation Network The American College of Greece Athens Greece"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Songlin",
+     "family": "Sun",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering Beijing University of Posts and Telecommunications Beijing China"
+      },
+      {
+       "name": "Key Laboratory of Trustworthy Distributed Computing and Service (BUPT) Ministry of Education Beijing China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Constantinos B.",
+     "family": "Papadias",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart Wireless Future Technologies (SWIFT) Lab Research, Technology and Innovation Network The American College of Greece Athens Greece"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics Letters"
+   ],
+   "event": null,
+   "volume": "62",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Over-the-Air Beam-Sweeping ISAC in 5G-NR FR1: Multi-Receiver Angle Estimation",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1049/ell2.70671",
+   "title": [
+    "Over‐the‐Air Beam‐Sweeping ISAC in the 5G‐NR FR1 Band: From Single‐Receiver Detection to Multi‐Receiver Angle Estimation"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6801-3444",
+     "authenticated-orcid": false,
+     "given": "Yuyang",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering Beijing University of Posts and Telecommunications Beijing China"
+      },
+      {
+       "name": "Key Laboratory of Trustworthy Distributed Computing and Service (BUPT) Ministry of Education Beijing China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marios",
+     "family": "Sardis",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart Wireless Future Technologies (SWIFT) Lab Research, Technology and Innovation Network The American College of Greece Athens Greece"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jiaqi",
+     "family": "Zou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electronic Engineering Tsinghua University Beijing China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "George A.",
+     "family": "Ropokis",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart Wireless Future Technologies (SWIFT) Lab Research, Technology and Innovation Network The American College of Greece Athens Greece"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Songlin",
+     "family": "Sun",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Information and Communication Engineering Beijing University of Posts and Telecommunications Beijing China"
+      },
+      {
+       "name": "Key Laboratory of Trustworthy Distributed Computing and Service (BUPT) Ministry of Education Beijing China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Constantinos B.",
+     "family": "Papadias",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart Wireless Future Technologies (SWIFT) Lab Research, Technology and Innovation Network The American College of Greece Athens Greece"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics Letters"
+   ],
+   "event": null,
+   "volume": "62",
+   "issue": "1",
+   "page": null,
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.778,
+  "candidates": [
+   {
+    "DOI": "10.1049/ell2.70671",
+    "title": [
+     "Over‐the‐Air Beam‐Sweeping ISAC in the 5G‐NR FR1 Band: From Single‐Receiver Detection to Multi‐Receiver Angle Estimation"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       1
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.36227/techrxiv.173160725.56935446/v1",
+    "title": [
+     "On the design details of Uplink Control Channels, Parameter Estimation, and Receiver design in 5G-NR"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       14
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/ojvt.2026.3697606",
+    "title": [
+     "Bayesian Learning-Assisted Compressive Sensing Improves Multi-Target Parameter Estimation in 5G-NR Inspired ISAC"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.6109/jkiice.2026.30.10.1821",
+    "title": [
+     "OTA-based TRP Measurement and Radiation Performance Evaluation of 5G NR FR1 User Equipment with Antenna Switching Diversity"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       31
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/blackseacom54372.2022.9858290",
+    "title": [
+     "Improving 5G NR Uplink Channel Estimation with Artificial Neural Networks: A Practical Study on NR PUSCH Receiver"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       6
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

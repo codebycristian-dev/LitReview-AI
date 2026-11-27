@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-030",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/ccge67142.2026.11581578?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:14Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/ccge67142.2026.11581578",
+  "title": "RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)"
+ },
+ "extracted": {
+  "authors": [
+   "Rathi, Snehal R.",
+   "Kumar, Ashish",
+   "Sharma, Aryaa",
+   "Khantwal, Baladitya",
+   "Jha, Aryan"
+  ],
+  "title": "RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)",
+  "year": "2026",
+  "venue": "International Conference on Computing, Communication and Green Engineering (CCGE)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-5",
+  "doi": "10.1109/ccge67142.2026.11581578",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7167050102",
+   "doi": "https://doi.org/10.1109/ccge67142.2026.11581578",
+   "title": "RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)",
+   "display_name": "RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "5"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Snehal R. Rathi"
+     },
+     "raw_author_name": "Snehal Rathi"
+    },
+    {
+     "author": {
+      "display_name": "Ashish Kumar"
+     },
+     "raw_author_name": "Ashish Kumar"
+    },
+    {
+     "author": {
+      "display_name": "Aryaa Sharma"
+     },
+     "raw_author_name": "Aryaa Sharma"
+    },
+    {
+     "author": {
+      "display_name": "Baladitya Khantwal"
+     },
+     "raw_author_name": "Baladitya Khantwal"
+    },
+    {
+     "author": {
+      "display_name": "Aryan Jha"
+     },
+     "raw_author_name": "Aryan Jha"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Computing, Communication and Green Engineering (CCGE)",
+     "id": "https://openalex.org/S7407088533"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7167050102",
+    "doi": "https://doi.org/10.1109/ccge67142.2026.11581578"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7167050102",
+  "doi": "https://doi.org/10.1109/ccge67142.2026.11581578",
+  "title": "RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)",
+  "display_name": "RF-Based Human Activity Recognition Using Wi-Fi Channel State Information (CSI)",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "5"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Snehal R. Rathi"
+    },
+    "raw_author_name": "Snehal Rathi"
+   },
+   {
+    "author": {
+     "display_name": "Ashish Kumar"
+    },
+    "raw_author_name": "Ashish Kumar"
+   },
+   {
+    "author": {
+     "display_name": "Aryaa Sharma"
+    },
+    "raw_author_name": "Aryaa Sharma"
+   },
+   {
+    "author": {
+     "display_name": "Baladitya Khantwal"
+    },
+    "raw_author_name": "Baladitya Khantwal"
+   },
+   {
+    "author": {
+     "display_name": "Aryan Jha"
+    },
+    "raw_author_name": "Aryan Jha"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Computing, Communication and Green Engineering (CCGE)",
+    "id": "https://openalex.org/S7407088533"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7167050102",
+   "doi": "https://doi.org/10.1109/ccge67142.2026.11581578"
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-584",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/aims71270.2026.11712934?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:43Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/aims71270.2026.11712934",
+  "title": "Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare"
+ },
+ "extracted": {
+  "authors": [
+   "Dang, Minh Quan",
+   "Le, Van Duc",
+   "Nguyen, Quang Nhu Quynh",
+   "Nguyen, Le Hoa"
+  ],
+  "title": "Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare",
+  "year": "2026",
+  "venue": "IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/aims71270.2026.11712934",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7220709100",
+   "doi": "https://doi.org/10.1109/aims71270.2026.11712934",
+   "title": "Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare",
+   "display_name": "Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Minh Quan Dang"
+     },
+     "raw_author_name": "Minh Quan Dang"
+    },
+    {
+     "author": {
+      "display_name": "Van Duc Le"
+     },
+     "raw_author_name": "Van Duc Le"
+    },
+    {
+     "author": {
+      "display_name": "Quang Nhu Quynh Nguyen"
+     },
+     "raw_author_name": "Quang Nhu Quynh Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Le Hoa Nguyen"
+     },
+     "raw_author_name": "Le Hoa Nguyen"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS)",
+     "id": "https://openalex.org/S7407096941"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7220709100",
+    "doi": "https://doi.org/10.1109/aims71270.2026.11712934"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7220709100",
+  "doi": "https://doi.org/10.1109/aims71270.2026.11712934",
+  "title": "Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare",
+  "display_name": "Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Minh Quan Dang"
+    },
+    "raw_author_name": "Minh Quan Dang"
+   },
+   {
+    "author": {
+     "display_name": "Van Duc Le"
+    },
+    "raw_author_name": "Van Duc Le"
+   },
+   {
+    "author": {
+     "display_name": "Quang Nhu Quynh Nguyen"
+    },
+    "raw_author_name": "Quang Nhu Quynh Nguyen"
+   },
+   {
+    "author": {
+     "display_name": "Le Hoa Nguyen"
+    },
+    "raw_author_name": "Le Hoa Nguyen"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS)",
+    "id": "https://openalex.org/S7407096941"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7220709100",
+   "doi": "https://doi.org/10.1109/aims71270.2026.11712934"
+  }
+ }
+}

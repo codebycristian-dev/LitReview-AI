@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-432",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3597061.3597261?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:31Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1145/3597061.3597261",
+  "title": "Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network"
+ },
+ "extracted": {
+  "authors": [
+   "Sugimoto, Yu",
+   "Rizk, Hamada",
+   "Uchiyama, Akira",
+   "Yamaguchi, Hirozumi"
+  ],
+  "title": "Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network",
+  "year": "2023",
+  "venue": "Workshop on Body-Centric Computing Systems (BodySys)",
+  "volume": "",
+  "issue": "",
+  "pages": "13-18",
+  "doi": "10.1145/3597061.3597261",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4380925535",
+   "doi": "https://doi.org/10.1145/3597061.3597261",
+   "title": "Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network",
+   "display_name": "Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "13",
+    "last_page": "18"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yu Sugimoto"
+     },
+     "raw_author_name": "Yu Sugimoto"
+    },
+    {
+     "author": {
+      "display_name": "Hamada Rizk"
+     },
+     "raw_author_name": "Hamada Rizk"
+    },
+    {
+     "author": {
+      "display_name": "Akira Uchiyama"
+     },
+     "raw_author_name": "Akira Uchiyama"
+    },
+    {
+     "author": {
+      "display_name": "Hirozumi Yamaguchi"
+     },
+     "raw_author_name": "Hirozumi Yamaguchi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Workshop on Body-Centric Computing Systems (BodySys)",
+     "id": "https://openalex.org/S7407121245"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4380925535",
+    "doi": "https://doi.org/10.1145/3597061.3597261"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4380925535",
+  "doi": "https://doi.org/10.1145/3597061.3597261",
+  "title": "Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network",
+  "display_name": "Towards Environment-Independent Activity Recognition Using Wi-Fi CSI with an Encoder-Decoder Network",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "13",
+   "last_page": "18"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yu Sugimoto"
+    },
+    "raw_author_name": "Yu Sugimoto"
+   },
+   {
+    "author": {
+     "display_name": "Hamada Rizk"
+    },
+    "raw_author_name": "Hamada Rizk"
+   },
+   {
+    "author": {
+     "display_name": "Akira Uchiyama"
+    },
+    "raw_author_name": "Akira Uchiyama"
+   },
+   {
+    "author": {
+     "display_name": "Hirozumi Yamaguchi"
+    },
+    "raw_author_name": "Hirozumi Yamaguchi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Workshop on Body-Centric Computing Systems (BodySys)",
+    "id": "https://openalex.org/S7407121245"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4380925535",
+   "doi": "https://doi.org/10.1145/3597061.3597261"
+  }
+ }
+}

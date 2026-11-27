@@ -1,0 +1,11 @@
+resolution attempt record for S2-009 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2023 identifier=10.1109/mcom.005.2200720
+record title: A CSI Dataset for Wireless Human Sensing on 80 MHz Wi-Fi Channels
+route 1: Crossref works/10.1109/mcom.005.2200720 -> ok
+route 2: OpenAlex works/doi:10.1109/mcom.005.2200720 -> abstract present
+resolved metadata: year=2023 venue=IEEE Communications Magazine doi=10.1109/mcom.005.2200720 type=journal-article
+abstract (retrieved):
+In the last years, several machine learning-based techniques have been proposed to monitor human movements from Wi-Fi channel readings. However, the development of domain-adaptive algorithms that robustly work across different environments is still an open problem, whose solution requires large datasets characterized by strong domain diversity, in terms of environments, persons and Wi-Fi hardware. To date, the few public datasets available are mostly obsolete - as obtained via Wi-Fi devices operating on 20 or 40 MHz bands - and contain little or no domain diversity, thus dramatically limiting the advancements in the design of sensing algorithms. The present contribution aims to fill this gap by providing a dataset of IEEE 802.11 ac channel measurements over an 80 MHz bandwidth channel featuring notable domain diversity, through measurement campaigns that involved thirteen subjects across different environments, days, and with different hardware. Novel experimental data is provided by blocking the direct path between the transmitter and the monitor, and collecting measurements in a semi-anechoic chamber (no multi-path fading). Overall, the dataset - available on IEEE DataPort [1] - contains more than thirteen hours of channel state information readings (23.6 GB), allowing researchers to test activity/identity recognition and people counting algorithms.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

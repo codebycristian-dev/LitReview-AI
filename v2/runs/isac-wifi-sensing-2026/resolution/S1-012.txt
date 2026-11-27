@@ -1,0 +1,11 @@
+resolution attempt record for S1-012 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/tcomm.2025.3535869
+record title: Joint Waveform and Beamforming Design in RIS-ISAC Systems: A Model-Driven Learning Approach
+route 1: Crossref works/10.1109/tcomm.2025.3535869 -> ok
+route 2: OpenAlex works/doi:10.1109/tcomm.2025.3535869 -> abstract present
+resolved metadata: year=2025 venue=IEEE Transactions on Communications doi=10.1109/tcomm.2025.3535869 type=journal-article
+abstract (retrieved):
+Integrated Sensing and Communication (ISAC) has emerged as a key enabler for future wireless systems. The recently developed symbol-level precoding (SLP) technique holds significant potential for ISAC waveform design, as it leverages both temporal and spatial degrees of freedom (DoFs) to enhance multi-user communication and radar sensing capabilities. Concurrently, reconfigurable intelligent surfaces (RIS) offer additional controllable propagation paths, further amplifying interest in their application. However, previous studies have encountered substantial computational challenges due to the complexity of jointly designing SLP-based waveforms and RIS passive beamforming. In this paper, we propose a novel model-driven learning approach that jointly optimizes waveform and beamforming by unfolding the iterative alternative direction method of multipliers (ADMM) algorithm. Two joint design algorithms are developed for radar target detection and direction-of-arrival (DoA) estimation tasks in a cluttered RIS-ISAC system. While ensuring the communication quality-of-service (QoS) requirements, our objectives are: 1) to maximize the radar output signal-to-interference-plus-noise ratio (SINR) for target detection, and 2) to minimize the Cramér-Rao bound (CRB) for DoA estimation. Simulation results verify that our proposed model-driven learning algorithms achieve satisfactory communication and sensing performance, while also offering a substantial reduction in computational complexity, as reflected by the average execution time.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

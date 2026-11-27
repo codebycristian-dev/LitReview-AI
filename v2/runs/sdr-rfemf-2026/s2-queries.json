@@ -1,0 +1,421 @@
+{
+ "Q-S2-06": {
+  "query": "machine learning electromagnetic field exposure",
+  "source": "OpenAlex",
+  "observable": 96,
+  "records": [
+   {
+    "id": "W4396636856",
+    "doi": "https://doi.org/10.37745/ejcsit.2013/vol12n24164",
+    "year": 2024,
+    "title": "Modeling Electromagnetic Field Radiation Variability for Minimization of Exposure Rate in Public Health Environments: A Machine Learning Approach",
+    "abstract": "Public Health awareness of the exposure to radiofrequency electromagnetic fields (Rf-EMF) is necessary for epidemiological studies on possible bio-effects. The Knowledge will promote good health, reduce health risk factors, lower morbidity and mortality rates often associated with public health environment (PHE). Modeling EMF radiation variability and its application is vital given the prospective growth in both the number of mobile devices and equipment radiating electromagnetic fields (EMF) and the increasing concerns in the general public. The main goal of this work is to develop a framework based on Machine Learning (ML) approach to determine the exposure level on time-based variances within and during operational procedures of frequency bands used in mobile telecommunication, digital devices, transmitters, broadcasting terminals etc. The system adopts the measurements and instrumentation methodology, using a handheld Poniie pn8000 multi-field EMF metre and EME Spy exposimeter with a detection limit of 0.0066mW/m (2) with sampling at certain interval in a specific frequency ensemble. The measurements were synthesized as exposure coefficients with assessment based on EMF radiation from emitting devices and matching with International Commission on Non-Ionizing Radiation Protection (ICNIRP) standards endorsed by WHO. Consequently, obtained data was processed and segmented into training and test sets on 70:30 ratios respectively. Computing modeling of the system was performed with R programming language using data obtained from field measurements and records. The prosed system used Ensemble ML-Random Forest Algorithm and Decision Tree algorithm (DTA). Performance evaluation and results obtained clearly demonstrates 87% based on the Confusion Matrix (CM) outcomes for Random Forest and Decision Tree presents 56%. This justifies the capability of ML techniques in accurately classifying EMF radiation to mitigate exposure rate and improve healthcare throughput. The model was transformed and deployed in a production system API environment with Graphical User Interface (GUI) for flexibility. This work revealed relating potential health bio-effects associated with EMF exposure and the different parameters that are currently used for evaluating, limiting, and mitigating the impact of the exposure on the general public.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7223790707",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11105391/v1",
+    "year": 2026,
+    "title": "Machine Learning Prediction of Rice Seedling Growth and Physiological Responses Under Controlled Electromagnetic Field Exposure Using Early-Stage Longitudinal Features",
+    "abstract": "Abstract Reliable prediction of plant growth and physiological characteristics can aid effective phenotyping and computational evaluation of environmental treatments. The purpose of this study was to create a leakage-controlled machine learning system to predict the endpoint characteristics of rice seedlings under controlled electromagnetic field (EMF) conditions with early longitudinal measurements. Two data sets were analyzed, one synthetic and the other generated in the computer, consisting of the 2800 observations of 200 plants randomly distributed from control and low, medium and high-EMF exposure groups respectively. The morphological, biomass, chlorophyll, leaf-area and image-derived phenotypic variables were summarized into longitudinal features for Days 3–7 and Day-14 measurements were only used as prediction endpoints. Plant-level grouped training, validation and independent testing sets with a ratio of 70:15:15 were adopted so as to reduce the amount of information leaked from repeated measurements taken from individual plants. Three models were tested for predicting final height, dry biomass and chlorophyll content: Random Forest, Bagged Ensemble and Gaussian Process Regression. The models had an R² of 0.9645, 0.9698 and 0.6676 for the synthetic data set, and 0.9051, 0.9202 and 0.8194 for the computational data set. Independent-test RMSE values ranged from 0.1783–0.00421 cm/g for the synthetic dataset and 0.3298–0.00915 cm/g and 1.1339 for the computational data based on the predicted trait. In general, early longitudinal phenotypes showed promise for computational prediction of rice seedling endpoints and model performance depended on trait and data generation structure. The framework offers a repeatable method for the prediction and comparison of leakage-controlled rice phenotypic reactions using controlled EMF exposure.",
+    "type": "preprint",
+    "retracted": false
+   },
+   {
+    "id": "W4411640025",
+    "doi": "https://doi.org/10.1109/lawp.2025.3583189",
+    "year": 2025,
+    "title": "Machine Learning Techniques for Postprocessing Electromagnetic Exposure Simulations",
+    "abstract": "This paper presents methods for refinement of the electromagnetic fields obtained through coarse mesh simulations. All simulations were conducted at 10 GHz. A high-resolution dense mesh simulation ($\\lambda /30$) was used as a benchmark, revealing significant discrepancies when compared to a coarse mesh simulation ($\\lambda /10$), especially in peak absorbed power density ($S_{ab}$) regions. To address this problem, interpolation techniques were employed, including curve fitting a polynomial, and an idealized analytical expression, and post-processing aided by convolutional neural networks (CNNs) with either a fully connected or a superpixel first layer. Both CNN approaches demonstrate significant error reduction, lowering the maximum absolute error from approximately 80 W/m$^{2}$(20%) to 50 W/m$^{2}$(12.5%), proving its effectiveness as a post-processing tool. These findings highlight the potential of machine learning-based techniques in the postprocessing of electromagnetic exposure simulations.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4414018390",
+    "doi": "https://doi.org/10.3390/computers14090373",
+    "year": 2025,
+    "title": "Electromagnetic Field Distribution Mapping: A Taxonomy and Comprehensive Review of Computational and Machine Learning Methods",
+    "abstract": "Electromagnetic field (EMF) exposure mapping is increasingly important for ensuring compliance with safety regulations, supporting the deployment of next-generation wireless networks, and addressing public health concerns. While numerous surveys have addressed specific aspects of radio propagation or radio environment maps, a comprehensive and unified overview of EMF mapping methodologies has been lacking. This review bridges that gap by systematically analyzing computational, geospatial, and machine learning approaches used for EMF exposure mapping across both wireless communication engineering and public health domains. A novel taxonomy is introduced to clarify overlapping terminology—encompassing radio maps, radio environment maps, and EMF exposure maps—and to classify construction methods, including analytical models, model-based interpolation, and data-driven learning techniques. In addition, the review highlights domain-specific challenges such as indoor versus outdoor mapping, data sparsity, and model generalization, while identifying emerging opportunities in hybrid modeling, big data integration, and explainable AI. By combining perspectives from communication engineering and public health, this work provides a broader and more interdisciplinary synthesis than previous surveys, offering a structured reference and roadmap for advancing robust, scalable, and socially relevant EMF mapping frameworks.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4410028528",
+    "doi": "https://doi.org/10.1109/access.2025.3566641",
+    "year": 2025,
+    "title": "Predicting Electromagnetic Field Exposure Using Artificial Intelligence Methods",
+    "abstract": "This study explores the application of Artificial Intelligence (AI) in predicting electromagnetic field (EMF) exposure levels in urban environments. Machine Learning (ML) and Deep Learning (DL) models were developed to estimate the electric field (E, in V/m) at specific locations without requiring direct measurements. Measurements were conducted in Thessaloniki, Greece, covering a diverse urban landscape, including commercial and residential areas. The methodology involved collecting EMF data using high-precision equipment, validating and refining publicly available datasets, and extracting key features using Geographic Information System (GIS) tools. Essential input features included distances to the nearest base stations, their installation heights, classification of base stations regarding their emitted power, number of obstructing buildings, built area density, and line-of-sight (LOS) conditions. The AI models demonstrated strong predictive performance, with mean absolute errors (MAE) slightly above 0.3 V/m. The study highlights the importance of proper data preprocessing, feature selection, and integration of real-world measurements into AI-based prediction models. The results suggest that AI can serve as a reliable alternative for EMF exposure assessment, potentially reducing the need for costly and time-consuming field measurements while ensuring compliance with safety regulations.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7204811352",
+    "doi": "https://doi.org/10.1007/s10825-026-02632-2",
+    "year": 2026,
+    "title": "Numerical and machine learning-based modelling of electromagnetic exposure and thermal effects in human head at 2.45 GHz",
+    "abstract": "",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4393065870",
+    "doi": "https://doi.org/10.1109/access.2024.3380835",
+    "year": 2024,
+    "title": "Infinite Limits of Convolutional Neural Network for Urban Electromagnetic Field Exposure Reconstruction",
+    "abstract": "Electromagnetic field exposure (EMF) has grown to be a critical concern as a consequence of the ongoing installation of fifth-generation cellular networks (5G). The lack of measurements makes it difficult to accurately assess the EMF in a specific urban area, as Spectrum cartography (SC) relies on a set of measurements recorded by spatially distributed sensors for the generation of exposure maps. However, when the spatial sampling rate is limited, significant estimation errors. To overcome this issue, the exposure map estimation is addressed as a missing data imputation task.We compute a convolutional neural tangent kernel (CNTK) for an infinitely wide convolutional neural network whose training dynamics can be completely described by a closed-form formula. This CNTK is employed to impute the target matrix and estimate EMF exposure from a few sensor-measured values located in an urban environment. Experimental results show that the kernel, even when only sparse sensor data are available, can produce accurate estimates. It is a promising solution for exposure map reconstruction that does not require large training sets. The proposed method is compared with other machine learning approaches and Gaussian Process regression.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4364322211",
+    "doi": "https://doi.org/10.1109/access.2023.3265723",
+    "year": 2023,
+    "title": "Machine Learning Modeling for Radiofrequency Electromagnetic Fields (RF-EMF) Signals From mmWave 5G Signals",
+    "abstract": "5G is the next-generation mobile communication technology expected to deliver more excellent data rates than Long Term Evolution (LTE). It offers ultra-low latency and ultra-high dependability, allowing revolutionary services across sectors. 5G mm-Wave base stations may emit harmful radiofrequency electromagnetic fields (RF-EMF). However, RF-EMF concern raises health and safety. From our research, the RF-EMF prediction model lacks papers or publications. This study uses IEEE and ICNIRP standards for assessment and exposure limits. The measuring campaign analyses one sector of a 5G base station (5G-BS) operation on 29.5 GHz in Cyberjaya, Malaysia. This study proposes two prediction models. The first model predicts signal beam RF-EMF, and the second predicts base station RF-EMF. Each model contains three neural network techniques to forecast RF-EMF values: Approximate-RBFNN, Exact-RBFNN, and GRNN. The results are analysed and compared with the measured data, observing which algorithm is more accurate by calculating the RMSE of each algorithm. As a result, it can observe that the Exact-RBFNN algorithm is the best algorithm to predict the RF-EMF because it shows a good agreement with the measured value. Besides that, in 1-min duration, the difference between predicted and measured values reached 0.2 less channels. However, in 6-min and 30-min, it can observe more accurate results since the differences between values reached 0.1in the situations. In addition, the ICNIRP standard was used and compared with the result and validation value of the algorithms.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7161178861",
+    "doi": "https://doi.org/10.5281/zenodo.20175801",
+    "year": 2026,
+    "title": "Data-driven assessment of cross-scale neurobiological risks from electromagnetic fields using interpretable machine learning",
+    "abstract": "This repository contains the comprehensive cross-scale dataset and the unified machine learning source code supporting the manuscript: \"Data-driven assessment of cross-scale neurobiological risks from electromagnetic fields using interpretable machine learning\", submitted to the Journal of the Royal Society Interface. 1. Dataset Overview The dataset comprises 3,056 independent experimental and epidemiological samples meticulously extracted and structured from peer-reviewed literature. It spans three distinct biological scales: Cellular level: 1,548 samples Animal level: 1,015 samples Human level: 493 samples The structured data matrices encompass physically informed exposure features (including electric field, magnetic field, specific absorption rate, and time-integrated cumulative dose) and binary biological effect labels (significant/non-significant). All physical parameters have been standardized and processed to resolve dimensionality and multicollinearity issues. 2. Source Code (paper main.py) The provided Python script constitutes the complete, reproducible machine learning pipeline utilized in the study. Key functionalities include: Algorithm Benchmarking: Automated 10-fold stratified cross-validation across multiple algorithms (Logistic Regression, SVM, MLP, Random Forest, XGBoost, LightGBM, and Stacking Ensembles) using a custom Composite Score (0.60 × AUC + 0.40 × Sensitivity). OOF Threshold Optimization: Implementation of an Out-Of-Fold dynamic threshold optimization strategy to maximize screening sensitivity under a strict specificity baseline. SHAP Mechanism Decoding: Integration with the SHAP (SHapley Additive exPlanations) framework to calculate global feature importance and directional impacts. Phase Transition Extraction: A novel zero-crossing algorithm to decode complex nonlinear dynamics into explicit, quantitative phase transition thresholds (DRIP) for cross-scale safety evaluation. Automated Visualization: Code to automatically reproduce all high-resolution figures (ROC/PR curves, SHAP beeswarm plots, and dependence plots) and quantitative tables presented in the manuscript. 3. Usage Instructions To reproduce the analytical framework, ensure the necessary Python dependencies (e.g., scikit-learn, xgboost, lightgbm, shap, pandas, seaborn) are installed. Place the dataset files and the Python script in the designated working directory as configured in the script, and execute Environmental Research.py.",
+    "type": "dataset",
+    "retracted": false
+   },
+   {
+    "id": "W4410327869",
+    "doi": "https://doi.org/10.1016/j.comnet.2025.111311",
+    "year": 2025,
+    "title": "Electromagnetic emission-aware Machine Learning enabled scheduling framework for Unmanned Aerial Vehicles",
+    "abstract": "",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4396982248",
+    "doi": "https://doi.org/10.1109/access.2024.3398992",
+    "year": 2024,
+    "title": "Physics-Informed Machine Learning Modelling of RF-EMF Exposure in Massive MIMO Systems",
+    "abstract": "Beamforming and massive multiple-input-multiple-output (mMIMO) technologies are key features of base stations (BSs) in the fifth-generation (5G) of mobile networks. This technology is used to focus more radio frequency (RF) energy towards actively connected users to improve their connection/performance, resulting in high variations in the radio frequency electromagnetic fields (RF-EMFs). This paper proposes a new methodology for modelling the RF-EMF exposure for 5G new radio (NR) mMIMO BS by means of a physics-informed machine learning (ML) approach using empirical measurement data. More precisely, the main focus of our work is to develop a suitable traceable RF-EMF exposure prediction tool in the context of 5G mMIMO BSs that can serve multiple mobile users (i.e. multiple-user MIMO (MU-MIMO)) within realistic real-world environments and scenarios. Our RF-EMF prediction tool relies on empirical measurement data acquired via a user-controllable mMIMO beamforming testbed and traceable RF-EMF measurement capability, where both indoor and outdoor RF-EMF measurement campaigns have been carried out. During the measurement campaigns various factors such as number of users, position of users and data duty cycles were considered. Using an ensemble of gradient boosted decision trees, we show that a physics-informed approach can improve predictive performance of RF-EMF compared with a purely data-driven approach, with the ability to extrapolate values of RF-EMF exposure to larger distances. Results show a coefficient of determination value of 0.86 on a 10-fold cross-validated experimental dataset. We also compare the sensitivity of RF-EMF exposure to various factors in the model, and show that model predictions become isotropic for large numbers of beam configurations, simplifying the exposure measurement methodology of 5G systems.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W3094109557",
+    "doi": "https://doi.org/10.23919/ursigass49373.2020.9232237",
+    "year": 2020,
+    "title": "Stochastic Dosimetry and Machine Learning: Innovative Approaches for Facing Challenges in Exposure Assessment in Realistic Scenarios",
+    "abstract": "Innovative approaches, such as stochastic dosimetry and Machine Learning, can be complementary to traditional methods for electromagnetic field (EMF) exposure assessment, overcoming limitations and allowing extraction of new/deeper information. In this study, two examples of innovative EMF exposure assessment approaches are presented: (i) a stochastic approach based on low rank tensor approximations to assess indoor exposure to WLAN access point with unknown location and (ii) an application of Machine Learning to characterize indoor residential exposures to ELF magnetic field in children by considering the type of electric networks near the child home, the age and type of the child home, the type of heating and the family size.",
+    "type": "conference-paper",
+    "retracted": false
+   },
+   {
+    "id": "W4410582136",
+    "doi": "https://doi.org/10.23919/eucap63536.2025.10999319",
+    "year": 2025,
+    "title": "Time-Series RF-EMF Predictions for Exposure Assessments Using Machine Learning Techniques",
+    "abstract": "This paper performs time-series forecasts for radio-frequency electromagnetic field (RF-EMF) exposure assessments, leveraging machine learning (ML) methods. More specifically, a deep bidirectional long short-term memory (BiLSTM) network is proposed, which is trained and tested on long-term electric field time-series data collected by a monitoring station at frequencies between 100 kHz and 7 GHz. The adopted ML network performs very well during the testing phase delivering quite accurate time-series forecasts for unknown inputs. Finally, future electric field sequences are forecasted where the encountered electric field periodic patterns, which are correlated with the daily life, remain consistent.",
+    "type": "conference-paper",
+    "retracted": false
+   },
+   {
+    "id": "W4399337039",
+    "doi": "https://doi.org/10.11591/ijece.v14i4.pp4110-4119",
+    "year": 2024,
+    "title": "Assessing electromagnetic field exposure levels in multi-active reconfigurable intelligent surface assisted 5G network",
+    "abstract": "As 5G mobile networks continue to proliferate in dense urban environments, it becomes increasingly important to understand and mitigate excessive electromagnetic field (EMF) exposure. This study investigates how the downlink EMF exposure levels of 5G millimeter wave (mm-wave) mobile networks are influenced by the integration of multi-active reconfigurable intelligent surfaces (RISs), using a ray-tracing approach. Our research employs a comprehensive two-step methodology: Firstly, we introduce a new RIS-assisted 5G mm-wave network planning technique. This technique leverages a machine learning (ML) approach for the classification of multi-RIS clusters. The primary goal is to optimize coverage while minimizing the number of required RIS deployments. This is achieved by strategically placing RISs based on the ML classification, ultimately aiming to enhance network efficiency. Secondly, we conducted a thorough comparative analysis, evaluating the impact of both passive and active RISs on EMF exposure level throughout a dense urban environment. Passive RIS and active RIS differ in their adaptability to changing network conditions. The result shows that the influence of multi-active RISs on EMF exposure is significant (about 7.5 times higher) compared to passive RISs.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W3029744025",
+    "doi": "https://doi.org/10.1007/s11517-020-02198-6",
+    "year": 2020,
+    "title": "Machine learning–based identification of radiofrequency electromagnetic radiation (RF-EMR) effect on brain morphology: a preliminary study",
+    "abstract": "",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4395680638",
+    "doi": "https://doi.org/10.1109/jiot.2024.3394041",
+    "year": 2024,
+    "title": "Electromagnetic Field Exposure-Aware AI Framework for Integrated Sensing and Communications-Enabled Ambient Backscatter Wireless Networks",
+    "abstract": "An exponential increase in the volume of connected user proximity wireless devices (UPWDs) is spearheading a hyper-connected ecosystem, which may enable smart cities, industries, and connected healthcare. However, this increase in the number of connected UPWDs results in significant amplification in electromagnetic field (EMF) exposure among users and consequently may result in potential physiological effects. Integrated sensing and communication (ISAC)-enabled ambient backscatter communication (ABC) is a promising technology that can power low-energy sensors and facilitate communication between data sources and sinks by reusing the available resources. The power-domain non-orthogonal multiple access (PD-NOMA) has the potential to provide channel resources to an increasing number of users simultaneously while adhering to the quality of service (QoS) requirements. However, empowering PD-NOMA with machine learning (ML) can mitigate challenges in massive channel access. This work uses a k-medoid and Silhouette analysis for sub-carrier allocation and optimizes power allocation to the users with optimization techniques using PD-NOMA in an ABC-enabled cellular network. The proposed system demonstrates a significant capability to reduce the aggregated uplink EMF exposure using robust and low-complexity ML techniques. The simulations show a superior performance compared to the state-of-the-art methods.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4411725545",
+    "doi": "https://doi.org/10.1109/access.2025.3583944",
+    "year": 2025,
+    "title": "Explainable AI for Spectral Analysis of Electromagnetic Fields",
+    "abstract": "This study explores the application of Explainable Artificial Intelligence (XAI) techniques to the spectral analysis of electromagnetic field (EMF) measurements conducted across various frequency bands in Cyprus. Using an extensive data set obtained from mobile telephony, radio broadcasting, and terrestrial digital television sources, this work aims to capture real-world EMF exposure levels spanning frequencies from 30 MHz to 6 GHz. The frequency bands analyzed include FM radio (87.5–108 MHz), VHF, UHF television, and various mobile telephony zones (700 MHz, 800 MHz, 900 MHz, 1800 MHz, 2100 MHz, 2600 MHz, and 3600 MHz), representing both traditional and emerging wireless technologies. A comparative evaluation of six machine learning algorithms was conducted: XGBoost, LightGBM, Random Forests, k-Nearest Neighbors, Neural Networks and Decision Trees to assess prediction performance across each frequency band. Furthermore, SHAP (SHapley Additive exPlanations) was employed to elucidate the contribution of spatial and demographic characteristics to the intensity of the EMF. The results show that ensemble tree-based methods, particularly Random Forests and LightGBM, consistently outperformed simpler models in accuracy and interpretability. The integration of SHAP enabled transparent feature attribution, revealing distinctive exposure patterns linked to urban topology, population density, and built environment metrics. This approach enables data-driven EMF exposure mapping, aiding urban infrastructure planning, compliance monitoring, and public health risk evaluation.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7151333449",
+    "doi": "https://doi.org/10.1109/temc.2026.3677578",
+    "year": 2026,
+    "title": "Magnetic Field Emission Reduction Through Machine Learning Optimization of an Active Compensation Coil",
+    "abstract": "Dynamic wireless power transfer systems for electric vehicles rely on magnetic field coupling between a roadway-embedded transmitter (Tx) and a vehicle-mounted receiver (Rx). While enabling efficient energy transfer, the radiated magnetic field raise concerns related to electromagnetic field (EMF) exposure and electromagnetic interference, particularly with implantable medical devices. Existing mitigation approaches such as conductive shields, magnetic materials, and passive reactive loops are limited by tradeoffs involving efficiency loss, added mass, cost, or insufficient control. This article presents a comprehensive methodology for active magnetic field compensation, based on a machine learning-assisted optimization of the electrogeometrical configuration of an additional compensation (or shielding) coil, connected in series with theTxcoil. The surrogate model guides the design to minimize leaked magnetic flux density in critical exposure zones while preserving power transfer efficiency above 90% under nominal load. Simulation results reveal that the proposed solution reduces peak flux density by up to 70% with a negligible efficiency penalty. The approach is validated through three-dimensional finite-element analysis and experimental prototypes.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W3156006097",
+    "doi": "https://doi.org/10.1109/hnicem51456.2020.9400030",
+    "year": 2020,
+    "title": "The Analysis of Staphylococcus aureus Bacteria after Exposure to Electromagnetic Radiation via Support Vector Machine",
+    "abstract": "Microbiology is a field that is explored by many biomedical practitioners and other professionals coming from different fields. It deals with microorganisms that are too tiny to be recognized by the human eyes. Staphylococcus aureus is a microorganism considered as a major bacterial human pathogen. It is found on the skin and mucous membranes which causes a wide variety of diseases like bacteremia, infective endocarditis, skin and soft tissue infections. Several studies showed that inhibitory effect of GHz and mobile phone electromagnetic radiation to microorganisms exists. In this research, Staphylococcus aureus were exposed to electromagnetic radiation with frequency of 880MHz which is within Ultra High Frequency (UFH) range. After incubation, the images of the bacterial colonies were captured and analyzed using the algorithm in Matlab which is the Support Vector Machine (SVM). Simulation results showed that from the exposed sample, there were 1,081 colonies. From the unexposed sample, 1,190 colonies were found. These results show inhibitory effect of the electromagnetic radiation to Staphylococcus aureus. This outcome can be used in exploring other applications of electromagnetic radiation and the use of image processing in microbiology and broaden applications of machine learning.",
+    "type": "conference-paper",
+    "retracted": false
+   },
+   {
+    "id": "W4413979339",
+    "doi": "https://doi.org/10.1109/apci65531.2025.11137128",
+    "year": 2025,
+    "title": "The Analysis of Staphylococcus aureus after Exposure to Electromagnetic, UV Radiation via Support Vector Machine",
+    "abstract": "The identification and examination of bacterial contamination, especially that caused by Staphylococcus aureus (S. aureus), is essential for healthcare, food safety, and environmental surveillance. Conventional microbiological methods for identifying bacteria are often slow, require significant labor, and involve complex sample processing. To overcome these challenges, we introduce a fiber optic biosensor combined with a SVM classification algorithm. Here, S. aureus was subjected to ultraviolet radiation (UV-C (254 nm) in Laminar Hood). The data set included 981 bacterial colonies exposed, 1080 unexposed colonies. The results demonstrate the inhibitory effect of UV light on S. aureus, which could serve as a basis for exploring further UV applications. Additionally, this study highlights the potential use of fiber optic biosensors to detect S. aureus contamination and underscores the role of image processing in microbiology, thus expanding the scope of machine learning applications in this field.",
+    "type": "conference-paper",
+    "retracted": false
+   },
+   {
+    "id": "W4409882979",
+    "doi": "https://doi.org/10.1109/access.2025.3564650",
+    "year": 2025,
+    "title": "Explainable Machine Learning for Radio Environment Mapping: An Intelligent System for Electric Field Strength Monitoring",
+    "abstract": "The accurate characterization of signal propagation is critical for optimizing wireless network performance and supporting applications such as electromagnetic field (EMF) exposure assessment and the development of Radio Environmental Maps (REMs). This study proposes a novel, explainable machine learning system to predict electric field strength across diverse urban, semi-urban, and rural environments in Cyprus. The system is trained on a rich dataset comprising 6,543 EMF measurements collected in 2023 at mobile phone and digital TV stations, following CEPT/ECC/REC/(02)04 recommendations. The dataset includes geospatial and environmental features such as antenna distance, population density, urbanization level, and detailed built environment characteristics (e.g., volume, surface, and height). We evaluate multiple machine learning models—kNN, neural networks, decision trees, random forests, XGBoost, and LightGBM—using a two-semester split for training and assessment. Best performance was achieved with the Random Forest model, which yielded the lowest RMSE among all models. Gradient boosting models (XGBoost and LightGBM) also performed well, with RMSE values slightly higher than RF while offering flexible and scalable configurations. In contrast, k-NN and neural networks showed higher RMSE values, indicating they were less effective for this specific task. Across all models, confidence intervals were narrow, demonstrating stable and reliable predictions. Explainable AI techniques revealed that antenna distance, building volume, and population density are the most influential predictors of EMF intensity. Our approach outperforms traditional signal models by incorporating urban morphology and demographic context. As part of this system, we also create a Geographic Information System (GIS) that displays electromagnetic field strength maps derived from our explainable machine learning models. This contributes a scalable, interpretable framework for EMF exposure mapping to support regulatory monitoring, urban planning, and smart city initiatives.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7213359778",
+    "doi": "https://doi.org/10.4314/sa.v25i4.19",
+    "year": 2026,
+    "title": "Machine Learning Classification of Age-Specific Symptom Risks from Rf-Emf and Thermal Exposure to Wireless Earbuds",
+    "abstract": "This study applies supervised machine learning classification to experimentally derived electromagnetic field (RF-EMF) and thermal emission data from six commercially available wireless earbuds — Apple AirPods Pro, Samsung Galaxy Buds 2, Xiaomi Redmi Buds 4 Pro, Oraimo FreePods 3, Tecno Hipods H2, and JBL Live Pro 2 — to predict age-specific physiological symptom risk. Despite the rapid global adoption of wireless earbuds, there remains limited empirical evidence on the combined effects of radiofrequency electromagnetic field (RF-EMF) and thermal emissions under real-world usage conditions, particularly among different age groups. Furthermore, existing studies have largely focused on exposure measurements without employing predictive models capable of identifying vulnerable populations and classifying age-specific physiological symptom risks. Therefore, this study was undertaken to bridge these knowledge gaps by integrating experimentally measured RF-EMF and thermal exposure data with machine learning techniques to improve risk prediction, identify key determinants of symptom severity, and provide evidence-based guidance for safer wireless earbud use among adolescents and adults. Measurements were conducted among 50 participants (aged 12–35 years) in Warri, Delta State, Nigeria, across idle, music, and call usage modes using a GQ EMF-390 Multi-Field EMF Meter and an infrared thermal camera. Random Forest, Decision Tree, and Support Vector Machine (SVM) classifiers were trained on feature sets comprising age group, usage mode, exposure duration, EMF power density, temperature rise, and self-reported heat scores to classify symptom severity into low, moderate, and high risk categories. The Random Forest model achieved the highest macro-averaged cross-validation accuracy (≥92%) and an AUC of ≥0.97, with age group and temperature rise identified as the most discriminative features. Call mode consistently produced peak RF-EMF output (0.68–1.05 μW/m²) and maximum ear canal temperature rises (3.1–4.9°C), while all estimated Specific Absorption Rate (SAR) values (0.00408–0.00718 W/kg) remained well below the International Commission on Non-Ionizing Radiation Protection (ICNIRP) 2 W/kg safety threshold. Teenagers reported significantly higher symptom burden than adults across all domains (p < .001), consistent with their classification as a high-risk demographic. These findings demonstrate the utility of machine learning in identifying exposure-risk patterns and support the development of age-specific precautionary guidelines for wireless earbud use.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7127592958",
+    "doi": "https://doi.org/10.1049/smt2.70048",
+    "year": 2026,
+    "title": "Machine Learning Approach for Predicting Electromagnetic Shielding Effectiveness of Metallic Grids in the Time and Frequency Domains",
+    "abstract": "ABSTRACT Accurate evaluation of electromagnetic shielding effectiveness (SE) is crucial for protecting modern electronic systems against electromagnetic interference (EMI) and transient disturbances such as electromagnetic pulses (EMP). This study investigates both time‐domain shielding effectiveness (TDSE) and frequency‐domain shielding effectiveness (FDSE) of metallic grid structures on dielectric substrates. TDSE metrics, including Peak SE and Derivative SE for electric and magnetic fields, quantify the attenuation of both field amplitude and its temporal rate of change under transient EM exposure. Full‐wave simulations using the Finite Integration Technique (FIT) in computer simulation technology microwave studio (CST‐MWS) were performed to generate datasets for training multilayer perceptron (MLP) neural networks. The MLP models map five structural and material parameters—aperture width, metal thickness, substrate thickness, relative permittivity, and loss tangent—to TDSE and FDSE responses. For TDSE prediction, the trained network achieves a root mean square error (RMSE) of 0.02215 and R 2 of 0.9846 on test data, demonstrating high predictive accuracy. For FDSE prediction across 1–4 GHz, the network provides close agreement with simulated spectra. Furthermore, a neural network‐based surrogate model is employed for rapid optimisation of metallic grid design under target shielding criteria. Comparisons with the Trust Region Framework in CST show that the surrogate‐based approach maintains high accuracy while significantly reducing computational time and optimisation cost. The proposed methodology enables efficient evaluation, prediction, and optimisation of metallic grid configurations for electromagnetic shielding applications under transient conditions.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W4387381789",
+    "doi": "https://doi.org/10.36346/sarjap.2023.v04i03.001",
+    "year": 2023,
+    "title": "Electromagnetic Fields: Insight into Sources, and Their Effects on Vital Organs and the Risk of Cancer",
+    "abstract": "Background: Electromagnetic radiation has become an extensive new pollution source in modern civilization. Therefore, the biological effects of electromagnetic radiation have attracted considerable attention worldwide. Objectives: The current review was aimed to highlight on sources of electromagnetic fields and their effects on vital organs and the risk of cancer. Electromagnetic sources can be classified into natural electromagnetic sources (sun, some distant stars, atmospheric discharges like thunder, or human body) and unnatural or human made sources (printers, vacuum cleaners, cellular phones, hair dryers, refrigerators, washing machines, kettles microwaves, cables that carry electrical currents, television and computers, electrical home gadgets, radio and television base stations, mobile phone base stations and phone equipment), home wiring airport, and transformers. Electromagnetic fields (EMFs) are electromagnetic waves less than 300 GHz, that are divided into extremely low frequencies (ELFs; 3–3,000 Hz), involving high-voltage transmission lines and in-house wiring; and radiofrequencies (RFs; 30 kHz to 300 GHz), involving mobile phones, smart devices, base stations, WiFi, and 5G technologies. Cell phone technology is an integral part of everyday life and its use is not only restricted to voice conversations but also conveying news, high-resolution pictures, and the internet. Exposure to electromagnetic fields might produce oxidative stress, sperm damage, DNA damage, changes in the chromatin conformation, formation of micronucleus in different cell types, gene expression, enzyme activity, and changes in the structure and function of cell membrane, stimulated an increase in apoptosis and biosynthesis of plasma metallothionein and corticosterone. It causes headaches, chronic fatigue, heart problems, stress, nausea, chest pain, gastrointestinal issues, pain in the muscles and joints, sweating, neurocognitive disturbances, eye burning, nose, ear, and throat issues, bad effects on reproductive, central nervous, endocrine, cardiovascular, and immune systems. Also, it increases anxiety-related behavior; spatial memory, and learning deficits in male mice offspring, decreased thermal pain perception, induced a sleep disturbance, latency, and day dysfunction especially in females, a change in memory performance, damage to the lens epithelial cells of rabbits after 8 hours of exposure to microwave radiation, produced lens opacity in rats, which is linked to the production of cataracts, and derangement of chicken embryo retinal differentiation. There are a relationship between exposure to electromagnetic fields and the increased incidence of the occurrence of some tumors types, particularly brain cancer and leukemia. EMFs induce damage of tissues by increasing free radicals and changing the antioxidant defense systems of tissues, eventually leading to oxidative stress which leads to behavioral, histopathological and biochemical alterations. Exposure to radar, which uses RF fields above 6 GHz similar to 5 G causes effects on production of cancer at different sites, and other diseases. The possible mechanism proposed of how EMFs lead to cancer is the impact of EMFs on free radical combination rates in certain enzymes, such as coenzyme B12-dependent ethanolamine ammonia lyase. The enzyme reaction rate may be amplified by a factor of up to 100. A case-control studies found an increased risk of gliomas, acoustic neuromas, and temporal lobe tumours in users with highest self-reported cell phone use. Exposure of experimental animals to microwave radiation caused a decrease in learning and memory ability, abnormal hippocampal morphology and abnormal Electroencephalogram. Also, it could lead to a decrease in norepinephrine and epinephrine contents in the brain, leading to neurotransmitter production disorders. Conclusion: It can be concluded that electromagnetic sources classified into natural electromagnetic and human made sources. EMFs) are electromagnetic waves less than 300 GHz are divided into extremely low frequencies and radiofrequencies. Exposure to electromagnetic fields might produce oxidative stress, which leads to histopathological and biochemical alterations in different body organs and increased risk of gliomas, acoustic neuromas, and temporal lobe tumours in users with highest self-reported cell phone use. Further studies are needed to confirm these effects in human and experimental animals.",
+    "type": "article",
+    "retracted": false
+   },
+   {
+    "id": "W7212447769",
+    "doi": "https://doi.org/10.1016/j.phycom.2026.103368",
+    "year": 2026,
+    "title": "FPGA-oriented machine-learning-assisted LCMV beamforming with conformal coverage guarantees for EMF exposure control in 5G and beyond networks",
+    "abstract": "",
+    "type": "article",
+    "retracted": false
+   }
+  ]
+ },
+ "Q-S2-07": {
+  "query": "machine learning radiofrequency electromagnetic field exposure indoor",
+  "source": "Crossref",
+  "observable": 2838647,
+  "records": [
+   {
+    "id": "cr:10.4103/aihb.aihb_96_19",
+    "doi": "https://doi.org/10.4103/aihb.aihb_96_19",
+    "year": 2020,
+    "title": "Effects of radiofrequency electromagnetic field exposure on neurophysiology",
+    "abstract": "",
+    "type": "journal-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.15199/48.2025.12.16",
+    "doi": "https://doi.org/10.15199/48.2025.12.16",
+    "year": 2025,
+    "title": "The effect of wireless and wired headphones on radiofrequency electromagnetic field exposure",
+    "abstract": "",
+    "type": "journal-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.7759/cureus.117957",
+    "doi": "https://doi.org/10.7759/cureus.117957",
+    "year": 2026,
+    "title": "Swedish Public Railway Transportation Environments May Be Associated With High Exposure to Radiofrequency Electromagnetic Field (RF-EMF) Radiation",
+    "abstract": "",
+    "type": "journal-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21956/openreseurope.21367.r52577",
+    "doi": "https://doi.org/10.21956/openreseurope.21367.r52577",
+    "year": 2025,
+    "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round2/Review1)",
+    "abstract": "",
+    "type": "peer-review",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21956/openreseurope.19762.r44495",
+    "doi": "https://doi.org/10.21956/openreseurope.19762.r44495",
+    "year": 2024,
+    "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round1/Review1)",
+    "abstract": "",
+    "type": "peer-review",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1109/comcas52219.2021.9629063",
+    "doi": "https://doi.org/10.1109/comcas52219.2021.9629063",
+    "year": 2021,
+    "title": "Misunderstandings about radiofrequency electromagnetic field exposure and 5G misinformation",
+    "abstract": "",
+    "type": "proceedings-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21956/openreseurope.21367.r52701",
+    "doi": "https://doi.org/10.21956/openreseurope.21367.r52701",
+    "year": 2025,
+    "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round2/Review2)",
+    "abstract": "",
+    "type": "peer-review",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1109/emceurope51680.2022.9901294",
+    "doi": "https://doi.org/10.1109/emceurope51680.2022.9901294",
+    "year": 2022,
+    "title": "Effectiveness of Radiofrequency Field Exposure Assessment for Vehicle Occupants Based on Empty Vehicle Field Data and Field Reference Levels",
+    "abstract": "",
+    "type": "proceedings-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21956/openreseurope.21367.r52702",
+    "doi": "https://doi.org/10.21956/openreseurope.21367.r52702",
+    "year": 2025,
+    "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round2/Review3)",
+    "abstract": "",
+    "type": "peer-review",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.46620/ursiatrasc24/semy1438",
+    "doi": "https://doi.org/10.46620/ursiatrasc24/semy1438",
+    "year": 2024,
+    "title": "Focused Downlink Radiofrequency Electromagnetic Field Exposure at 26 GHz Using an Analytical Model",
+    "abstract": "",
+    "type": "proceedings-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21203/rs.3.rs-11105391/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11105391/v1",
+    "year": 2026,
+    "title": "Machine Learning Prediction of Rice Seedling Growth and Physiological Responses Under Controlled Electromagnetic Field Exposure Using Early-Stage Longitudinal Features",
+    "abstract": "<title>Abstract</title>\n                <p>Reliable prediction of plant growth and physiological characteristics can aid effective phenotyping and computational evaluation of environmental treatments. The purpose of this study was to create a leakage-controlled machine learning system to predict the endpoint characteristics of rice seedlings under controlled electromagnetic field (EMF) conditions with early longitudinal measurements. Two data sets were analyzed, one synthetic and the other generated in the computer, consisting of the 2800 observations of 200 plants randomly distributed from control and low, medium and high-EMF exposure groups respectively. The morphological, biomass, chlorophyll, leaf-area and image-derived phenotypic variables were summarized into longitudinal features for Days 3–7 and Day-14 measurements were only used as prediction endpoints. Plant-level grouped training, validation and independent testing sets with a ratio of 70:15:15 were adopted so as to reduce the amount of information leaked from repeated measurements taken from individual plants. Three models were tested for predicting final height, dry biomass and chlorophyll content: Random Forest, Bagged Ensemble and Gaussian Process Regression. The models had an R² of 0.9645, 0.9698 and 0.6676 for the synthetic data set, and 0.9051, 0.9202 and 0.8194 for the computational data set. Independent-test RMSE values ranged from 0.1783–0.00421 cm/g for the synthetic dataset and 0.3298–0.00915 cm/g and 1.1339 for the computational data based on the predicted trait. In general, early longitudinal phenotypes showed promise for computational prediction of rice seedling endpoints and model performance depended on trait and data generation structure. The framework offers a repeatable method for the prediction and comparison of leakage-controlled rice phenotypic reactions using controlled EMF exposure.</p>",
+    "type": "posted-content",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21956/openreseurope.21367.r52576",
+    "doi": "https://doi.org/10.21956/openreseurope.21367.r52576",
+    "year": 2025,
+    "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round2/Review4)",
+    "abstract": "",
+    "type": "peer-review",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21956/openreseurope.19762.r44498",
+    "doi": "https://doi.org/10.21956/openreseurope.19762.r44498",
+    "year": 2024,
+    "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round1/Review2)",
+    "abstract": "",
+    "type": "peer-review",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1109/mipro65660.2025.11131722",
+    "doi": "https://doi.org/10.1109/mipro65660.2025.11131722",
+    "year": 2025,
+    "title": "Broadband Measurements of Electromagnetic Field Exposure Levels in Indoor and Outdoor Environments",
+    "abstract": "",
+    "type": "proceedings-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1109/access.2025.3555388",
+    "doi": "https://doi.org/10.1109/access.2025.3555388",
+    "year": 2025,
+    "title": "Auto-Induced Downlink Radiofrequency Electromagnetic Field Exposure at 3.5 GHz With Focusing Near the Head",
+    "abstract": "",
+    "type": "journal-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1002/bem.70030",
+    "doi": "https://doi.org/10.1002/bem.70030",
+    "year": 2025,
+    "title": "Exposure Variability Between 1‐ or 6‐Minute and 30‐Minute Averaging Time Lengths in Radiofrequency‐Electromagnetic Field Exposure Monitoring",
+    "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Different averaging time lengths (ATLs) are widely used in radiofrequency‐electromagnetic field (RF‐EMF) exposure monitoring. This study evaluated variability in RF‐EMF exposure associated with the ATLs of 1‐ and 6‐min normalised to 30‐min data. For 15 frequency bands of interest, RF‐EMF exposures were collected in contiguous 1‐min blocks over 30 min at four sites (two outdoor and two indoor). Frequency‐band and site‐specific variability in exposure between the three ATLs was assessed. First, the variability in terms of relative deviation (in dB) between 1‐ or 6‐min and 30‐min were estimated. Second, the overall exposure variability (in μW/m\n                    <jats:sup>2</jats:sup>\n                    ) were compared between 1‐ or 6‐min and 30‐min blocks statistically using the quantile regression method. The overall exposure variability on ATL of 1‐min or 6‐min was considered different to 30‐min if a majority of respective sub‐pair comparisons across different percentiles (\n                    <jats:italic>P</jats:italic>\n                    <jats:sub>\n                      <jats:italic>5</jats:italic>\n                    </jats:sub>\n                    ,\n                    <jats:italic>P</jats:italic>\n                    <jats:sub>\n                      <jats:italic>25</jats:italic>\n                    </jats:sub>\n                    ,\n                    <jats:italic>P</jats:italic>\n                    <jats:sub>\n                      <jats:italic>50</jats:italic>\n                    </jats:sub>\n                    ,\n                    <jats:italic>P</jats:italic>\n                    <jats:sub>\n                      <jats:italic>75</jats:italic>\n                    </jats:sub>\n                    ,\n                    <jats:italic>P</jats:italic>\n                    <jats:sub>\n                      <jats:italic>95</jats:italic>\n                    </jats:sub>\n                    ) were significantly different. The study largely showed that the exposure variability (i.e., relative deviation) of different ATLs was within +/− 3 dB. Further, the overall exposure variability between 1‐ or 6‐min and 30‐min ATLs showed inconsistent outcomes. Frequency bands of broadcast and most of the mobile services &lt; 2 GHz demonstrated overall similar exposure variability for 1‐min and 6‐min ATLs.\n                  </jats:p>",
+    "type": "journal-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1007/978-3-031-42567-7_7",
+    "doi": "https://doi.org/10.1007/978-3-031-42567-7_7",
+    "year": 2024,
+    "title": "6G EMF Exposure",
+    "abstract": "",
+    "type": "book-chapter",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.1109/piers-spring46901.2019.9017397",
+    "doi": "https://doi.org/10.1109/piers-spring46901.2019.9017397",
+    "year": 2019,
+    "title": "The Model of Equivalent Radiofrequency Electromagnetic Field Exposure for Biological Effect Assessment",
+    "abstract": "",
+    "type": "proceedings-article",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.21203/rs.3.rs-121891/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-121891/v1",
+    "year": 2020,
+    "title": "Protocol for a Systematic Review of the in vivo Studies on Radiofrequency (100 kHz – 300 GHz) Electromagnetic Field Exposure and Cancer",
+    "abstract": "<title>Abstract</title>\n        <p><italic>Background</italic>. An Italian project aims to review the scientific literature on the possible carcinogenicity of radiofrequency (100 kHz – 300 GHz) electromagnetic field (RF-EMF) exposure. The ENEA team has to carry out a systematic review of the <italic>in vivo</italic> studies on this topic. <italic>Objectives</italic>: Development of a protocol for a systematic review (meta-analysis included) to investigate the potential carcinogenic risk following RF-EMF <italic>in vivo </italic>exposure to doses above or within legal limits. The aim of this review is - to provide a descriptive and, if possible, a quantitative summaries of the results of the examined RF-EMF <italic>in vivo</italic> studies, together with an assessment of the consistency of observations and of the causes of heterogeneity. - to assess the weight of evidence to support or refute the hypothesis of carcinogenic effects caused by RF-EMF exposure and to draw conclusions about the potential for carcinogenicity of RF-EMF exposure.<italic>Methods: </italic>We will search for relevant studies in electronic academic databases and in the reference list of selected papers and reviews on the topic, including the descriptive reviews on RF-EMF carcinogenic effect carried out by international panels of experts since 2011. PECO’s statements were defined<italic>: </italic>experimental studies on rodents of both sexes, all ages and species, all genetic background (Population) exposed to RF-EMF alone, or in combination with other physical or chemical agents (Exposure); only studies reporting outcome data in exposed and sham control groups (Comparison);all types of cancer with all tumor-related outcome measures (Outcome) will be included.Only peer-reviewed articles written in English will be considered without limit in publication date.Eligibility criteria were defined for screening of papers, moreover the risk of bias assessment will be performed using a specific risk of bias tool for animal studies. Only studies with \"definitely low and/or probably low risk of bias\" will be included in the analysis. A meta-analysis will be performed, if feasible, for all outcome measures: for subgroup analysis a minimum of 3 studies per subgroup will be required. If meta-analysis will not be possible, data will be reported through the descriptive summary.<italic>Systematic review registration</italic>: PROSPERO CRD42020191105.</p>",
+    "type": "posted-content",
+    "retracted": false
+   },
+   {
+    "id": "cr:10.4135/9781529743708",
+    "doi": "https://doi.org/10.4135/9781529743708",
+    "year": 2020,
+    "title": "Machine Learning as a Next-Generation Tool for Indoor Air Radon Exposure Prediction",
+    "abstract": "",
+    "type": "reference-book",
+    "retracted": false
+   }
+  ]
+ }
+}

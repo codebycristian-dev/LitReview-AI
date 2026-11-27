@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-330",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/sensys-adjunct71932.2026.00041?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:23Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/sensys-adjunct71932.2026.00041",
+  "title": "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices"
+ },
+ "extracted": {
+  "authors": [
+   "Koo, Rod",
+   "Acharige, Pramudi Manumanedra",
+   "Mishra, Deepak",
+   "Seneviratne, Aruna"
+  ],
+  "title": "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices",
+  "year": "2026",
+  "venue": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)",
+  "volume": "",
+  "issue": "",
+  "pages": "63-64",
+  "doi": "10.1109/sensys-adjunct71932.2026.00041",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7165901051",
+   "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00041",
+   "title": "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices",
+   "display_name": "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "63",
+    "last_page": "64"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rod Koo"
+     },
+     "raw_author_name": "Rod Koo"
+    },
+    {
+     "author": {
+      "display_name": "Pramudi Manumanedra Acharige"
+     },
+     "raw_author_name": "Pramudi Manumanedra Acharige"
+    },
+    {
+     "author": {
+      "display_name": "Deepak Mishra"
+     },
+     "raw_author_name": "Deepak Mishra"
+    },
+    {
+     "author": {
+      "display_name": "Aruna Seneviratne"
+     },
+     "raw_author_name": "Aruna Seneviratne"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)",
+     "id": "https://openalex.org/S7407097568"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7165901051",
+    "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00041"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7165901051",
+  "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00041",
+  "title": "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices",
+  "display_name": "Poster Abstract: Lightweight Gain-Phase Correction for Practical Wi-Fi Sensing on Embedded Devices",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "63",
+   "last_page": "64"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Rod Koo"
+    },
+    "raw_author_name": "Rod Koo"
+   },
+   {
+    "author": {
+     "display_name": "Pramudi Manumanedra Acharige"
+    },
+    "raw_author_name": "Pramudi Manumanedra Acharige"
+   },
+   {
+    "author": {
+     "display_name": "Deepak Mishra"
+    },
+    "raw_author_name": "Deepak Mishra"
+   },
+   {
+    "author": {
+     "display_name": "Aruna Seneviratne"
+    },
+    "raw_author_name": "Aruna Seneviratne"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)",
+    "id": "https://openalex.org/S7407097568"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7165901051",
+   "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00041"
+  }
+ }
+}

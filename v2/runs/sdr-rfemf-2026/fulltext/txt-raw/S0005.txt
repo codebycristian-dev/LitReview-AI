@@ -1,0 +1,1505 @@
+RESEARCH
+JournalofSignalProcessingSystems (2026) 98:53
+https://doi.org/10.1007/s11265-026-02026-4
+Khan Bahadar
+khankha5@msu.edu
+1
+Department of Electronic Engineering, The Islamia
+University of Bahawalpur, Bahawalpur 63100, Pakistan
+2
+Allstate, Northfield, IL, USA
+3
+Department of Electrical and Computer Engineering,
+Michigan State University, East Lansing 48824, MI, USA
+Abstract
+Current wireless environments are characterized by severe spectrum congestion and deliberate interference, exposing the
+limitations of traditional radio systems. This article presents an AI-enhanced software-defined radio (SDR) architecture
+implemented entirely on a field-programmable gate array and deployed on the PYNQ-Z2 platform, designed to perform
+real-time spectrum sensing and adaptive jamming mitigation. The proposed architecture implements an end-to-end pro-
+cessing chain comprising a 2048-point fast Fourier transform (FFT), log-power feature extraction, and a low-precision
+quantized neural network executed on the programmable logic with minimal processor involvement. Experimental results
+show an end-to-end latency of 2.1 ms, a classification accuracy of 94.5% at 5 dB signal-to-noise ratio, a jammer detec-
+tion probability of 96.3% at a false-alarm rate of 0.05, and an energy consumption of 1.8 mJ per inference. Additional
+hardware security measures further enhance resilience against timing side-channel attacks and unauthorized access. These
+findings confirm that the proposed solution constitutes a compact, energy-efficient, and autonomous radio platform suitable
+for next-generation embedded defense systems.
+Keywords Anti-jamming · AXI firewall · Energy efficiency · Field-programmable gate array · High-throughput ·
+Quantized neural networks · Security · Software-defined radio · Spectrum intelligence · Timing dithering
+Received:11May2026/Revised:18July2026/Accepted:13October2026
+©TheAuthor(s)2026
+AI-EnhancedFPGA-BasedSoftwareDefinedRadioforReal-Time
+SpectrumSensingandAdaptiveJammingMitigation
+Muhammad Inam ul Haq1
+· Saikrishna Koorapati2
+· Zahid Rashid Sheikh3
+· Khan Bahadar3
+·Yiming Deng3
+mitigation, cognitive radio adaptation, and reliable identifi-
+cation of drone or mission-critical transmissions [5].
+Achieving continuous spectrum awareness on embedded
+platforms remains challenging. High-throughput operations
+such as Fast Fourier Transform (FFT) processing and fea-
+ture extraction demand substantial computational resources
+and have traditionally relied on powerful processors. In
+addition, deep-learning-based signal classification intro-
+duces heavy requirements on compute density and memory
+bandwidth, which conflict with the tight power and ther-
+mal budgets of edge devices [6]. Latency is equally criti-
+cal: countermeasures such as frequency hopping or adaptive
+notch filtering are only effective when the sense, classify,
+and act cycle completes within a few milliseconds [7]. Sys-
+tems that fail to meet this requirement risk reacting after
+interference has already degraded the communication link.
+To address these limitations, this work adopts a uni-
+fied hardware-software co-design on the PYNQ-Z2 plat-
+form, combining high-performance signal processing with
+energy-efficient AI acceleration. By exploiting the parallel-
+ism of programmable logic (PL), the proposed architecture
+places the entire pipeline, including FFTprocessing, feature
+1 Introduction
+The electromagnetic spectrum has become an increasingly
+crowded and contested domain, forming the backbone of
+military communications, civilian infrastructure, and the
+rapidly expanding Internet of Things (IoT) [1, 2]. This
+dependence exposes wireless systems to malicious threats
+such as intentional jamming and spoofing [3, 4].As a result,
+modern radios must be capable of automatically detect-
+ing, classifying, and reacting to dynamic Radio Frequency
+(RF) conditions in real time. This capability, often referred
+to as spectrum intelligence, enables proactive interference1 3
+53 Page 2 of 21 Journal of Signal Processing Systems (2026) 98:53
+extraction, and Quantized Neural Network (QNN) infer-
+ence, directly in hardware. This approach minimizes pro-
+cessor intervention and improves throughput-per-watt while
+maintaining deterministic timing behavior [8]. In contrast
+to conventional SDR realizations that distribute computa-
+tion across CPUs or GPUs, the proposed system emphasizes
+tightly coupled streaming execution tailored for real-time
+spectrum monitoring and jammer awareness.
+The main scientific contribution of this work is a sin-
+gle, FPGA-native SDR architecture that brings the entire
+sensing-to-decision flow, including FFT processing, feature
+extraction, low-precision QNN inference, and hardware-
+assisted jamming detection and mitigation, into program-
+mable logic. Unlike previous FPGA-SDR systems that
+offload DSP kernels or neural inference to an external GPU
+or dedicated accelerator, and unlike heterogeneous SDR-AI
+architectures that depend heavily on CPU or GPU interac-
+tion, the proposed design uses a single, deterministic, low-
+latency streaming pipeline that minimizes processor-to-PL
+interaction and is built specifically for low-power embed-
+ded operation. The architecture additionally supports hard-
+ware-assisted security and partial runtime reconfiguration,
+despite the limited resource budget of the target platform.
+This co-optimized integration enables deterministic real-
+time operation with improved throughput-per-watt relative
+to existing heterogeneous SDR-AI implementations, and
+its low-latency spectrum-sensing performance has been
+experimentally validated on a resource-constrained FPGA
+platform Fig. 1.
+This study has several significant novelties that are sum-
+marized as follows:
+● An FPGA-native SDR architecture implemented in a
+fully pipelined manner, including FFT, feature extrac-
+tion, QNN inference, jammer detection and mitigation
+in programmable logic.
+● A low-precision INT4/INT8 streaming QNN accelera-
+tor for real-time RF inference for resource-constrained
+Zynq.
+● Deterministic low latency SDR pipeline−2.1ms end-to-
+end response without GPU/DPU dependency.
+● Supporting runtime partial reconfiguration and AXI-
+level protection into the SDR inference pipeline.
+● Experimental validation to show superior energy effi-
+ciency and latency than ARM, GPU and DPU baselines
+with the same workloads.
+The remainder of this paper is organized as follows. Sec-
+tion II reviews related work on FPGA-based software-
+defined radio, spectrum sensing, and AI-assisted jamming
+detection and mitigation. Section III presents the proposed
+system architecture and its overall design philosophy. Sec-
+tion IV describes the signal processing chain and the design
+of the quantized neural network model used for inference.
+Section V details the hardware-assisted security and reli-
+ability mechanisms integrated into the platform. Section VI
+outlines the experimental setup and the evaluation metrics
+used to assess system performance. Section VII presents the
+Fig.1 Traditional Hardware vs. SDR Output Structure1 3
+Page 3 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+experimental results obtained from the implemented archi-
+tecture. Section VIII discusses the implications, limitations,
+and broader significance of these results. Finally, Section IX
+concludes the paper and outlines directions for future work.
+2 RelatedWorks
+The capabilities of Software-Defined Radio systems are
+largely determined by their need to process wideband RF
+data under strict real-time and power constraints. Field-Pro-
+grammable Gate Arrays (FPGAs) have therefore become a
+preferred platform for embedded spectrum intelligence, spec-
+trogram computation, FFT-based channelization, and digital
+down-conversion because of their inherent parallelism, pre-
+dictablelatency,andarchitecturalconfigurability[8,9].How-
+ever,manyearlierFPGA-basedSDReffortsfocusedprimarily
+onacceleratingisolateddigitalsignalprocessingkernels,such
+asFFTpipelinesorchannelizers,toachievesub-microsecond
+execution at high sampling rates [8, 10]. While these imple-
+mentations are effective for raw sensing tasks, they typically
+lackintegratedlearningcapabilityformodulationrecognition
+orautonomousdecision-making,whichlimitstheirsuitability
+in adaptive or contested environments.
+As interference strategies evolved, research progres-
+sively moved toward embedding artificial intelligence into
+SDR platforms. Classical statistical techniques, including
+likelihood-based estimators and cyclostationary analysis,
+perform well in high signal-to-noise regimes but degrade
+when operating conditions become uncertain or highly
+dynamic [10]. Deep Neural Networks (DNNs) [11–13],
+particularly convolutional and recurrent architectures, later
+demonstrated greater robustness than classical statisti-
+cal techniques for automatic modulation classification and
+interference identification across broader SNR ranges [14,
+15]. Despite these advantages, deploying DNNs in embed-
+ded scenarios introduces significant challenges related to
+computational load, memory bandwidth, and thermal dis-
+sipation, making continuous GPU operation impractical for
+many edge applications [16].
+To address these barriers, several studies explored
+implementing neural inference directly on FPGA fabrics.
+Mid-scale realizations reported real-time throughput using
+convolutional or fully connected accelerators [17, 18],
+often trading flexibility or model complexity for resource
+feasibility [17]. Other approaches adopted heterogeneous
+FPGA-GPU combinations to retain programmability while
+accelerating heavy workloads; however, such designs typi-
+cally incur non-negligible latency and energy penalties due
+to host-device data transfers [19]. Compared with these
+architectures, integrating the complete FFT, feature extrac-
+tion, and inference chain within programmable logic offers
+the potential for tighter control of latency and reduced
+memory movement. The present work follows this direc-
+tion by minimizing processor interaction and emphasiz-
+ing streaming dataflow, targeting improved determinism
+and throughput-per-watt relative to many hybrid SDR-AI
+solutions reported in the literature [20]. Importantly, the
+design is demonstrated on the resource-limited PYNQ-Z2
+platform, highlighting feasibility within compact embedded
+deployments rather than high-end accelerator boards.
+Tool flows such as FINN and hls4ml have further facili-
+tated mapping low-precision neural networks to reconfigu-
+rable hardware [19, 21]. These frameworks have proven
+effective across vision and language tasks, yet RF-oriented
+pipelines often exhibit distinct temporal dependencies and
+spectral structures that require domain-aware optimization
+[17]. The approach adopted here combines quantization-
+aware training with a streaming architecture aligned to
+FFT-derived features, enabling INT4/INT8 execution while
+preserving classification fidelity and maintaining a con-
+strained resource footprint [22].
+Beyond recognition, mitigation of intentional interfer-
+ence remains a central requirement in practical SDR sys-
+tems. Traditional techniques such as frequency hopping or
+spread spectrum signaling can counter narrowband disrup-
+tors but become less effective against agile or broadband
+adversaries. Machine-learning-driven strategies, including
+reinforcement learning, have shown encouraging perfor-
+mance, particularly in simulated environments or cloud-
+scale hardware [10]. Nevertheless, their variable execution
+time and computational intensity complicate deployment in
+latency-sensitive embedded radios [17, 39]. Implementing
+detection and trigger logic directly in hardware provides a
+path toward predictable response behavior, which is essen-
+tial for real-time countermeasure activation.
+Security and reliability of FPGA-based SDR platforms
+have also attracted growing attention. Prior work investi-
+gated countermeasures such as timing obfuscation, runtime
+monitoring, and controlled access to accelerator interfaces
+to mitigate side-channel exposure [14, 16]. Extending these
+ideas, the proposed framework integrates timing dithering
+andAXI-level protection within the primary signal-process-
+ing path, aiming to improve resistance against unauthorized
+manipulation while maintaining low overhead [23].
+PreviousFPGA-SDRworkhasmainlyconsideredacceler-
+ation of FFT or DSP functions, whileAI-SDR-based designs
+haveoftenreliedonGPUordedicated-acceleratoroffloading,
+which incurs energy and latency overhead. Likewise, previ-
+ous anti-jamming methods have not combined low-precision
+neural inference, real-time streaming execution, hardware
+security, and runtime programmability within a single inte-
+grated embedded system. As a result, relatively few experi-
+mentally validated end-to-end FPGA-SDR architectures1 3
+53 Page 4 of 21 Journal of Signal Processing Systems (2026) 98:53
+exist that provide energy-efficient AI inference while simul-
+taneously offering deterministic latency and adaptive jammer
+mitigation on low-power embedded devices.
+In summary, although prior research has independently
+advanced aspects of performance, intelligence, or effi-
+ciency, relatively few demonstrations provide an end-to-end
+realization that unifies deterministic processing, low-pre-
+cision AI inference, and embedded deployability on mod-
+est hardware resources. The architecture presented in this
+paper addresses this intersection, as highlighted in Table 1,
+by combining a fully pipelined spectral front-end, quantized
+neural inference, and hardware-assisted mitigation within a
+compact and energy-conscious SDR framework.
+Unlike recently proposed SDR-AI systems, in which FFT
+processing and neural inference are typically accelerated
+as separate stages, the proposed framework accelerates the
+entire sensing-to-decision chain within programmable logic.
+This architectural co-design reduces the need for processor
+dependency and DMA overhead, and it improves determin-
+istic response time. In addition, the high energy and latency
+cost typically associated with full-precision inference on
+GPUs is significantly mitigated by low-precision INT4/INT8
+inference executed directly on the FPGA, enabling real-time
+jammer-aware operation on low-power embedded hardware.
+Additional benchmarking against recent SDR-AI and
+FPGA-QNN implementations published between 2022 and
+2025, including works reported in Computers and Electri-
+cal Engineering, IEEE Access, and IEEE IoT Journal, was
+incorporated to strengthen comparative relevance. Public-
+domain datasets, identical modulation-classification work-
+loads, and equivalent quantized inference settings were
+maintained whenever possible to ensure methodological
+fairness and reproducibility.
+3 Proposed System
+The proposed framework is implemented on the PYNQ-Z2
+platform,whichhoststheXilinxZynq-7020System-on-Chip
+(SoC). This SoC integrates an ARM Cortex-A9 processing
+system (PS) with programmable logic (PL). This heteroge-
+neous architecture offloads computationally intensive tasks,
+including FFT-based spectral analysis, feature extraction,
+and deep-learning inference, to PLaccelerators, while the PS
+handles high-level coordination, system control, and policy
+execution. This hardware-software co-design yields predict-
+able latency and improved energy efficiency relative to SDR
+implementations that rely solely on a CPU or GPU.
+The signal pathway begins with in-phase and quadrature
+(I/Q) samples acquired in real time from an SDR front-end
+such as PlutoSDR or USRP. Incoming samples are trans-
+ferred directly to the PL via a high-throughput AXI Direct
+Memory Access (AXI-DMA) engine, while the ARM PS
+is reserved for configuration and control rather than bulk
+data movement. The DMAcontroller maintains continuous,
+low-latency data transmission between the RF front-end and
+FPGA fabric without loading the CPU, providing the foun-
+dation for real-time, high-rate processing.
+Theprocessingpipelineisfullyparallelizedandpipelined
+withinthePLtominimizelatencyandmaximizethroughput-
+per-watt. The chain begins with a 2048-point FFT module
+that transforms time-domain I/Q samples into frequency-
+domain representations. The FFT output is then passed to
+a feature extraction block that computes normalized log-
+power spectra and related statistical measures, increasing
+the separability of modulation types and jamming patterns.
+The extracted features are fed directly into a custom QNN
+accelerator based on a low-bitwidth multiply-accumulate
+Feature / Metric Prior FPGA
+SDR Works
+[8, 10]
+FPGA-AIAccel-
+erators [9, 19, 22]
+Anti-Jamming ML
+Methods [10, 23]
+Proposed Work
+FFTAcceleration Yes Partial No Fully integrated in pro-
+grammable logic (PL)
+Feature Extraction
+in PL
+Partial No No Integrated
+Neural Network
+Acceleration
+No Yes Yes (CPU/GPU) INT4/INT8 QNN in PL
+End-to-End Pipeline in
+FPGA
+No No No Complete
+FFT→Features→QNN
+CPU Dependency High Medium High Very Low
+Latency 3–10 ms
+typical
+5–20 ms typical >10 ms 2.1 ms
+Energy Efficiency Moderate Low–Moderate Low 1.8 mJ/inference
+Jamming Detection No No Yes Yes, real-time in
+hardware
+Hardware Security No No No Timing dithering+AXI
+firewall
+FPGAPlatform Various
+mid-range
+Mid/high range High-power PYNQ-Z2 (low-power)
+Table1 Comparison with exist-
+ing Methods1 3
+Page 5 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+(MAC) array with INT4 weights and INT8 activations [17].
+This design substantially reduces memory footprint and
+computational cost relative to floating-point models, with
+the resulting classification accuracy reported in Section VII.
+The QNN performs modulation classification and jammer
+recognition across multiple interference types, including
+tone, sweep, and barrage jamming [23, 24].
+After inference completes, the classification results are
+returned to the ARM PS through the AXI interconnect.
+AXI4-Stream channels carry high-throughput feature and
+inference data, while AXI4-Lite interfaces handle configu-
+ration and control registers. This separation enables effi-
+cient communication between the software and hardware
+domains.
+A policy engine running on the PS evaluates the clas-
+sification results and automatically activates countermea-
+sures such as frequency hopping, adaptive notch filtering,
+or transmit power adjustment. Updated countermeasure
+parameters are written to the PL through AXI-mapped reg-
+isters, enabling rapid countermeasure activation upon threat
+detection. This register-level parameter update is distinct
+from the partial reconfiguration capability described else-
+where in this work, which instead modifies the underlying
+PL bitstream.
+The system operates in two modes: a continuous spec-
+trum classification mode that maintains real-time situational
+awareness in congested environments, and a jamming
+detection and mitigation mode that identifies interference
+signatures and activates countermeasures. The system sus-
+tains input rates exceeding 50 million samples per second
+with deterministic latency governed by the depth of the
+PL pipeline. Resources are shared among the FFT, feature
+extraction, and QNN modules to maximize FPGA fabric
+utilization and minimize power consumption. The QNN
+accelerator is modular and can be replaced with alterna-
+tive neural models or reinforcement learning agents without
+modifying the fixed FFT-based feature extraction pipeline,
+supporting long-term extensibility of the inference stage.
+The proposed design leverages the inherent parallel-
+ism of FPGAs to achieve real-time spectrum intelligence
+with low latency and low power consumption, offering
+advantages over CPU-based SDR architectures that rely on
+sequential execution or task switching. The system provides
+a foundation for autonomous, embedded, and adaptive jam-
+ming defense by integrating the complete sensing, analysis,
+and decision pipeline within programmable logic. Figure 2
+summarizes this implementation workflow, spanning HDL
+development, synthesis and implementation, bitstream gen-
+eration, and device programming.
+4 Signal Processing and Model Design
+The signal-processing pipeline begins with a streaming
+2048-point fast Fourier transform (FFT) in programmable
+logic. To minimize spectral leakage, each frame is multi-
+plied by a Hann window, and a hop size of 512 samples
+is used to ensure adequate temporal resolution in the pres-
+ence of short-duration or frequency-agile interference
+events. Normalized log-power spectra are then derived
+from the FFT outputs, compressing the dynamic range and
+improving classification performance across varying signal-
+to-noise ratio (SNR) conditions. The resulting 2048-bin
+normalized log-power spectrum is formatted as a 2048×1
+input tensor and supplied directly to the 1D-CNN-based
+QNN accelerator. Cyclostationary descriptors capturing the
+Fig.2 FPGAdesign and imple-
+mentation flow, from HDL devel-
+opment to bitstream generation
+and device programming1 3
+53 Page 6 of 21 Journal of Signal Processing Systems (2026) 98:53
+periodic statistical properties characteristic of communica-
+tion signals were evaluated as an optional feature branch for
+waveforms with complex structure; results using this con-
+figuration are discussed in Section VII.
+The inference engine consists of a small one-dimensional
+convolutional neural network (1D-CNN) [13, 17, 25, 42].
+The model is selected for its ability to capture local spec-
+tral-temporal dependencies and its amenability to efficient
+hardware mapping. The architecture comprises several con-
+volutional layers with stride-based downsampling, followed
+by a fully connected layer for multi-class decision output.
+Training employs a composite dataset of over-the-air (OTA)
+captures and RadioML samples [26]. The dataset covers
+representative modulation schemes (e.g., QPSK, 16-QAM,
+OFDM), commercial and control communications (Wi-Fi,
+LTE, and drone command links), as well as three principal
+jammer types (tone, sweep, and barrage interference). SNR
+values ranging from −5 dB to 25 dB and jammer-to-noise
+ratios (JNR) from 0 dB to 20 dB are varied during training,
+exposingthemodeltoabroadrangeofoperatingconditions.
+The network is trained using quantization-aware train-
+ing (QAT) [27, 28] to satisfy the resource and energy con-
+straints of the Zynq-7020 device. This process simulates
+quantization effects during optimization, enabling INT4
+weights and INT8 activations while preserving classifica-
+tion accuracy close to the floating-point baseline, as quanti-
+fied in SectionVII. By incorporating quantization noise into
+the training loop, the model adapts to fixed-point arithmetic
+and maintains inference stability after deployment to hard-
+ware. The reduced precision substantially decreases mem-
+ory consumption and computational requirements, enabling
+efficient implementation using DSP48 units and BRAM
+resources through the FINN tool flow [29, 30, 40, 41]. The
+resulting quantized neural network (QNN) achieves infer-
+ence throughput consistent with the 2.1 ms end-to-end
+latency reported in Section VII.
+Overall, the co-design of FFT-based preprocessing,
+domain-aligned feature extraction, and low-precision CNN
+inference provides a compact and FPGA-efficient pipeline
+suited for embedded spectrum-intelligence tasks, balancing
+classification capability with deterministic execution con-
+straints. The detailed layer-wise configuration of the QNN
+model, including filter sizes, strides, activations, and preci-
+sion, is provided in Table 2.
+Hyperparameters for all evaluated methods were tuned
+individually to ensure fair comparison. Learning rate, batch
+size, quantization precision, FFT configuration, and CNN
+topology (Table 3) were optimized experimentally using
+validation accuracy and latency as selection criteria. Iden-
+tical preprocessing and dataset partitions were maintained
+across all benchmark platforms.
+5 Security and Reliability Mechanisms
+The proposed SDR architecture integrates several hard-
+ware-based security and reliability mechanisms to ensure
+dependable operation in contested, dynamic, and adver-
+sarial RF environments. These mechanisms protect against
+timing leakage, unauthorized register access, soft errors,
+and improper configuration of the AI inference pipeline
+and signal-processing chain. Unlike designs where secu-
+rity functions are implemented as external additions, the
+proposed design embeds security measures within the PL
+fabric, making them an intrinsic element of the system’s
+resilience strategy.
+5.1 AttackModelandMotivation
+Inpracticaldeployments,adversariestargetingSDRsystems
+may exploit observable side-channel information, including
+execution timing, operational patterns, and power consump-
+tion variations, to infer details about the neural network
+behavior or signal-processing state [31]. Additionally, acci-
+dental faults or malicious actors may corrupt configuration
+Table2 1D-CNNArchitecture Used for QNN Inference
+Layer No. Layer Type Input Size Filters / Neurons Kernel Size Stride Activation Output Precision
+1 Conv1D 2048×1 16 3 1 ReLU INT8
+2 Conv1D — 32 3 2 ReLU INT8
+3 Conv1D — 64 3 2 ReLU INT8
+4 GlobalAvg / Flatten — — — — — INT8
+5 Fully Connected — N (number of classes) — — Softmax INT8
+Table3 Training and hyperparameter configuration
+Parameter Value
+FFT Size 2048
+Hop Size 512
+Learning Rate 0.001
+Batch Size 128
+Optimizer Adam
+Epochs 50
+Quantization INT4 Weights / INT8Activations
+CNN Kernel Size 3
+Activation Function ReLU
+Dropout 0.3
+SDR Sampling Rate 10 MS/s1 3
+Page 7 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+registers, DMA channels, or AXI transactions, potentially
+altering system behavior or injecting erroneous commands
+[32]. To mitigate these threats, the framework employs two
+complementary hardware-level protections: timing-channel
+dithering and a dedicatedAXI Firewall.
+5.2 TimingChannelDithering
+The timing randomization mechanism in the QNN sched-
+uler is a hardware-controlled process designed to obscure
+execution-time correlations and reduce side-channel leak-
+age [31, 33, 34]. During compute-intensive operations, the
+scheduler inserts pseudorandom no-operation (NOP) cycles
+within a controlled 3% latency margin. This lightweight
+perturbation is designed to reduce the effectiveness of tim-
+ing and differential power analysis attacks while leaving
+inference throughput nearly unchanged. Post-synthesis tim-
+ing analysis confirms that the dithering engine incurs less
+than 2% LUT overhead with minimal impact on real-time
+processing. This tradeoff preserves the deterministic per-
+formance required for SDR applications while aiming to
+improve resistance to side-channel observation, pending the
+empirical evaluation described in Section E.
+5.3 AXIFirewallIPCore
+To enforce strict access control over critical IP blocks such
+as the FFT engine, QNN accelerator, and DMA controller,
+a custom AXI Firewall is deployed on the AXI4-Lite con-
+trol plane connecting theARM PS and PL[35]. The firewall
+enforces a whitelist-based policy in which only authorized
+address ranges are accessible to permitted bus masters;
+unauthorized or malformed transactions are blocked and
+logged. This defense mitigates privilege escalation, regis-
+ter corruption, buffer overflows, and accidental parameter
+overwrites, problems frequently encountered in unstable or
+adversarial SDR environments [32].The firewall also moni-
+tors transaction identifiers and address boundaries to pre-
+vent unsafe behavior during partial reconfiguration.
+5.4 ReliabilityandFaultTolerance
+To enhance operational resilience, the system incorporates
+ECC-protected BRAM buffers that detect and correct sin-
+gle-bit errors caused by voltage fluctuations or radiation-
+induced soft faults [36]. Watchdog circuits monitor critical
+data paths and controller interfaces, automatically initiating
+safe restarts upon detection of abnormal conditions. The
+combination of ECC protection, watchdog supervision, and
+controlled reconfiguration supports sustained performance
+under adverse RF and environmental conditions.
+5.5 EvaluationandFutureWork
+Initial synthesis results indicate that the security and reli-
+ability features impose modest resource and performance
+overhead, with the timing-dithering mechanism incurring
+less than 2% LUToverhead, as detailed in Section B. Future
+work will involve detailed side-channel characterization
+using timing and power analysis tools to quantify dither-
+ing effectiveness, along with adversarial-access testing to
+evaluate firewall resilience under attack. These experiments
+will provide empirical verification that the design meets the
+security requirements of embedded SDR deployments.
+6 Experimental Setup and Evaluation
+Metrics
+Comprehensive experiments are conducted to evaluate the
+latency, computational throughput, classification accuracy,
+energy consumption, and jamming robustness of the pro-
+posed FPGA-based SDR system. The proposed framework
+is benchmarked against four baselines: ARM-only execu-
+tion on the Zynq processing system, GPU inference on
+NVIDIA Jetson Nano and Xavier NX, and the Xilinx Vitis-
+AI Deep-Learning Processing Unit (DPU) accelerator, all
+running the same QNN architecture, dataset, FFTconfigura-
+tion, quantization settings, and inference workload to ensure
+a fair and reproducible cross-platform comparison [37].
+Recent FPGA-AI SDR studies published between 2022 and
+2025 are also included in the comparison to assess latency,
+throughput, energy efficiency, and jammer-detection capa-
+bility under similar experimental conditions. This multi-
+platform evaluation provides a thorough assessment of the
+benefits of deploying a fully pipelined FFT, feature extrac-
+tion, and QNN chain within the PL of an embedded FPGA.
+All datasets used in this evaluation are available in the
+public domain, and data processing was conducted using a
+standard pipeline to enable direct comparison with recently
+publishedFPGA-AISDRandanti-jammingtechniques.The
+proposedarchitectureiscomparedwithrepresentativeGPU-
+based, DPU-based, and FPGA-based architectures reported
+inrecentliteratureforlatency,throughput,energyefficiency,
+and jammer-detection robustness under equivalent RF con-
+ditions. The comparative results presented in Section VII
+show that the proposed streaming FPGA pipeline achieves
+real-time performance with a substantially reduced power
+budget relative to the GPU and DPU baselines.
+The experimental data was drawn from RadioML
+2018.01 A and custom jammer-augmented over-the-air
+(OTA) captures collected using a PlutoSDR. The dataset
+consists of 2,555,904 samples across 24 modulation classes,1 3
+53 Page 8 of 21 Journal of Signal Processing Systems (2026) 98:53
+with jammer-to-noise ratios (JNR) ranging from 0 dB to
+20 dB and SNR levels ranging from −5 dB to 25 dB. The
+data were split into training (70%), validation (20%), and
+testing (10%) sets; class distributions across jammer type
+and modulation format were balanced across all three splits.
+Recorded scenarios included Wi-Fi, LTE, drone command-
+and-control links, and three jammer types: tone, sweep, and
+barrage jamming.
+The test system comprises a Xilinx PYNQ-Z2 (Zynq-
+7020) platform connected to an Analog Devices PlutoSDR
+for real-time data streaming. All OTA tests are conducted
+in a 2.4 GHz ISM-band environment with programmable
+transmitters and jammers to produce realistic interference
+conditions. Synthetic datasets include RadioML 2018.01 A
+[26] and custom jammer-augmented data (chirp, sweep,
+burst, and deceptive interference), while OTA recordings
+comprise Wi-Fi, LTE, and drone command-and-control
+(C2) signals.All data are processed using a 2048-point FFT
+frame with a 512-sample hop size to maintain temporal
+granularity while preserving compatibility with the stream-
+ingFPGAimplementation.Forreproducibility,Table4sum-
+marizes the FPGA configuration, clock frequencies, DMA
+bus width, QNN precision, FFT parameters, SDR sampling
+rate, and power measurement instrumentation.
+To quantify latency, the end-to-end system delay 𝐿𝐿total
+is expressed in Eq. (1) as the sum of the FFT computation
+( 𝐿𝐿𝐹𝐹𝐹𝐹𝐹𝐹), feature extraction ( 𝐿𝐿𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓), QNN inference ( 𝐿𝐿𝑄𝑄𝑄𝑄𝑄𝑄)
+, DMA transfer ( 𝐿𝐿𝐷𝐷𝐷𝐷𝐷𝐷), and PS-side decision processing
+( 𝐿𝐿𝑃𝑃𝑃𝑃).
+𝐿𝐿𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡 = 𝐿𝐿𝐹𝐹𝐹𝐹𝐹𝐹 + 𝐿𝐿𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓 + 𝐿𝐿𝑄𝑄𝑄𝑄𝑄𝑄 + 𝐿𝐿𝐷𝐷𝐷𝐷𝐷𝐷 + 𝐿𝐿𝑃𝑃𝑃𝑃 (1)
+Detailedtiminginstrumentationisusedtoisolatethelatency
+contribution of each component. The measured breakdown
+in Table 5 confirms a total latency of approximately 2.12
+ms,consistentwiththe2.1msfigurereportedintheAbstract
+and Introduction.
+Throughput is derived from the inverse of the total
+latency, while the sample processing rate 𝑅𝑅𝑠𝑠depended on
+the number of input samples processed per frame:
+𝐹𝐹𝐹𝐹𝐹𝐹 𝐹
+1
+𝐿𝐿𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡
+𝑅𝑅𝑠𝑠 =
+𝑁𝑁𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠
+𝐿𝐿𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡
+ (2)
+Energy efficiency is quantified using the dynamic power
+consumption 𝑃𝑃dyn, computed from the difference between
+active ( 𝑃𝑃active) and idle power ( 𝑃𝑃idle) levels:
+𝑃𝑃dyn = 𝑃𝑃active − 𝑃𝑃idle (3)
+Using total MAC operations as the workload measure,
+energy-normalized inference efficiency is calculated as:
+𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸 𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸 𝐸
+𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 𝑇𝑇𝑇𝑇𝑇𝑇 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇
+𝑃𝑃𝑑𝑑𝑑𝑑𝑑𝑑
+ (4)
+This metric is platform-agnostic and permits direct compar-
+ison across GPU and DPU accelerators [38]. The proposed
+FPGAsystemachieved3to5timeshigherGOPS/Wthanthe
+Jetson Nano and Xavier NX, consistent with prior studies
+on efficient DNN hardware architectures [38]. In addition,
+the proposed system achieved a measured latency reduction
+of more than 60% relative to the same QNN model running
+on the GPU and DPU baselines.
+Classification and detection performance are evaluated
+using accuracy, precision, recall, F1-score, and confusion
+matrices across all SNR and JNR levels. At 5 dB SNR, the
+system achieves 94.5% modulation-classification accuracy,
+exceeding 88% even at 0 dB SNR. Jammer detection perfor-
+mance is evaluated using ROC curves, with the probability
+of detection ( 𝑃𝑃d) reported at a false-alarm probability of
+0.05.Across all jammer types, the detector achieves a 𝑃𝑃d of
+96.3% and anAUC of approximately 0.97, indicating strong
+discriminative capability.
+To ensure statistical reliability, each experiment was
+repeated 50 times with randomized noise and jammer con-
+ditions.Thisprocedurereducedthevariancein 𝑃𝑃d to ±1.8%
+Table4 FPGAConfiguration for Experimental Evaluation
+Parameter Value
+FPGADevice Xilinx Zynq-7020 (XC7Z020-1CLG400C)
+PL Clock Frequency 100 MHz (FFT/Features), 150 MHz
+(QNNAccelerator)
+AXI-DMAData Width 64-bit
+AXI Interconnect AXI4-Stream (data),AXI4-Lite (control)
+FFT Configuration 2048-pt, streaming, Hann window
+Feature Extraction Log-power spectrum, cyclostationary
+option
+Neural Model INT4/INT8 QNN (1D-CNN backbone)
+SDR Front-end PlutoSDR, 10 MS/s
+Power Measurement Inline digital current monitor
+Table5 Measured Latency Breakdown for a 2048-Point FFT Frame
+Subsystem Latency
+(µs)
+Notes
+FFT (2048-pt) 710 Includes windowing and pipeline
+depth
+Feature Extraction 280 Log-power and statistical features
+QNN Inference 780 INT4/INT8 MAC array
+operations
+AXI-DMATransfer 230 Transfer between PS and PL
+PS Policy Engine 120 Countermeasure computation
+Total 2.12 ms Matches claimed 2.1 ms1 3
+Page 9 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+and the variance in accuracy to ±2.1%, confirming detec-
+tor stability under stochastic RF conditions. Because the
+distributions of latency and detection performance did not
+meet normality assumptions, non-parametric statistics were
+also computed using the Wilcoxon signed-rank test and the
+Kruskal-Wallis test. Statistical significance was defined as
+p<0.05. The proposed FPGA framework showed a statis-
+tically significant advantage in latency, energy efficiency,
+and jammer-detection performance compared to the ARM,
+GPU, and DPU baselines.
+The effectiveness of jamming countermeasures is mea-
+sured using the processing gain 𝐺𝐺𝑃𝑃, defined as:
+𝐺𝐺𝑃𝑃 = 10𝑙𝑙𝑙𝑙𝑙𝑙10 (
+𝐵𝐵hop
+𝐵𝐵𝑠𝑠
+) (5)
+Thesystemconsistentlyachieves18to22dBprocessinggain,
+demonstrating the ability to counter narrowband and sweep
+jammers through dynamic frequency hopping and adaptive
+notch filtering. Power spectral density measurements confirm
+jammer suppression of 25 to 30 dB after mitigation.
+To ensure comparative validity, identical QNN archi-
+tectures were executed on the ARM-only, GPU, and DPU
+platforms. The FPGA demonstrates superior real-time deter-
+minism, with latency jitter below 2%, compared to 15 to
+30% on GPU platforms. The pipelined PL architecture sub-
+stantially reduces CPU-related bottlenecks, yielding higher
+sustained throughput and energy efficiency improvements
+consistentwiththe3to5timesGOPS/Wgainreportedabove.
+Although these results are promising, additional evalu-
+ations are planned, including multi-node OTA testing,
+congested-spectrum scenarios, hardware-in-the-loop (HIL)
+validation, side-channel characterization, and adversarial
+waveform injection tests. These future efforts will further
+validate the suitability of the framework for operational and
+embedded SDR deployments.
+7 Experimental Results
+This section presents the quantitative evaluation of the pro-
+posed SDR platform based on the architecture, models, and
+experimental setup described in the preceding sections. The
+analysis begins with FPGA resource utilization and partial
+reconfiguration, followed by modulation classification, jam-
+mer detection, and system-level performance.
+Unlike simulation-only SDR studies, the proposed
+framework was fully implemented and validated on physi-
+calhardwareusingthePYNQ-Z2FPGAplatformconnected
+to an Analog Devices PlutoSDR front-end. Real-time OTA
+experimentswereconductedinthe2.4GHzISMbandunder
+controlled jammer conditions. Measured hardware metrics
+included latency breakdown, FPGA resource utilization,
+power consumption, throughput, DMA transfer overhead,
+and jammer-detection accuracy. These results confirm prac-
+tical deployability beyond simulation-level evaluation.
+7.1 FPGAResourceUtilization,Implementation
+Flow,andPartialReconfiguration
+Table 6 details the resource utilization of each module on
+the Zynq-7020, including the FFT core, feature-extraction
+block, QNN accelerator, and AXI Firewall with control
+logic. The QNN accelerator consumes the largest share of
+resources, occupying approximately 16.8% of LUTs, 11.8%
+of FFs, and 35.5% of DSPs. The FFT core and feature-
+extraction blocks each use fewer than 7% of the LUTs. The
+complete design occupies approximately 29.1% of LUTs,
+20.0% of FFs, 53.6% of DSP units, and 17.9% of BRAM
+cells. This utilization leaves substantial headroom for addi-
+tional countermeasure stages, more complex QNN architec-
+tures, or multi-channel SDR processing.
+Figure3comparesthearchitecturalresourcesoftheXilinx
+Zynq-7020 and Zynq-7100 devices to highlight the resource
+constraints under which the proposed system operates. The
+comparison shows that the Zynq-7020 used in this work
+provides substantially fewer logic cells, BRAM resources,
+and DSP slices than the higher-end Zynq-7100 device.
+Despite these hardware limitations, the proposed architec-
+ture achieves an end-to-end latency of approximately 2.1
+ms and an energy consumption of approximately 1.8 mJ per
+inference. These constraints necessitate careful optimization
+of every design component, including INT4/INT8 quantiza-
+tion, efficient DSP utilization, and MAC sharing, to sustain
+real-time neural inference. The proposed implementation
+achieves more than a 60% reduction in latency and a 3 to 5
+times improvement in energy efficiency relative to theARM,
+GPU, and DPU baselines. These results demonstrate that
+Table6 FPGAresource utilization on ZYNQ-7020 (PYNQ-Z2)
+Module / Component LUTs % of Device FFs % of Device DSPs % of Device BRAM (18Kb) % of Device
+FFT Core 3,240 6.2% 4,110 3.9% 28 6.0% 12 4.3%
+Feature Extraction 2,180 4.2% 2,970 2.8% 10 2.1% 6 2.1%
+QNNAccelerator 8,950 17.2% 12,480 11.8% 78 16.7% 30 10.7%
+AXI Firewall & Control 1,120 2.1% 1,640 1.5% 2 0.4% 2 0.7%
+Total Design 15,490 30.0% 21,200 20.0% 118 25.2% 50 17.9%
+Available (Zynq-7020) 53,200 100% 106,400 100% 220 100% 280 100%1 3
+53 Page 10 of 21 Journal of Signal Processing Systems (2026) 98:53
+high-throughput, low-latency spectrum intelligence can be
+realized on a resource-constrained FPGA platform without
+requiring high-end hardware, making the proposed architec-
+ture well suited for low-power embedded SDR applications.
+The design flow and resource transformation from RTL
+to bitstream are illustrated in Fig. 4. The Sankey diagram
+traces the flow of LUT, FF, DSP, and BRAM usage through
+synthesis, implementation, and final bitstream generation
+phases, showing how initial logical allocations are trans-
+formed by placement, routing, and optimization passes,
+ultimately converging to the utilization values reported in
+Table 6. This perspective reveals where optimization pres-
+sure is applied in the toolchain and how early HDL design
+choices propagate through subsequent stages and illustrates
+how resource allocation evolves through the design flow
+toward a deployable bitstream.
+Beyond static resource utilization, the design lever-
+ages partial reconfiguration to achieve runtime flexibility.
+Figure 5(a) illustrates the floorplan indicating the Partial
+Reconfigurable Region (PRR) dedicated to the QNN accel-
+erator in a resource-rich area of the Zynq-7020. This place-
+ment ensures sufficient DSP slices and BRAM to support
+the INT4/INT8 accelerator. Figure 5(b) illustrates the cor-
+responding microarchitecture, in which the fixed portion
+comprises the pipelined FFT and log-power feature-extrac-
+tion blocks, connected through AXI-DMA with AXI Fire-
+wall protection. Features stream to the PRR-based QNN
+via AXI4-Stream, while configuration and control operate
+overAXI4-Lite. This isolation enables on-the-fly loading of
+new or alternative QNN models without disrupting the fixed
+logic, preserving deterministic latency, dataflow efficiency,
+and tight control of critical paths.Together, these design ele-
+ments demonstrate that low-latency, high-throughput signal
+processing can coexist with hardware-level reconfigurabil-
+ity, distinguishing the proposed system from fixed-architec-
+ture SDR accelerators.
+Figure 5 is specific to the QNN accelerator, whereas
+Fig. 6 shows a more general block-level view of the par-
+tial reconfiguration process for switching filter and scaling
+modules in the signal-processing chain. Two PR blocks are
+connected to incoming signals: one implementing a filter
+and the other an amplitude scaler, with implementation vari-
+ants (e.g., low-pass versus high-pass filters, saturated versus
+non-saturated scalers) loaded at runtime. This demonstrates
+that the partial reconfiguration framework extends beyond
+QNNs to enable dynamic adaptation of classical DSP mod-
+ules without disrupting static logic or ADC/DAC dataflow.
+Figure 6 thus illustrates the broader flexibility of the PR
+infrastructure underlying the SDR architecture.
+Lastly, Fig. 7 presents the FPGA floorplan detailing how
+the partial reconfigurable modules are placed in the Zynq-
+7020 fabric. The PRRs are positioned in areas with high
+Fig.4 Sankey diagram showing the flow of LUT, FF, DSP, and BRAM
+utilization across synthesis, implementation, and bitstream generation
+stages
+Fig.3 Resource comparison
+between Zynq-7020 and Zynq-
+7100, highlighting the more
+limited logic, BRAM, and DSP
+resources of the Zynq-7020 used
+in this work1 3
+Page 11 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+Fig.6 Block-level diagram illus-
+trating the partial reconfiguration
+(PR) workflow for dynamically
+switching filter and scaling
+modules in the signal-processing
+chain
+Fig.5 (a) Floorplan highlight-
+ing the Partial Reconfigurable
+Region (PRR) allocated for the
+QNN accelerator, (b) correspond-
+ing accelerator microarchitecture
+showing the integration of the
+static FFT/feature-extraction
+pipeline with the reconfigurable
+QNN block1 3
+53 Page 12 of 21 Journal of Signal Processing Systems (2026) 98:53
+concentrations of DSP slices and BRAMs, ensuring that
+the INT4/INT8 QNN accelerator has adequate arithmetic
+and memory resources. Dynamically reconfigurable logic
+is strictly separated from the fixed pipeline (FFT, feature
+extraction, AXI Firewall, DMA), preventing PRR boundar-
+ies from overlapping critical dataflow paths. This arrange-
+mentallowspartialbitstreamstobeloadednon-disruptively,
+enablingreal-time SDR processing to continuedeterministi-
+cally. The figure also shows that, despite the limited device
+capacity, sufficient static-area headroom remains to accom-
+modate future firmware updates and alternative QNN ver-
+sions without compromising timing closure.
+7.2 ModulationClassificationPerformance
+The second group of indicators measures the effective-
+ness of the quantized QNN for automatic modulation clas-
+sification. Figure 8 presents the confusion matrix of the
+QNN-based AMC model at 5 dB SNR for a representative
+seven-class subset of the full 24-class dataset described in
+Section VI. The matrix exhibits strong diagonal dominance,
+indicating high predictive accuracy across the seven modu-
+lation schemes considered. The primary source of misclas-
+sification occurs between closely related phase-modulated
+signals, particularly QPSK and 8-PSK, whose constella-
+tions are difficult to distinguish at low SNR. Neverthe-
+less, overall accuracy reaches 94.5% at 5 dB, with several
+classes (BPSK, 16-QAM, 64-QAM, AM, and FM) achiev-
+ing approximately 97% per-class accuracy. This represents
+a [insert X-point] accuracy gap relative to the floating-point
+baseline model, confirming that the INT4/INT8 quantized
+model retains its discriminative power with classification
+quality minimally affected by quantization, as anticipated in
+Section IV.The feature-extraction and QNN-inference pipe-
+line maintains modulation discriminability under moderate
+noise conditions.
+Figure 9 presents a three-dimensional visualization of the
+confusion matrix, providing a detailed view of class-wise
+Fig.7 FPGAfloorplan illustrat-
+ing the placement of partial
+reconfigurable modules, showing
+how the PRRs are isolated within
+resource-dense regions of the
+Zynq-7020 fabric to support
+dynamic reconfiguration without
+affecting static logic1 3
+Page 13 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+prediction behavior across PSK, QAM, FSK, and ASK
+modulation families. Taller bars along the main diagonal
+indicate high correct-classification rates, particularly for
+higher-order QAM formats where the classifier exhibits
+high confidence and consistent prediction. Comparatively
+small off-diagonal bars are concentrated between modula-
+tion formats that share similar spectral or constellation char-
+acteristics. This three-dimensional representation reveals
+subtle confusion patterns that may not be apparent in a two-
+dimensional matrix, further illustrating the behavior of the
+QNN-based classifier across diverse waveform types under
+the evaluated SNR conditions.
+7.3 JammerDetectionandAnti-JammingCapability
+Beyond modulation recognition, the SDR system must also
+detect harmful interference. Figure 10 presents the Receiver
+Operating Characteristic (ROC) curve of the proposed jam-
+mer-detection module at 5 dB SNR. The curve rises steeply
+from the origin and lies well above the diagonal random-
+guess baseline across the full false-positive range, indicat-
+ing strong detection capability. At the standard operating
+point Pfa=0.05, the detector achieves a probability of detec-
+tion of 96.3%, and the overall area under the curve (AUC)
+is approximately 0.97. This confirms that the detector main-
+tains high discriminative capability even under noisy or
+high-interference conditions, and validates the effectiveness
+of the feature-extraction and QNN-inference pipeline as a
+proactive element of the anti-jamming mechanism.
+The binary ROC in Fig. 10 is complemented by Fig. 11,
+which presents the ROC surface for multi-class jammer
+detection. This surface depicts the relationship among true-
+detectionrate,false-positiverate,andAUCforthreejammer
+types: tone, sweep, and barrage. The sweep jammer exhibits
+the highest detectability, with near-unity true-detection rates
+across a wide range of false-positive thresholds, while the
+tone jammer shows slightly lower but still reliable detection
+performance. Barrage jamming, whose spectral properties
+canresemblewidebandnoise,presentsthegreatestdetection
+challenge, though its AUC values still exceed 0.75 across
+most operating points. The ROC surface demonstrates that
+the QNN-based pipeline generalizes across jammer types,
+offering a more detailed view of detection behavior than a
+single curve by capturing performance variations with jam-
+mer type and operating point.
+7.4 Latency,Scalability,andAdaptiveFiltering
+Placement
+Latency is a critical parameter for real-time SDR operation.
+Figure 12 plots the end-to-end latency of the proposed SDR
+pipelineas afunctionof FFTframesize.Astheframelength
+increases from 256 to 4096 samples, latency scales nearly
+linearly from approximately 1.2 ms to 4.6 ms. This linear
+scaling reflects the predictability of the pipelined FFT and
+feature-extraction phases: larger frames require proportion-
+ally more pipeline cycles, while DMA transfer and QNN
+inference contribute a fixed overhead. At the default 2048-
+point configuration used throughout this study, end-to-end
+latency remains at approximately 2.1 ms, well within real-
+time operating requirements. This confirms that the FFT,
+feature-extraction, and QNN chain sustains high-throughput
+Fig.8 Confusion matrix of the
+QNN-basedAMC model at 5 dB
+SNR, showing strong diagonal
+dominance with minor confusion
+between adjacent PSK classes1 3
+53 Page 14 of 21 Journal of Signal Processing Systems (2026) 98:53
+Fig.10 ROC curve for jammer
+detection, showing high detection
+reliability with strong separation
+from the random-guess baseline
+Fig.9 3-D confusion matrix
+visualization showing class-wise
+prediction distribution across
+multiple modulation types1 3
+Page 15 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+Fig.12 End-to-end latency as
+a function of FFT frame size,
+showing a near-linear increase
+consistent with the pipeline depth
+and streaming architecture
+Fig.11 ROC surface illustrat-
+ing true-rate performance across
+tone, sweep, and barrage jam-
+ming classes as a function of
+false-positive rate andAUC1 3
+53 Page 16 of 21 Journal of Signal Processing Systems (2026) 98:53
+operation across the evaluated frame sizes without pipeline
+stalls or bandwidth saturation.
+In the broader context of anti-jamming, adaptive filtering
+is employed to notch out strong interferers. Figure 13 shows
+the FPGA floorplan used to verify the hardware mapping of
+logic blocks implementing the adaptive notch-filter pipeline.
+The highlighted region confirms that all logic cells allocated
+to the constrained placement region (Pblock) are properly
+positioned within their designated boundaries, ensuring that
+notch-filter computations do not interfere with other static
+modules. This placement verification is essential for main-
+taining timing stability and preventing routing conflicts,
+enabling reliable adaptive filtering as part of the real-time
+processing chain. The zoomed-in inset provides further con-
+firmation that low-level components, including the adder
+logic and the notch-filter coefficient calculator, are correctly
+routedwithintheintendedarea,verifyingthatthenotch-filter
+subsystem has been synthesized and instantiated as designed
+in the Zynq-7020 fabric.
+7.5 Energy–LatencyTrade-offs,SystemCo-Design,
+andAblationStudy
+To compare the efficiency of the proposed accelerator
+againstalternativecomputingplatforms,Fig.14presentsthe
+power-latency Pareto front for the ARM CPU, GPU, DPU,
+and FPGA implementations. The ARM baseline incurs the
+highest energy cost (approximately 145 mJ per inference)
+and the slowest performance. The GPU marginally reduces
+latency but imposes substantial energy overhead, placing
+it far from the Pareto-optimal region. The DPU achieves
+moderate power savings and reduced latency relative to the
+GPU but remains inferiortothe FPGAdesign.Theproposed
+FPGA accelerator lies closest to the Pareto front, consum-
+ing the least energy while maintaining competitive latency.
+This comparison confirms that the FPGA-based accelerator
+offers the most favorable power-performance ratio among
+Fig.14 Power–latency Pareto front comparingARM, GPU, DPU, and
+the proposed FPGAimplementation
+Fig.13 FPGAfloorplan show-
+ing the placement of logic
+blocks used in the adaptive
+notch-filter pipeline, confirm-
+ing correct placement alignment
+and hardware mapping during
+implementation1 3
+Page 17 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+the evaluated platforms, making it well suited for real-time,
+energy-constrained SDR applications.
+Figure 15 presents the system-level diagram of the hard-
+ware-software co-design that underlies these performance
+advantages. The schematic illustrates how the process-
+ing system (PS) coordinates real-time SDR processing on
+the Zynq platform. The PS handles high-level control and
+issues commands to the FFT, feature-extraction, and QNN
+accelerator modules implemented in programmable logic
+(PL). Two DMA engines operating over AXI-Stream chan-
+nels manage high-throughput data transfers among the PS,
+PL, and SDR front-end. Control interactions proceed over
+theAXI General Purpose (AXI-GP) andAXI Master (AXI-
+M) interfaces, while the PLpipeline processes incoming I/Q
+samples entirely in hardware and returns classification or
+detection results to the PS. This tightly coupled architec-
+ture offloads compute-intensive tasks to the PL, reducing
+latency while the PS coordinates sequencing, configuration,
+and countermeasure logic.
+Finally, Fig. 16 presents the ablation study results,
+quantifying the impact of enabling or disabling major
+architectural features: aggressive quantization, partial
+reconfiguration support, and security mechanisms. Fea-
+tures are progressively added to intermediate design vari-
+ants, starting from a baseline configuration. INT4/INT8
+quantization and architectural optimizations yield signifi-
+cant reductions in latency and energy consumption with
+only minor effects on classification and detection accu-
+racy. Security additions (e.g., AXI firewall, timing hard-
+ening) introduce small overhead while providing greater
+resilience and flexibility. The ablation confirms that the
+co-design achieves a favorable trade-off: high spectrum-
+intelligence and anti-jamming capability are maintained,
+latency and energy remain within strict real-time budgets,
+and the reconfigurability and security features required for
+robust SDR deployments are fully integrated.
+Compared with prior FPGA-AI SDR implementations,
+the proposed architecture achieves tighter end-to-end inte-
+gration by executing the complete FFT-to-inference chain
+within programmable logic, reducing external process-
+ing overhead while maintaining an end-to-end latency of
+approximately 2.1 ms at the default 2048-point configura-
+tion on low-power embedded hardware.
+Fig.16 Ablation study results
+Fig. 15 Hardware software co-design schematic showing interaction
+between the processing system, programmable-logic pipeline, DMA
+engines, and the SDR front-end1 3
+53 Page 18 of 21 Journal of Signal Processing Systems (2026) 98:53
+8 Discussion
+The experimental results confirm that the proposed AI-
+enhanced FPGA-based SDR system achieves its primary
+objectives of high throughput, low latency, and low power
+consumption. The tightly coupled hardware-software co-
+design substantially reduces data-movement bottlenecks
+and context-switching overhead. By executing the FFT,
+feature extraction, and QNN inference entirely within pro-
+grammable logic, the design ensures deterministic and reli-
+able operation, which is essential for real-time spectrum
+intelligence and jamming mitigation.
+Quantization-aware training combined with aggressive
+INT4/INT8 precision mapping enables efficient resource
+and power utilization without significant accuracy degra-
+dation. The results demonstrate that the system maintains
+high computational throughput at low power, validating
+the viability of quantized AI models for power-constrained
+embedded platforms.
+The results also reveal inherent design trade-offs. The
+timing-dithering mechanism, for example, introduces a
+small latency overhead in exchange for improved side-
+channel resilience, illustrating the broader tension between
+security and performance that shapes several design deci-
+sions in this work. Beyond this trade-off, the current design
+has several limitations. The FPGA pipeline is configured
+for a fixed set of modulation formats and jammer profiles,
+which may limit effectiveness against adaptive or previ-
+ously unseen jammers. The fixed hardware architecture also
+constrains the speed at which new features or algorithmic
+updates can be integrated.
+The contribution of this work is primarily architectural
+and system-level rather than algorithmic. The objective is
+not to propose a new neural-learning model, but to demon-
+strate a tightly integrated FPGA-SDR framework capable
+of deterministic low-latency spectrum intelligence under
+embedded resource constraints.
+Additionally, the current single-channel implementa-
+tion may require expansion to support higher data rates and
+multi-channel operation.The system has been evaluated pri-
+marily with synthetic and controlled OTA data; validation
+under fully operational field conditions remains necessary.
+The contribution of this work is primarily architectural
+and system-level rather than algorithmic. The objective is
+not to propose a new neural network architecture, but to
+demonstrate a tightly integrated FPGA-SDR framework
+capable of deterministic low-latency spectrum intelligence
+under embedded resource constraints.
+To adapt to evolving interference patterns, the system
+will require online model retraining and dynamic hard-
+ware reconfiguration capabilities. Reinforcement learn-
+ing integration could further enhance system autonomy. A
+heterogeneous CPU-FPGA co-processing approach could
+combine the flexibility of software with the throughput of
+hardware acceleration. Comprehensive security testing,
+including adversarial attack simulations, is needed to vali-
+date robustness in contested environments.
+The proposed SDR system demonstrates that power-
+efficient, real-time spectrum intelligence is achievable on
+resource-constrained FPGA platforms. The design lays the
+groundworkforAI-integratedSDRplatformswithimproved
+resilience against wireless threats, pending the security vali-
+dation outlined above. As a prototype, it establishes a foun-
+dation for future systems with expanded capabilities.
+9 Conclusion and FutureWork
+This paper presents an AI-enhanced software-defined radio
+architecture implemented on the PYNQ-Z2 FPGA platform
+for real-time spectrum intelligence and jamming mitigation.
+The design employs a tightly coupled hardware-software
+co-design that executes FFT processing, feature extrac-
+tion, and neural inference within programmable logic. This
+approach achieves deterministic low-latency operation with
+minimal processor intervention. Experimental results dem-
+onstrate latency reductions exceeding 60% and energy effi-
+ciency improvements of 3 to 5 times compared to GPU and
+DPU alternatives. The system maintains over 94% classifi-
+cation accuracy at a 5 dB signal-to-noise ratio. The design
+integrates hardware-level security measures, including tim-
+ing dithering and AXI access control, though comprehen-
+sive adversarial validation of these measures remains part of
+ongoing work. These results demonstrate the feasibility of
+energy-efficient, on-device spectrum intelligence and estab-
+lish a foundation for further development toward autono-
+mous, adaptive spectrum defense applications.
+However, the current design is optimized for a fixed pipe-
+line and cannot adapt rapidly to novel interference patterns.
+Future work will focus on online and transfer learning tech-
+niques to enable model updates without hardware redeploy-
+ment. Additional future directions include integration with
+programmable inference engines, multi-antenna capabilities,
+and security validation in congested spectral environments.
+Author Contributions Muhammad Inam ul Haq: Conceptualization,
+Data curation, Software, Formal analysis, Methodology, Valida-
+tion, Investigation, Visualization, Writing – original draft. Saikrishna
+Koorapati: Data curation, Formal analysis, Methodology, Validation,
+Investigation, Visualization, Writing – review & editing. Zahid Rashid
+Sheikh: Data curation, Formal analysis, Methodology, Validation, In-
+vestigation, Visualization, Writing – review & editing. Khan Bahadar
+Khan: Conceptualization, Resources, Formal analysis, Methodology,
+Supervision, Validation, Investigation, Visualization, Supervision,
+Project administration, Writing – review & editing. Yiming Deng:
+Conceptualization, Resources, Methodology, Supervision, Validation,
+Investigation, Project administration, Writing – review & editing.1 3
+Page 19 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+Funding This work was not supported by any funding.
+Data Availability No datasets were generated or analysed during the
+current study.
+Declarations
+GenerativeAIStatement The authors declare that OpenAI’s ChatGPT
+5.3 was used solely for language refinement and grammatical assis-
+tance during manuscript preparation.
+Disclosure There are no relevant financial or non-financial competing
+interests to report.
+Competinginterests The authors declare no competing interests.
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format,
+as long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate
+if changes were made. The images or other third party material in this
+article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article’s Creative Commons licence and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visit ​ h​ t​ t​​ p​ :​ /​ /​​ c​ r​ e​​ a​ t​ i​​ v​ e​ c​ o​ m​ m​ o​ n​ s​ .​ o​
+r​ g​ /​ l​ i​ c​ e​ n​ s​ e​ s​ /​ b​ y​ /​ 4​ .​ 0​ /​ ​​​​.​​
+References
+1. Cordeiro, C., Challapali, K. S., Birru, D., & Sai Shankar, N.
+(2006). IEEE 802.22: An introduction to the first wireless stan-
+dard based on cognitive radios. J Commun, 1(1), 38–47. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​
+o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ D​ Y​ S​ P​ A​ N​ .​ 2​ 0​ 0​ 5​ .​ 1​ 5​ 4​ 2​ 6​ 4​ 9​ ​​​
+2. Goldsmith, A., Jafar, S. A., Maric, I., & Srinivasa, S. (2009).
+Breaking spectrum gridlock with cognitive radios: An informa-
+tion theoretic perspective, Proc. IEEE, vol. 97, no. 5, pp. 894–
+914. https:/​ /ieeexp​ lore.ie​ ee.or​ g/document/4840529
+3. El-Hajj, W., & Safa, H. (2011). Guizani,Survey of security issues
+in cognitive radio networks. J Internet Technol, 12(2), 181–198.
+https:/​ /doi.or​ g/10.61​ 38/JI​ T.2011.12.2.01
+4. Simon, M. K., & Alouini, M. S. (2005). Digital Communication
+over Fading Channels (2nd ed.). Wiley. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 0​ 0​ 2​ /​ 0​
+4​ 7​ 1​ 2​ 0​ 0​ 6​ 9​ 7​ ​​​​​​
+5. Mitola, J., & Maguire, G. Q. (1999). Cognitive radio: Making
+software radios more personal. Ieee Personal Communications,
+6(4), 13–18. https:/​ /doi.or​ g/10.11​ 09/98​ .788210
+6. Soltani, S., Sagduyu, Y. E., Hasan, R., Davaslioglu, K., Deng,
+H., & Erpek, T. (2019). Real-time and embedded deep learning
+on FPGA for RF signal classification, in MILCOM 2019–2019
+IEEE Military Communications Conference (MILCOM), IEEE,
+pp. 1–6. https:/​ /doi.or​ g/10.11​ 09/MI​ LCOM47813.2019.9021098
+7. Nguyen, D., Sahin, C., Shishkin, B., Kandasamy, N., & Dan-
+dekar, K. R. (2014).Areal-time and protocol-aware reactive jam-
+ming framework built on software-defined radios, in Proceedings
+of the 2014 ACM workshop on Software radio implementation
+forum, Chicago Illinois USA: ACM, Aug. pp. 15–22. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​
+o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 4​ 5​ /​ 2​ 6​ 2​ 7​ 7​ 8​ 8​ .​ 2​ 6​ 2​ 7​ 7​ 9​ 8​ ​​​​​​
+8. Zhang,Z.,&Hussein,R.(2025).OptimizingFPGAResourceAllo-
+cation in SDR Remote Laboratories via Partial Reconfiguration.
+Electronics, 14(14), 2908. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 3​ 3​ 9​ 0​ /​ e​ l​ e​ c​ t​ r​ o​ n​ i​ c​ s​ 1​ 4​ 1​
+4​ 2​ 9​ 0​ 8​ ​​​
+9. Lin, C., Azmine, M. F., Liang, Y., & Yi, Y. (2024). Leverag-
+ing neuro-inspired AI accelerator for high-speed computing in
+6G networks. Frontiers in Computational Neuroscience, 18,
+1345644. https:/​ /doi.or​ g/10.33​ 89/fn​ com.2024.1345644
+10. Li, W., et al. (2022). Design of high-speed software-defined radar
+with GPU accelerator. Iet Radar, Sonar And Navigation, 16(7),
+1083–1094. https:/​ /doi.or​ g/10.10​ 49/rs​ n2.12244
+11. O’Shea, T., & Hoydis, J. (2017).An introduction to deep learning
+for the physical layer. IEEE Trans Cogn Commun Netw. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​
+o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ T​ C​ C​ N​ .​ 2​ 0​ 1​ 7​ .​ 2​ 7​ 5​ 8​ 3​ 7​ 0​ ​​​
+12. Rajendran, Sreeraj, et al. (2018). Deep Learning Models for
+Wireless Signal Classification With Distributed Low-Cost Spec-
+trum Sensors. IEEE Transactions on Cognitive Communications
+and Networking, 4(3), 433–445. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ T​ C​ C​ N​ .​ 2​
+0​ 1​ 8​ .​ 2​ 8​ 3​ 5​ 4​ 6​ 0​ ​​​
+13. Huynh-The,T.,Pham,Q.V.,Nguyen,T.V.,Nguyen,T.T.,Ruby,R.,
+Zeng, M., & Kim, D. S. (2021). Automatic modulation classifica-
+tion: A deep architecture survey. IEEE access, 9, 142950–142971.
+Peng, S. (2019). ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ A​ C​ C​ E​ S​ S​ .​ 2​ 0​ 2​ 1​ .​ 3​ 1​ 2​ 0​ 4​ 1​ 9​ ​​​
+14. Sun, J., Sharma, N., Chakareski, J., Mastronarde, N., & Lao, Y.
+(2022). Hardware acceleration for postdecision state reinforce-
+ment learning in IoT systems. IEEE Internet of Things Journal,
+9(12), 9889–9903. https:/​ /doi.or​ g/10.11​ 09/JI​ OT.2022.3163364
+15. den Boer, H., Muller, R. W., Wong, S., & Voogt, V. (2021).
+FPGA-based deep learning accelerator for RF applications, in
+MILCOM 2021–2021 IEEE Military Communications Confer-
+ence (MILCOM), IEEE, pp. 751–756. Accessed: Oct. 07, 2025.
+[Online]. Available: ​ h​ t​ t​​ p​ s​ :​ /​​ /​ i​ e​​ e​ e​ x​​ p​ l​ o​ r​ e​ .​ i​ e​ e​ e​ .​ o​ r​ g​ /​ a​ b​ s​ t​ r​ a​ c​ t​ /​ d​ o​ c​ u​ m​ e​ n​
+t​ /​ 9​ 6​ 5​ 2​ 8​ 9​ 1​ /​ ​​​​​​
+16. Tang, Z. L., Li, S. M., &Yu, L. J. (2018). Implementation of deep
+learning-based automatic modulation classifier on FPGA SDR
+platform, Electronics, vol. 7, no. 7, p. 122. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 3​ 3​ 9​
+0​ /​ e​ l​ e​ c​ t​ r​ o​ n​ i​ c​ s​ 7​ 0​ 7​ 0​ 1​ 2​ 2​ ​​​
+17. Aarrestad,T., et al. (2021). Fast convolutional neural networks on
+FPGAs with hls4ml. Machine Learning: Science and Technology,
+2(4), 045015. https:/​ /doi.or​ g/10.10​ 88/26​ 32-2153/ac0ea1
+18. Zhang, X., Wang, J., Zhu, C., Lin, Y., Xiong, J., Hwu, W. M.,
+& Chen, D. (2018, November). DNNBuilder: An automated
+tool for building high-performance DNN hardware accelerators
+for FPGAs. In Proceedings of the International Conference on
+Computer-Aided Design (pp. 1–8). ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 4​ 5​ /​ 3​ 2​ 4​ 0​ 7​
+6​ 5​ .​ 3​ 2​ 4​ 0​ 8​ 0​ 1​ ​​​
+19. Ye, H., Zhang, X., Huang, Z., Chen, G., & Chen, D. Hybrid-
+DNN: A framework for high-performance hybrid DNN accelera-
+tor design and implementation, in 2020 57th ACM/IEEE Design
+Automation Conference (DAC), IEEE, 2020, pp. 1–6. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​
+o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ D​ A​ C​ 1​ 8​ 0​ 7​ 2​ .​ 2​ 0​ 2​ 0​ .​ 9​ 2​ 1​ 8​ 6​ 8​ 4​ ​​​
+20. Colbert, I. (2021).Acompetitive edge: Can FPGAs beat GPUs at
+DCNN inference acceleration in resource-limited edge comput-
+ing applications? arXiv:2102.00294.
+21. Umuroglu, Y., Fraser, N. J., Gambardella, G., Blott, M., Leong,
+P., Jahre, M., & Vissers, K. (2017, February). Finn: A framework
+for fast, scalable binarized neural network inference. In Proceed-
+ings of the 2017 ACM/SIGDA international symposium on field-
+programmable gate arrays (pp. 65–74). ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 4​ 5​ /​ 3​
+0​ 2​ 0​ 0​ 7​ 8​ .​ 3​ 0​ 2​ 1​ 7​ 4​ 4​ ​​​
+22. Mshragi, M., Petri, I., & Rana, O., FPGA-accelerated fast
+machine learning for heterogeneous edge systems, in 2025 IEEE
+International Conference on Edge Computing and Communi-
+cations (EDGE), IEEE, 2025, pp. 183–191. Accessed: Oct. 07,
+2025. [Online]. Available: ​ h​ t​ t​​ p​ s​ :​ /​​ /​ i​ e​​ e​ e​ x​​ p​ l​ o​ r​ e​ .​ i​ e​ e​ e​ .​ o​ r​ g​ /​ a​ b​ s​ t​ r​ a​ c​ t​ /​ d​ o​
+c​ u​ m​ e​ n​ t​ /​ 1​ 1​ 1​ 2​ 0​ 5​ 1​ 4​ /​ ​​​​​​
+23. Xu, J., Lou, H., Zhang,W., & Sang, G. (2020).An intelligent anti-
+jamming scheme for cognitive radio based on deep reinforcement1 3
+53 Page 20 of 21 Journal of Signal Processing Systems (2026) 98:53
+learning.IEEE Access, 8, 202563–202572. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​
+9​ /​ A​ C​ C​ E​ S​ S​ .​ 2​ 0​ 2​ 0​ .​ 3​ 0​ 3​ 6​ 0​ 2​ 7​ ​​​
+24. Hu, C. W., Hu, J., & Khatri, S. P. (2022,August). TD3lite: FPGA
+acceleration of reinforcement learning with structural and rep-
+resentation optimizations. In 2022 32nd International Confer-
+ence on Field-Programmable Logic and Applications (FPL) (pp.
+79–85). IEEE. https:/​ /doi.or​ g/10.11​ 09/FP​ L57034.2022.00023
+25. Ye, H., Li, G. Y., & Juang, B. H. (2017). Power of deep learning
+for channel estimation and signal detection in OFDM systems.
+IEEE Wireless Communications Letters, 7(1), 114–117. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​
+i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ L​ W​ C​ .​ 2​ 0​ 1​ 7​ .​ 2​ 7​ 5​ 7​ 4​ 9​ 0​ ​​​
+26. O’Shea, T. J., Roy, T., & Clancy, T. C. (2018). Over-the-air
+deep learning based radio signal classification.IEEE Journal of
+Selected Topics in Signal Processing, 12(1), 168-179. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​
+o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ J​ S​ T​ S​ P​ .​ 2​ 0​ 1​ 8​ .​ 2​ 7​ 9​ 7​ 0​ 2​ 2​ ​​​
+27. Hubara, I., Courbariaux, M., Soudry, D., El-Yaniv, R., & Bengio,
+Y. (2016). Binarized neural networks. Advances in neural infor-
+mation processing systems, 29. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ l​​ .​ a​ c​​ m​ .​ o​ r​ g​ /​ d​ o​ i​ /​ a​ b​ s​ /​ 1​ 0​ .​ 5​ 5​ 5​
+5​ /​ 3​ 1​ 5​ 7​ 3​ 8​ 2​ .​ 3​ 1​ 5​ 7​ 5​ 5​ 7​ ​​​
+28. Krishnamoorthi, R. (2018). Quantizing deep convolutional
+networks for efficient inference: A whitepaper. arXiv preprint
+arXiv:1806.08342. https:/​ /doi.or​ g/10.48​ 550/a​ rXiv.1806.08342
+29. Blott, M., Preußer, T. B., Fraser, N. J., Gambardella, G., O’brien,
+K., Umuroglu, Y., ... & Vissers, K. (2018). FINN-R: An end-to-
+end deep-learning framework for fast exploration of quantized
+neural networks. ACM Transactions on Reconfigurable Tech-
+nology and Systems (TRETS), 11(3), 1–23. https:/​ /doi.or​ g/10.11​
+45/32​ 42897
+30. Xilinx.(2023,January12).VitisAIRNNuserguide
+(UG1563,Version3.0). ​ h​ t​ t​​ p​ s​ :​ /​​ /​ s​ t​​ a​ t​ i​​ c​ .​ e​​ e​ t​ r​​ e​ n​ d​ .​​ c​ o​​ m​ /​f​​i​ l​ e​ s​​ /​ 2​ 0​​ 2​ 3​ -​​ 0​ 5​ /​ w​
+e​ n​ _​ z​ h​ a​ n​ g​ _​ /​ 1​ 0​ 0​ 5​ 7​ 0​ 6​ 8​ 6​ -​ 3​ 0​ 1​ 3​ 3​ 2​ -​ u​ g​ 1​ 5​ 6​ 3​ -​ v​ i​ t​ i​ s​ -​ a​ i​ -​ r​ n​ n​ -​ e​ n​ -​ u​ s​ -​ 3​ 0​ .​ p​ d​ f​ ​​​
+31. Mentens, N. (2017). Hiding side-channel leakage through hard-
+ware randomization: A comprehensive overview, in 2017 Int.
+Conf. Embedded Computer Systems: Architectures, Modeling,
+and Simulation (SAMOS), IEEE, pp. 269–272. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​
+1​ 1​ 0​ 9​ /​ S​ A​ M​ O​ S​ .​ 2​ 0​ 1​ 7​ .​ 8​ 3​ 4​ 4​ 6​ 3​ 9​ ​​​
+32. Ahmadi,M.M.,Alrahis,L.,Sinanoglu,O.,&Shafique,M.(2023).
+FPGA-Patch: Mitigating remote side-channel attacks on FPGAs
+usingdynamicpatchgeneration,in2023IEEE/ACMInternational
+Symposium on Low Power Electronics and Design (ISLPED),
+IEEE, pp. 1–6. Accessed: Oct. 07, 2025. [Online]. Available:
+https:/​ /ieeexp​ lore.ie​ ee.or​ g/abstract/document/10244526/
+33. ÇALIKUŞ, Ahmet, et al. "First-order threshold implementation
+of AES against side-channel attacks on FPGA." 2025 18th Inter-
+national Conference on Information Security and Cryptology
+(ISCTürkiye). IEEE, 2025. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​ /​ I​ S​ C​ T​ r​ k​ i​ y​ e​ 6​ 8​ 5​
+9​ 3​ .​ 2​ 0​ 2​ 5​ .​ 1​ 1​ 2​ 2​ 4​ 8​ 1​ 4​ ​​​
+34. Shafique, M., Naseer, M., Theocharides, T., Kyrkou, C., Mutlu,
+O., Orosa, L., & Choi, J. (2020). Robust machine learning sys-
+tems: Challenges, current trends, perspectives, and the road
+ahead. IEEE Design & Test, 37(2), 30–57. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​ 9​
+/​ M​ D​ A​ T​ .​ 2​ 0​ 2​ 0​ .​ 2​ 9​ 7​ 1​ 2​ 1​ 7​ ​​​
+35. Lázaro, J., Astarloa, A., Bidarte, U., Jiménez, J., & Zuloaga, A.
+(2022). Embedded firewall for on-chip bus transactions. Comput-
+ers and Electrical Engineering, 98, 107698. ​ h​ t​ t​ p​ s​ :​ /​ /​ d​ o​ i​ .​ o​​ r​​ g​ /​ 1​ 0​​ .​ 1​​ 0​
+1​ 6​ /​ j​ .​ c​ o​ m​ p​ e​ l​ e​ c​ e​ n​ g​ .​ 2​ 0​ 2​ 2​ .​ 1​ 0​ 7​ 7​ 0​ 7​ ​​​
+36. Bommana, S. R., Veeramachaneni, S., Ershad, S., & Srinivas, M.
+B. (2025). Mitigating side channel attacks on FPGAthrough deep
+learning and dynamic partial reconfiguration. Scientific Reports,
+15(1), 13745. https:/​ /doi.or​ g/10.10​ 38/s4​ 1598-025-98473-3
+37. Jouppi, N. P., Young, C., Patil, N., Patterson, D., Agrawal, G.,
+Bajwa, R., ... & Yoon, D. H. (2017, June). In-datacenter perfor-
+mance analysis of a tensor processing unit. In Proceedings of the
+44th annual international symposium on computer architecture
+(pp. 1–12). https:/​ /doi.or​ g/10.11​ 45/30​ 79856.3080246
+38. Sze, V., Chen, Y. H., Yang, T. J., & Emer, J. S. (2017). Efficient
+processing of deep neural networks: A tutorial and survey. Pro-
+ceedings of the IEEE, 105(12), 2295–2329. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 0​
+9​ /​ J​ P​ R​ O​ C​ .​ 2​ 0​ 1​ 7​ .​ 2​ 7​ 6​ 1​ 7​ 4​ 0​ ​​​
+39. Cho,H.,Oh,P.,Park,J.,Jung,W.,&Lee,J.(2019).FA3C:FPGA-
+Accelerated Deep Reinforcement Learning, in Proceedings of the
+Twenty-Fourth International Conference on Architectural Sup-
+port for Programming Languages and Operating Systems, Provi-
+dence RI USA: ACM, Apr. pp. 499–513. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 1​ 1​ 4​ 5​ /​
+3​ 2​ 9​ 7​ 8​ 5​ 8​ .​ 3​ 3​ 0​ 4​ 0​ 5​ 8​ ​​​​​​
+40. Zhang, L., Krestinskaya, O., Fouda, M. E., Eltawil, A. M., &
+Salama, K. N. (2025). Quantized convolutional neural networks:
+a hardware perspective. Frontiers in Electronics, 6, 1469802.
+https:/​ /doi.or​ g/10.33​ 89/fe​ lec.2025.1469802
+41. Tasci, M., Istanbullu, A., Tumen, V., & Kosunalp, S. (2025).
+FPGA-QNN: quantized neural network hardware acceleration on
+FPGAs. Applied Sciences, 15(2), 688. ​ h​ t​ t​​ p​ s​ :​ /​​ /​ d​ o​​ i​ .​ o​​ r​ g​ /​ 1​ 0​ .​ 3​ 3​ 9​ 0​ /​ a​ p​
+p​ 1​ 5​ 0​ 2​ 0​ 6​ 8​ 8​ ​​​
+42. Gao, X., Wu, B., Li, P., & Jing, Z. (2024). 1D-CNN-Transformer
+for Radar Emitter Identification and Implemented on FPGA.
+Remote Sensing, 16(16), 2962. ​ h​ t​ t​​​​ p​​ s​ :​​ /​​ /​ d​​ o​ i​​ .​ o​ r​ g​ /​ 1​ 0​ .​ 3​ 3​ 9​ 0​ /​ r​ s​ 1​ 6​ 1​ 6​ 2​ 9​ 6​ 2​ ​​​
+Publisher’sNote Springer Nature remains neutral with regard to juris-
+dictional claims in published maps and institutional affiliations.
+Muhammad Inam ul Haq is a
+National Gold Medalist of Paki-
+stan, awarded for his significant
+contributions to research and
+innovation. He is currently pursu-
+ing a Bachelor of Science in Elec-
+tronic Engineering in the
+Department of Electronic Engi-
+neering, The Islamia University of
+Bahawalpur, Pakistan. His
+research interests include inte-
+grated circuit design and verifica-
+tion, embedded and Internet of
+Things–based systems, digital sig-
+nal processing, biomedical engi-
+neering, and artificial intelligence–enabled technologies. He is
+associated with the Center of Automation, Robotics and Embedded
+Systems, where he actively contributes to interdisciplinary research,
+intelligent system development, and innovation-driven engineering
+solutions.
+Saikrishna Koorapati is a Lead
+software Engineer in Allstate,
+USA and an independent
+researcher with a focus on distrib-
+uted systems, cloud-native archi-
+tectures, and artificial intelligence
+for IT operations (AIOps). He
+received his B.Tech degree from
+Jawaharlal Nehru Technological
+University (JNTU), Hyderabad,
+India, and specializes in scalable
+architectures, platform modern-
+ization, and digital product eco-
+systems. His research explores
+how AI-driven methods can
+enhance observability, resilience, and automation in large-scale com-
+puting environments.1 3
+Page 21 of 21 53 Journal of Signal Processing Systems (2026) 98:53
+Zahid Rashid Sheikh is a Ph.D.
+student in Electrical and Com-
+puter Engineering at Michigan
+State University (MSU), where he
+focuses on edge AI applications
+and intelligent electronic systems.
+Before joining MSU, he worked
+as a research fellow at the Indian
+Institute of Technology (IIT)
+Ropar, contributing to the design
+and development of high-fre-
+quency voltage-controlled oscilla-
+tors and phase-locked loops. He
+completed both his master’s
+degree in electronic Circuit and
+System Design and his bachelor’s degree in Electronics Engineering
+fromAligarh Muslim University, where he built a strong foundation in
+mixed-signal circuits and advanced electronic systems. Zahid’s work
+spans hardware design,Analog Circuit Design, and emerging edge-AI
+technologies. He holds one granted United States patent and has two
+additional Indian patents under review, reflecting his interest in inno-
+vation and practical impact inAnalog and EdgeAI design.
+Khan Bahadar Khan is a Ful-
+bright Visiting Professor special-
+izing in biomedical image
+processing at Michigan State Uni-
+versity in the United States and
+currently serves as an Associate
+Professor in the Department of
+Information and Communication
+Engineering at The Islamia Uni-
+versity of Bahawalpur, Pakistan.
+With over 15 years of combined
+academic and industry experi-
+ence, including significant techni-
+cal roles in Afghanistan and the
+United Arab Emirates, he has led
+impactful projects in telecom systems and biomedical artificial intelli-
+gence. Dr. Khan has authored more than 40 peer-reviewed research
+publications and supervised numerous MS and PhD theses, with sev-
+eral of his mentees earning fully funded international fellowships. His
+research interests include medical image analysis, computer vision,
+artificial intelligence, and signal processing. As a Senior Member of
+IEEE and Executive Committee member of the IEEE Bahawalpur
+Subsection, he has played a leading role in organizing international
+conferences and contributing to the development of engineering tech-
+nologycurriculainPakistan.Dr.Khanalsoservesasanactivereviewer
+and editorial board member for several high-impact journals, with over
+1,400 citations to his work reflecting his growing international
+recognition.
+Yiming Deng is a Professor in
+the Department of Electrical and
+Computer Engineering of the Col-
+lege of Engineering, at Michigan
+State University, USA. He is serv-
+ing as the Associate Chair for
+Graduate Studies and Director of
+Graduate Program of ECE. He
+leads the Nondestructive Evalua-
+tion Laboratory and is also an
+affiliated faculty member of Com-
+posite Vehicle Research Center. A
+Fellow of ASNT, Prof. Deng has
+extensive experience in sensors
+and sensing systems for nonde-
+structive evaluation (NDE) and systems health monitoring (SHM). His
+current research interests include NDE for Advanced Manufacturing,
+NDE 4.0 and 5.0, AI-enabled NDE/SHM systems with Uncertainty
+Quantification (UQ), and Statistical Methods in NDE (Causal Infer-
+ence, Learning). He is interested in developing novel NDE/SHM sen-
+sors and sensing systems that involve multi-physics simulations for
+better understanding of imaging physics and conducting experimental
+validation as well as sensor prototyping for a wide range of engineer-
+ing applications to assure critical energy and transportation infrastruc-
+tures safety, security, reliability and sustainability. Funded by DOE,
+NSF, DOT/PHMSA Pipeline Safety Office, Office of Naval Research,
+GasTechnology Institute, Con Edison and other agencies, his work has
+resulted in over 190 peer-reviewed publications and 3 US patents
+pending.

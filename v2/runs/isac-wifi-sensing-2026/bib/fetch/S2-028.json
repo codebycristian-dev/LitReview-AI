@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-028",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.20944/preprints202601.2295.v1?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:13Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.20944/preprints202601.2295.v1",
+  "title": "Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling"
+ },
+ "extracted": {
+  "authors": [
+   "Chaudhari, Saurav",
+   "Pise, K. G.",
+   "Fukate, Dinesh",
+   "Gawande, Shantanu P."
+  ],
+  "title": "Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling",
+  "year": "2026",
+  "venue": "Preprints.org",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.20944/preprints202601.2295.v1",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7126244366",
+   "doi": "https://doi.org/10.20944/preprints202601.2295.v1",
+   "title": "Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling",
+   "display_name": "Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Saurav Chaudhari"
+     },
+     "raw_author_name": "Saurav Chaudhari"
+    },
+    {
+     "author": {
+      "display_name": "K. G. Pise"
+     },
+     "raw_author_name": "Ketan Pise"
+    },
+    {
+     "author": {
+      "display_name": "Dinesh Fukate"
+     },
+     "raw_author_name": "Dinesh Fukate"
+    },
+    {
+     "author": {
+      "display_name": "Shantanu P. Gawande"
+     },
+     "raw_author_name": "Shantanu Gawande"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Preprints.org",
+     "id": "https://openalex.org/S6309402219"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7126244366",
+    "doi": "https://doi.org/10.20944/preprints202601.2295.v1"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7126244366",
+  "doi": "https://doi.org/10.20944/preprints202601.2295.v1",
+  "title": "Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling",
+  "display_name": "Room-Level Occupancy Estimation via Wi-Fi Channel State Information on ESP32 Nodes: A Multi-Zone Experimental Study with Formal CSI–Occupancy Modeling",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Saurav Chaudhari"
+    },
+    "raw_author_name": "Saurav Chaudhari"
+   },
+   {
+    "author": {
+     "display_name": "K. G. Pise"
+    },
+    "raw_author_name": "Ketan Pise"
+   },
+   {
+    "author": {
+     "display_name": "Dinesh Fukate"
+    },
+    "raw_author_name": "Dinesh Fukate"
+   },
+   {
+    "author": {
+     "display_name": "Shantanu P. Gawande"
+    },
+    "raw_author_name": "Shantanu Gawande"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Preprints.org",
+    "id": "https://openalex.org/S6309402219"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7126244366",
+   "doi": "https://doi.org/10.20944/preprints202601.2295.v1"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "study_id": "S1-065",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2509.23302",
+ "fetched_at": "2026-11-18T16:23:48Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "2509.23302",
+  "title": "Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach"
+ },
+ "extracted": {
+  "authors": [
+   "Junior, Wilson de Souza",
+   "Abrao, Taufik",
+   "Mezghani, Amine",
+   "Hossain, Ekram"
+  ],
+  "title": "Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach",
+  "year": "2025",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2509.23302",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2509.23302v1</id>\n    <title>Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach</title>\n    <updated>2025-09-27T13:27:17Z</updated>\n    <link href=\"https://arxiv.org/abs/2509.23302v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2509.23302v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>We investigate the beampattern design problem for mono-static multi-user (MU) multi-point-target integrated sensing and communication (ISAC) systems, where a dual-function multiple-input multiple-output (DF-MIMO) base station (BS) performs downlink communication and radar sensing simultaneously. In ISAC systems, sensing and communication inherently compete for resources. As communication demand increases, the beam pattern is reshaped, which might degrade the direction of arrival (DoA) sensing accuracy, measured in terms of mean-squared error (MSE) and lower-bounded by the Cramer-Rao lower bound (CRLB). Since conventional joint formulations of the sensing-based problem often overlook this trade-off, our work addresses it by decomposing the sensing-based problem into two subproblems (SPs). This decomposition enables a more effective exploitation of the beam pattern's physical properties, which we refer to as the Sensing-Guided Communication Dual-Function (SGCDF) beam pattern design. We further develop a low-complexity extension using the Riemannian Manifold Optimization (RMO) and convex closed-set projection. Simulation results confirm that the proposed method improves multi-target estimation accuracy, compared to traditional joint optimization strategies, by preserving the beam pattern, while the low-complexity version offers an excellent performance-complexity tradeoff, maintaining high accuracy with significantly reduced computational cost.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SY\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-09-27T13:27:17Z</published>\n    <arxiv:comment>13 pages; 7 figures; tables; 3 tables; manuscript submitted to IEEE journal</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Wilson de Souza Junior</name>\n    </author>\n    <author>\n      <name>Taufik Abrao</name>\n    </author>\n    <author>\n      <name>Amine Mezghani</name>\n    </author>\n    <author>\n      <name>Ekram Hossain</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2509.23302v1</id>\n    <title>Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach</title>\n    <updated>2025-09-27T13:27:17Z</updated>\n    <link href=\"https://arxiv.org/abs/2509.23302v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2509.23302v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>We investigate the beampattern design problem for mono-static multi-user (MU) multi-point-target integrated sensing and communication (ISAC) systems, where a dual-function multiple-input multiple-output (DF-MIMO) base station (BS) performs downlink communication and radar sensing simultaneously. In ISAC systems, sensing and communication inherently compete for resources. As communication demand increases, the beam pattern is reshaped, which might degrade the direction of arrival (DoA) sensing accuracy, measured in terms of mean-squared error (MSE) and lower-bounded by the Cramer-Rao lower bound (CRLB). Since conventional joint formulations of the sensing-based problem often overlook this trade-off, our work addresses it by decomposing the sensing-based problem into two subproblems (SPs). This decomposition enables a more effective exploitation of the beam pattern's physical properties, which we refer to as the Sensing-Guided Communication Dual-Function (SGCDF) beam pattern design. We further develop a low-complexity extension using the Riemannian Manifold Optimization (RMO) and convex closed-set projection. Simulation results confirm that the proposed method improves multi-target estimation accuracy, compared to traditional joint optimization strategies, by preserving the beam pattern, while the low-complexity version offers an excellent performance-complexity tradeoff, maintaining high accuracy with significantly reduced computational cost.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SY\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-09-27T13:27:17Z</published>\n    <arxiv:comment>13 pages; 7 figures; tables; 3 tables; manuscript submitted to IEEE journal</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Wilson de Souza Junior</name>\n    </author>\n    <author>\n      <name>Taufik Abrao</name>\n    </author>\n    <author>\n      <name>Amine Mezghani</name>\n    </author>\n    <author>\n      <name>Ekram Hossain</name>\n    </author>\n  </entry>"
+ }
+}

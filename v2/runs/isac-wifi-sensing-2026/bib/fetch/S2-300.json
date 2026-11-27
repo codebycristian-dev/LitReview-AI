@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-300",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/cisat71030.2026.11682587?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:21Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/cisat71030.2026.11682587",
+  "title": "Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning"
+ },
+ "extracted": {
+  "authors": [
+   "于慧潇",
+   "Ma, Yunfei"
+  ],
+  "title": "Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning",
+  "year": "2026",
+  "venue": "International Conference on Computer Information Science and Application Technology (CISAT)",
+  "volume": "",
+  "issue": "",
+  "pages": "571-575",
+  "doi": "10.1109/cisat71030.2026.11682587",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7212164910",
+   "doi": "https://doi.org/10.1109/cisat71030.2026.11682587",
+   "title": "Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning",
+   "display_name": "Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "571",
+    "last_page": "575"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "于慧潇"
+     },
+     "raw_author_name": "Huixiao Yu"
+    },
+    {
+     "author": {
+      "display_name": "Yunfei Ma"
+     },
+     "raw_author_name": "Yunfei Ma"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Computer Information Science and Application Technology (CISAT)",
+     "id": "https://openalex.org/S4363608026"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7212164910",
+    "doi": "https://doi.org/10.1109/cisat71030.2026.11682587"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7212164910",
+  "doi": "https://doi.org/10.1109/cisat71030.2026.11682587",
+  "title": "Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning",
+  "display_name": "Research on Cross-Domain Gesture Recognition Method Based on WiFi CSI and Deep Learning",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "571",
+   "last_page": "575"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "于慧潇"
+    },
+    "raw_author_name": "Huixiao Yu"
+   },
+   {
+    "author": {
+     "display_name": "Yunfei Ma"
+    },
+    "raw_author_name": "Yunfei Ma"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Computer Information Science and Application Technology (CISAT)",
+    "id": "https://openalex.org/S4363608026"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7212164910",
+   "doi": "https://doi.org/10.1109/cisat71030.2026.11682587"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+resolution attempt record for S1-008 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2026 identifier=10.1109/vtc2026-spring68026.2026.11757271
+record title: Joint DOA Estimation and Communication: Nonlinear-Resilient CE-OFDM for ISAC Systems
+route 1: Crossref works/10.1109/vtc2026-spring68026.2026.11757271 -> ok
+route 2: OpenAlex works/doi:10.1109/vtc2026-spring68026.2026.11757271 -> abstract present
+resolved metadata: year=2026 venue=2026 IEEE 103rd Vehicular Technology Conference (VTC2026-Spring) doi=10.1109/vtc2026-spring68026.2026.11757271 type=proceedings-article
+abstract (retrieved):
+This paper presents a joint direction of arrival (DOA) estimation and communication framework based on constant envelope orthogonal frequency division multiplexing (CE-OFDM) for integrated sensing and communication (ISAC) systems. Owing to its constant envelope property, CE-OFDM enables efficient high-power transmission under solid-state power amplifier (SSPA) nonlinearities, ensuring communication with preserved spectral efficiency while supporting wideband sensing. To achieve accurate DOA estimation, we propose an IMVDR algorithm that combines the minimum-variance distortionless response (MVDR) algorithm with the incoherent signal subspace method (ISSM). IMVDR processes each frequency bin independently and fuses spatial spectra incoherently, requiring no source enumeration and enabling efficient multi-core parallelization for low-latency operation. Simulation results under SSPA nonlinearity demonstrate that CE-OFDM with large modulation index simultaneously achieves a lower bit error rate and higher DOA estimation accuracy than conventional OFDM, confirming its effectiveness as a nonlinear-resilient waveform for joint sensing and communication.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

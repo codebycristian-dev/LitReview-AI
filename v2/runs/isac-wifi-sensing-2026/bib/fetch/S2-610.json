@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-610",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icc52391.2025.11161216?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:44Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/icc52391.2025.11161216",
+  "title": "AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities"
+ },
+ "extracted": {
+  "authors": [
+   "Deng, Qizhang",
+   "Ni, Xiaotian",
+   "Zou, Butong",
+   "Li, Junye",
+   "Mishra, Deepak",
+   "Seneviratne, Aruna Prasad"
+  ],
+  "title": "AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities",
+  "year": "2025",
+  "venue": "International Conference on Communications",
+  "volume": "",
+  "issue": "",
+  "pages": "6432-6437",
+  "doi": "10.1109/icc52391.2025.11161216",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4414539665",
+   "doi": "https://doi.org/10.1109/icc52391.2025.11161216",
+   "title": "AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities",
+   "display_name": "AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "6432",
+    "last_page": "6437"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Qizhang Deng"
+     },
+     "raw_author_name": "Qizhang Deng"
+    },
+    {
+     "author": {
+      "display_name": "Xiaotian Ni"
+     },
+     "raw_author_name": "Xiaotian Ni"
+    },
+    {
+     "author": {
+      "display_name": "Butong Zou"
+     },
+     "raw_author_name": "Butong Zou"
+    },
+    {
+     "author": {
+      "display_name": "Junye Li"
+     },
+     "raw_author_name": "Junye Li"
+    },
+    {
+     "author": {
+      "display_name": "Deepak Mishra"
+     },
+     "raw_author_name": "Deepak Mishra"
+    },
+    {
+     "author": {
+      "display_name": "Aruna Prasad Seneviratne"
+     },
+     "raw_author_name": "Aruna Seneviratne"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Communications",
+     "id": "https://openalex.org/S4306419201"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4414539665",
+    "doi": "https://doi.org/10.1109/icc52391.2025.11161216"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4414539665",
+  "doi": "https://doi.org/10.1109/icc52391.2025.11161216",
+  "title": "AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities",
+  "display_name": "AI-Enabled Wireless Sensing for Temperature Monitoring of Cold Storage Facilities",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "6432",
+   "last_page": "6437"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Qizhang Deng"
+    },
+    "raw_author_name": "Qizhang Deng"
+   },
+   {
+    "author": {
+     "display_name": "Xiaotian Ni"
+    },
+    "raw_author_name": "Xiaotian Ni"
+   },
+   {
+    "author": {
+     "display_name": "Butong Zou"
+    },
+    "raw_author_name": "Butong Zou"
+   },
+   {
+    "author": {
+     "display_name": "Junye Li"
+    },
+    "raw_author_name": "Junye Li"
+   },
+   {
+    "author": {
+     "display_name": "Deepak Mishra"
+    },
+    "raw_author_name": "Deepak Mishra"
+   },
+   {
+    "author": {
+     "display_name": "Aruna Prasad Seneviratne"
+    },
+    "raw_author_name": "Aruna Seneviratne"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Communications",
+    "id": "https://openalex.org/S4306419201"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4414539665",
+   "doi": "https://doi.org/10.1109/icc52391.2025.11161216"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "study_id": "S1-054",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2310.01036",
+ "fetched_at": "2026-11-18T16:23:16Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "2310.01036",
+  "title": "Generative AI for Integrated Sensing and Communication: Insights from the Physical Layer Perspective"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Jiacheng",
+   "Du, Hongyang",
+   "Niyato, Dusit",
+   "Kang, Jiawen",
+   "Cui, Shuguang",
+   "Shen, Xuemin",
+   "Zhang, Ping"
+  ],
+  "title": "Generative AI for Integrated Sensing and Communication: Insights from the Physical Layer Perspective",
+  "year": "2023",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2310.01036",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2310.01036v2</id>\n    <title>Generative AI for Integrated Sensing and Communication: Insights from the Physical Layer Perspective</title>\n    <updated>2023-10-29T04:59:51Z</updated>\n    <link href=\"https://arxiv.org/abs/2310.01036v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2310.01036v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>As generative artificial intelligence (GAI) models continue to evolve, their generative capabilities are increasingly enhanced and being used extensively in content generation. Beyond this, GAI also excels in data modeling and analysis, benefitting wireless communication systems. In this article, we investigate applications of GAI in the physical layer and analyze its support for integrated sensing and communications (ISAC) systems. Specifically, we first provide an overview of GAI and ISAC, touching on GAI's potential support across multiple layers of ISAC. We then concentrate on the physical layer, investigating GAI's applications from various perspectives thoroughly, such as channel estimation, and demonstrate the value of these GAI-enhanced physical layer technologies for ISAC systems. In the case study, the proposed diffusion model-based method effectively estimates the signal direction of arrival under the near-field condition based on the uniform linear array, when antenna spacing surpassing half the wavelength. With a mean square error of 1.03 degrees, it confirms GAI's support for the physical layer in near-field sensing and communications.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-10-02T09:27:27Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Jiacheng Wang</name>\n    </author>\n    <author>\n      <name>Hongyang Du</name>\n    </author>\n    <author>\n      <name>Dusit Niyato</name>\n    </author>\n    <author>\n      <name>Jiawen Kang</name>\n    </author>\n    <author>\n      <name>Shuguang Cui</name>\n    </author>\n    <author>\n      <name>Xuemin Shen</name>\n    </author>\n    <author>\n      <name>Ping Zhang</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2310.01036v2</id>\n    <title>Generative AI for Integrated Sensing and Communication: Insights from the Physical Layer Perspective</title>\n    <updated>2023-10-29T04:59:51Z</updated>\n    <link href=\"https://arxiv.org/abs/2310.01036v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2310.01036v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>As generative artificial intelligence (GAI) models continue to evolve, their generative capabilities are increasingly enhanced and being used extensively in content generation. Beyond this, GAI also excels in data modeling and analysis, benefitting wireless communication systems. In this article, we investigate applications of GAI in the physical layer and analyze its support for integrated sensing and communications (ISAC) systems. Specifically, we first provide an overview of GAI and ISAC, touching on GAI's potential support across multiple layers of ISAC. We then concentrate on the physical layer, investigating GAI's applications from various perspectives thoroughly, such as channel estimation, and demonstrate the value of these GAI-enhanced physical layer technologies for ISAC systems. In the case study, the proposed diffusion model-based method effectively estimates the signal direction of arrival under the near-field condition based on the uniform linear array, when antenna spacing surpassing half the wavelength. With a mean square error of 1.03 degrees, it confirms GAI's support for the physical layer in near-field sensing and communications.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2023-10-02T09:27:27Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Jiacheng Wang</name>\n    </author>\n    <author>\n      <name>Hongyang Du</name>\n    </author>\n    <author>\n      <name>Dusit Niyato</name>\n    </author>\n    <author>\n      <name>Jiawen Kang</name>\n    </author>\n    <author>\n      <name>Shuguang Cui</name>\n    </author>\n    <author>\n      <name>Xuemin Shen</name>\n    </author>\n    <author>\n      <name>Ping Zhang</name>\n    </author>\n  </entry>"
+ }
+}

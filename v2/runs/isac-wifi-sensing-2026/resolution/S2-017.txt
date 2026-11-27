@@ -1,0 +1,11 @@
+resolution attempt record for S2-017 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/globecom59602.2025.11431712
+record title: Extracting Range-Doppler Information of Moving Targets from Wi-Fi Channel State Information
+route 1: Crossref works/10.1109/globecom59602.2025.11431712 -> ok
+route 2: OpenAlex works/doi:10.1109/globecom59602.2025.11431712 -> abstract present
+resolved metadata: year=2025 venue=GLOBECOM 2025 - 2025 IEEE Global Communications Conference doi=10.1109/globecom59602.2025.11431712 type=proceedings-article
+abstract (retrieved):
+This paper presents, for the first time, a method to extract both range and Doppler information from commercial Wi-Fi Channel State Information (CSI) using a monostatic (single transceiver) setup. Utilizing the CSI phase in Wi-Fi sensing from a Network Interface Card (NIC) not designed for full-duplex operation is challenging due to (1) Hardware asynchronization, which introduces significant phase errors, and (2) Proximity of transmit (Tx) and receive (Rx) antennas, which creates strong coupling that overwhelms the motion signal of interest. We propose a new signal processing approach that addresses both challenges via three key innovations: Time offset cancellation, Phase alignment correction, and Tx/Rx coupling mitigation. Our method achieves cm-level accuracy in range and Doppler estimation for moving targets, validated using a commercial Intel Wi-Fi AX211 NIC. Our results show successful detection and tracking of moving objects in realistic environments, establishing the feasibility of high-precision sensing using standard Wi-Fi packet communications and off-the-shelf hardware without requiring any modification or specialized full-duplex capabilities.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

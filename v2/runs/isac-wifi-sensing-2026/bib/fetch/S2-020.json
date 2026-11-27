@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-020",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1587/nolta.16.506?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:12Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1587/nolta.16.506",
+  "title": "Pre-processing of CSI signal for Wi-Fi sensing-based motion detection"
+ },
+ "extracted": {
+  "authors": [
+   "Tokunaga, Koichi",
+   "Xiang, Yang",
+   "Nagazawa, Ryuji",
+   "Kameoka, Ryohei",
+   "Nguyen, Kien Trung",
+   "Ma, Jing",
+   "Shioda, Shigeo",
+   "Sekiya, Hiroo"
+  ],
+  "title": "Pre-processing of CSI signal for Wi-Fi sensing-based motion detection",
+  "year": "2025",
+  "venue": "Nonlinear Theory and Its Applications IEICE",
+  "volume": "16",
+  "issue": "3",
+  "pages": "506-518",
+  "doi": "10.1587/nolta.16.506",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4411796055",
+   "doi": "https://doi.org/10.1587/nolta.16.506",
+   "title": "Pre-processing of CSI signal for Wi-Fi sensing-based motion detection",
+   "display_name": "Pre-processing of CSI signal for Wi-Fi sensing-based motion detection",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "16",
+    "issue": "3",
+    "first_page": "506",
+    "last_page": "518"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Koichi Tokunaga"
+     },
+     "raw_author_name": "Koichi Tokunaga"
+    },
+    {
+     "author": {
+      "display_name": "Yang Xiang"
+     },
+     "raw_author_name": "Yang Xiang"
+    },
+    {
+     "author": {
+      "display_name": "Ryuji Nagazawa"
+     },
+     "raw_author_name": "Ryuji Nagazawa"
+    },
+    {
+     "author": {
+      "display_name": "Ryohei Kameoka"
+     },
+     "raw_author_name": "Ryohei Kameoka"
+    },
+    {
+     "author": {
+      "display_name": "Kien Trung Nguyen"
+     },
+     "raw_author_name": "Kien Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Jing Ma"
+     },
+     "raw_author_name": "Jing Ma"
+    },
+    {
+     "author": {
+      "display_name": "Shigeo Shioda"
+     },
+     "raw_author_name": "Shigeo Shioda"
+    },
+    {
+     "author": {
+      "display_name": "Hiroo Sekiya"
+     },
+     "raw_author_name": "Hiroo Sekiya"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Nonlinear Theory and Its Applications IEICE",
+     "id": "https://openalex.org/S2764931419"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4411796055",
+    "doi": "https://doi.org/10.1587/nolta.16.506"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4411796055",
+  "doi": "https://doi.org/10.1587/nolta.16.506",
+  "title": "Pre-processing of CSI signal for Wi-Fi sensing-based motion detection",
+  "display_name": "Pre-processing of CSI signal for Wi-Fi sensing-based motion detection",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "16",
+   "issue": "3",
+   "first_page": "506",
+   "last_page": "518"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Koichi Tokunaga"
+    },
+    "raw_author_name": "Koichi Tokunaga"
+   },
+   {
+    "author": {
+     "display_name": "Yang Xiang"
+    },
+    "raw_author_name": "Yang Xiang"
+   },
+   {
+    "author": {
+     "display_name": "Ryuji Nagazawa"
+    },
+    "raw_author_name": "Ryuji Nagazawa"
+   },
+   {
+    "author": {
+     "display_name": "Ryohei Kameoka"
+    },
+    "raw_author_name": "Ryohei Kameoka"
+   },
+   {
+    "author": {
+     "display_name": "Kien Trung Nguyen"
+    },
+    "raw_author_name": "Kien Nguyen"
+   },
+   {
+    "author": {
+     "display_name": "Jing Ma"
+    },
+    "raw_author_name": "Jing Ma"
+   },
+   {
+    "author": {
+     "display_name": "Shigeo Shioda"
+    },
+    "raw_author_name": "Shigeo Shioda"
+   },
+   {
+    "author": {
+     "display_name": "Hiroo Sekiya"
+    },
+    "raw_author_name": "Hiroo Sekiya"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Nonlinear Theory and Its Applications IEICE",
+    "id": "https://openalex.org/S2764931419"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411796055",
+   "doi": "https://doi.org/10.1587/nolta.16.506"
+  }
+ }
+}

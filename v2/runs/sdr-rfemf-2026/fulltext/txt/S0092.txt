@@ -1,0 +1,683 @@
+                                                      Electric Field Evaluation of Reconfigurable
+                                                       Intelligent Surface in Wireless Networks
+                                                             Zhuangzhuang Cui, Franco Minucci, Rizqi Hersyandika, Rodney Martinez Alonso,
+                                                                         Andrea P. Guevara, Hazem Sallouha, and Sofie Pollin
+                                                              WaveCoRE, Department of Electrical Engineering (ESAT), KU Leuven, Belgium
+                                                                         Email: {firstname.lastname}@kuleuven.be
+
+                                              Abstract—Reconfigurable intelligent surface (RIS) used as          regulations that are diverse in terms of frequencies, countries,
+                                           infrastructure in wireless networks has been a trend, thanks          and organizations (such as WHO, ITU, and ICNIRP), one
+                                           to its low cost and high flexibility. Working in many ways            urgently requires a complete analytical framework to evaluate
+                                           including reflective mirrors and phase-shifted surfaces, RIS is
+                                           able to enhance the coverage in communications and provide            the E-field from the RIS side, following previous evaluations
+                                           more degrees of freedom for sensing. However, the key issue           of multi-antenna systems [4]. With the local regulation, the
+                                           lies in how to place RIS in accordance with the regulations           framework can provide placement insights of RIS, so that the
+
+
+
+
+arXiv:2402.13132v1 [eess.SY] 20 Feb 2024
+                                           for electromagnetic field (EMF) exposure, which requires refined      EMF exposure risk can be understood and mitigated.
+                                           evaluations. In this paper, we first investigate the regulations in      To evaluate the E-field in RIS-assisted networks, one way is
+                                           terms of E-field. Then, relevant deployment characteristics are
+                                           evaluated jointly: the minimum distance from the base station         to employ EM simulation software that can directly calculate
+                                           (BS) to the RIS, and the minimum height of the RIS are given          EM field strength. The work in [5] used CST Microwave
+                                           for a given BS power limit and as a function of the number of         Studio software to study the E-field of RIS in the near-field
+                                           RIS elements. The ray-tracing simulations verify the correctness      regions; however, the power attenuation from the base station
+                                           of our analysis. Besides, different frequency ranges (FRs) and        (BS) to the RIS is not considered. This is needed as the BS
+                                           radiation patterns of RIS elements are investigated. The results
+                                           show that the EMF exposure risk is negligible when RIS works          is already complying with EM field regulation, and only in
+                                           in the reflective-only (RO) mode. However, when it works in the       special scenarios with a very short RIS-BS distance possible
+                                           beamforming (BO) mode, its placement should be well specified         problems occur. Moreover, the computational complexity is
+                                           based on our analytical framework to comply with the regulations      very high and the flexibility is low when using simulation
+                                           of E-field limit in general public scenarios. Finally, we provide     software. A simplified EM wave simulation software, i.e.,
+                                           an E-field measurement methodology and low-cost solutions in
+                                           terms of general wireless networks and 5G standalone networks,        Wireless InSite, is used in this paper to verify our analytical
+                                           which pave the way for real-world evaluation in future work.          results; however, simulations of an area of 10 m by 10 m took
+                                              Index Terms—6G, electric field, reconfigurable intelligent sur-    several days for a single deployment scenario of a relatively
+                                           face, beamforming, power density, spectrum regulation.                small 8 × 8 RIS, which suggests difficulties when a high
+                                                                                                                 amount of elements is considered. Simplified analytical models
+                                                                  I. I NTRODUCTION                               are hence more appropriate for bounding the zones for detailed
+                                              Reconfigurable intelligent surface (RIS) technology has            simulation or eventually in-the-field measurements.
+                                           been widely acknowledged as one of the potential 6G solutions            To obtain tractable E-field results, the work in [6] analyzed
+                                           to enhance communications coverage and assist sensing in              the E-field for three working modes categorized by the phase-
+                                           wireless networks, thanks to its capacity to control channels         shifting capacity, where the different scaling laws were ob-
+                                           and a high degree of freedom (DoF) by employing a high                served as a function of distance. With E-field expressions,
+                                           amount of elements. As most existing studies focus on the             the received power is generally evaluated in most existing
+                                           benefits the RIS brings to wireless networks [1], a key question      works [7]–[12]. In [7], the authors investigated the normalized
+                                           lies in whether it creates risks simultaneously in terms of           RIS gain and the near-field propagation, where the interplay
+                                           electromagnetic field (EMF) exposure due to the coherent              between beamforming gain and far-field distance denoted as
+                                           superposition of large numbers of elements.                           dF , is illustrated. Following that, the work in [8] considered
+                                              The capillar diffusion of radio-transmitting devices started       not only the Fresnel region but also the reactive region in the
+                                           sparking questions, and research about possible health effects        near field, however, the focus lies on the impact on channel
+                                           caused by the non-ionizing radiation [2]. However, research           capacity. Besides, real-world measurements using RIS were
+                                           on the biological effect of electromagnetic (EM) waves on the         conducted in [9], [10], where the authors tested received
+                                           human body shows that high-frequency fields are absorbed              power performance when using the beamforming mode, and
+                                           in the skin surface and only a small portion of energy                statistical path loss models were proposed. Only a few works
+                                           penetrates the underlying tissues [3]. Since the RIS can work         studied the placement of RIS [11], [12]. The authors in [11]
+                                           in any frequency band, it becomes crucial to comprehensively          studied the effective illumination on the RIS considering a
+                                           investigate its impact on the electric field (E-field) before we      narrow beam from the BS, whereas [12] studied the impact of
+                                           deploy it in real networks. Moreover, to comply with existing         RIS geometries and locations on communication performance.
+It is found that there are very limited works that focus on                                     TABLE I
+the detailed E-field evaluation and provide the corresponding           R EGULATION OVERVIEW OF E- FIELD LIMITS FOR GENERAL PUBLIC
+                                                                                    CONSIDERING VARIOUS AUTHORITIES .
+deployment insights.
+   In this paper, we first provide an overview of the regula-                Authority        E-field limit (V/m)     Frequency range
+tion for EMF exposure, which also applies to RIS-assisted                                         27.5 – 61.5         400 – 2000 MHz
+                                                                             ITU [16]
+                                                                                                       61               2 – 300 GHz
+networks. Based on the analytical framework and simulations,                 WHO [18]                41.251                  N/A
+the E-field is comprehensively evaluated to provide RIS de-                                       27.5 – 61.5         400 – 2000 MHz
+                                                                             ICNIRP [17]
+ployment insights. In summary, the main contributions include                                         N/A2              2 – 300 GHz
+the following aspects.                                                                            27.46 – 61.4        300 – 1500 MHz
+                                                                             USA [19]
+                                                                                                      61.4             1.5 – 100 GHz
+   • A complete analytical framework is built, considering two                                    13.7 – 30.7         400 – 2000 MHz
+                                                                             Flanders [20]
+      working modes: Beamforming mode (BO) and Reflective                                             30.7              2 – 300 GHz
+                                                                                                       12              30 – 3000 MHz
+      mode (RO). This enables the deployment evaluations for                 China [21]             12 – 27              3 – 15 GHz
+      arbitrary scenarios such as the power limit at the BS, as                                        27               15 – 300 GHz
+      well as patterns and numbers of elements in the RIS.
+   • A comprehensive evaluation of the E-field is conducted,
+      considering various sizes of RIS and different Frequency       general population is located. These zones are further away
+      ranges (FRs) at RO and BO modes, which shows working           from the RF sources than the occupational zones. The limits
+      in RO has very little influence on EMF exposure, while         in this zone are generally lower than the occupational ones.
+      the limits of RIS height and BS-RIS distance considering          Within the frequency range from 100 kHz to 6 GHz, the
+      the BO mode are given.                                         ICNIRP defines the electromagnetic exposure limits consider-
+   • A regulation overview and detailed measurement method-          ing a margin from the equivalent radiation causing an induced
+      ologies are provided, where we investigate the policies        local thermal variation of 2 to 5 °C on a 10 g tissue sample
+      worldwide. Moreover, general measurement procedures            over a period of 6 minutes. For whole-body exposure, the
+      are introduced for real-world evaluation and 5G networks.      thermal variation is limited to 1°C [17]. Nevertheless, these
+   The rest of the paper is organized as follows. Section II         general guidelines are the recommended maximum limits
+introduces the regulation of electric fields in wireless networks.   but each regulatory authority might define different limits.
+In Section III, we introduce the system model and provide            Focusing on microwave bands, Table I lists the updated E-
+the analytical expressions of the E-field. Section IV first          field exposure limits from ITU, WHO, ICNIRP, and some
+verifies the analysis by using EM simulation software, and           selected countries for the range of frequency up to 300 GHz.
+then a comprehensive evaluation is provided, along with the          Moreover, these limits are consecutive as a function of the
+insights for RIS deployment. In Section V, we introduce the          operating frequency. It is noted that these E-field limits are
+measurement principles and special considerations for future         computed for a reference field at 900 MHz. Moreover, the
+real-world evaluations. We conclude the paper in Section VI.         limits are cumulative, summing up all E-fields from all sources
+                                                                     at a given location.
+                 II. R EGULATION OVERVIEW                               In general, the ITU recommendation for assessing the EMF
+   Exposure guidelines are established for the protection of         exposure levels is based on the time-averaged rate of energy
+humans exposed to E-fields ranging from 100 kHz to 300 GHz.          transfer during the exposure time. Some extrapolation methods
+The International Commission on Non-Ionizing Radiation Pro-          are recommended for OFDM signals allowing for evaluating
+tection (ICNIRP) issues comprehensive guidelines delineating         the E-field level of a reference signal transmitted by the BS
+permissible power levels across various frequency bands for          at a constant power level, and extrapolating this value to the
+radio-emitting sources [13]. Evaluation of a radio source’s          maximum possible power over the whole band. This method
+maximum allowable power involves the estimation of the               has shown high accuracy for instance for exposure assessments
+Specific Absorption Rate (SAR) [14], a metric quantifying            for LTE operating under the Frequency Division Duplexing
+the energy absorption within tissues resulting from exposure         regime where the downlink and uplink are separated in the
+to high-frequency electromagnetic fields per unit mass.              frequency domain [15], [16]. However, new technological
+   The International Telecommunication Union (ITU) has de-           developments in duplexing, dynamic bandwidth aggregation,
+veloped a set of recommendation documents for human ex-              beamforming, and the use of RIS might be a challenge
+posure limits and guidelines for the assessment of electro-          from the regulatory perspective to the control and exposure
+magnetic fields radiation from any given base stations in the        assessment. Besides, the ITU recommended the assessment
+ITU-T K.52 and K.100 recommendations [15], [16]. The ITU             domain boundary (ADB) for the measurement, which suggests
+recommends two different exposure limits for the occupa-             that the squared evaluation area size D is determined by the
+tional and general public zones in the frequency range 2-            EIRP of the source, and the measured height can be calculated
+300 GHz [15], [16]. The occupational exposure limits consider
+                                                                        1 The exposure limit differs across various countries, but the majority of
+areas where individuals work occasionally and may be exposed
+                                                                     them adopt 41.25 V/m without the frequency range specified in the reference.
+to higher electromagnetic fields and radiation levels. The              2 In this frequency range, compliance is determined by the power density
+general public exposure limits consider the areas where the          limit of 10 W/m2 , within the reactive near-field zone.
+         Primary Tx / BS                 Secondary Tx / RIS                   47 dBm or 59 dBm in FR1 and FR2 [24], [25], respectively.
+                                                                              Thus, we denote it as Pmax . The received power at the RIS
+                                                                              is calculated by
+
+                                                                                                  PRIS = Pmax · F SP L.                      (2)
+         Cell Coverage
+                                                                              B. Link from RIS to User
+                                                      Beamforming                Considering a general squared RIS layout, there are N × N
+                                                         mode
+                            Reflective                                        elements in total. For evaluation in the D × D area, we use
+                             mode
+                                           Evaluation Field
+                                                                              a Cartesian coordinate system, where the central point of the
+                                                               RIS Coverage
+                                                                              RIS is (0, 0, hRIS ), and the user’s height is hu .
+                                                                                 To express the relative geometric relationship between the
+                                                                              user location and each element in the RIS, the first step is to
+                            Fig. 1. System model.                             obtain the coordinates of each element in the RIS, where there
+                                                                              are two situations considering N is even or odd. For the nth
+                                                                              element in the RIS, the coordinate can be expressed as
+by Hb = max(D tan(α), 3.5 m) considering a down-tilted
+angle α [16]. It is seen that the measured height corresponds to                      xn = xs + pds , hn = hs + pds , N is odd,        (3)
+the main lobe direction when considering a directional beam.
+                                                                              where p ∈ ⌈− N2 ⌉, ⌊ N2 ⌋ and yn = 0. Considering N is even,
+                                                                                                       
+Moreover, the domain of investigation can be restricted only
+to those points where the level of exposure is expected to be                 xn and hn can be expressed as
+relevant or maximum, according to ITU-T K.70 [22].                                                  ds              ds
+                                                                                      xn = xs + q      , hn = hs + q , N is even,            (4)
+                           III. S YSTEM M ODEL                                                      2               2
+   Considering our system model in Fig. 1, RIS is used as                     where q ∈ (−N + 1, N + 1) with the length of dim(p) −
+a secondary transmitter that is a substitute for the primary                  1. For the coordinate of user (xu , yu , hu ), the 3D distance
+transmitter, i.e., the BS. In this scenario, the RIS is able to               between the user and nth element can be expressed as
+generate its own coverage to top up the insufficient coverage                            p
+                                                                                    rn = (xn − xu )2 + (yn − yu )2 + (hn − hu )2 . (5)
+of the cellular BS. Therefore, to evaluate the E-field within
+the RIS coverage, the additive influence of cell coverage is                  Moreover, the azimuth and elevation angles are calculated by
+negligible. However, the distance between BS and RIS denoted                                               
+as dBR determines the received power at the RIS and afterward                                      xn − xu
+                                                                                    ψn = arctan               ,
+impacts the E-field. In addition, the E-field is influenced by                                      yn − yu
+the number of elements N 2 and the height of the RIS hRIS . In
+                                                                                                                                !       (6)
+                                                                                                             hn − hu
+practice, for a given E-field limit in the evaluation area, these                   θn = arctan p                                 .
+parameters can be adjusted and optimized, e.g., the height can                                        (xn − xu )2 + (yn − yu )2
+be increased to reduce the E-field on the ground. It is noted                    For the practical gain pattern of the RIS elements, we mainly
+that D is the length of a squared evaluation area, which can                  use Gn = cos(θn )3 for θn and ψn [10]. However, different
+be determined by the transmit power at the RIS. However,                      patterns may be used to evaluate their impacts.
+when we merely consider a peak E-field, we can use a large                       With the geometric representation, we can first formulate
+D, e.g., 10 × 10 m, whose area is large enough to guarantee                   the received power at the user, which is expressed as
+it containing all the peak values.
+                                                                                                                                 2
+                                                                                                         N √
+                                                                                                           2
+A. Link from BS to RIS                                                                                   X   Gn e−j(ϕn −ϕd )
+                                                                                           Pu = PRIS                                 ,       (7)
+   The BS is the transmit power source providing the power                                               n=1
+                                                                                                                     rn
+to the RIS. Therefore, it is important to consider the path loss
+between BS and RIS, where we refer to the free-space path                     where ϕn = 2π   λ rn is the applied phase and ϕd is the phase
+loss, expressed as                                                            at the desired location of (xd , yd , hd ). Thus, the situations of
+                                       2                                    ϕd = 0 and ϕn −ϕd = 0 correspond to the reflective only (RO)
+                                    λ                                         mode and beam spotting (BO) modes (perfect phase shift),
+                   F SP L =                 ,                (1)
+                                 4πdBR                                        respectively.
+where λ is the wavelength of the carrier frequency.                              Finally, the E-field can be calculated by [26]
+  As an example, the Effective Isotropic Radiated Power                                                      r
+                                                                                                                 ηP u
+(EIRP) limit is 75 dBm considering 100 MHz bandwidth in                                                Eu =             ,                     (8)
+FCC [23]. However, considering different FRs in 5G New                                                             2π
+Radio (NR), this limit for given aggregate bandwidth can be                   where η is the wave impedance in free space which is 120π.
+                                                                                                        Thus, Eq. (9) can be rewritten as
+                           30
+                                                                                                                                    2
+                                                                                                                           N
+                                                                                                            p          λ X          1
+                                                                                                        Eu = 60Pmax                             ,
+                           20                                                                                        4πdBR n=1 (1 + qn2 ) 34 rn
+
+
+
+         E-field (dBV/m)
+                                                                                                                                                                 (12)
+                                                                                                                           N2                    3
+                                                                                                             p         λ X rn2 − (hn − hu )2 4
+                           10                                                                               = 60Pmax                                 ,
+                                                                                                                     4πdBR n=1             rn
+
+                                                                                                      where we can obtain the E-field by using the coordinates.
+                            0
+
+                                                                                                                            IV. E VALUATIONS
+                           -10                                                                           In this section, we first use Wireless InSite simulations to
+                                 0                        5                               10
+                                                     dRIS-Rx (m)                                      verify the E-field expression. Then, the peak E-field values
+                                                                                                      are evaluated considering different RIS sizes and deployment
+                                        (a) Wireless Insite simulation result
+                                                                                                      configurations. Finally, various impacts of FR and patterns of
+                                                                                                      elements are investigated.
+                           30
+                                                                                                      A. Wireless InSite Simulation
+                           20                                                                            We compare the model in Eq. (9) with the results simulated
+
+
+
+      E-field (dBV/m)
+                                                                                                      by the Wireless InSite, a 3D ray-tracing simulator to analyze
+                                                                                                      EM wave propagation and wireless communication systems.
+                           10                                                                         The simulation objective is to verify the E-field based on
+                                                                                                      Eq. (7) and Eq. (8), with a fixed PRIS . Since the free-space
+                            0
+                                                                                                      path loss model is only dependent on frequency and distance,
+                                                                                                      the elements in the RIS receive identical power from the
+                                                                                                      BS. Therefore, we only analyze the E-field from the RIS
+                        -10                                                                           to the receiving (Rx) points, without considering path loss
+                                0                         5                               10
+                                                                                                      between Primary Tx and RIS. We applied the X3D Ray Model
+                                                    dRIS-Rx (m)
+                                                                                                      propagation model, a full 3D propagation model achieved
+                                               (b) Analytical result                                  through the exact path calculation, and the ray spacing 0.25◦ ,
+Fig. 2. Comparison of E-field considering various RIS sizes with omnidirec-
+                                                                                                      enabling an accurate ray path between RIS elements and the
+tional element and 1 mW power at the RIS.                                                             receiving Rx points. We consider an open-space environment
+                                                                                                      without any reflection from the other scatterers.
+                                                                                                         The RIS is represented as a N × N Uniform Rectangular
+C. E-field Expressions                                                                                Array (URA) with isotropic antenna elements spaced by half-
+                                                                                                      wavelength between elements. We use a fixed 0 dBm total
+  For the RO mode, the E-field can be obtained by using the                                           RIS power, representing the total power reflected by the RIS
+absolute phase calculated geometrically. Considering the BO                                           to the user. We evaluate the worst-case scenario, where the user
+mode with ϕn − ϕd = 0, we have the closed-form expression                                             or Rx points are located in the boresight direction of the RIS
+based on Eqs. (1),(2),(7),(8), which is written as                                                    center, receiving the highest possible power from the RIS. The
+                                                                                                      simulation outputs are Ex , Ey and Ez , denoting the complex
+                                                                   2
+                                                           N           p
+                                                                                                      E-field in the Cartesian plane. The magnitude of the total E-
+                                 p                     λ   X               Gn (θn )
+                             Eu = 60Pmax                                            .           (9)   field at the user is calculated by summing the complex-valued
+                                                     4πdBR n=1              rn
+                                                                                                      E-field contributed by all RIS elements as
+                                                                                                                 v
+To simplify the expression, we first rewrite θn as                                                               u N2          !2      N 2
+                                                                                                                                               !2      N 2
+                                                                                                                                                               !2
+                                                                                                                 u X                   X               X
+                                                                                  !                       Eu = t           Exn     +       Eyn    +        Ezn .
+                                                              hn − hu                                               n=1                 n=1           n=1
+                                     θn = arctan     p                                ,        (10)                                                               (13)
+                                                         rn2 − (hn − hu )2                            Note that the RIS works in the RO mode since there is
+                                                                                                      no beamforming function in Wireless InSite simulations.
+where we denote qn = √ 2 hn −hu                                        for simplicity.                Fig. 2 shows a comparison with good agreements between
+                                                    rn −(hn −hu )2
+  Then, we have                                                                                       our analytical results and simulation results for different RIS
+                                                                                                      sizes, proving the correctness of the E-field expression. For
+                             p                       3                        1                       instance, the peak values for 4 × 4 RIS are 27.38 dBV/m and
+                              Gn = (cos(arctan qn )) 2 =                              3   .    (11)   27.61 dBV/m for the analysis and simulation, respectively.
+                                                                        (1 + qn2 ) 4
+                                                          Peak Value = 32.0                                                                         Peak Value = 31.8                                                                       Peak Value = 3.7                                                                  Peak Value = 17.3
+                         0                                                               30                                                 0                                      30                                               0                                 30                                               0                                 30
+
+
+
+
+User Y-coordinate (m)                                                                                              User Y-coordinate (m)                                                                   User Y-coordinate (m)                                                              User Y-coordinate (m)
+                                                                                         20                                                                                        20                                                                                 20                                                                                 20
+                         2                                                                                                                  2                                                                                       2                                                                                  2
+
+
+
+
+                                                                                                 E-Field (dBV/m)                                                                         E-Field (dBV/m)                                                                    E-Field (dBV/m)                                                                    E-Field (dBV/m)
+                                                                                         10                                                                                        10                                                                                 10                                                                                 10
+                         4                                                               0                                                  4                                      0                                                4                                 0                                                4                                 0
+
+                         6                                                               -10                                                6                                      -10                                              6                                 -10                                              6                                 -10
+
+                                                                                         -20                                                                                       -20                                                                                -20                                                                                -20
+                         8                                                                                                                  8                                                                                       8                                                                                  8
+                                                                                         -30                                                                                       -30                                                                                -30                                                                                -30
+
+                        10                                                               -40                                               10                                      -40                                             10                                 -40                                             10                                 -40
+                          -5                                       0                5                                                        -5                0               5                                                     -5            0              5                                                     -5            0              5
+                                                      User X-coordinate (m)                                                                        User X-coordinate (m)                                                                  User X-coordinate (m)                                                              User X-coordinate (m)
+
+                                                          (a) Wireless InSite                                                                     (b) hRIS = 1.5 m, RO                                                                    (c) hRIS = 3 m, RO                                                                 (d) hRIS = 3 m. BO
+
+
+                                                                Fig. 3. E-field map in a 10 × 10 m evaluation area, considering hu = 1.5 m, dBR = 20 m, 8 × 8 RIS, and Pmax = 75 dBm.
+
+
+
+                                                                                                                                                                                                                    suggest that the down-tilted beam from the RIS points to users,
+                                                           40
+                                                                                                                                                                                                                    leading to grid coverage and beam spots when considering
+                                                                                                                                                                                                                    RO and BO modes respectively, where we set the target user
+                                                           30
+                                                                                                                                                                                                                    coordinates on the XOY plane as [0, 1] m. By considering
+
+
+
+
+                                   Peak E-field (dBV/m)
+                                                                                                                                                          Required limit
+
+
+                                                           20
+                                                                                                                                                                                                                    a single user for the BO mode, we create a worst-case beam
+                                                                                                                                                                                                                    spot scenario, with a maximal E-field. The result shows that
+                                                           10                                                                                                                                                       the BO mode creates a significantly higher E-field. In general,
+                                                                                                                                                                                                                    the low-height RIS placement, or the RIS at the same height as
+                                                            0                                                                                                                                                       the user, is less practical because of the limited beamspotting
+                                                                                                                                                                                                                    gain for communication needs. When the RIS is placed above
+                                                          -10                                                                                                                                                       the user, the BO mode is of high interest since its E-field is
+                                                                                                                                                                                                                    always higher than that in the RO mode.
+                                                                       20               40                                                 60            80              100
+                                                                                             dBR (m)
+                                                                                                                                                                                                                    C. Limit Analysis
+                                                                              (a) Fixed hRIS = 3 m
+                                                                                                                                                                                                                       Following the E-field guidelines, we should guarantee that
+                                                                                                                                                                                                                    the peaks do not exceed the limit at any location in the con-
+                                                                                                                                                                                                                    sidered zone. Thus, we apply a reference limit for illustration
+                                                          50
+                                                                                                                                                                                                                    purposes, at 20 dBV/m, corresponding to 10 V/m. This is
+                                                                                                                                                                                                                    a relatively high limit, as the guidelines are cumulative and
+
+
+
+
+                               Peak E-field (dBV/m)
+                                                          40
+                                                                                                                                                                                                                    it is in general not possible to have such high values for
+                                                          30                                                                                            Required limit                                              a single deployment or frequency. As shown in Fig. 4(a),
+                                                          20                                                                                                                                                        the peak E-field decreases with distance dBR , considering
+                                                                                                                                                                                                                    a fixed hRIS = 3 m and frequency f = 3.5 GHz. For
+                                                          10                                                                                                                                                        the considered limit, there is no distance requirement for the
+                                                                                                                                                                                                                    RIS to work in RO mode. However, with beamforming gain,
+                                                           0
+                                                                                                                                                                                                                    the required minimum dBR becomes larger when employing
+                                                          -10                                                                                                                                                       a higher number of elements. It is observed that the RIS
+                                                            1.5        2      2.5            3                                 3.5                  4         4.5          5                                        heights influence the E-field in Fig. 3. To this end, we evaluate
+                                                                                             hRIS (m)
+                                                                                                                                                                                                                    the impact of height on the E-field to find the minimum
+                                                                              (b) Fixed dBR = 20 m                                                                                                                  hRIS . Fig. 4(b) draws the same conclusion as Fig. 4(a), and
+                                                                                                                                                                                                                    confirms that the required minimum hRIS in the RO mode
+Fig. 4. Peak E-field as a function of dBR and hRIS for different NRIS ,
+considering 75 dBm EIRP at BS and G = cos(θ)3 .                                                                                                                                                                     is lower than that in the BO mode. It shows the hmin   RIS under
+                                                                                                                                                                                                                    16 × 16 RIS is 2.05 m and 3.19 m for the RO and BO mode,
+                                                                                                                                                                                                                    respectively. For practical indoor deployments, small height
+B. 2D E-field Map                                                                                                                                                                                                   differences between the user and the RIS are needed. Thus,
+   Considering a 10 m × 10 m evaluation area, we can                                                                                                                                                                it is recommended that RO-RIS can be used indoors and BO-
+generate the E-field map. We consider two RIS placements                                                                                                                                                            RIS can be used outdoors but deployed above 4 m, which
+at different heights, i.e., 1.5 m and 3 m. With hu = 1.5 m for                                                                                                                                                      guarantees the safety of EMF exposure.
+practical consideration, Fig. 3(a) and (b) correspond that the
+RIS and users are located on the same level, where results from                                                                                                                                                     D. E-field in RO mode
+Wireless InSite and our model show perfect agreement, with                                                                                                                                                            Since the RO-mode RIS is energy-efficient as the need of
+only 0.2 dB difference regarding peak values. Fig. 3(c) and (d)                                                                                                                                                     power-hungry phase shifters is avoided, we also investigate
+                        40                                                                                      60
+
+                                                                                                                50
+                        30
+
+
+
+
+                                                                                         Peak E-field (dBV/m)
+                                                                                                                40
+
+
+
+
+      E-field (dBV/m)
+                        20                                                                                      30
+
+                                                                                                                20
+                        10
+                                                                                                                10
+                          0
+                                                                                                                 0
+
+                        -10                                                                                     -10
+                          10 -3   10 -2      10 -1       10 0    10 1                                                   20         40         60       80         100
+                                  Distance to RIS center (m)                                                                            dBR (m)
+
+Fig. 5. E-field in the RO mode in the bore-sight direction for different numbers   Fig. 6. Peak E-field in BO mode versus frequency and element pattern
+of RIS elements where we consider f = 3.5 GHz, hRIS = 1.5 m, dBR =                 considering hRIS = 3 m and Pmax = 75 dBm.
+20 m, and Pmax = 75 dBm.
+
+
+
+the E-field in this setting. We are mainly interested in near-                                                  60
+field scenarios, assuming an indoor RO-only RIS. The results
+                                                                                                                50
+
+
+
+
+                                                                                         Peak E-field (dBV/m)
+are illustrated in Fig. 5. First of all, it is observed that the
+number of peaks is determined by the RIS size. Moreover,                                                        40
+from our simulations if follows that there are N4 peaks. Close                                                  30
+to the RIS, each location is only in field-of-view of a limited
+                                                                                                                20
+number of RIS elements, creating a first peak. As distance to
+the RIS increases, the number of RIS elements seen increases,                                                   10
+and a second peak is created. This also explains why the E-
+                                                                                                                 0
+field is constant for very small distances, which corresponds
+to the original radiated field from a single element in the RIS.                                                -10
+                                                                                                                  1.5   2    2.5        3    3.5   4        4.5    5
+The final peak occurs because of the coherent superposition of                                                                          hRIS (m)
+all the spherical waves in the near-field region after the user
+can ”see” all elements. This finding can be used for studying                      Fig. 7. Peak E-field versus frequency and RIS height considering dBR =
+the power distribution of near-field communications when                           20 m, Pmax = 75 dBm and G = cos(θ)3 .
+employing large-size arrays and very short-distance scenarios.
+More importantly, our analysis shows that the maximum
+E-field values reside on the final peak when all elements                          obtained through the evaluation. In any deployment, the peak
+contribute constructively to the signal received by the user. In                   values should be suppressed below the limit, and the users
+the legend of the figure, we provide two distance indicators,                      are suggested to avoid the locations of peaks and reduce EMF
+one is denoted as the near-field distance that is the bound of the                 exposure due to the time aggregation. Conversely, when the
+reactive region and Fresnel region of EM wave propagation,                         largest and furthest peak power is below the limit, all near-field
+and the other one is the far-field distance that is the bound of                   locations are safe.
+the Fresnel region and far field, which are expressed as
+                            r
+                               Ds3          2Ds2
+                dN = 0.62          , dF =         ,          (14)                  E. Impact of Element Pattern
+                                λ             λ
+where Ds is the largest dimension of the RIS, which can be ex-                        We consider different patterns of elements in the RIS, the
+pressed by Ds = N  √λ considering a URA and half-wavelength
+                    2
+                                                                                   peak E-field as a function of dBR is given in Fig. 6. It shows
+spaced elements. The results show that the peak values are                         that the high directivity, which is expressed by the narrow half-
+0.085 m, 0.432 m, 1.842 m, and 7.455 m approximately                               power beamwidth (HPBW), reduces the E-field. Moreover,
+corresponding to λ, 5λ 21λ, and 86λ for N = 4, 8, 16, 32,                          when reducing the HPBW, the beamforming gain of high
+respectively. It can be seen that the locations of peaks for                       frequencies becomes smaller, see the differences indicated by
+N = 4, 8, 16 are below both dN and dF . However, the                               two double arrows in the figure. In the evaluation, we consider
+peak for a larger RIS of N = 32 is between these two                               the same RIS size for different frequencies, i.e., 8 × 8 at 3.5
+distances. Although the closed-form expression is intractable                      GHz corresponding to 64 × 64 at 28 GHz. A more detailed
+when considering the RO mode, the location of peaks can be                         evaluation in terms of FRs is given in the following subsection.
+                                                                                                                                           Software Stack
+      |S|                                                                                                                                     Application
+
+                                                                                      Sensing                                                 Middleware
+                                                                                      Element
+                                                      Slot Duration                                                                           OS+Drivers
+
+
+
+
+      Downlink         Flexible        Uplink         Downlink                                         Analog                    Digital
+                                                                                                      Frontend        ADC        Signal
+                                                                                                                               Processor
+
+
+
+
+                k                 m             n             o                Fig. 9. Schematic of a digital electric field sensor. The sensing element can be
+                                                                               either an antenna or a field probe. The analog front end ensures that only the
+                                                              Time             correct band is amplified, down-converted to the baseband, and passed on to
+    1 symbol                                                                   the digital processing stage. The digital processing stage performs operations
+                                                                               such as digital filtering and frame detection. Finally, a computer, which can
+Fig. 8. Schematic representation of a time slot. Each slot corresponds to 14   be a laptop or an embedded PC, can post-process the data to calculate power,
+OFDM symbols (k + m + n + o = 14 where k, m, n, o are the number of            calculate the FFT, and manage the user interface.
+symbols associated with each group). Some symbols are always allocated to
+downlink or uplink but the vast majority are ”flexible”.
+                                                                               and each subframe is divided into slots [28]. Fig. 8 is a
+F. Impact of Frequency Range                                                   representation of a 5G slot. Each slot is composed of 14
+                                                                               OFDM symbols. While some symbols are always allocated
+   Considering the trend to use different FRs in future wireless
+                                                                               to uplink or downlink, others can be dynamically allocated
+networks, we investigate the E-field in FR1, FR2, and a
+                                                                               depending on user activity. The slot duration, and thus the
+potential new FR3 [27] where the representative frequencies
+                                                                               symbol time, can vary depending on the numerology of the
+are 3.5 GHz, 28 GHz, and 14 GHz, respectively. Therefore,
+                                                                               BS and the available bandwidth. Because the time information
+for a fair comparison, we employ the same RIS size, resulting
+                                                                               is so important in determining how much energy is radiated
+in the numbers of elements being 8 × 8, 64 × 64, and 32 × 32.
+                                                                               by the user and how much by the BS, it is challenging for
+Firstly, when working in the RO mode, the E-field values in
+                                                                               standard spectrum analyzers to distinguish between signals
+the RIS-assisted networks are the same, which indicates the E-
+                                                                               coming from the UE and signals coming from the BS. The
+field is independent of the frequency, and determined by the
+                                                                               measurement procedure is simpler using instruments working
+power strength of the source (primary Tx). The observation
+                                                                               in the time domain such as software-defined radios (SDRs) or
+also verifies that the RO mode of the RIS does not lead to a
+                                                                               real-time spectrum analyzers [29]. The EM field measurement
+high risk of EMF exposure. The BO mode can result in risk
+                                                                               details of 5G networks mentioned above also apply to RIS-
+when a using high amount of elements, since it is observed
+                                                                               assisted networks, which means the traditional measurement
+that the E-field increases with the number of RIS elements.
+                                                                               from primary Tx should be shifted to the measurement for the
+              V. M EASUREMENT M ETHODOLOGY                                     secondary Tx, i.e., RIS.
+A. General Measurement Considerations in Cellular Networks                        Fig. 9 shows the typical sensor architecture used to mea-
+                                                                               sure electric fields from digital communication systems. This
+   Current regulations on EMF exposure focus on emissions
+                                                                               architecture can be implemented with an ad-hoc device [30],
+from the BS rather than from the User Equipment (UE). Previ-
+                                                                               an SDR [29], [31], [32], or a real-time spectrum analyzer.
+ous cellular systems use a Frequency Division Duplex (FDD)
+                                                                               To get the correct value of received power and E-field, it is
+scheme, where part of the available spectrum is completely
+                                                                               necessary to perform some digital processing on the received
+dedicated to uplink (UE to BS) and another part is dedicated to
+                                                                               data. The main tasks of the digital signal processing include
+downlink (BS to UE). In this system, measuring the emissions
+                                                                               the following aspects:
+from BSs is a simple task, which consists of measuring power
+over the downlink channels. This is typically performed either                    • Find the beginning and end of each slot;
+with spectrum analyzers or dedicated EMF probes. However,                         • Classify the symbols to detect which one comes from a
+5G networks completely changed the paradigm by employing                            base station and which one comes from the user;
+Time Division Duplex (TDD) as well. This means that the                           • Calculate the power of each symbol over a specific
+
+whole frequency band can be dynamically allocated either to                         amount of time;
+downlink, uplink, or a combination of both. Moreover, some                        • Calculate the equivalent electric field strength.
+
+BSs can allocate part of the spectrum to older technologies                    The time over which the power needs to be measured depends
+such as LTE. The uses of massive MIMO and RIS create a                         on the local legislation. It is based on an estimation of the
+larger variation between the ratio of peak to average exposure                 time needed to raise the skin temperature of an individual by
+in time, and between the users and non-users of the network                    1 °C [17]. However, other considerations such as instrument
+at a given time.                                                               limitations, cellular standards, or previous legislation, need
+   The physical layer of 5G employs radio frames to im-                        to be considered when the regulator decides on the target
+plement TDD. Each radio frame is divided into subframes,                       measurement time.
+B. Recommendations for Measurement Procedures                        passing behind them call the beam. This approach allows
+                                                                     statistics to be gathered over time, but it depends on how much
+   To monitor EMF exposure due to RIS, it is essential to            traffic the users generate. The second approach is temporarily
+perform many measurements for a long enough time. Govern-            deploying more sophisticated SDRs, which can imitate a user
+ments, at the moment, can only perform spot measurements             and thus call the beam themselves. This approach can lead to
+at a specific moment using expensive equipment. However,             more predictable results, which can be gathered on command.
+with new technologies such as RIS, 5G, and the upcoming                 Depending on the positioning and structure of the RIS (i.e.,
+6G networks, there will be more and more of a need for low-          altitude, indoor/outdoor, number of elements), E-field peaks
+cost configurable nodes that can measure the E-field accurately      might vary in distance and location from the center of the
+over long times and at many locations. Thus, there is a strong       RIS. Through simulations, it is possible to determine both an
+need for low-cost, easy-to-deploy EMF sensors.                       optimal and a practical distance at which the sensors should
+   Special measurement procedures have been defined in 5G            be placed. In some instances, the peak E-field is just a few
+to measure peak spatial E-fields. Some proposed methods in           centimeters from the RIS (see the case of 4 × 4 elements in
+the literature suggest forcing the beam towards the measuring        Fig. 5). Deploying a sensor at such a limited distance is not
+device by generating a traffic demand from a nearby UE. This         practical. Instead, a more pragmatic approach involves placing
+procedure is still not ideal as it is essential to accurately mea-   the sensor at the minimum accessible distance from the RIS.
+sure the field precisely at the UE. One of the many advantages          For measuring the cumulative exposure over time for a
+of SDRs is that the device can mimic a user, thus forcing the        multi-band and spatial diverse 5G-TDD network, we recom-
+BS to orient the beam directly toward the sensor. However, a         mend investigating a distributed array of synchronized sensors
+mid-range SDR is required for this to work, such as a Univer-        capable of collecting data across multiple frequency bands in
+sal Software Radio Peripheral (USRP). While these radios are         neighboring locations separated up to two times the angular
+not the cheapest possible devices on the market, they are still      beam size. This procedure is optional for certification of
+less expensive than dedicated equipment like the one produced        operator deployments but rather to collect data about the gen-
+by Narda or Rohde&Schwarz. Especially in the case of RIS,            eral public exposure over time and to detect anomalies (e.g.,
+where a wide area needs to be surveyed to find the highest E-        pirate transmitters or base stations not working correctly).
+field peak, deploying multiple devices at once can effectively       This data can then be linked to health studies to help clarify
+save time and simplify the measurement procedure. The signal         whether long-term exposure affects the interested population.
+can be measured considering the maximum capacity of the              For example, in [36], the authors conducted E-field strength
+resource elements corresponding to the Physical Downlink             measurements in various locations by placing an RF probe
+Shared Channel (PDSCH) [33]. This method has proven to               on a car and driving in the area of interest. To conclude, we
+accurately extrapolate to the maximum exposure level without         suggest using receiver-only SDRs in the case of RO mode. We
+prior knowledge of the radiation patterns [34]. The separation       recommend active SDRs for BO mode, which can both call
+between uplink and downlink power can be performed post-             the beam and perform the EMF measurement.
+processing by power discrimination and considering a certain
+ratio between uplink and downlink for the extrapolation over
+bandwidth and time [29], [34]. However, these methods do not                               VI. C ONCLUSION
+consider additional spatial diversity [35] introduced by RIS,
+multi-band, and multi-user operations.                                  In this paper, we focused on a RIS-assisted wireless network
+   The measurements of the PDSCH should be complemented              and looked into EMF exposure issues, by reviewing regu-
+by extrapolating from measurements of the DL Physical                lations and assessing E-field comprehensively. Firstly, both
+Broadcast Channel (PBCH), especially when dealing with               Wireless InSite simulation and the same E-fields using the
+multi-bandwidth and carrier aggregation systems. This method         same RIS size in the RO mode and different FRs prove the
+also contributes to a better assessment of the ratio between         correctness of our analytical framework. Then, considering
+mean and peak exposure. Considering our results, we can              the passive RIS that works in the RO and BO modes, we
+conclude that when the RIS is used in RO, the best place to          found that the EMF exposure risk is very low in the RO
+position EMF sensors is in front of the RIS, in the direction        mode, while the BO mode can lead to a high risk by using
+of reflection. On this line, moving away from the RIS, the E-        a high amount of elements. With the proposed analysis, the
+field will show its peak values, which must remain below the         RIS deployment can be regulated by the minimum dBR and
+allowed limits. In the case of BO, the beam can be steered           hRIS to suppress the peak values below the safety guidelines.
+in different directions, thus moving the line where the E-           Moreover, various factors that can impact on E-field are
+field is the highest. Thus, placing the sensors in a semi-circle     analyzed, which shows that the high-directional pattern of the
+configuration in front of the RIS makes the most sense. In both      element helps reduce the beamforming gain, thus suppressing
+scenarios, there is still the need to ”call the beam,” such that     the above-limit E-field efficiently. To enable real-world E-field
+the beam is oriented towards the sensing device. To do that,         measurements, we finally introduce measurement devices, E-
+we might envision two possible approaches. The first approach        field calculation in practical 5G networks, and space-time-
+consists of permanently placing the sensors and letting users        frequency measurements, which point out our future work.
+                   ACKNOWLEDGEMENT                                               [17] International Commission on Non-Ionising Radiation Protection,
+                                                                                      “Guidelines for limiting exposure to electromagnetic fields (100
+  This work is supported by the MINTS project under the                               kHz to 300 GHz).” March, 2020. [Online]. Available: https:
+EU’s Framework Programme for Research and Innovation                                  //www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf
+Horizon 2020 with Grant Agreement No. 861222, and the 6G-                        [18] World Health Organization (WHO), “Electromagnetic fields:
+                                                                                      Exposure limits for radio-frequency fields,” 2017. [On-
+Bricks project under the EU’s Horizon Europe Research and                             line]. Available: https://www.who.int/data/gho/data/indicators/indicator-
+Innovation programme with Grant Agreement No. 101096954.                              details/GHO/electric-field-(v-m)
+                                                                                 [19] Federal Communications Commission (FCC), “Human exposure
+                              R EFERENCES                                             to radiofrequency electromagnetic fields and reassessment of fcc
+ [1] M. A. ElMossallamy, H. Zhang, L. Song, K. G. Seddik, Z. Han, and                 radiofrequency exposure limits and policies,” 2020. [Online].
+     G. Y. Li, “Reconfigurable intelligent surfaces for wireless communica-           Available:        https://www.federalregister.gov/documents/2020/04/01/
+     tions: Principles, challenges, and opportunities,” IEEE Transactions on          2020-02745/human-exposure-to-radiofrequency-electromagnetic-
+     Cognitive Communications and Networking, vol. 6, no. 3, pp. 990–1002,            fields-and-reassessment-of-fcc-radiofrequency
+     2020.                                                                       [20] Vlanderen, “Environmental quality standards for electromagnetic waves
+ [2] A. Balmori, “Electrosmog and species conservation,” Science of the Total         with a frequency between 100 khz and 300 ghz.” [Online]. Available:
+     Environment, vol. 496, pp. 314–316, 2014.                                        https://navigator.emis.vito.be/detail?woId=40609&woLang=nl
+ [3] M. Salovarda and K. Malaric, “Measurements of Electromagnetic               [21] Ministry      of      Ecology      and     Environment       the    Peo-
+     Smog,” Proc. IEEE Mediterranean Electrotechnical Conference, May,                ple’s     Republic        of   China,      “Controlling     limits    for
+     2006.                                                                            electromagnetic        environment,”      2015.      [Online].     Avail-
+ [4] B. M. Hochwald, D. J. Love, S. Yan, P. Fay, and J.-M. Jin, “Incorporating        able:      https://english.mee.gov.cn/Resources/standards/Radioactivity/
+     specific absorption rate constraints into wireless signal design,” IEEE          Electromagnetic Radiation/201605/t20160512 337592.shtml
+     Communications Magazine, vol. 52, no. 9, pp. 126–133, 2014.                 [22] ITU-T, “Mitigation techniques to limit human exposure to EMFs
+ [5] P. Mei, Y. Cai, K. Zhao, Z. Ying, G. F. Pedersen, X. Q. Lin, and                 in the vicinity of radiocommunication stations,” International
+     S. Zhang, “On the study of reconfigurable intelligent surfaces in the            Telecommunication Union, Recommendation K.70, 06 2020. [Online].
+     near-field region,” IEEE Transactions on Antennas and Propagation,               Available: https://www.itu.int/rec/T-REC-K.70-202112-I!Amd1
+     vol. 70, no. 10, pp. 8718–8728, 2022.                                       [23] FCC Lab Office of Engineering and Technology, “Compliance verifica-
+ [6] M. Di Renzo, F. Habibi Danufane, X. Xi, J. de Rosny, and S. Tretyakov,           tion/measurement method for part 30 devices,” 2019.
+     “Analytical modeling of the path-loss for reconfigurable intelligent sur-   [24] 3GPP, “TR 38.101-1, User Equipment (UE) radio transmission
+     faces – anomalous mirror or scatterer?” in Proc. IEEE 21st International         and reception; frequency range 1 standalone,” 2020. [On-
+     Workshop on Signal Processing Advances in Wireless Communications                line]. Available: https://portal.3gpp.org/desktopmodules/Specifications/
+     (SPAWC), 2020, pp. 1–5.                                                          SpecificationDetails.aspx?specificationId=3283
+ [7] E. Björnson, T. Demir, and L. Sanguinetti, “A primer on near-field         [25] 3GPP, “TR 38.101-2, User Equipment (UE) radio transmission
+     beamforming for arrays and reconfigurable intelligent surfaces,” in Proc.        and reception; frequency range 2 standalone,” 2020. [On-
+     55th Asilomar Conference on Signals, Systems, and Computers, 2021,               line]. Available: https://portal.3gpp.org/desktopmodules/Specifications/
+     pp. 105–112.                                                                     SpecificationDetails.aspx?specificationId=3284
+ [8] Y. Jiang, F. Gao, M. Jian, S. Zhang, and W. Zhang, “Reconfigurable          [26] V. Degli-Esposti, E. M. Vitucci, M. D. Renzo, and S. A. Tretyakov,
+     intelligent surface for near field communications: Beamforming and               “Reradiation and scattering from a reconfigurable intelligent surface:
+     sensing,” IEEE Transactions on Wireless Communications, vol. 22, no. 5,          A general macroscopic model,” IEEE Transactions on Antennas and
+     pp. 3447–3459, 2023.                                                             Propagation, vol. 70, no. 10, pp. 8691–8706, 2022.
+ [9] G. C. Trichopoulos, P. Theofanopoulos, B. Kashyap, A. Shekhawat,            [27] Z. Cui, P. Zhang, and S. Pollin, “6G wireless communications in 7-24
+     A. Modi, T. Osman, S. Kumar, A. Sengar, A. Chang, and A. Alkhateeb,              GHz band: Opportunities, techniques, and challenges,” arXiv preprint
+     “Design and evaluation of reconfigurable intelligent surfaces in real-           arXiv:2310.06425, 2023.
+     world environment,” IEEE Open Journal of the Communications Society,        [28] “5G/NR - Frame Structure ,” 2023. [Online]. Available: https:
+     vol. 3, pp. 462–474, 2022.                                                       //www.sharetechnote.com/html/5G/5G FrameStructure.html
+[10] W. Tang, X. Chen, M. Z. Chen, J. Y. Dai, Y. Han, M. D. Renzo,               [29] F. Minucci, D. Verbruggen, H. Sallouha, V. Volski, G. Vandenbosch,
+     S. Jin, Q. Cheng, and T. J. Cui, “Path loss modeling and measurements            G. Bovet, and S. Pollin, “Measuring 5G Electric Fields Strength With
+     for reconfigurable intelligent surfaces in the millimeter-wave frequency         Software Defined Radios,” IEEE Open Journal of the Communications
+     band,” IEEE Transactions on Communications, vol. 70, no. 9, pp. 6259–            Society, vol. 3, pp. 2258–2271, 2022.
+     6276, 2022.                                                                 [30] “Narda 5G tools,” 2023. [Online]. Available: https://www.narda-
+[11] K. Ntontin, D. Selimis, A.-A. A. Boulogeorgos, A. Alexandridis, A. Tso-          sts.com/en/applicationstechnology/5g-measurements/
+     lis, V. Vlachodimitropoulos, and F. Lazarakis, “Optimal reconfigurable      [31] B. Reynders, R. Iyare, S. Rajendran, V. Volskiy, G. A. Vandenbosch,
+     intelligent surface placement in millimeter-wave communications,” in             and S. Pollin, “Using cheap rtl-sdrs for measuring electrosmog,” 2018.
+     Proc. 15th European Conference on Antennas and Propagation (Eu-             [32] Y. Ben-Aboud, M. Ghogho, S. Pollin, and A. Kobbane, “Electro-
+     CAP), 2021, pp. 1–5.                                                             smog monitoring using low-cost software-defined radio dongles,” IEEE
+[12] Z. Cui and S. Pollin, “Impact of reconfigurable intelligent surface geom-        Access, vol. 9, pp. 107 149–107 158, 2021.
+     etry on communication performance,” IEEE Wireless Communications            [33] M. D. Migliore, D. Franci, S. Pavoncello, E. Grillo, T. Aureli, S. Adda,
+     Letters, vol. 12, no. 5, pp. 898–902, 2023.                                      R. Suman, S. D’Elia, and F. Schettino, “A New Paradigm in 5G Max-
+[13] International Commission on Non-Ionising Radiation Protection,                   imum Power Extrapolation for Human Exposure Assessment: Forcing
+     “ICNIRP Website,” November, 2023. [Online]. Available: https:                    gNB Traffic Toward the Measurement Equipment,” IEEE Access, vol. 9,
+     //www.icnirp.org                                                                 pp. 101 946–101 958, 2021.
+[14] A. Ebadi-Shahrivar, P. Fay, B. M. Hochwald, and D. J. Love, “Multi-         [34] S. Aerts, K. Deprez, D. Colombi, M. Van den Bossche, L. Verloock,
+     antenna SAR estimation in linear time,” in Proc. IEEE International              L. Martens, C. Törnevik, and W. Joseph, “In Situ Assessment of 5G
+     Symposium on Antennas and Propagation & USNC/URSI National                       NR Massive MIMO Base Station Exposure in a Commercial Network
+     Radio Science Meeting, 2018, pp. 583–584.                                        in Bern, Switzerland,” Applied Sciences, vol. 11, no. 8, 2021.
+[15] ITU-T, “Guidance on complying with limits for human exposure                [35] J. Luo, E. Mendivil, M. Christopher, and T.-S. Chou, “On the Measure-
+     to electromagnetic fields,” International Telecommunication Union,               ment of Radiated Power for 5G Mobile Device with Spectrum Analyzer,”
+     Recommendation K.52, 06 2021. [Online]. Available: https:                        in Proc. 14th European Conference on Antennas and Propagation
+     //www.itu.int/itu-t/recommendations/rec.aspx?rec=14724&lang=en                   (EuCAP), 2020, pp. 1–5.
+[16] ITU-T, “Measurement of radio frequency electromagnetic fields               [36] C. Carciofi, A. Garzia, S. Valbonesi, A. Gandolfo, and R. Franchelli,
+     to determine compliance with human exposure limits when a                        “RF electromagnetic field levels extensive geographical monitoring in
+     base station is put into service,” International Telecommunication               5g scenarios: dynamic and standard measurements comparison,” in Proc.
+     Union, Recommendation K.100, 06 2021. [Online]. Available: https:                International Conference on Technology and Entrepreneurship (ICTE),
+     //www.itu.int/rec/T-REC-K.100-202106-I/en                                        2020, pp. 1–6.
+

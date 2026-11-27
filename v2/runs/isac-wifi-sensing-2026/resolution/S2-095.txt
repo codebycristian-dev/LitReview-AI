@@ -1,0 +1,12 @@
+resolution attempt record for S2-095 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Wiley/IET year=not reported identifier=none on record
+record title: CSI-Based Passive Localization with Amplitude and Phase Information
+route 1: Crossref bibliographic title search -> failed (best title match 0.84 below 0.90 (PLAP: CSI-Based Passive Localization with Amplitude and Phase Information Using CNN and BG))
+route 2: Crossref bibliographic search record for 10.1155/2023/1684490 -> abstract present
+title-search identification accepted: 10.1155/2023/1684490
+resolved metadata: year=2023 venue=Mobile Information Systems doi=10.1155/2023/1684490 type=not reported
+abstract (retrieved):
+With the increasing popularization and development of WiFi devices, nowadays WiFi-based indoor localization has become a hot topic. Traditional Wi-Fi-based localization technologies which utilize received signal strength indication suffer from indoor multi-path effects and result in localization performance degradation. Therefore, choosing the appropriate characteristic of the WiFi signal is crucial for indoor localization. To improve the localization accuracy, we propose PLAP, a passive localization method using amplitude and phase of channel state information (CSI). Specifically, Hampel filter is used to process the amplitude signals and linear transformation is employed for calibrating phases. To extract representative features from calibrated amplitude and phase signals, we developed a deep learning framework which combines a convolutional neural network (CNN) and a bi-directional Gated recurrent unit (BGRU) to estimate the location of an objective. The experimental results show that the proposed PLAP outperforms other baselines with real-world evaluation.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: stage 1 re-decided on the fetched abstract; the record reports Wi-Fi CSI-based sensing
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,11 @@
+resolution attempt record for S2-039 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Crossref year=2022 identifier=10.23919/eucap53622.2022.9769508
+record title: Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing
+route 1: Crossref works/10.23919/eucap53622.2022.9769508 -> ok
+route 2: OpenAlex works/doi:10.23919/eucap53622.2022.9769508 -> abstract present
+resolved metadata: year=2022 venue=2022 16th European Conference on Antennas and Propagation (EuCAP) doi=10.23919/eucap53622.2022.9769508 type=proceedings-article
+abstract (retrieved):
+Wi-Fi channel state information (CSI) has been widely utilized in various motion sensing applications such as motion detection, recognition, localization and tracking. Comparison with Doppler frequency, propagation delay is unreliable due to a non-synchronization between two Wi-Fi stations, thus it is hardly utilized for motion sensing. Since the CSI B2B calibration in the previous work introduced a form of synchronization via a cable channel, the propagation delay has become utilizable. In this paper, a performance and reliability of the CSI propagation delay will be validated as well as addressing the source of delay offset due to B2B calibration. In addition, applicability of utilizing propagation delay in a person falling scenario will be demonstrated as one of the motion sensing application.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: stage 1 re-decided on the fetched abstract; the record reports Wi-Fi CSI-based sensing
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

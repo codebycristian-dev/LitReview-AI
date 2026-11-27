@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-540",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3615984.3616506?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:41Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1145/3615984.3616506",
+  "title": "Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard"
+ },
+ "extracted": {
+  "authors": [
+   "Xiong, Haoqiu",
+   "Cui, Zhuangzhuang",
+   "Liu, Mingqing",
+   "Miao, Yang",
+   "Pollin, Sofie"
+  ],
+  "title": "Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard",
+  "year": "2023",
+  "venue": "ACM MobiCom Workshop on Integrated Sensing and Communications Systems (ISACom)",
+  "volume": "",
+  "issue": "",
+  "pages": "31-36",
+  "doi": "10.1145/3615984.3616506",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4386373342",
+   "doi": "https://doi.org/10.1145/3615984.3616506",
+   "title": "Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard",
+   "display_name": "Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "31",
+    "last_page": "36"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Haoqiu Xiong"
+     },
+     "raw_author_name": "Haoqiu Xiong"
+    },
+    {
+     "author": {
+      "display_name": "Zhuangzhuang Cui"
+     },
+     "raw_author_name": "Zhuangzhuang Cui"
+    },
+    {
+     "author": {
+      "display_name": "Mingqing Liu"
+     },
+     "raw_author_name": "Mingqing Liu"
+    },
+    {
+     "author": {
+      "display_name": "Yang Miao"
+     },
+     "raw_author_name": "Yang Miao"
+    },
+    {
+     "author": {
+      "display_name": "Sofie Pollin"
+     },
+     "raw_author_name": "Sofie Pollin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM MobiCom Workshop on Integrated Sensing and Communications Systems (ISACom)",
+     "id": "https://openalex.org/S7407121519"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4386373342",
+    "doi": "https://doi.org/10.1145/3615984.3616506"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4386373342",
+  "doi": "https://doi.org/10.1145/3615984.3616506",
+  "title": "Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard",
+  "display_name": "Multi-person Localization and Respiration Sensing under IEEE 802.11ay Standard",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "31",
+   "last_page": "36"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Haoqiu Xiong"
+    },
+    "raw_author_name": "Haoqiu Xiong"
+   },
+   {
+    "author": {
+     "display_name": "Zhuangzhuang Cui"
+    },
+    "raw_author_name": "Zhuangzhuang Cui"
+   },
+   {
+    "author": {
+     "display_name": "Mingqing Liu"
+    },
+    "raw_author_name": "Mingqing Liu"
+   },
+   {
+    "author": {
+     "display_name": "Yang Miao"
+    },
+    "raw_author_name": "Yang Miao"
+   },
+   {
+    "author": {
+     "display_name": "Sofie Pollin"
+    },
+    "raw_author_name": "Sofie Pollin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM MobiCom Workshop on Integrated Sensing and Communications Systems (ISACom)",
+    "id": "https://openalex.org/S7407121519"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4386373342",
+   "doi": "https://doi.org/10.1145/3615984.3616506"
+  }
+ }
+}

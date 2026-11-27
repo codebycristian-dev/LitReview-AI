@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-302",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/access.2026.3738941?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:21Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/access.2026.3738941",
+  "title": "Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers"
+ },
+ "extracted": {
+  "authors": [
+   "Iranmanesh, Saeid",
+   "Ayub, Ayesha",
+   "Sani, Meisam Sharifi",
+   "Khanmohammadi, Fatemeh",
+   "Raad, Raad"
+  ],
+  "title": "Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers",
+  "year": "2026",
+  "venue": "IEEE Access",
+  "volume": "14",
+  "issue": "",
+  "pages": "152219-152238",
+  "doi": "10.1109/access.2026.3738941",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7214894849",
+   "doi": "https://doi.org/10.1109/access.2026.3738941",
+   "title": "Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers",
+   "display_name": "Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "14",
+    "issue": null,
+    "first_page": "152219",
+    "last_page": "152238"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Saeid Iranmanesh"
+     },
+     "raw_author_name": "Saeid Iranmanesh"
+    },
+    {
+     "author": {
+      "display_name": "Ayesha Ayub"
+     },
+     "raw_author_name": "Ayesha Ayub"
+    },
+    {
+     "author": {
+      "display_name": "Meisam Sharifi Sani"
+     },
+     "raw_author_name": "Meisam Sharifi Sani"
+    },
+    {
+     "author": {
+      "display_name": "Fatemeh Khanmohammadi"
+     },
+     "raw_author_name": "Fatemeh Khanmohammadi"
+    },
+    {
+     "author": {
+      "display_name": "Raad Raad"
+     },
+     "raw_author_name": "Raad Raad"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Access",
+     "id": "https://openalex.org/S2485537415"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7214894849",
+    "doi": "https://doi.org/10.1109/access.2026.3738941"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7214894849",
+  "doi": "https://doi.org/10.1109/access.2026.3738941",
+  "title": "Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers",
+  "display_name": "Analytical Study on Raw CSI for Posture-Based Wi-Fi Sensing: Insights for Efficient Machine Learning Classifiers",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "14",
+   "issue": null,
+   "first_page": "152219",
+   "last_page": "152238"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Saeid Iranmanesh"
+    },
+    "raw_author_name": "Saeid Iranmanesh"
+   },
+   {
+    "author": {
+     "display_name": "Ayesha Ayub"
+    },
+    "raw_author_name": "Ayesha Ayub"
+   },
+   {
+    "author": {
+     "display_name": "Meisam Sharifi Sani"
+    },
+    "raw_author_name": "Meisam Sharifi Sani"
+   },
+   {
+    "author": {
+     "display_name": "Fatemeh Khanmohammadi"
+    },
+    "raw_author_name": "Fatemeh Khanmohammadi"
+   },
+   {
+    "author": {
+     "display_name": "Raad Raad"
+    },
+    "raw_author_name": "Raad Raad"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Access",
+    "id": "https://openalex.org/S2485537415"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7214894849",
+   "doi": "https://doi.org/10.1109/access.2026.3738941"
+  }
+ }
+}

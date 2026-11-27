@@ -1,0 +1,75 @@
+study_id	route	url	result	note
+S0002	oa_pdf	https://ieeexplore.ieee.org/ielx7/8782661/8901158/09955380.pdf	HTTP 404	
+S0003	oa_pdf	https://ieeexplore.ieee.org/ielx7/6287639/6514899/10424982.pdf	OK 17589043	
+S0005	oa_pdf	https://link.springer.com/content/pdf/10.1007/s11265-026-02026-4.pdf	OK 2939556	
+S0006	oa_pdf	https://ieeexplore.ieee.org/ielx7/6287639/6514899/10478001.pdf	OK 5890638	
+S0008	oa_pdf	https://www.mdpi.com/1660-4601/20/12/6085/pdf?version=1686302837	HTTP 403	
+S0009	oa_pdf	https://dl.acm.org/doi/pdf/10.1145/3551661.3561361	HTTP 403	
+S0010	oa_pdf	https://www.mdpi.com/2079-9292/12/24/5003/pdf?version=1702554213	HTTP 403	
+S0011	oa_pdf	https://irep.ntu.ac.uk/id/eprint/50447/1/1836487_Mumtaz.pdf	HTTP 403	
+S0021	oa_pdf	https://ieeexplore.ieee.org/ielx7/6287639/9668973/09690179.pdf	OK 2152804	
+S0025	oa_pdf	https://www.mdpi.com/2079-9292/11/17/2670/pdf?version=1661511557	HTTP 403	
+S0029	oa_pdf	https://iopscience.iop.org/article/10.1088/1757-899X/1254/1/012009/pdf	NOT_PDF status=200 ctype=text/html; charset=UTF-8 bytes=14371	
+S0032	oa_pdf	https://science.lpnu.ua/sites/default/files/journal-paper/2023/nov/32212/9.pdf	OK 886940	
+S0039	oa_pdf	https://iopscience.iop.org/article/10.1088/1757-899X/1254/1/012014/pdf	NOT_PDF status=200 ctype=text/html; charset=UTF-8 bytes=14371	
+S0045	oa_pdf	https://ieeexplore.ieee.org/ielx7/6287639/9668973/09726240.pdf	OK 2287870	
+S0047	oa_pdf	https://arxiv.org/pdf/2406.07910	OK 5452952	
+S0048	oa_pdf	https://www.mdpi.com/2076-3417/15/13/7302/pdf?version=1751363987	HTTP 403	
+S0058	oa_pdf	https://ieeexplore.ieee.org/ielx7/7755/4358975/10059235.pdf	OK 2497988	
+S0059	oa_pdf	https://ieeexplore.ieee.org/ielx7/8782661/8901158/09863877.pdf	HTTP 404	
+S0062	oa_pdf	https://ieeexplore.ieee.org/ielx7/19/4407674/10285518.pdf	OK 1515352	
+S0071	oa_pdf	https://www.preprints.org/frontend/manuscript/37eaa34088ac1135654ce08c5590965c/download_pub	HTTP 403	
+S0074	oa_pdf	https://www.mdpi.com/2076-3417/15/12/6602/pdf?version=1749717910	HTTP 403	
+S0083	oa_pdf	https://www.mdpi.com/2076-3417/15/13/7471/pdf?version=1751534450	HTTP 403	
+S0087	oa_pdf	https://ieeexplore.ieee.org/ielx7/8782661/8901158/10078898.pdf	HTTP 404	
+S0090	oa_pdf	https://www.mdpi.com/2079-9292/15/9/1941/pdf?version=1777802073	HTTP 403	
+S0092	oa_pdf	https://arxiv.org/pdf/2402.13132	OK 1505238	
+S0095	oa_pdf	https://arxiv.org/pdf/2501.19160	OK 3770740	
+S0110	direct_publisher	https://www.mdpi.com/1424-8220/23/6/3312/pdf?version=1679396479	HTTP 403	resolved via title search to W4328125497
+S0113	direct_publisher	https://www.mdpi.com/1424-8220/26/2/533/pdf?version=1768311642	HTTP 403	resolved via title search to W7123848379
+S0114	direct_publisher	https://www.mdpi.com/1424-8220/24/23/7849/pdf?version=1733651585	HTTP 403	resolved via title search to W4405185176
+S0115	direct_publisher	https://www.mdpi.com/1424-8220/22/5/1715/pdf?version=1645607145	HTTP 403	resolved via title search to W4213458694
+S0117	direct_publisher		NO_URL	title search matched W3216131579 without an open pdf
+S0118	direct_publisher	https://www.frontiersin.org/articles/10.3389/fpubh.2022.992645/pdf	OK 184103	resolved via title search to W4307156232
+S0120	direct_publisher	https://www.frontiersin.org/articles/10.3389/frcmn.2021.731172/pdf	OK 782247	resolved via title search to W3211035635
+S0121	direct_publisher	https://www.frontiersin.org/articles/10.3389/frcmn.2021.635716/pdf	OK 930611	resolved via title search to W3133324098
+S0122	direct_publisher	https://www.frontiersin.org/articles/10.3389/fpubh.2021.777759/pdf	OK 2241212	resolved via title search to W4205739463
+S0123	direct_publisher	https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1698914/pdf	OK 6228119	resolved via title search to W4415373270
+S0124	direct_publisher	https://public-pages-files-2025.frontiersin.org/journals/antennas-and-propagation/articles/10.3389/fanpr.2025.1738329/pdf	OK 5424057	resolved via title search to W7123362049
+S0125	direct_publisher		NO_URL	openalex title search returned no record
+S0126	direct_publisher		NO_URL	openalex title search returned no record
+S0131	direct_publisher		NO_URL	openalex title search returned no record
+S0133	direct_publisher		NO_URL	openalex title search returned no record
+S0139	direct_publisher	https://arxiv.org/pdf/2008.04345	OK 696062	resolved via title search to W3041890314
+S0145	direct_publisher	https://arxiv.org/pdf/2112.09637	OK 1761022	resolved via title search to W3163562881
+S0150	direct_publisher	https://arxiv.org/pdf/1905.13172	OK 3355940	resolved via title search to W2947789502
+S0244	oa_pdf	https://link.springer.com/content/pdf/10.1007/s13246-022-01146-y.pdf	OK 1397383	
+S0245	oa_pdf	https://www.mdpi.com/2076-3417/14/23/11161/pdf?version=1732882886	HTTP 403	
+S0247	oa_pdf	https://link.springer.com/content/pdf/10.1007/s10661-026-15361-7.pdf	OK 2443471	
+S0248	oa_pdf	https://www.mdpi.com/1424-8220/25/5/1301/pdf?version=1740111574	HTTP 403	
+S0250	oa_pdf	https://www.mdpi.com/1424-8220/24/11/3561/pdf?version=1717166750	HTTP 403	
+S0251	oa_pdf	https://www.mdpi.com/2076-3417/16/3/1418/pdf	HTTP 403	
+S0252	oa_pdf	https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bem.70020	HTTP 403	
+S0253	oa_pdf	https://www.researchsquare.com/article/rs-11202257/latest.pdf	OK 7011940	
+S0254	oa_pdf	https://www.preprints.org/manuscript/202401.2045/v1/download	HTTP 403	
+S0257	oa_pdf	http://ijece.iaescore.com/index.php/IJECE/article/download/20882/14140	OK 1063660	
+S0258	oa_pdf	https://link.springer.com/content/pdf/10.1007/s12243-026-01143-2.pdf	OK 2044443	
+S0260	oa_pdf	https://www.mdpi.com/2076-3417/13/19/10621/pdf?version=1695472270	HTTP 403	
+S0261	oa_pdf	https://www.mdpi.com/2079-9292/14/23/4766/pdf	HTTP 403	
+S0264	oa_pdf	https://arxiv.org/pdf/2504.00120	OK 1058316	
+S0296	direct_publisher		NO_URL	openalex title search returned no record
+S0297	direct_publisher	https://arxiv.org/pdf/2405.03384	OK 2618649	resolved via title search to W4405974744
+S0306	direct_publisher	https://arxiv.org/pdf/2610.41913	OK 707149	resolved via title search to W7225117624
+S0308	direct_publisher	https://arxiv.org/pdf/2606.27671	OK 1812236	resolved via title search to W7166591450
+S0320	direct_publisher	https://www.mdpi.com/1660-4601/17/15/5339/pdf?version=1595844468	HTTP 403	resolved via title search to W3044116447
+S0321	direct_publisher	https://www.mdpi.com/1660-4601/17/6/1898/pdf	HTTP 403	resolved via title search to W3011645312
+S0322	direct_publisher	https://www.mdpi.com/1424-8220/25/5/1301/pdf?version=1740111574	HTTP 403	resolved via title search to W4407767523
+S0323	direct_publisher	https://www.frontiersin.org/articles/10.3389/fbuil.2021.764295/pdf	OK 6326610	resolved via title search to W4221119912
+S0324	direct_publisher	https://www.frontiersin.org/articles/10.3389/fpubh.2022.871134/pdf	OK 4056486	resolved via title search to W4280642434
+S0325	direct_publisher		NO_URL	openalex title search returned no record
+S0326	direct_publisher		NO_URL	openalex title search returned no record
+S0327	direct_publisher		NO_URL	openalex title search returned no record
+S0336	oa_pdf	https://www.mdpi.com/2073-431X/14/9/373/pdf?version=1757073763	HTTP 403	
+S0340	oa_pdf	https://ieeexplore.ieee.org/ielx7/6287639/6514899/10097729.pdf	HTTP 404	
+S0346	oa_pdf	https://ijece.iaescore.com/index.php/IJECE/article/download/34781/17527	OK 986479	
+S0367	oa_pdf	http://dx.doi.org/10.46620/ursiatrasc24/semy1438	OK 584977	

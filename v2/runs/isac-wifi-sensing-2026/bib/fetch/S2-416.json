@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-416",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/en17020485?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:28Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.3390/en17020485",
+  "title": "Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic"
+ },
+ "extracted": {
+  "authors": [
+   "Sharma, Aryan",
+   "Li, Junye",
+   "Mishra, Deepak",
+   "Jha, Sanjay Kumar",
+   "Seneviratne, Aruna Prasad"
+  ],
+  "title": "Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic",
+  "year": "2024",
+  "venue": "Energies",
+  "volume": "17",
+  "issue": "2",
+  "pages": "485-485",
+  "doi": "10.3390/en17020485",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4391034345",
+   "doi": "https://doi.org/10.3390/en17020485",
+   "title": "Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic",
+   "display_name": "Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "17",
+    "issue": "2",
+    "first_page": "485",
+    "last_page": "485"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Aryan Sharma"
+     },
+     "raw_author_name": "Aryan Sharma"
+    },
+    {
+     "author": {
+      "display_name": "Junye Li"
+     },
+     "raw_author_name": "Junye Li"
+    },
+    {
+     "author": {
+      "display_name": "Deepak Mishra"
+     },
+     "raw_author_name": "Deepak Mishra"
+    },
+    {
+     "author": {
+      "display_name": "Sanjay Kumar Jha"
+     },
+     "raw_author_name": "Sanjay Jha"
+    },
+    {
+     "author": {
+      "display_name": "Aruna Prasad Seneviratne"
+     },
+     "raw_author_name": "Aruna Seneviratne"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Energies",
+     "id": "https://openalex.org/S198098182"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4391034345",
+    "doi": "https://doi.org/10.3390/en17020485"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4391034345",
+  "doi": "https://doi.org/10.3390/en17020485",
+  "title": "Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic",
+  "display_name": "Towards Energy Efficient Wireless Sensing by Leveraging Ambient Wi-Fi Traffic",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "17",
+   "issue": "2",
+   "first_page": "485",
+   "last_page": "485"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Aryan Sharma"
+    },
+    "raw_author_name": "Aryan Sharma"
+   },
+   {
+    "author": {
+     "display_name": "Junye Li"
+    },
+    "raw_author_name": "Junye Li"
+   },
+   {
+    "author": {
+     "display_name": "Deepak Mishra"
+    },
+    "raw_author_name": "Deepak Mishra"
+   },
+   {
+    "author": {
+     "display_name": "Sanjay Kumar Jha"
+    },
+    "raw_author_name": "Sanjay Jha"
+   },
+   {
+    "author": {
+     "display_name": "Aruna Prasad Seneviratne"
+    },
+    "raw_author_name": "Aruna Seneviratne"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Energies",
+    "id": "https://openalex.org/S198098182"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4391034345",
+   "doi": "https://doi.org/10.3390/en17020485"
+  }
+ }
+}

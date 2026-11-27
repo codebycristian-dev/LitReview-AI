@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-252",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/ucom67224.2025.11336877?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:17Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/ucom67224.2025.11336877",
+  "title": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Yang, Chenglong",
+   "Zhang, Mengjie",
+   "Tian, Hongxin",
+   "Gao, Fei",
+   "Song, Bin"
+  ],
+  "title": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition",
+  "year": "2025",
+  "venue": "International Conference on Ubiquitous Communication (Ucom)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/ucom67224.2025.11336877",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7124885597",
+   "doi": "https://doi.org/10.1109/ucom67224.2025.11336877",
+   "title": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition",
+   "display_name": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Chenglong Yang"
+     },
+     "raw_author_name": "Chenglong Yang"
+    },
+    {
+     "author": {
+      "display_name": "Mengjie Zhang"
+     },
+     "raw_author_name": "Mengjie Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Hongxin Tian"
+     },
+     "raw_author_name": "Hongxin Tian"
+    },
+    {
+     "author": {
+      "display_name": "Fei Gao"
+     },
+     "raw_author_name": "Fei Gao"
+    },
+    {
+     "author": {
+      "display_name": "Bin Song"
+     },
+     "raw_author_name": "Bin Song"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Ubiquitous Communication (Ucom)",
+     "id": "https://openalex.org/S7407086034"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7124885597",
+    "doi": "https://doi.org/10.1109/ucom67224.2025.11336877"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7124885597",
+  "doi": "https://doi.org/10.1109/ucom67224.2025.11336877",
+  "title": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition",
+  "display_name": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Chenglong Yang"
+    },
+    "raw_author_name": "Chenglong Yang"
+   },
+   {
+    "author": {
+     "display_name": "Mengjie Zhang"
+    },
+    "raw_author_name": "Mengjie Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Hongxin Tian"
+    },
+    "raw_author_name": "Hongxin Tian"
+   },
+   {
+    "author": {
+     "display_name": "Fei Gao"
+    },
+    "raw_author_name": "Fei Gao"
+   },
+   {
+    "author": {
+     "display_name": "Bin Song"
+    },
+    "raw_author_name": "Bin Song"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Ubiquitous Communication (Ucom)",
+    "id": "https://openalex.org/S7407086034"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7124885597",
+   "doi": "https://doi.org/10.1109/ucom67224.2025.11336877"
+  }
+ }
+}

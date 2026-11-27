@@ -1,0 +1,12 @@
+resolution attempt record for S1-098 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Wiley/IET year=2026 identifier=none on record
+record title: Parameter Estimation Using MUSIC for Joint Sensing and Communication System
+route 1: Crossref bibliographic title search -> failed (best title match 0.81 below 0.90 (Parameter Estimation Using Multiple Signal Classification Algorithm for Joint Sensing and ))
+route 2: Crossref bibliographic search record for 10.1002/dac.70315 -> abstract present
+title-search identification accepted: 10.1002/dac.70315
+resolved metadata: year=2025 venue=International Journal of Communication Systems doi=10.1002/dac.70315 type=not reported
+abstract (retrieved):
+ABSTRACT Joint sensing and communication (JSAC) technology is anticipated to enable autonomous driving and Extended Reality (XR) in future Wireless Communication Systems (WCS). Pilot signals in wireless communications have excellent passive recognition, anti‐noise and autocorrelation capabilities, which lead to suitability for radar sensing. In this paper, Parameter Estimation using multiple signal classification algorithm for JSAC system (JSAC–MUSIC–PET–OCDM) is proposed. Here, the Multiple Signal Classification (MUSIC) algorithm evaluates radar parameters, demonstrating its effectiveness in simultaneous radar sensing, communication, and positioning. This generates a Cramer–Rao Lower Bound (CRLB) for range and velocity estimation in MUSIC‐based positioning, thereby providing a theoretical framework for performance evaluation. The results show that the OCDM‐MUSIC‐based JSAC system significantly improves the efficiency of radar parameter estimation and the overall system performance. The proposed JSAC‐MUSIC‐PET‐OCDM method is implemented in Python. The JSAC‐MUSIC‐PET‐OCDM attains 28.96%, 33.21%, and 23.89% higher SNR; 22.87%, 31.36%, and 20.34% lower RMSE when compared with existing methods: Fifth generation positioning reference signal‐dependent sensing: a sensing reference signal method for combined sensing and communication system (PRS‐FFT‐JSAC‐OFDM), Radar sensing via OTFS signaling (RS‐PA‐OTFS), and evaluation technique of sensing parameters depending upon Orthogonal Time Frequency Space (MFF‐ISAC‐OTFS) methods respectively.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,34 @@
+{
+ "study_id": "S2-049",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2406.05671",
+ "fetched_at": "2026-11-18T16:24:30Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "2406.05671",
+  "title": "Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection"
+ },
+ "extracted": {
+  "authors": [
+   "Li, Xin",
+   "Hu, Jingzhi",
+   "Luo, Jun"
+  ],
+  "title": "Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1109/LWC.2024.3410383",
+  "arxiv_id": "2406.05671",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2406.05671v1</id>\n    <title>Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection</title>\n    <updated>2024-06-09T07:00:19Z</updated>\n    <link href=\"https://arxiv.org/abs/2406.05671v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2406.05671v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi sensing leveraging plain-text beamforming feedback information (BFI) in multiple-input-multiple-output (MIMO) systems attracts increasing attention. However, due to the implicit relationship between BFI and the channel state information (CSI), quantifying the sensing capability of BFI poses a challenge in building efficient BFI-based sensing algorithms. In this letter, we first derive a mathematical model of BFI, characterizing its relationship with CSI explicitly, and then develop a closed-form expression of BFI for 2x2 MIMO systems. To enhance the efficiency of BFI-based sensing by selecting only the most informative features, we quantify the sensing capacity of BFI using the Cramer-Rao bound (CRB) and then propose an efficient CRB-based BFI feature selection algorithm. Simulation results verify that BFI and CSI exhibit comparable sensing capabilities and that the proposed algorithm halves the number of features, reducing 20% more parameters than baseline methods, at the cost of only slightly increasing positioning errors.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-06-09T07:00:19Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Xin Li</name>\n    </author>\n    <author>\n      <name>Jingzhi Hu</name>\n    </author>\n    <author>\n      <name>Jun Luo</name>\n    </author>\n    <arxiv:doi>10.1109/LWC.2024.3410383</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/LWC.2024.3410383\" title=\"doi\"/>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2406.05671v1</id>\n    <title>Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection</title>\n    <updated>2024-06-09T07:00:19Z</updated>\n    <link href=\"https://arxiv.org/abs/2406.05671v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2406.05671v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi sensing leveraging plain-text beamforming feedback information (BFI) in multiple-input-multiple-output (MIMO) systems attracts increasing attention. However, due to the implicit relationship between BFI and the channel state information (CSI), quantifying the sensing capability of BFI poses a challenge in building efficient BFI-based sensing algorithms. In this letter, we first derive a mathematical model of BFI, characterizing its relationship with CSI explicitly, and then develop a closed-form expression of BFI for 2x2 MIMO systems. To enhance the efficiency of BFI-based sensing by selecting only the most informative features, we quantify the sensing capacity of BFI using the Cramer-Rao bound (CRB) and then propose an efficient CRB-based BFI feature selection algorithm. Simulation results verify that BFI and CSI exhibit comparable sensing capabilities and that the proposed algorithm halves the number of features, reducing 20% more parameters than baseline methods, at the cost of only slightly increasing positioning errors.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-06-09T07:00:19Z</published>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Xin Li</name>\n    </author>\n    <author>\n      <name>Jingzhi Hu</name>\n    </author>\n    <author>\n      <name>Jun Luo</name>\n    </author>\n    <arxiv:doi>10.1109/LWC.2024.3410383</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/LWC.2024.3410383\" title=\"doi\"/>\n  </entry>"
+ }
+}

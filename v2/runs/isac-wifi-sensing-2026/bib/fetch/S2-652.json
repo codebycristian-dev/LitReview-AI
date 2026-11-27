@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-652",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/percomworkshops65533.2025.00164?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:48Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/percomworkshops65533.2025.00164",
+  "title": "SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits"
+ },
+ "extracted": {
+  "authors": [
+   "Jain, Shreyans",
+   "Bhisikar, Yash",
+   "Ghosh, Surjya",
+   "Pierson, Timothy J.",
+   "Sen, Sougata"
+  ],
+  "title": "SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits",
+  "year": "2025",
+  "venue": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+  "volume": "",
+  "issue": "",
+  "pages": "689-692",
+  "doi": "10.1109/percomworkshops65533.2025.00164",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4411446897",
+   "doi": "https://doi.org/10.1109/percomworkshops65533.2025.00164",
+   "title": "SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits",
+   "display_name": "SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "689",
+    "last_page": "692"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Shreyans Jain"
+     },
+     "raw_author_name": "Shreyans Jain"
+    },
+    {
+     "author": {
+      "display_name": "Yash Bhisikar"
+     },
+     "raw_author_name": "Yash Bhisikar"
+    },
+    {
+     "author": {
+      "display_name": "Surjya Ghosh"
+     },
+     "raw_author_name": "Surjya Ghosh"
+    },
+    {
+     "author": {
+      "display_name": "Timothy J. Pierson"
+     },
+     "raw_author_name": "Timothy J. Pierson"
+    },
+    {
+     "author": {
+      "display_name": "Sougata Sen"
+     },
+     "raw_author_name": "Sougata Sen"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+     "id": "https://openalex.org/S7407086849"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4411446897",
+    "doi": "https://doi.org/10.1109/percomworkshops65533.2025.00164"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4411446897",
+  "doi": "https://doi.org/10.1109/percomworkshops65533.2025.00164",
+  "title": "SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits",
+  "display_name": "SandDune: Single ANtenna Device for Detecting User’s Natural Eating Habits",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "689",
+   "last_page": "692"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Shreyans Jain"
+    },
+    "raw_author_name": "Shreyans Jain"
+   },
+   {
+    "author": {
+     "display_name": "Yash Bhisikar"
+    },
+    "raw_author_name": "Yash Bhisikar"
+   },
+   {
+    "author": {
+     "display_name": "Surjya Ghosh"
+    },
+    "raw_author_name": "Surjya Ghosh"
+   },
+   {
+    "author": {
+     "display_name": "Timothy J. Pierson"
+    },
+    "raw_author_name": "Timothy J. Pierson"
+   },
+   {
+    "author": {
+     "display_name": "Sougata Sen"
+    },
+    "raw_author_name": "Sougata Sen"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+    "id": "https://openalex.org/S7407086849"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411446897",
+   "doi": "https://doi.org/10.1109/percomworkshops65533.2025.00164"
+  }
+ }
+}

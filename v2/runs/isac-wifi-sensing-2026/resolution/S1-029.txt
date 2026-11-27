@@ -1,0 +1,10 @@
+resolution attempt record for S1-029 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2025 identifier=10.21203/rs.3.rs-7017947/v1
+record title: Learning-Based One-Bit Direction of Arrival Estimation with Mutual Coupling
+route 1: Crossref works/10.21203/rs.3.rs-7017947/v1 -> ok
+resolved metadata: year=2025 venue=not reported doi=10.21203/rs.3.rs-7017947/v1 type=posted-content
+abstract (retrieved):
+Abstract This study investigates a novel, data-driven methodology for Direction of Arrival (DOA) estimation using neural networks, designed for resource-constrained hardware environments and under mutual coupling, a common impairment in real-world applications. Focusing on one-bit quantization, this approach addresses the critical need for reduced system complexity and power consumption, offering significant advantages in power-efficient, cost-effective, and hardware-limited applications. One-bit DOA estimation is particularly relevant to wireless communication systems, including massive multiple-input multiple-output (MIMO) and satellite communications, as well as automotive radar, underwater acoustics and sonar, and biomedical applications. This work examines several learning-based structures, including a fully connected (FC) network, a convolutional neural network (CNN), an encoder/decoder-based architecture, and introduces a proposed neural network architecture specifically tailored for this task. The performance of this learned DOA estimation technique is evaluated against established learning-based and conventional algorithms, demonstrating its improved performance.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: stage 1 re-decided on the fetched abstract; DoA/AoA estimation reported for a communication system or ISAC network
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

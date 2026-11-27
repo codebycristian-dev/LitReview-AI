@@ -1,0 +1,125 @@
+study_id	openalex_id	doi	oa_status	oa_host	pdf_url	landing_page	source_round	fetch_route
+S0002	W4312315524	https://doi.org/10.1109/ojcoms.2022.3222537	gold	IEEE Open Journal of the Communications Society	https://ieeexplore.ieee.org/ielx7/8782661/8901158/09955380.pdf	https://doi.org/10.1109/ojcoms.2022.3222537	openalex	oa_pdf
+S0003	W4391620838	https://doi.org/10.1109/access.2024.3363914	gold	IEEE Access	https://ieeexplore.ieee.org/ielx7/6287639/6514899/10424982.pdf	https://doi.org/10.1109/access.2024.3363914	openalex	oa_pdf
+S0005	W7222962623	https://doi.org/10.1007/s11265-026-02026-4	hybrid	Journal of Signal Processing Systems	https://link.springer.com/content/pdf/10.1007/s11265-026-02026-4.pdf	https://doi.org/10.1007/s11265-026-02026-4	openalex	oa_pdf
+S0006	W4393065870	https://doi.org/10.1109/access.2024.3380835	gold	IEEE Access	https://ieeexplore.ieee.org/ielx7/6287639/6514899/10478001.pdf	https://doi.org/10.1109/access.2024.3380835	openalex	oa_pdf
+S0007	W4392888753	https://doi.org/10.1016/j.prime.2024.100508	gold	e-Prime - Advances in Electrical Engineering Electronics and Energy		https://doi.org/10.1016/j.prime.2024.100508	openalex	no_oa_copy_found
+S0008	W4379988157	https://doi.org/10.3390/ijerph20126085	gold	International Journal of Environmental Research and Public Health	https://www.mdpi.com/1660-4601/20/12/6085/pdf?version=1686302837	https://doi.org/10.3390/ijerph20126085	openalex	oa_pdf
+S0009	W4306763756	https://doi.org/10.1145/3551661.3561361	gold		https://dl.acm.org/doi/pdf/10.1145/3551661.3561361	https://doi.org/10.1145/3551661.3561361	openalex	oa_pdf
+S0010	W4389816989	https://doi.org/10.3390/electronics12245003	gold	Electronics	https://www.mdpi.com/2079-9292/12/24/5003/pdf?version=1702554213	https://doi.org/10.3390/electronics12245003	openalex	oa_pdf
+S0011	W4388452147	https://doi.org/10.1016/j.inffus.2023.102106	green	Nottingham Trent University's Institutional Repository (Nottingham Trent Repository)	https://irep.ntu.ac.uk/id/eprint/50447/1/1836487_Mumtaz.pdf	https://irep.ntu.ac.uk/id/eprint/50447/1/1836487_Mumtaz.pdf	openalex	oa_pdf
+S0021	W4207004424	https://doi.org/10.1109/access.2022.3145674	gold	IEEE Access	https://ieeexplore.ieee.org/ielx7/6287639/9668973/09690179.pdf	https://doi.org/10.1109/access.2022.3145674	openalex	oa_pdf
+S0025	W4293664252	https://doi.org/10.3390/electronics11172670	gold	Electronics	https://www.mdpi.com/2079-9292/11/17/2670/pdf?version=1661511557	https://doi.org/10.3390/electronics11172670	openalex	oa_pdf
+S0029	W4302307635	https://doi.org/10.1088/1757-899x/1254/1/012009	diamond	IOP Conference Series Materials Science and Engineering	https://iopscience.iop.org/article/10.1088/1757-899X/1254/1/012009/pdf	https://doi.org/10.1088/1757-899x/1254/1/012009	openalex	oa_pdf
+S0031	W4410082610	https://doi.org/10.3390/s25092920	gold	Sensors		https://doi.org/10.3390/s25092920	openalex	no_oa_copy_found
+S0032	W4389385554	https://doi.org/10.23939/cds2023.01.082	bronze	Computer Design Systems Theory and Practice	https://science.lpnu.ua/sites/default/files/journal-paper/2023/nov/32212/9.pdf	https://doi.org/10.23939/cds2023.01.082	openalex	oa_pdf
+S0034	W4402626012	https://doi.org/10.12688/openreseurope.18285.2	gold	Open Research Europe		https://doi.org/10.12688/openreseurope.18285.2	openalex	no_oa_copy_found
+S0039	W4302307717	https://doi.org/10.1088/1757-899x/1254/1/012014	diamond	IOP Conference Series Materials Science and Engineering	https://iopscience.iop.org/article/10.1088/1757-899X/1254/1/012014/pdf	https://doi.org/10.1088/1757-899x/1254/1/012014	openalex	oa_pdf
+S0045	W4214864877	https://doi.org/10.1109/access.2022.3156477	gold	IEEE Access	https://ieeexplore.ieee.org/ielx7/6287639/9668973/09726240.pdf	https://doi.org/10.1109/access.2022.3156477	openalex	oa_pdf
+S0047	W4399657333	https://doi.org/10.48550/arxiv.2406.07910	green	arXiv (Cornell University)	https://arxiv.org/pdf/2406.07910	http://arxiv.org/abs/2406.07910	openalex	oa_pdf
+S0048	W4411878484	https://doi.org/10.3390/app15137302	gold	Applied Sciences	https://www.mdpi.com/2076-3417/15/13/7302/pdf?version=1751363987	https://doi.org/10.3390/app15137302	openalex	oa_pdf
+S0058	W4323338488	https://doi.org/10.1109/tmc.2023.3252662	hybrid	IEEE Transactions on Mobile Computing	https://ieeexplore.ieee.org/ielx7/7755/4358975/10059235.pdf	https://doi.org/10.1109/tmc.2023.3252662	openalex	oa_pdf
+S0059	W4292972924	https://doi.org/10.1109/ojcoms.2022.3200423	gold	IEEE Open Journal of the Communications Society	https://ieeexplore.ieee.org/ielx7/8782661/8901158/09863877.pdf	https://doi.org/10.1109/ojcoms.2022.3200423	openalex	oa_pdf
+S0062	W4387623756	https://doi.org/10.1109/tim.2023.3324354	hybrid	IEEE Transactions on Instrumentation and Measurement	https://ieeexplore.ieee.org/ielx7/19/4407674/10285518.pdf	https://doi.org/10.1109/tim.2023.3324354	openalex	oa_pdf
+S0071	W4410144923	https://doi.org/10.20944/preprints202503.1714.v2	green	Preprints.org	https://www.preprints.org/frontend/manuscript/37eaa34088ac1135654ce08c5590965c/download_pub	https://doi.org/10.20944/preprints202503.1714.v2	openalex	oa_pdf
+S0074	W4411243059	https://doi.org/10.3390/app15126602	gold	Applied Sciences	https://www.mdpi.com/2076-3417/15/12/6602/pdf?version=1749717910	https://doi.org/10.3390/app15126602	openalex	oa_pdf
+S0083	W4411975666	https://doi.org/10.3390/app15137471	gold	Applied Sciences	https://www.mdpi.com/2076-3417/15/13/7471/pdf?version=1751534450	https://doi.org/10.3390/app15137471	openalex	oa_pdf
+S0087	W4360770949	https://doi.org/10.1109/ojcoms.2023.3260991	gold	IEEE Open Journal of the Communications Society	https://ieeexplore.ieee.org/ielx7/8782661/8901158/10078898.pdf	https://doi.org/10.1109/ojcoms.2023.3260991	openalex	oa_pdf
+S0090	W7160125511	https://doi.org/10.3390/electronics15091941	gold	Electronics	https://www.mdpi.com/2079-9292/15/9/1941/pdf?version=1777802073	https://doi.org/10.3390/electronics15091941	openalex	oa_pdf
+S0092	W4392019510	https://doi.org/10.1109/dyspan60163.2024.10632800	green	arXiv (Cornell University)	https://arxiv.org/pdf/2402.13132	http://arxiv.org/abs/2402.13132	openalex	oa_pdf
+S0095	W4415536193	https://doi.org/10.1145/3746027.3758161	green	arXiv (Cornell University)	https://arxiv.org/pdf/2501.19160	http://arxiv.org/abs/2501.19160	openalex	oa_pdf
+S0101	ieee:9465022		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0102	ieee:8724739		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0103	ieee:9769373		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0104	ieee:10129117		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0105	ieee:9102269		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0106	ieee:9682753		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0107	ieee:9785441		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0110	mdpi:1424-8220/23/6/3312		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0113	mdpi:1424-8220/26/2/533		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0114	mdpi:1424-8220/24/23/7849		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0115	mdpi:1424-8220/22/5/1715		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0117	frontiers:fpubh.2021.777798		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0118	frontiers:fpubh.2022.992645		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0120	frontiers:frcmn.2021.731172		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0121	frontiers:frcmn.2021.635716		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0122	frontiers:fpubh.2021.777759		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0123	frontiers:fcomp.2025.1698914		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0124	frontiers:fanpr.2025.1738329		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0125	itu:R-REP-SM.2452-1-2022		NOT_INDEXED	itu			publisher_web_search	direct_publisher
+S0126	itu:R-REP-SM.2452-2019		NOT_INDEXED	itu			publisher_web_search	direct_publisher
+S0131	etsi:eg_202_373		NOT_INDEXED	etsi			publisher_web_search	direct_publisher
+S0133	etsi:tr_101_870		NOT_INDEXED	etsi			publisher_web_search	direct_publisher
+S0139	arxiv:2008.04345		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0145	arxiv:2112.09637		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0150	arxiv:1905.13172		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0157	10.1109/tim.2023.3335523		NOT_INDEXED	10.1109/tim.2023.3335523			publisher_web_search	not_indexed_unchecked
+S0159	10.3390/microwave2040015		NOT_INDEXED	10.3390/microwave2040015			publisher_web_search	not_indexed_unchecked
+S0160	10.1590/2179-10742023v22i3274047		NOT_INDEXED	10.1590/2179-10742023v22i3274047			publisher_web_search	not_indexed_unchecked
+S0161	10.35445/alishlah.v14i2.1459		NOT_INDEXED	10.35445/alishlah.v14i2.1459			publisher_web_search	not_indexed_unchecked
+S0163	10.2528/pierl21111106		NOT_INDEXED	10.2528/pierl21111106			publisher_web_search	not_indexed_unchecked
+S0165	10.1109/access.2025.3611877		NOT_INDEXED	10.1109/access.2025.3611877			publisher_web_search	not_indexed_unchecked
+S0166	10.68302/std2026.vol1.156		NOT_INDEXED	10.68302/std2026.vol1.156			publisher_web_search	not_indexed_unchecked
+S0167	10.2478/kbo-2024-0099		NOT_INDEXED	10.2478/kbo-2024-0099			publisher_web_search	not_indexed_unchecked
+S0168	10.1002/ecj.70015		NOT_INDEXED	10.1002/ecj.70015			publisher_web_search	not_indexed_unchecked
+S0174	10.3390/electronics12132920		NOT_INDEXED	10.3390/electronics12132920			publisher_web_search	not_indexed_unchecked
+S0175	10.1590/2179-10742021v20i4254767		NOT_INDEXED	10.1590/2179-10742021v20i4254767			publisher_web_search	not_indexed_unchecked
+S0244	W4283378872	https://doi.org/10.1007/s13246-022-01146-y	hybrid	Physical and Engineering Sciences in Medicine	https://link.springer.com/content/pdf/10.1007/s13246-022-01146-y.pdf	https://doi.org/10.1007/s13246-022-01146-y	openalex	oa_pdf
+S0245	W4404854683	https://doi.org/10.3390/app142311161	gold	Applied Sciences	https://www.mdpi.com/2076-3417/14/23/11161/pdf?version=1732882886	https://doi.org/10.3390/app142311161	openalex	oa_pdf
+S0247	W7160391819	https://doi.org/10.1007/s10661-026-15361-7	hybrid	Environmental Monitoring and Assessment	https://link.springer.com/content/pdf/10.1007/s10661-026-15361-7.pdf	https://doi.org/10.1007/s10661-026-15361-7	openalex	oa_pdf
+S0248	W4407767523	https://doi.org/10.3390/s25051301	gold	Sensors	https://www.mdpi.com/1424-8220/25/5/1301/pdf?version=1740111574	https://doi.org/10.3390/s25051301	openalex	oa_pdf
+S0250	W4399209359	https://doi.org/10.3390/s24113561	gold	Sensors	https://www.mdpi.com/1424-8220/24/11/3561/pdf?version=1717166750	https://doi.org/10.3390/s24113561	openalex	oa_pdf
+S0251	W7126203693	https://doi.org/10.3390/app16031418	gold	Applied Sciences	https://www.mdpi.com/2076-3417/16/3/1418/pdf	https://doi.org/10.3390/app16031418	openalex	oa_pdf
+S0252	W4413358511	https://doi.org/10.1002/bem.70020	hybrid	Bioelectromagnetics	https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bem.70020	https://doi.org/10.1002/bem.70020	openalex	oa_pdf
+S0253	W7225916265	https://doi.org/10.21203/rs.3.rs-11202257/v1	green	Research Square	https://www.researchsquare.com/article/rs-11202257/latest.pdf	https://doi.org/10.21203/rs.3.rs-11202257/v1	openalex	oa_pdf
+S0254	W4391328213	https://doi.org/10.20944/preprints202401.2045.v1	green	Preprints.org	https://www.preprints.org/manuscript/202401.2045/v1/download	http://dx.doi.org/10.20944/preprints202401.2045.v1	openalex	oa_pdf
+S0256	W4416083421	https://doi.org/10.1109/tmlcn.2026.3714431	gold	IEEE Transactions on Machine Learning in Communications and Networking		https://doi.org/10.1109/tmlcn.2026.3714431	openalex	no_oa_copy_found
+S0257	W3023765738	https://doi.org/10.11591/ijece.v10i4.pp4244-4251	diamond	International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering	http://ijece.iaescore.com/index.php/IJECE/article/download/20882/14140	https://doi.org/10.11591/ijece.v10i4.pp4244-4251	openalex	oa_pdf
+S0258	W7125643457	https://doi.org/10.1007/s12243-026-01143-2	hybrid	Annals of Telecommunications	https://link.springer.com/content/pdf/10.1007/s12243-026-01143-2.pdf	https://doi.org/10.1007/s12243-026-01143-2	openalex	oa_pdf
+S0260	W4386995518	https://doi.org/10.3390/app131910621	gold	Applied Sciences	https://www.mdpi.com/2076-3417/13/19/10621/pdf?version=1695472270	https://doi.org/10.3390/app131910621	openalex	oa_pdf
+S0261	W4416997559	https://doi.org/10.3390/electronics14234766	gold	Electronics	https://www.mdpi.com/2079-9292/14/23/4766/pdf	https://doi.org/10.3390/electronics14234766	openalex	oa_pdf
+S0264	W4412623196	https://doi.org/10.1109/tnse.2025.3592574	green	arXiv (Cornell University)	https://arxiv.org/pdf/2504.00120	http://arxiv.org/abs/2504.00120	openalex	oa_pdf
+S0275	10.1016/j.envres.2022.113577		NOT_INDEXED	10.1016/j.envres.2022.113577			publisher_web_search	not_indexed_unchecked
+S0277	10.15199/48.2025.12.16		NOT_INDEXED	10.15199/48.2025.12.16			publisher_web_search	not_indexed_unchecked
+S0278	10.7759/cureus.117957		NOT_INDEXED	10.7759/cureus.117957			publisher_web_search	not_indexed_unchecked
+S0279	10.1016/j.envres.2026.125886		NOT_INDEXED	10.1016/j.envres.2026.125886			publisher_web_search	not_indexed_unchecked
+S0280	10.1088/1742-6596/1248/1/012075		NOT_INDEXED	10.1088/1742-6596/1248/1/012075			publisher_web_search	not_indexed_unchecked
+S0281	10.1109/access.2025.3555388		NOT_INDEXED	10.1109/access.2025.3555388			publisher_web_search	not_indexed_unchecked
+S0282	10.1002/bem.70030		NOT_INDEXED	10.1002/bem.70030			publisher_web_search	not_indexed_unchecked
+S0293	10.1109/access.2020.3033800		NOT_INDEXED	10.1109/access.2020.3033800			publisher_web_search	not_indexed_unchecked
+S0296	arxiv:2605.03207		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0297	arxiv:2405.03384		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0306	arxiv:2610.41913		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0308	arxiv:2606.27671		NOT_INDEXED	arxiv			publisher_web_search	direct_publisher
+S0316	ieee:9769645		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0317	ieee:11527354		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0318	ieee:10135100		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0319	ieee:9580794		NOT_INDEXED	ieee			publisher_web_search	not_indexed_unchecked
+S0320	mdpi:1660-4601/17/15/5339		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0321	mdpi:1660-4601/17/6/1898		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0322	mdpi:1424-8220/25/5/1301		NOT_INDEXED	mdpi			publisher_web_search	direct_publisher
+S0323	frontiers:fbuil.2021.764295		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0324	frontiers:fpubh.2022.871134		NOT_INDEXED	frontiers			publisher_web_search	direct_publisher
+S0325	itu:T-REC-K.113-2025		NOT_INDEXED	itu			publisher_web_search	direct_publisher
+S0326	itu:T-REC-K.61-2025		NOT_INDEXED	itu			publisher_web_search	direct_publisher
+S0327	itu:T-REC-K.156-2024		NOT_INDEXED	itu			publisher_web_search	direct_publisher
+S0333	W4396636856	https://doi.org/10.37745/ejcsit.2013/vol12n24164	hybrid	European Journal of Computer Science and Information Technology		http://dx.doi.org/10.37745/ejcsit.2013/vol12n24164	openalex	no_oa_copy_found
+S0335	W4411640025	https://doi.org/10.1109/lawp.2025.3583189	closed				openalex	no_oa_copy_found
+S0336	W4414018390	https://doi.org/10.3390/computers14090373	gold	Computers	https://www.mdpi.com/2073-431X/14/9/373/pdf?version=1757073763	https://doi.org/10.3390/computers14090373	openalex	oa_pdf
+S0337	W4410028528	https://doi.org/10.1109/access.2025.3566641	gold	IEEE Access		https://doi.org/10.1109/access.2025.3566641	openalex	no_oa_copy_found
+S0338	W7204811352	https://doi.org/10.1007/s10825-026-02632-2	closed				openalex	no_oa_copy_found
+S0340	W4364322211	https://doi.org/10.1109/access.2023.3265723	gold	IEEE Access	https://ieeexplore.ieee.org/ielx7/6287639/6514899/10097729.pdf	https://doi.org/10.1109/access.2023.3265723	openalex	oa_pdf
+S0343	W4396982248	https://doi.org/10.1109/access.2024.3398992	gold	IEEE Access		https://doi.org/10.1109/access.2024.3398992	openalex	no_oa_copy_found
+S0344	W3094109557	https://doi.org/10.23919/ursigass49373.2020.9232237	closed				openalex	no_oa_copy_found
+S0345	W4410582136	https://doi.org/10.23919/eucap63536.2025.10999319	closed				openalex	no_oa_copy_found
+S0346	W4399337039	https://doi.org/10.11591/ijece.v14i4.pp4110-4119	diamond	International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering	https://ijece.iaescore.com/index.php/IJECE/article/download/34781/17527	https://doi.org/10.11591/ijece.v14i4.pp4110-4119	openalex	oa_pdf
+S0347	W3029744025	https://doi.org/10.1007/s11517-020-02198-6	closed				openalex	no_oa_copy_found
+S0348	W4395680638	https://doi.org/10.1109/jiot.2024.3394041	closed				openalex	no_oa_copy_found
+S0349	W4411725545	https://doi.org/10.1109/access.2025.3583944	gold	IEEE Access		https://doi.org/10.1109/access.2025.3583944	openalex	no_oa_copy_found
+S0353	W4409882979	https://doi.org/10.1109/access.2025.3564650	gold	IEEE Access		https://doi.org/10.1109/access.2025.3564650	openalex	no_oa_copy_found
+S0361	cr:10.21956/openreseurope.21367.r52577	https://doi.org/10.21956/openreseurope.21367.r52577	gold	Open Research Europe		https://doi.org/10.21956/openreseurope.21367.r52577	publisher_web_search	no_oa_copy_found
+S0363	cr:10.1109/comcas52219.2021.9629063	https://doi.org/10.1109/comcas52219.2021.9629063	closed	cr			publisher_web_search	no_oa_copy_found
+S0365	cr:10.1109/emceurope51680.2022.9901294	https://doi.org/10.1109/emceurope51680.2022.9901294	closed	cr			publisher_web_search	no_oa_copy_found
+S0367	cr:10.46620/ursiatrasc24/semy1438	https://doi.org/10.46620/ursiatrasc24/semy1438	bronze	URSI Atlantic Radio Science Conference	http://dx.doi.org/10.46620/ursiatrasc24/semy1438	http://doi.org/10.46620/ursiatrasc24/semy1438	publisher_web_search	oa_pdf
+S0371	cr:10.1109/mipro65660.2025.11131722	https://doi.org/10.1109/mipro65660.2025.11131722	closed	cr			publisher_web_search	no_oa_copy_found
+S0375	cr:10.1109/piers-spring46901.2019.9017397	https://doi.org/10.1109/piers-spring46901.2019.9017397	closed	cr			publisher_web_search	no_oa_copy_found

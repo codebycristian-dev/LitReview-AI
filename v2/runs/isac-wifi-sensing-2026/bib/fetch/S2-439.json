@@ -1,0 +1,107 @@
+{
+ "study_id": "S2-439",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/s25061876?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:32Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.3390/s25061876",
+  "title": "Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification"
+ },
+ "extracted": {
+  "authors": [
+   "Hassan, Muhammad Abul",
+   "Kelsey, Tom"
+  ],
+  "title": "Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification",
+  "year": "2025",
+  "venue": "Sensors",
+  "volume": "25",
+  "issue": "6",
+  "pages": "1876-1876",
+  "doi": "10.3390/s25061876",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4408552379",
+   "doi": "https://doi.org/10.3390/s25061876",
+   "title": "Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification",
+   "display_name": "Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "25",
+    "issue": "6",
+    "first_page": "1876",
+    "last_page": "1876"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Muhammad Abul Hassan"
+     },
+     "raw_author_name": "Muhammad Hassan"
+    },
+    {
+     "author": {
+      "display_name": "Tom Kelsey"
+     },
+     "raw_author_name": "Tom Kelsey"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Sensors",
+     "id": "https://openalex.org/S101949793"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4408552379",
+    "doi": "https://doi.org/10.3390/s25061876",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/40293020",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11945895"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4408552379",
+  "doi": "https://doi.org/10.3390/s25061876",
+  "title": "Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification",
+  "display_name": "Multi-Feature Unsupervised Domain Adaptation (M-FUDA) Applied to Cross Unaligned Domain-Specific Distributions in Device-Free Human Activity Classification",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "25",
+   "issue": "6",
+   "first_page": "1876",
+   "last_page": "1876"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Muhammad Abul Hassan"
+    },
+    "raw_author_name": "Muhammad Hassan"
+   },
+   {
+    "author": {
+     "display_name": "Tom Kelsey"
+    },
+    "raw_author_name": "Tom Kelsey"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Sensors",
+    "id": "https://openalex.org/S101949793"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408552379",
+   "doi": "https://doi.org/10.3390/s25061876",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40293020",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11945895"
+  }
+ }
+}

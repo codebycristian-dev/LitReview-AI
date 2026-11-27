@@ -1,0 +1,11 @@
+resolution attempt record for S1-005 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2024 identifier=10.1109/iwrfat61200.2024.10594515
+record title: Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar
+route 1: Crossref works/10.1109/iwrfat61200.2024.10594515 -> ok
+route 2: OpenAlex works/doi:10.1109/iwrfat61200.2024.10594515 -> abstract present
+resolved metadata: year=2024 venue=2024 IEEE International Workshop on Radio Frequency and Antenna Technologies (iWRF&amp;amp;AT) doi=10.1109/iwrfat61200.2024.10594515 type=proceedings-article
+abstract (retrieved):
+In the next generation of communication networks, mobile networks and widely deployed based stations will achieve statisfactory integrated sensing and communication (ISAC) functions under the standard multiple-input multiple-output (MIMO) orthogonal frequency division multiplexing (OFDM) architecture and waveform. In this paper, we focuse on an ISAC system based on a MIMO OFDM radar and propose a Two-Stage mutiple signal Classification (MUSIC) direction of arrival (DoA) estimation algorithm. In order to achieve a precise estimation while maintaining low computational cost, an estimate on the direction of the user is roughly obtained in the first stage, and then refined in the second stage. Compared with traditional DoA estimation algorithms including MUSIC and discrete fourier transform-compressed sensing, the root mean square error (RMSE) for multi-target DoA estimation can be reduced by two orders of mangnitude under the same computational cost.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,111 @@
+Research questions extracted from the InputGatedEvidence outputs of skill spec v1.12.22
+=====================================================================================
+
+Source spec : LitReviewE_v1.12.22.md (literature-review-engine, execution profile `standard`)
+Source runs : v1.12.22.md/InputGatedEvidence*.md (six delivered reports, run date 2026-11-10)
+Extraction  : questions are quoted verbatim from each report's Protocol section
+              ("Research question" / "Review question" / "Approved question").
+Note        : all six runs completed as PROTOCOL_PARTIAL. That label describes protocol
+              execution in the environment, not the wording of the question below.
+
+
+--------------------------------------------------------------------------------
+Q1 - Domain topic: Electrical Capacitance Tomography (ECT)
+Source: v1.12.22.md/InputGatedEvidence.md
+Stated in: Protocol, "Research question" (line 11)
+Subtopic branches:
+  S1 Information-driven measurement selection
+  S2 Spatiotemporal monitoring optimization
+  S3 Configurations under physical deployment constraints
+--------------------------------------------------------------------------------
+
+How are optimal experimental design methods applied to Electrical Capacitance
+Tomography (ECT) to improve information-driven measurement selection, spatiotemporal
+monitoring, and the optimization of measurement configurations under physical
+deployment constraints?
+
+
+--------------------------------------------------------------------------------
+Q2 - Domain topic: Vertical Electrical Sounding (VES)
+Source: v1.12.22.md/InputGatedEvidence (1).md
+Stated in: Protocol, "Approved question" (line 14)
+Subtopic branches:
+  S1 OED formulation in VES
+  S2 OED implementation in VES
+  S3 OED evaluation in VES
+Note: zero studies were included in this run; the report is an evidence map of the
+      search, not of the literature.
+--------------------------------------------------------------------------------
+
+How is Optimal Experimental Design (OED) formulated, implemented, and evaluated in
+Vertical Electrical Sounding (VES)?
+
+
+--------------------------------------------------------------------------------
+Q3 - Domain topic: Vertical Electrical Sounding (VES)
+Source: v1.12.22.md/InputGatedEvidence (2).md
+Stated in: Protocol, "Approved question and frozen scope" (line 21)
+Subtopic branches:
+  S1 Measurement quadripole selection
+  S2 Spatiotemporal monitoring
+  S3 Acquisition design under physical deployment constraints
+Note: zero studies were included in this run.
+--------------------------------------------------------------------------------
+
+How is Optimal Experimental Design (OED) applied to Vertical Electrical Sounding (VES)
+to optimize measurement quadripole selection, spatiotemporal monitoring, and
+acquisition design under physical deployment constraints?
+
+
+--------------------------------------------------------------------------------
+Q4 - Domain topic: Electrical Capacitance Tomography (ECT)
+Source: v1.12.22.md/InputGatedEvidence (3).md
+Stated in: header, "Review question" (line 2)
+Subtopic branches:
+  S1 Formulation: how experimental choice is represented
+  S2 Implementation: how designs are realized
+  S3 Evaluation: how OED-like choices are judged
+--------------------------------------------------------------------------------
+
+How is OED formulated, implemented, and evaluated in ECT?
+
+
+--------------------------------------------------------------------------------
+Q5 - Domain topic: Electrical Resistivity Tomography (ERT)
+Source: v1.12.22.md/InputGatedEvidence (4).md
+Stated in: header, "Review question" (line 3)
+Subtopic branches:
+  S1 Nuisance effects
+  S2 Geometric factors
+  S3 Geometric/deployment restrictions
+  S4 Signal-to-noise ratio
+--------------------------------------------------------------------------------
+
+How do nuisance effects, geometric factors, geometric/deployment restrictions and
+signal-to-noise ratio constrain optimal experimental design (OED) in electrical
+resistivity tomography (ERT)?
+
+
+--------------------------------------------------------------------------------
+Q6 - Domain topic: Electrical Resistivity Tomography (ERT)
+Source: v1.12.22.md/InputGatedEvidence (5).md
+Stated in: header, "Review question" (line 3)
+Subtopic branches:
+  S1 Bayesian information criteria
+  S2 Sensitivity criteria
+  S3 Resolution criteria
+  S4 Human-in-the-loop approaches
+--------------------------------------------------------------------------------
+
+How are Bayesian information criteria, sensitivity criteria, resolution criteria, and
+human-in-the-loop approaches used to guide optimal experimental design (OED) in
+electrical resistivity tomography (ERT)?
+
+
+=================================================================================
+Index by domain topic
+=================================================================================
+
+ECT (Electrical Capacitance Tomography) : Q1, Q4
+VES (Vertical Electrical Sounding)      : Q2, Q3
+ERT (Electrical Resistivity Tomography) : Q5, Q6

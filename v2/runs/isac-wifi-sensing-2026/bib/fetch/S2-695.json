@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-695",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3643832.3661889?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:53Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1145/3643832.3661889",
+  "title": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Li, Xin",
+   "Wang, H.",
+   "Chen, Zhe",
+   "Jiang, Zhiping",
+   "Luo, Jun"
+  ],
+  "title": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing",
+  "year": "2024",
+  "venue": "International Conference on Mobile Systems, Applications, and Services",
+  "volume": "",
+  "issue": "",
+  "pages": "42-55",
+  "doi": "10.1145/3643832.3661889",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4399324069",
+   "doi": "https://doi.org/10.1145/3643832.3661889",
+   "title": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing",
+   "display_name": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "42",
+    "last_page": "55"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Xin Li"
+     },
+     "raw_author_name": "Xin Li"
+    },
+    {
+     "author": {
+      "display_name": "H. Wang"
+     },
+     "raw_author_name": "Hongbo Wang"
+    },
+    {
+     "author": {
+      "display_name": "Zhe Chen"
+     },
+     "raw_author_name": "Zhe Chen"
+    },
+    {
+     "author": {
+      "display_name": "Zhiping Jiang"
+     },
+     "raw_author_name": "Zhiping Jiang"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Mobile Systems, Applications, and Services",
+     "id": "https://openalex.org/S4306419689"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4399324069",
+    "doi": "https://doi.org/10.1145/3643832.3661889"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4399324069",
+  "doi": "https://doi.org/10.1145/3643832.3661889",
+  "title": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing",
+  "display_name": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "42",
+   "last_page": "55"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Xin Li"
+    },
+    "raw_author_name": "Xin Li"
+   },
+   {
+    "author": {
+     "display_name": "H. Wang"
+    },
+    "raw_author_name": "Hongbo Wang"
+   },
+   {
+    "author": {
+     "display_name": "Zhe Chen"
+    },
+    "raw_author_name": "Zhe Chen"
+   },
+   {
+    "author": {
+     "display_name": "Zhiping Jiang"
+    },
+    "raw_author_name": "Zhiping Jiang"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Mobile Systems, Applications, and Services",
+    "id": "https://openalex.org/S4306419689"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399324069",
+   "doi": "https://doi.org/10.1145/3643832.3661889"
+  }
+ }
+}

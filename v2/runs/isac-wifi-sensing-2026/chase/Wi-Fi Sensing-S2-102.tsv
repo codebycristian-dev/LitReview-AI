@@ -1,0 +1,43 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2019	Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi	10.1145/3307334.3326081	yes	stage1_excluded	window	backward
+2019	Wireless Sensing for Human Activity: A Survey	10.1109/comst.2019.2934489	yes	stage1_excluded	window	backward
+2019	WiFi CSI-Based Human Activity Recognition Using Deep Recurrent Neural Network	10.1109/access.2019.2956952	yes	stage1_excluded	window	backward
+2020	Deep Spatial–Temporal Model Based Cross-Scene Action Recognition Using Commodity WiFi	10.1109/jiot.2020.2973272	yes	stage1_excluded	window	backward
+2020	CSI-HC: A WiFi-Based Indoor Complex Human Motion Recognition Method	10.1155/2020/3185416	yes	stage1_excluded	window	backward
+2020	DeepMV: Multi-View Deep Learning for Device-Free Human Activity Recognition	10.1145/3380980	yes	stage1_excluded	window	backward
+2020	DeepSeg: Deep-Learning-Based Activity Segmentation Framework for Activity Recognition Using WiFi	10.1109/jiot.2020.3033173	yes	stage1_excluded	window	backward
+2021	Context Recognition by Wireless Sensing: A Comprehensive Survey	10.2197/ipsjjip.29.46	yes	stage1_excluded	window	backward
+2021	Location- and Person-Independent Activity Recognition with WiFi, Deep Neural Networks, and Reinforcement Learning	10.1145/3424739	yes	stage1_excluded	window	backward
+2021	Device-Free Crowd Counting Using Multi-Link Wi-Fi CSI Descriptors in Doppler Spectrum	10.3390/electronics10030315	yes	stage1_excluded	window	backward
+2021	A Framework for Human Activity Recognition Based on WiFi CSI Signal Enhancement	10.1155/2021/6654752	yes	stage1_excluded	window	backward
+2021	Deep AI Enabled Ubiquitous Wireless Sensing: A Survey	10.1145/3436729	yes	stage1_excluded	window	backward
+2021	WiONE: One-Shot Learning for Environment-Robust Device-Free User Authentication via Commodity Wi-Fi in Man–Machine System	10.1109/tcss.2021.3056654	yes	stage1_excluded	window	backward
+2021	WiGR: A Practical Wi-Fi-Based Gesture Recognition System with a Lightweight Few-Shot Network	10.3390/app11083329	yes	stage1_excluded	window	backward
+2021	Multimodal CSI-Based Human Activity Recognition Using GANs	10.1109/jiot.2021.3080401	yes	stage1_excluded	window	backward
+2021	Improving WiFi-based Human Activity Recognition with Adaptive Initial State via One-shot Learning	10.1109/wcnc49053.2021.9417590	yes	stage1_excluded	window	backward
+2021	5G-enabled contactless multi-user presence and activity detection for independent assisted living	10.1038/s41598-021-96689-7	yes	stage1_excluded	window	backward
+2021	Two-Stream Convolution Augmented Transformer for Human Activity Recognition	10.1609/aaai.v35i1.16103	yes	stage1_excluded	window	backward
+2021	Human Activity Recognition Using CSI Information with Nexmon	10.3390/app11198860	yes	stage1_excluded	window	backward
+2022	EfficientFi: Toward Large-Scale Lightweight WiFi Sensing via CSI Compression	10.1109/jiot.2021.3139958	no	duplicate_hit	dup_of=S2-212	backward
+2022	A CSI-Based Multi-Environment Human Activity Recognition Framework	10.3390/app12020930	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	Human Activity Recognition based on Wi-Fi CSI Data -A Deep Neural Network Approach	10.1016/j.procs.2021.12.211	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	A Multichannel CNN-GRU Model for Human Activity Recognition	10.1109/access.2022.3185112	yes	stage1_excluded	not_question	backward
+2022	WiFi Sensing on the Edge: Signal Processing Techniques and Challenges for Real-World Systems	10.1109/comst.2022.3209144	no	duplicate_hit	dup_of=S2-221	backward
+2023	SenseFi: A library and benchmark on deep-learning-empowered WiFi human sensing	10.1016/j.patter.2023.100703	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2023	A Comprehensive Survey on Wi-Fi Sensing for Human Identity Recognition	10.3390/electronics12234858	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2024	Optimal Preprocessing of WiFi CSI for Sensing Applications	10.1109/twc.2024.3376332	no	duplicate_hit	dup_of=S2-100	backward
+2024	Multi-WiIR: Multi-User Identity Legitimacy Authentication Based on WiFi Device	10.3390/fi16040127	yes	included	all clauses pass (Wi-Fi device identity authentication)	backward
+2024	Wi-MIR: A CSI Dataset for Wi-Fi Based Multi-Person Interaction Recognition	10.1109/access.2024.3395173	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2024	WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities	10.1109/ojcoms.2024.3411529	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2024	A high-dimensional, multi-transceiver channel state information dataset for enhanced human activity recognition	10.1016/j.dib.2024.110673	yes	stage1_excluded	publication_type:data-paper	backward
+2024	Review of few-shot learning application in CSI human sensing	10.1007/s10462-024-10812-4	no	duplicate_hit	dup_of=S2-079	backward
+2024	WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing	10.1007/978-3-031-72946-1_5	no	duplicate_hit	dup_of=S2-402	backward
+2024	WiFi-Based Human Identification with Machine Learning: A Comprehensive Survey	10.3390/s24196413	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	MultiSenseX: A Sustainable Solution for Multi-Human Activity Recognition and Localization in Smart Environments	10.3390/ai6010006	yes	included	all clauses pass (Wi-Fi HAR and localization)	backward
+2024	Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints	10.1109/wcsp62071.2024.10827309	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	WiFi-Based Multiuser Identity, Location, and Activity Recognition Using InceptionTime-Attention Networks	10.1109/jsen.2025.3540882	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2024	Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing	10.1109/ricai64321.2024.10911416	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	Motion Pattern Recognition via CNN-LSTM-Attention Model Using Array-Based Wi-Fi CSI Sensors in GNSS-Denied Areas	10.3390/electronics14081594	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	Self-Supervised WiFi-Based Identity Recognition in Multi-User Smart Environments	10.3390/s25103108	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	Lightweight CSI-Based Human Activity Recognition for Multitask IoT Applications	10.1109/jiot.2025.3580141	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2025	Enhancing Multi-User Activity Recognition in an Indoor Environment with Augmented Wi-Fi Channel State Information and Transformer Architectures	10.3390/s25133955	yes	included	all clauses pass (Wi-Fi sensing subject)	backward

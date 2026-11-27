@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-440",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2025.3584584?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:33Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/jiot.2025.3584584",
+  "title": "WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring"
+ },
+ "extracted": {
+  "authors": [
+   "Li, Junye",
+   "Sharma, Aryan",
+   "Mishra, Deepak",
+   "Ascone, Lionel",
+   "Seneviratne, Aruna Prasad"
+  ],
+  "title": "WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring",
+  "year": "2025",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "12",
+  "issue": "18",
+  "pages": "37132-37145",
+  "doi": "10.1109/jiot.2025.3584584",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4411866896",
+   "doi": "https://doi.org/10.1109/jiot.2025.3584584",
+   "title": "WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring",
+   "display_name": "WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": "18",
+    "first_page": "37132",
+    "last_page": "37145"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Junye Li"
+     },
+     "raw_author_name": "Junye Li"
+    },
+    {
+     "author": {
+      "display_name": "Aryan Sharma"
+     },
+     "raw_author_name": "Aryan Sharma"
+    },
+    {
+     "author": {
+      "display_name": "Deepak Mishra"
+     },
+     "raw_author_name": "Deepak Mishra"
+    },
+    {
+     "author": {
+      "display_name": "Lionel Ascone"
+     },
+     "raw_author_name": "Lionel Ascone"
+    },
+    {
+     "author": {
+      "display_name": "Aruna Prasad Seneviratne"
+     },
+     "raw_author_name": "Aruna Seneviratne"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4411866896",
+    "doi": "https://doi.org/10.1109/jiot.2025.3584584"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4411866896",
+  "doi": "https://doi.org/10.1109/jiot.2025.3584584",
+  "title": "WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring",
+  "display_name": "WiFi Sensing System Deployment in Vehicular Tunnels for Environmental Safety Monitoring",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": "18",
+   "first_page": "37132",
+   "last_page": "37145"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Junye Li"
+    },
+    "raw_author_name": "Junye Li"
+   },
+   {
+    "author": {
+     "display_name": "Aryan Sharma"
+    },
+    "raw_author_name": "Aryan Sharma"
+   },
+   {
+    "author": {
+     "display_name": "Deepak Mishra"
+    },
+    "raw_author_name": "Deepak Mishra"
+   },
+   {
+    "author": {
+     "display_name": "Lionel Ascone"
+    },
+    "raw_author_name": "Lionel Ascone"
+   },
+   {
+    "author": {
+     "display_name": "Aruna Prasad Seneviratne"
+    },
+    "raw_author_name": "Aruna Seneviratne"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411866896",
+   "doi": "https://doi.org/10.1109/jiot.2025.3584584"
+  }
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "study_id": "S1-074",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Wideband+Near-Field+ISAC+With+Sparse+Transceiver+Design&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:23:59Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "Wideband Near-Field ISAC With Sparse Transceiver Design"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Xiangrong",
+   "Zhai, Weitong",
+   "Wang, Xianghua",
+   "Amin, Moeness G.",
+   "Cai, Kaiquan"
+  ],
+  "title": "Wideband Near-Field Integrated Sensing and Communication With Sparse Transceiver Design",
+  "year": "2024",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing",
+  "volume": "18",
+  "issue": "4",
+  "pages": "662-677",
+  "doi": "10.1109/jstsp.2024.3394970",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.77",
+  "raw": {
+   "DOI": "10.1109/jstsp.2024.3394970",
+   "title": [
+    "Wideband Near-Field Integrated Sensing and Communication With Sparse Transceiver Design"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-1893-7606",
+     "authenticated-orcid": false,
+     "given": "Xiangrong",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering and State Key Laboratory of CNS/ATM, Beihang University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7831-3857",
+     "authenticated-orcid": false,
+     "given": "Weitong",
+     "family": "Zhai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering and State Key Laboratory of CNS/ATM, Beihang University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7888-4235",
+     "authenticated-orcid": false,
+     "given": "Xianghua",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0926-4120",
+     "authenticated-orcid": false,
+     "given": "Moeness G.",
+     "family": "Amin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Center for Advanced Communications, Villanova University, Villanova, PA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2108-291X",
+     "authenticated-orcid": false,
+     "given": "Kaiquan",
+     "family": "Cai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering and State Key Laboratory of CNS/ATM, Beihang University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      5
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      5
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Journal of Selected Topics in Signal Processing"
+   ],
+   "event": null,
+   "volume": "18",
+   "issue": "4",
+   "page": "662-677",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Wideband Near-Field ISAC With Sparse Transceiver Design",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/jstsp.2024.3394970",
+   "title": [
+    "Wideband Near-Field Integrated Sensing and Communication With Sparse Transceiver Design"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-1893-7606",
+     "authenticated-orcid": false,
+     "given": "Xiangrong",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering and State Key Laboratory of CNS/ATM, Beihang University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7831-3857",
+     "authenticated-orcid": false,
+     "given": "Weitong",
+     "family": "Zhai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering and State Key Laboratory of CNS/ATM, Beihang University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7888-4235",
+     "authenticated-orcid": false,
+     "given": "Xianghua",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0926-4120",
+     "authenticated-orcid": false,
+     "given": "Moeness G.",
+     "family": "Amin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Center for Advanced Communications, Villanova University, Villanova, PA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2108-291X",
+     "authenticated-orcid": false,
+     "given": "Kaiquan",
+     "family": "Cai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering and State Key Laboratory of CNS/ATM, Beihang University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      5
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      5
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Journal of Selected Topics in Signal Processing"
+   ],
+   "event": null,
+   "volume": "18",
+   "issue": "4",
+   "page": "662-677",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.768,
+  "candidates": [
+   {
+    "DOI": "10.2139/ssrn.7657134",
+    "title": [
+     "Codebook Cardinality as an ISAC Resource: Submodular Shared Codebook Design for Near-Field Wideband Systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/jstsp.2024.3394970",
+    "title": [
+     "Wideband Near-Field Integrated Sensing and Communication With Sparse Transceiver Design"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       5
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/icc52391.2025.11160884",
+    "title": [
+     "Near-Field Wideband OFDM ISAC: Sensing Algorithm and Precoding Design"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       8
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/tce.2026.3659005",
+    "title": [
+     "Near-Field Full-Duplex ISAC Transceiver Hybrid Beamforming Design"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       2
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/vtc2026-spring68026.2026.11756826",
+    "title": [
+     "Transceiver Design for Wideband MIMO-OFDM ISAC Systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       6
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

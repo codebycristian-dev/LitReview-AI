@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Latex,font=\scriptsize,node distance=0.28cm and 0.45cm]
+% ---- columna 1: niveles ----
+\node[lvl,text width=3.7cm] (n0) at (0,0) {\textbf{nivel 0 · raíz}\\ el tópico de la pregunta aprobada};
+\node[lvl,text width=3.7cm,below=of n0] (n1) {\textbf{nivel 1 · rama}\\ exactamente los subtópicos aprobados, en el orden del usuario};
+\node[lvl,text width=3.7cm,below=of n1] (n2) {\textbf{nivel 2 · categoría}\\ familia funcional; hermanas sin solaparse; desde la evidencia y las familias aprobadas};
+\node[lvl,text width=3.7cm,below=of n2] (n3) {\textbf{nivel 3 · hoja}\\ técnica, modelo o artefacto; $\geq 1$ cita o un marcador; calificador de hasta 8 palabras};
+\draw[fle] (n0) -- (n1);
+\draw[fle] (n1) -- (n2);
+\draw[fle] (n2) -- (n3);
+\node[nota,text width=3.7cm,below=0.3cm of n3] {los niveles 1 no se renombran; las categorías no se inventan para rellenar};
+
+% ---- columna 2: tiers ----
+\node[ok,text width=4.3cm,right=of n0] (e) {\texttt{[E]} evidencia: paper incluido; único tier que sostiene afirmaciones sobre la ventana};
+\node[caja,text width=4.3cm,below=of e] (aa) {\texttt{[A]} ancla: trabajo fundacional verificado; $\leq$ \id{anchors_per_leaf} $=2$ por hoja};
+\node[avis,text width=4.3cm,below=of aa] (xx) {\texttt{[X]} adyacente: fuera de familias o de la elegibilidad; solo en \id{landscape}; $\leq$ \id{context_per_branch} $=3$ por rama};
+\node[mal,text width=4.3cm,below=of xx] (gg) {\texttt{[G]} gris: material técnico no admitido como incluido; nunca cuenta como \texttt{[E]}};
+\node[nota,text width=4.3cm,below=0.3cm of gg] {precedencia: un incluido es siempre \texttt{[E]}; un trabajo \id{retracted} no entra en ningún tier};
+
+% ---- columna 3: marcadores ----
+\node[caja,text width=4.1cm,right=of e] (m1) {\textbf{1.} \marker{eligible evidence not selected (cap)}};
+\node[caja,text width=4.1cm,below=of m1] (m2) {\textbf{2.} \marker{not assessed (incomplete coverage)}};
+\node[caja,text width=4.1cm,below=of m2] (m3) {\textbf{3.} \marker{no included evidence (bounded search)}};
+\node[nota,text width=4.1cm,below=0.3cm of m3] {se elige exactamente uno, en ese orden};
+\node[caja,text width=4.1cm,below=0.3cm of m2,yshift=-2.35cm] (nd) {no dibujados: campo E \id{Not reported}, \id{Not accessed} o \id{Not applicable} $\Rightarrow$ nota aparte, sin anotación};
+\node[nota,text width=4.1cm,below=0.25cm of nd] {el marcador de brecha solo afirma que nada se incluyó, nunca ausencia en la literatura};
+\end{tikzpicture}

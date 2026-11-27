@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-543",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/apscon63569.2025.11144180?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:41Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/apscon63569.2025.11144180",
+  "title": "Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices"
+ },
+ "extracted": {
+  "authors": [
+   "Sirisilla, Sacharitha",
+   "Pardhasaradhi, Bethi",
+   "Zhou, Jing Lun",
+   "Jha, Ajit",
+   "Cenkeramaddi, Linga Reddy"
+  ],
+  "title": "Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices",
+  "year": "2025",
+  "venue": "IEEE Applied Sensing Conference (APSCON)",
+  "volume": "",
+  "issue": "",
+  "pages": "299-302",
+  "doi": "10.1109/apscon63569.2025.11144180",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4413978252",
+   "doi": "https://doi.org/10.1109/apscon63569.2025.11144180",
+   "title": "Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices",
+   "display_name": "Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "299",
+    "last_page": "302"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Sacharitha Sirisilla"
+     },
+     "raw_author_name": "Sacharitha Sirisilla"
+    },
+    {
+     "author": {
+      "display_name": "Bethi Pardhasaradhi"
+     },
+     "raw_author_name": "Bethi Pardhasaradhi"
+    },
+    {
+     "author": {
+      "display_name": "Jing Lun Zhou"
+     },
+     "raw_author_name": "Jing Zhou"
+    },
+    {
+     "author": {
+      "display_name": "Ajit Jha"
+     },
+     "raw_author_name": "Ajit Jha"
+    },
+    {
+     "author": {
+      "display_name": "Linga Reddy Cenkeramaddi"
+     },
+     "raw_author_name": "Linga Reddy Cenkeramaddi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Applied Sensing Conference (APSCON)",
+     "id": "https://openalex.org/S7407087119"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4413978252",
+    "doi": "https://doi.org/10.1109/apscon63569.2025.11144180"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4413978252",
+  "doi": "https://doi.org/10.1109/apscon63569.2025.11144180",
+  "title": "Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices",
+  "display_name": "Lightweight 2D CNN Fusion for Human Activity Recognition Using Multi-Transceiver CSI Data on Edge Devices",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "299",
+   "last_page": "302"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Sacharitha Sirisilla"
+    },
+    "raw_author_name": "Sacharitha Sirisilla"
+   },
+   {
+    "author": {
+     "display_name": "Bethi Pardhasaradhi"
+    },
+    "raw_author_name": "Bethi Pardhasaradhi"
+   },
+   {
+    "author": {
+     "display_name": "Jing Lun Zhou"
+    },
+    "raw_author_name": "Jing Zhou"
+   },
+   {
+    "author": {
+     "display_name": "Ajit Jha"
+    },
+    "raw_author_name": "Ajit Jha"
+   },
+   {
+    "author": {
+     "display_name": "Linga Reddy Cenkeramaddi"
+    },
+    "raw_author_name": "Linga Reddy Cenkeramaddi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Applied Sensing Conference (APSCON)",
+    "id": "https://openalex.org/S7407087119"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413978252",
+   "doi": "https://doi.org/10.1109/apscon63569.2025.11144180"
+  }
+ }
+}

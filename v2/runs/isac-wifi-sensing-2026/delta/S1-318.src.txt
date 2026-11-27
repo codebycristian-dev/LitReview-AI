@@ -1,0 +1,6 @@
+source fetch record for S1-318 (from records.tsv: source=OpenAlex year=2026 identifier=10.2528/pierc26080402)
+record title: Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions
+OpenAlex works/doi:10.2528/pierc26080402 -> ok (attempt 1)
+Crossref works/10.2528/pierc26080402 -> ok (attempt 1)
+abstract (retrieved):
+NOT RETRIEVED (no route returned an abstract)

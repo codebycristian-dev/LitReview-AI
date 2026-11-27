@@ -1,0 +1,181 @@
+{
+ "study_id": "S1-300",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2026.3661267?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:05Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/jiot.2026.3661267",
+  "title": "DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver"
+ },
+ "extracted": {
+  "authors": [
+   "Deng, Bin",
+   "Bai, Jiatong",
+   "Liu, Lingling",
+   "Zhao, Feilong",
+   "Xie, Zuming",
+   "Li, Maolin",
+   "Wang, Yan",
+   "Shu, Feng"
+  ],
+  "title": "DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver",
+  "year": "2026",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "13",
+  "issue": "8",
+  "pages": "17180-17193",
+  "doi": "10.1109/jiot.2026.3661267",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7128321522",
+   "doi": "https://doi.org/10.1109/jiot.2026.3661267",
+   "title": "DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver",
+   "display_name": "DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "13",
+    "issue": "8",
+    "first_page": "17180",
+    "last_page": "17193"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Bin Deng"
+     },
+     "raw_author_name": "Bin Deng"
+    },
+    {
+     "author": {
+      "display_name": "Jiatong Bai"
+     },
+     "raw_author_name": "Jiatong Bai"
+    },
+    {
+     "author": {
+      "display_name": "Lingling Liu"
+     },
+     "raw_author_name": "Lingling Liu"
+    },
+    {
+     "author": {
+      "display_name": "Feilong Zhao"
+     },
+     "raw_author_name": "Feilong Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Zuming Xie"
+     },
+     "raw_author_name": "Zuming Xie"
+    },
+    {
+     "author": {
+      "display_name": "Maolin Li"
+     },
+     "raw_author_name": "Maolin Li"
+    },
+    {
+     "author": {
+      "display_name": "Yan Wang"
+     },
+     "raw_author_name": "Yan Wang"
+    },
+    {
+     "author": {
+      "display_name": "Feng Shu"
+     },
+     "raw_author_name": "Feng Shu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7128321522",
+    "doi": "https://doi.org/10.1109/jiot.2026.3661267"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7128321522",
+  "doi": "https://doi.org/10.1109/jiot.2026.3661267",
+  "title": "DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver",
+  "display_name": "DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "13",
+   "issue": "8",
+   "first_page": "17180",
+   "last_page": "17193"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Bin Deng"
+    },
+    "raw_author_name": "Bin Deng"
+   },
+   {
+    "author": {
+     "display_name": "Jiatong Bai"
+    },
+    "raw_author_name": "Jiatong Bai"
+   },
+   {
+    "author": {
+     "display_name": "Lingling Liu"
+    },
+    "raw_author_name": "Lingling Liu"
+   },
+   {
+    "author": {
+     "display_name": "Feilong Zhao"
+    },
+    "raw_author_name": "Feilong Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Zuming Xie"
+    },
+    "raw_author_name": "Zuming Xie"
+   },
+   {
+    "author": {
+     "display_name": "Maolin Li"
+    },
+    "raw_author_name": "Maolin Li"
+   },
+   {
+    "author": {
+     "display_name": "Yan Wang"
+    },
+    "raw_author_name": "Yan Wang"
+   },
+   {
+    "author": {
+     "display_name": "Feng Shu"
+    },
+    "raw_author_name": "Feng Shu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7128321522",
+   "doi": "https://doi.org/10.1109/jiot.2026.3661267"
+  }
+ }
+}

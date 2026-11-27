@@ -1,0 +1,10 @@
+resolution attempt record for S1-037 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2022 identifier=10.1109/ieeeconf56349.2022.10052058
+record title: Data-Based Estimation of the Cramer-Rao Lower Bound for Direction-of-Arrival Estimation
+route 1: Crossref works/10.1109/ieeeconf56349.2022.10052058 -> ok
+route 2: OpenAlex works/doi:10.1109/ieeeconf56349.2022.10052058 -> abstract present
+resolved metadata: year=2022 venue=2022 56th Asilomar Conference on Signals, Systems, and Computers doi=10.1109/ieeeconf56349.2022.10052058 type=proceedings-article
+abstract (retrieved):
+The Cramer-Rao Bound (CRB) is a useful tool for studying many engineering problems involving parameter estimation. In order to make use of the CRB it needs to be calculated for the specific problem under consideration. This is typically done by deriving an explicit set of formulas which in many cases are quite complex. Alternatively, it is possible to estimate the CRB directly from data - either measured or computer generated. This paper describes a procedure for estimating the CRB in the Gaussian case and discusses its advantages and disadvantages. We note that the data-based CRB can be calculated even when an explicit mathematical model for the data is unavailable, or when there is significant mismatch between the assumed mathematical model and the real data.
+decision: disposition=stage1_excluded clause=not_question access_status=ABSTRACT_ONLY
+decision basis: abstract shows no ISAC/communication component (acoustic, speech or generic radar array processing)

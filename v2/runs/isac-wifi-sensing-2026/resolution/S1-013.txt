@@ -1,0 +1,11 @@
+resolution attempt record for S1-013 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2023 identifier=10.1109/tvt.2023.3325332
+record title: Channel Feature Projection Clustering Based Joint Channel and DoA Estimation for ISAC Massive MIMO OFDM System
+route 1: Crossref works/10.1109/tvt.2023.3325332 -> ok
+route 2: OpenAlex works/doi:10.1109/tvt.2023.3325332 -> abstract present
+resolved metadata: year=2024 venue=IEEE Transactions on Vehicular Technology doi=10.1109/tvt.2023.3325332 type=journal-article
+abstract (retrieved):
+In this article, we propose a channel feature projection clustering (CFPC) based joint channel state information and direction of arrival (JCDoA) estimation scheme for integrated sensing and communication (ISAC) massive multiple-input multiple-output (MIMO) orthogonal frequency division multiplexing (OFDM) system. Specifically, thespatial-delay domaincoarse channel estimation scheme is introduced first, and then theangular-domaincoarse direction of arrival (DoA) estimation is presented. In order to improve the performance of channel estimation, the angular subspace pruning (ASP) based channel state information (CSI) refinement scheme is proposed. Finally, the DoA refinement scheme based onangular-domainCFPC is proposed. The simulation results show that the proposed JCDoA scheme outperforms traditional least square (LS) and linear minimum mean square error (LMMSE) channel estimation schemes, multiple signal classification (MUSIC) and estimation of signal parameters via rotational invariance technique (ESPRIT) DoA estimation methods and their spatial smoothing (SS) enhancement schemes.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

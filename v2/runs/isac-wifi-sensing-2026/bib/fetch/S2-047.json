@@ -1,0 +1,37 @@
+{
+ "study_id": "S2-047",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2407.12537",
+ "fetched_at": "2026-11-18T16:24:23Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "2407.12537",
+  "title": "Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Yunwang",
+   "Kang, Yaozhong",
+   "Zhao, Ziqi",
+   "Hong, Yue",
+   "Meng, Lingxiao",
+   "Meng, Max Q. -H."
+  ],
+  "title": "Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot",
+  "year": "2024",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2407.12537",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2407.12537v1</id>\n    <title>Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot</title>\n    <updated>2024-07-17T13:18:47Z</updated>\n    <link href=\"https://arxiv.org/abs/2407.12537v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2407.12537v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper presents a collaborative fall detection and response system integrating Wi-Fi sensing with robotic assistance. The proposed system leverages channel state information (CSI) disruptions caused by movements to detect falls in non-line-of-sight (NLOS) scenarios, offering non-intrusive monitoring. Besides, a companion robot is utilized to provide assistance capabilities to navigate and respond to incidents autonomously, improving efficiency in providing assistance in various environments. The experimental results demonstrate the effectiveness of the proposed system in detecting falls and responding effectively.</summary>\n    <category term=\"cs.RO\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-07-17T13:18:47Z</published>\n    <arxiv:comment>Draft for the submission of Robio 2024</arxiv:comment>\n    <arxiv:primary_category term=\"cs.RO\"/>\n    <author>\n      <name>Yunwang Chen</name>\n    </author>\n    <author>\n      <name>Yaozhong Kang</name>\n    </author>\n    <author>\n      <name>Ziqi Zhao</name>\n    </author>\n    <author>\n      <name>Yue Hong</name>\n    </author>\n    <author>\n      <name>Lingxiao Meng</name>\n    </author>\n    <author>\n      <name>Max Q. -H. Meng</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2407.12537v1</id>\n    <title>Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot</title>\n    <updated>2024-07-17T13:18:47Z</updated>\n    <link href=\"https://arxiv.org/abs/2407.12537v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2407.12537v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>This paper presents a collaborative fall detection and response system integrating Wi-Fi sensing with robotic assistance. The proposed system leverages channel state information (CSI) disruptions caused by movements to detect falls in non-line-of-sight (NLOS) scenarios, offering non-intrusive monitoring. Besides, a companion robot is utilized to provide assistance capabilities to navigate and respond to incidents autonomously, improving efficiency in providing assistance in various environments. The experimental results demonstrate the effectiveness of the proposed system in detecting falls and responding effectively.</summary>\n    <category term=\"cs.RO\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2024-07-17T13:18:47Z</published>\n    <arxiv:comment>Draft for the submission of Robio 2024</arxiv:comment>\n    <arxiv:primary_category term=\"cs.RO\"/>\n    <author>\n      <name>Yunwang Chen</name>\n    </author>\n    <author>\n      <name>Yaozhong Kang</name>\n    </author>\n    <author>\n      <name>Ziqi Zhao</name>\n    </author>\n    <author>\n      <name>Yue Hong</name>\n    </author>\n    <author>\n      <name>Lingxiao Meng</name>\n    </author>\n    <author>\n      <name>Max Q. -H. Meng</name>\n    </author>\n  </entry>"
+ }
+}

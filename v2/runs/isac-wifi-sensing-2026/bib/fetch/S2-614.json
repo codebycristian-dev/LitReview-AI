@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-614",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/sensys-adjunct71932.2026.00034?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:45Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/sensys-adjunct71932.2026.00034",
+  "title": "Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices"
+ },
+ "extracted": {
+  "authors": [
+   "Zhevnenko, Dmitry",
+   "Makarov, Ilya",
+   "Kovalenko, Aleksandr",
+   "Чернышов, Евгений",
+   "Khrushchev, Alexandr",
+   "Mkhitarian, Artem",
+   "Makarov, Mikhail",
+   "Asyaev, Timur"
+  ],
+  "title": "Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices",
+  "year": "2026",
+  "venue": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)",
+  "volume": "",
+  "issue": "",
+  "pages": "49-50",
+  "doi": "10.1109/sensys-adjunct71932.2026.00034",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7165918955",
+   "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00034",
+   "title": "Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices",
+   "display_name": "Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "49",
+    "last_page": "50"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Dmitry Zhevnenko"
+     },
+     "raw_author_name": "Dmitry Zhevnenko"
+    },
+    {
+     "author": {
+      "display_name": "Ilya Makarov"
+     },
+     "raw_author_name": "Ilya Makarov"
+    },
+    {
+     "author": {
+      "display_name": "Aleksandr Kovalenko"
+     },
+     "raw_author_name": "Aleksandr Kovalenko"
+    },
+    {
+     "author": {
+      "display_name": "Евгений Чернышов"
+     },
+     "raw_author_name": "Evgenii Chernyshov"
+    },
+    {
+     "author": {
+      "display_name": "Alexandr Khrushchev"
+     },
+     "raw_author_name": "Alexandr Khrushchev"
+    },
+    {
+     "author": {
+      "display_name": "Artem Mkhitarian"
+     },
+     "raw_author_name": "Artem Mkhitarian"
+    },
+    {
+     "author": {
+      "display_name": "Mikhail Makarov"
+     },
+     "raw_author_name": "Mikhail Makarov"
+    },
+    {
+     "author": {
+      "display_name": "Timur Asyaev"
+     },
+     "raw_author_name": "Timur Asyaev"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)",
+     "id": "https://openalex.org/S7407097568"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7165918955",
+    "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00034"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7165918955",
+  "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00034",
+  "title": "Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices",
+  "display_name": "Poster Abstract: Q-Count, Single-Link Wifi CSI People Counting in Quasi-Static Offices",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "49",
+   "last_page": "50"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Dmitry Zhevnenko"
+    },
+    "raw_author_name": "Dmitry Zhevnenko"
+   },
+   {
+    "author": {
+     "display_name": "Ilya Makarov"
+    },
+    "raw_author_name": "Ilya Makarov"
+   },
+   {
+    "author": {
+     "display_name": "Aleksandr Kovalenko"
+    },
+    "raw_author_name": "Aleksandr Kovalenko"
+   },
+   {
+    "author": {
+     "display_name": "Евгений Чернышов"
+    },
+    "raw_author_name": "Evgenii Chernyshov"
+   },
+   {
+    "author": {
+     "display_name": "Alexandr Khrushchev"
+    },
+    "raw_author_name": "Alexandr Khrushchev"
+   },
+   {
+    "author": {
+     "display_name": "Artem Mkhitarian"
+    },
+    "raw_author_name": "Artem Mkhitarian"
+   },
+   {
+    "author": {
+     "display_name": "Mikhail Makarov"
+    },
+    "raw_author_name": "Mikhail Makarov"
+   },
+   {
+    "author": {
+     "display_name": "Timur Asyaev"
+    },
+    "raw_author_name": "Timur Asyaev"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems - Posters and Demos (SenSys-Adjunct)",
+    "id": "https://openalex.org/S7407097568"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7165918955",
+   "doi": "https://doi.org/10.1109/sensys-adjunct71932.2026.00034"
+  }
+ }
+}

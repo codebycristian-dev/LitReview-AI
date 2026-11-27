@@ -1,0 +1,548 @@
+{
+ "S0002": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4312315524",
+  "title": "Measuring 5G Electric Fields Strength With Software Defined Radios",
+  "abstract": ""
+ },
+ "S0007": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4392888753",
+  "title": "Human electromagnetic field exposure in wearable communications systems: A review",
+  "abstract": ""
+ },
+ "S0008": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4379988157",
+  "title": "NextGEM: Next-Generation Integrated Sensing and Analytical System for Monitoring and Assessing Radiofrequency Electromagnetic Field Exposure and Health",
+  "abstract": ""
+ },
+ "S0009": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4306763756",
+  "title": "Electromagnetic Field Strength Measurements in a Private 5G Campus Network",
+  "abstract": ""
+ },
+ "S0010": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4389816989",
+  "title": "SDR-Based Portable System for Evaluating Exposure to Ambient Electromagnetic Fields",
+  "abstract": ""
+ },
+ "S0011": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4388452147",
+  "title": "Software defined radio frequency sensing framework for Internet of Medical Things",
+  "abstract": ""
+ },
+ "S0025": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4293664252",
+  "title": "SDR-Enabled Multichannel Real-Time Measurement System for In Situ EMF Exposure Evaluation",
+  "abstract": ""
+ },
+ "S0029": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4302307635",
+  "title": "Electromagnetic spectrum monitoring of LTE channels based on SDR portable sensor: preliminary analysis",
+  "abstract": ""
+ },
+ "S0031": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4410082610",
+  "title": "Performance Evaluation and Calibration of Electromagnetic Field (EMF) Area Monitors Using a Multi-Wire Transverse Electromagnetic (MWTEM) Transmission Line",
+  "abstract": ""
+ },
+ "S0034": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4402626012",
+  "title": "Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions",
+  "abstract": ""
+ },
+ "S0039": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4302307717",
+  "title": "Measurements of Human Exposure to EMF from 4G systems: some experimental issues in urban environments",
+  "abstract": ""
+ },
+ "S0048": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4411878484",
+  "title": "Machine Learning Approach for Ground-Level Estimation of Electromagnetic Radiation in the Near Field of 5G Base Stations",
+  "abstract": ""
+ },
+ "S0059": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4292972924",
+  "title": "EMF Exposure in 5G Standalone mm-Wave Deployments: What Is the Impact of Downlink Traffic?",
+  "abstract": ""
+ },
+ "S0071": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4410144923",
+  "title": "Electromagnetic Radiation Emissions by Mobile Devices Under Distinct Ways of Usage",
+  "abstract": ""
+ },
+ "S0074": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4411243059",
+  "title": "The Parametrization of Electromagnetic Emissions and Hazards from a Wearable Device for Wireless Information Transfer with a 2.45 GHz ISM Band Antenna",
+  "abstract": ""
+ },
+ "S0083": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4411975666",
+  "title": "Comparison Between Broadband and Personal Exposimeter Measurements for EMF Exposure Map Development Using Evolutionary Programming",
+  "abstract": ""
+ },
+ "S0087": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4360770949",
+  "title": "Catch the Pitch of 5G FWA: EMF and Throughput Measurements of 3.5-GHz Standalone Deployment in a Baseball Stadium",
+  "abstract": ""
+ },
+ "S0090": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W7160125511",
+  "title": "Integrated IoT–UAV Architecture for Three-Dimensional Electromagnetic Radiation Monitoring and Intelligent Source Classification",
+  "abstract": ""
+ },
+ "S0101": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9465022",
+  "title": "Isotropic near field measurement system for new generation communication signals: preliminary design and USRP calibration",
+  "abstract": ""
+ },
+ "S0102": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:8724739",
+  "title": "Low Cost Solution Based on Software Defined Radio for the RF Exposure Assessment: A Performance Analysis",
+  "abstract": ""
+ },
+ "S0103": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9769373",
+  "title": "Measurements of IP3 and P1dB for Spectrum Monitoring with Software Defined Radios",
+  "abstract": ""
+ },
+ "S0104": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:10129117",
+  "title": "Measuring EMF and Throughput Before and After 5G Service Activation in a Residential Area",
+  "abstract": ""
+ },
+ "S0105": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9102269",
+  "title": "A Near-Field Measurement and Calibration Technique: Radio-Frequency Electromagnetic Field Exposure Assessment of Millimeter-Wave 5G Devices",
+  "abstract": ""
+ },
+ "S0106": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9682753",
+  "title": "RF-EMF Exposure Measurement for 5G Over Mm-Wave Base Station With MIMO Antenna",
+  "abstract": ""
+ },
+ "S0107": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9785441",
+  "title": "Near-field power density and calibration for devices operating above 6 GHz (result page returned abstract only, title unresolved)",
+  "abstract": ""
+ },
+ "S0110": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1424-8220/23/6/3312",
+  "title": "Comparison of Low-Cost 5G Electromagnetic Field Sensors",
+  "abstract": ""
+ },
+ "S0113": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1424-8220/26/2/533",
+  "title": "Low-Cost Sensors in 5G RF-EMF Exposure Monitoring: Validity and Challenges",
+  "abstract": ""
+ },
+ "S0114": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1424-8220/24/23/7849",
+  "title": "Improving Monitoring of Indoor RF-EMF Exposure Using IoT-Embedded Sensors and Kriging Techniques",
+  "abstract": ""
+ },
+ "S0115": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1424-8220/22/5/1715",
+  "title": "Lessons Learned from a Distributed RF-EMF Sensor Network",
+  "abstract": ""
+ },
+ "S0117": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "frontiers:fpubh.2021.777798",
+  "title": "Artificial Neural Network-Based Uplink Power Prediction From Multi-Floor Indoor Measurement Campaigns in 4G Networks",
+  "abstract": ""
+ },
+ "S0125": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "itu:R-REP-SM.2452-1-2022",
+  "title": "ITU-R Report SM.2452-1: Electromagnetic field measurements to assess human exposure",
+  "abstract": ""
+ },
+ "S0126": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "itu:R-REP-SM.2452-2019",
+  "title": "ITU-R Report SM.2452: Electromagnetic field measurements to assess human exposure",
+  "abstract": ""
+ },
+ "S0131": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "etsi:eg_202_373",
+  "title": "ETSI EG 202 373: guide to the methods of measurement of radio frequency fields",
+  "abstract": ""
+ },
+ "S0133": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "etsi:tr_101_870",
+  "title": "ETSI TR 101 870: exposure to non-ionising electromagnetic fields, guidelines for working conditions",
+  "abstract": ""
+ },
+ "S0157": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1109/tim.2023.3335523",
+  "title": "A Weight Extreme Value Detection Method of Radio Frequency I/Q Data Comparison",
+  "abstract": ""
+ },
+ "S0159": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.3390/microwave2040015",
+  "title": "Improving the Dynamic Range of Software-Defined Radio Receivers for Spectrum measurement",
+  "abstract": ""
+ },
+ "S0160": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1590/2179-10742023v22i3274047",
+  "title": "Software-Defined Radio Applied to a Shielding Effectiveness Measurement",
+  "abstract": ""
+ },
+ "S0161": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.35445/alishlah.v14i2.1459",
+  "title": "Feasibility Test of Raspberry Pi Based Spectrum Analyzer",
+  "abstract": ""
+ },
+ "S0163": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.2528/pierl21111106",
+  "title": "Near-Field Measurement System Based on a Software Defined Radio",
+  "abstract": ""
+ },
+ "S0165": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1109/access.2025.3611877",
+  "title": "Electromagnetic Environment Simulation Software Design and Its Application",
+  "abstract": ""
+ },
+ "S0166": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.68302/std2026.vol1.156",
+  "title": "Electromagnetic Protection Using Software-Defined Radio",
+  "abstract": ""
+ },
+ "S0167": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.2478/kbo-2024-0099",
+  "title": "Enhanced Spectrum Monitoring Capabilities Based on Software-Defined Radio",
+  "abstract": ""
+ },
+ "S0168": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1002/ecj.70015",
+  "title": "Measurement of Outdoor Micro-Environmental Radio Frequency Electromagnetic Field",
+  "abstract": ""
+ },
+ "S0174": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.3390/electronics12132920",
+  "title": "Real-Time Statistical Measurement of Wideband Signals Based on Software Defined Radio",
+  "abstract": ""
+ },
+ "S0175": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1590/2179-10742021v20i4254767",
+  "title": "Implementation of a Spectrum Analyzer Using the Software-Defined Radio Concept",
+  "abstract": ""
+ },
+ "S0245": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4404854683",
+  "title": "systematic review of exposure studies to radiofrequency electromagnetic fields spot measurements and mixed methodologies",
+  "abstract": ""
+ },
+ "S0248": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4407767523",
+  "title": "spatial and temporal mapping of rf exposure in an urban core using exposimeter and gis",
+  "abstract": ""
+ },
+ "S0250": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4399209359",
+  "title": "smartphone based methodology applied to electromagnetic field exposure assessment",
+  "abstract": ""
+ },
+ "S0251": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W7126203693",
+  "title": "non ionising electromagnetic fields measurement of exposure of city dwellers in urban environments in central spain",
+  "abstract": ""
+ },
+ "S0252": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4413358511",
+  "title": "dual evaluation and spatial analysis of rf emf exposure in 5g theoretical extrapolations and direct measurements",
+  "abstract": ""
+ },
+ "S0254": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4391328213",
+  "title": "emf exposure in public places in central greece active versus non active users 5g exposure",
+  "abstract": ""
+ },
+ "S0256": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4416083421",
+  "title": "exposnet a deep learning framework for emf exposure prediction in complex urban environments",
+  "abstract": ""
+ },
+ "S0260": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4386995518",
+  "title": "artificial neural network based prediction of long term electric field strength level emitted by 2g 3g 4g base station",
+  "abstract": ""
+ },
+ "S0261": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W4416997559",
+  "title": "comparing explainable ai models shap lime and their role in electric field strength prediction over urban areas",
+  "abstract": ""
+ },
+ "S0275": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1016/j.envres.2022.113577",
+  "title": "minimization of measuring points for the electric field exposure map generation in indoor environments by means of kriging interpolation and selective sampling",
+  "abstract": ""
+ },
+ "S0277": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.15199/48.2025.12.16",
+  "title": "the effect of wireless and wired headphones on radiofrequency electromagnetic field exposure",
+  "abstract": ""
+ },
+ "S0278": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.7759/cureus.117957",
+  "title": "swedish public railway transportation environments may be associated with high exposure to radiofrequency electromagnetic field rf emf radiation",
+  "abstract": ""
+ },
+ "S0279": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1016/j.envres.2026.125886",
+  "title": "citizen science based mapping of radiofrequency electromagnetic field exposure in europe a proof of concept validation study",
+  "abstract": ""
+ },
+ "S0280": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1088/1742-6596/1248/1/012075",
+  "title": "assessment of a localized deterministic spatial interpolation method in generating an indoor radiofrequency radiation map",
+  "abstract": ""
+ },
+ "S0281": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1109/access.2025.3555388",
+  "title": "auto induced downlink radiofrequency electromagnetic field exposure at 3 5 ghz with focusing near the head",
+  "abstract": ""
+ },
+ "S0282": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1002/bem.70030",
+  "title": "exposure variability between 1 or 6 minute and 30 minute averaging time lengths in radiofrequency electromagnetic field exposure monitoring",
+  "abstract": ""
+ },
+ "S0293": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "10.1109/access.2020.3033800",
+  "title": "measurements and analysis of personal exposure to radiofrequency electromagnetic fields at outdoor and indoor school buildings a case study at a spanish school",
+  "abstract": ""
+ },
+ "S0296": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "arxiv:2605.03207",
+  "title": "phy2 exposnet a physics informed neural network for emf exposure mapping in complex urban environments",
+  "abstract": ""
+ },
+ "S0316": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9769645",
+  "title": "EME-Net: A U-net-based Indoor EMF Exposure Map Reconstruction Method",
+  "abstract": ""
+ },
+ "S0317": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:11527354",
+  "title": "Combined Experimental-Numerical Spatio-Temporal Mapping of RF-EMF Exposure in City Environments",
+  "abstract": ""
+ },
+ "S0318": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:10135100",
+  "title": "An Extrapolation Approach for RF-EMF Exposure Prediction in an Urban Area Using Artificial Neural Network",
+  "abstract": ""
+ },
+ "S0319": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "ieee:9580794",
+  "title": "Site analysis and measurement point selection for EMF exposure assessment (title unresolved from result page)",
+  "abstract": ""
+ },
+ "S0320": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1660-4601/17/15/5339",
+  "title": "Design of an Integrated Platform for Mapping Residential Exposure to RF-EMF Sources",
+  "abstract": ""
+ },
+ "S0321": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1660-4601/17/6/1898",
+  "title": "Georeferencing of Personal Exposure to Radiofrequency Electromagnetic Fields from Wi-Fi in a University Area",
+  "abstract": ""
+ },
+ "S0322": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "mdpi:1424-8220/25/5/1301",
+  "title": "Spatial and Temporal Mapping of RF Exposure in an Urban Core Using Exposimeter and GIS",
+  "abstract": ""
+ },
+ "S0325": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "itu:T-REC-K.113-2025",
+  "title": "ITU-T K.113: guidance on RF-EMF measurement and averaging in exposure assessment",
+  "abstract": ""
+ },
+ "S0326": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "itu:T-REC-K.61-2025",
+  "title": "ITU-T K.61: guidance on measurement and numerical prediction of electromagnetic fields for compliance with human exposure limits",
+  "abstract": ""
+ },
+ "S0327": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "itu:T-REC-K.156-2024",
+  "title": "ITU-T K.156: time and spatial averaging in RF-EMF exposure assessment",
+  "abstract": ""
+ },
+ "S0333": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4396636856",
+  "title": "Modeling Electromagnetic Field Radiation Variability for Minimization of Exposure Rate in Public Health Environments: A Machine Learning Approach",
+  "abstract": "Public Health awareness of the exposure to radiofrequency electromagnetic fields (Rf-EMF) is necessary for epidemiological studies on possible bio-effects. The Knowledge will promote good health, reduce health risk factors, lower morbidity and mortality rates often associated with public health environment (PHE). Modeling EMF radiation variability and its application is vital given the prospective growth in both the number of mobile devices and equipment radiating electromagnetic fields (EMF) and the increasing concerns in the general public. The main goal of this work is to develop a framework based on Machine Learning (ML) approach to determine the exposure level on time-based variances within and during operational procedures of frequency bands used in mobile telecommunication, digital devices, transmitters, broadcasting terminals etc. The system adopts the measurements and instrumentation methodology, using a handheld Poniie pn8000 multi-field EMF metre and EME Spy exposimeter with a detection limit of 0.0066mW/m (2) with sampling at certain interval in a specific frequency ensemble. The measurements were synthesized as exposure coefficients with assessment based on EMF radiation from emitting devices and matching with International Commission on Non-Ionizing Radiation Protection (ICNIRP) standards endorsed by WHO. Consequently, obtained data was processed and segmented into training and test sets on 70:30 ratios respectively. Computing modeling of the system was performed with R programming language using data obtained from field measurements and records. The prosed system used Ensemble ML-Random Forest Algorithm and Decision Tree algorithm (DTA). Performance evaluation and results obtained clearly demonstrates 87% based on the Confusion Matrix (CM) outcomes for Random Forest and Decision Tree presents 56%. This justifies the capability of ML techniques in accurately classifying EMF radiation to mitigate exposure rate and improve healthcare throughput. The model was transformed and deployed in a production system API environment with Graphical User Interface (GUI) for flexibility. This work revealed relating potential health bio-effects associated with EMF exposure and the different parameters that are currently used for evaluating, limiting, and mitigating the impact of the exposure on the general public."
+ },
+ "S0335": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4411640025",
+  "title": "Machine Learning Techniques for Postprocessing Electromagnetic Exposure Simulations",
+  "abstract": "This paper presents methods for refinement of the electromagnetic fields obtained through coarse mesh simulations. All simulations were conducted at 10 GHz. A high-resolution dense mesh simulation ($\\lambda /30$) was used as a benchmark, revealing significant discrepancies when compared to a coarse mesh simulation ($\\lambda /10$), especially in peak absorbed power density ($S_{ab}$) regions. To address this problem, interpolation techniques were employed, including curve fitting a polynomial, and an idealized analytical expression, and post-processing aided by convolutional neural networks (CNNs) with either a fully connected or a superpixel first layer. Both CNN approaches demonstrate significant error reduction, lowering the maximum absolute error from approximately 80 W/m$^{2}$(20%) to 50 W/m$^{2}$(12.5%), proving its effectiveness as a post-processing tool. These findings highlight the potential of machine learning-based techniques in the postprocessing of electromagnetic exposure simulations."
+ },
+ "S0336": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4414018390",
+  "title": "Electromagnetic Field Distribution Mapping: A Taxonomy and Comprehensive Review of Computational and Machine Learning Methods",
+  "abstract": "Electromagnetic field (EMF) exposure mapping is increasingly important for ensuring compliance with safety regulations, supporting the deployment of next-generation wireless networks, and addressing public health concerns. While numerous surveys have addressed specific aspects of radio propagation or radio environment maps, a comprehensive and unified overview of EMF mapping methodologies has been lacking. This review bridges that gap by systematically analyzing computational, geospatial, and machine learning approaches used for EMF exposure mapping across both wireless communication engineering and public health domains. A novel taxonomy is introduced to clarify overlapping terminology—encompassing radio maps, radio environment maps, and EMF exposure maps—and to classify construction methods, including analytical models, model-based interpolation, and data-driven learning techniques. In addition, the review highlights domain-specific challenges such as indoor versus outdoor mapping, data sparsity, and model generalization, while identifying emerging opportunities in hybrid modeling, big data integration, and explainable AI. By combining perspectives from communication engineering and public health, this work provides a broader and more interdisciplinary synthesis than previous surveys, offering a structured reference and roadmap for advancing robust, scalable, and socially relevant EMF mapping frameworks."
+ },
+ "S0337": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4410028528",
+  "title": "Predicting Electromagnetic Field Exposure Using Artificial Intelligence Methods",
+  "abstract": "This study explores the application of Artificial Intelligence (AI) in predicting electromagnetic field (EMF) exposure levels in urban environments. Machine Learning (ML) and Deep Learning (DL) models were developed to estimate the electric field (E, in V/m) at specific locations without requiring direct measurements. Measurements were conducted in Thessaloniki, Greece, covering a diverse urban landscape, including commercial and residential areas. The methodology involved collecting EMF data using high-precision equipment, validating and refining publicly available datasets, and extracting key features using Geographic Information System (GIS) tools. Essential input features included distances to the nearest base stations, their installation heights, classification of base stations regarding their emitted power, number of obstructing buildings, built area density, and line-of-sight (LOS) conditions. The AI models demonstrated strong predictive performance, with mean absolute errors (MAE) slightly above 0.3 V/m. The study highlights the importance of proper data preprocessing, feature selection, and integration of real-world measurements into AI-based prediction models. The results suggest that AI can serve as a reliable alternative for EMF exposure assessment, potentially reducing the need for costly and time-consuming field measurements while ensuring compliance with safety regulations."
+ },
+ "S0338": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W7204811352",
+  "title": "Numerical and machine learning-based modelling of electromagnetic exposure and thermal effects in human head at 2.45 GHz",
+  "abstract": ""
+ },
+ "S0340": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4364322211",
+  "title": "Machine Learning Modeling for Radiofrequency Electromagnetic Fields (RF-EMF) Signals From mmWave 5G Signals",
+  "abstract": "5G is the next-generation mobile communication technology expected to deliver more excellent data rates than Long Term Evolution (LTE). It offers ultra-low latency and ultra-high dependability, allowing revolutionary services across sectors. 5G mm-Wave base stations may emit harmful radiofrequency electromagnetic fields (RF-EMF). However, RF-EMF concern raises health and safety. From our research, the RF-EMF prediction model lacks papers or publications. This study uses IEEE and ICNIRP standards for assessment and exposure limits. The measuring campaign analyses one sector of a 5G base station (5G-BS) operation on 29.5 GHz in Cyberjaya, Malaysia. This study proposes two prediction models. The first model predicts signal beam RF-EMF, and the second predicts base station RF-EMF. Each model contains three neural network techniques to forecast RF-EMF values: Approximate-RBFNN, Exact-RBFNN, and GRNN. The results are analysed and compared with the measured data, observing which algorithm is more accurate by calculating the RMSE of each algorithm. As a result, it can observe that the Exact-RBFNN algorithm is the best algorithm to predict the RF-EMF because it shows a good agreement with the measured value. Besides that, in 1-min duration, the difference between predicted and measured values reached 0.2 less channels. However, in 6-min and 30-min, it can observe more accurate results since the differences between values reached 0.1in the situations. In addition, the ICNIRP standard was used and compared with the result and validation value of the algorithms."
+ },
+ "S0343": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4396982248",
+  "title": "Physics-Informed Machine Learning Modelling of RF-EMF Exposure in Massive MIMO Systems",
+  "abstract": "Beamforming and massive multiple-input-multiple-output (mMIMO) technologies are key features of base stations (BSs) in the fifth-generation (5G) of mobile networks. This technology is used to focus more radio frequency (RF) energy towards actively connected users to improve their connection/performance, resulting in high variations in the radio frequency electromagnetic fields (RF-EMFs). This paper proposes a new methodology for modelling the RF-EMF exposure for 5G new radio (NR) mMIMO BS by means of a physics-informed machine learning (ML) approach using empirical measurement data. More precisely, the main focus of our work is to develop a suitable traceable RF-EMF exposure prediction tool in the context of 5G mMIMO BSs that can serve multiple mobile users (i.e. multiple-user MIMO (MU-MIMO)) within realistic real-world environments and scenarios. Our RF-EMF prediction tool relies on empirical measurement data acquired via a user-controllable mMIMO beamforming testbed and traceable RF-EMF measurement capability, where both indoor and outdoor RF-EMF measurement campaigns have been carried out. During the measurement campaigns various factors such as number of users, position of users and data duty cycles were considered. Using an ensemble of gradient boosted decision trees, we show that a physics-informed approach can improve predictive performance of RF-EMF compared with a purely data-driven approach, with the ability to extrapolate values of RF-EMF exposure to larger distances. Results show a coefficient of determination value of 0.86 on a 10-fold cross-validated experimental dataset. We also compare the sensitivity of RF-EMF exposure to various factors in the model, and show that model predictions become isotropic for large numbers of beam configurations, simplifying the exposure measurement methodology of 5G systems."
+ },
+ "S0344": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W3094109557",
+  "title": "Stochastic Dosimetry and Machine Learning: Innovative Approaches for Facing Challenges in Exposure Assessment in Realistic Scenarios",
+  "abstract": "Innovative approaches, such as stochastic dosimetry and Machine Learning, can be complementary to traditional methods for electromagnetic field (EMF) exposure assessment, overcoming limitations and allowing extraction of new/deeper information. In this study, two examples of innovative EMF exposure assessment approaches are presented: (i) a stochastic approach based on low rank tensor approximations to assess indoor exposure to WLAN access point with unknown location and (ii) an application of Machine Learning to characterize indoor residential exposures to ELF magnetic field in children by considering the type of electric networks near the child home, the age and type of the child home, the type of heating and the family size."
+ },
+ "S0345": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4410582136",
+  "title": "Time-Series RF-EMF Predictions for Exposure Assessments Using Machine Learning Techniques",
+  "abstract": "This paper performs time-series forecasts for radio-frequency electromagnetic field (RF-EMF) exposure assessments, leveraging machine learning (ML) methods. More specifically, a deep bidirectional long short-term memory (BiLSTM) network is proposed, which is trained and tested on long-term electric field time-series data collected by a monitoring station at frequencies between 100 kHz and 7 GHz. The adopted ML network performs very well during the testing phase delivering quite accurate time-series forecasts for unknown inputs. Finally, future electric field sequences are forecasted where the encountered electric field periodic patterns, which are correlated with the daily life, remain consistent."
+ },
+ "S0347": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "W3029744025",
+  "title": "Machine learning–based identification of radiofrequency electromagnetic radiation (RF-EMR) effect on brain morphology: a preliminary study",
+  "abstract": ""
+ },
+ "S0348": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4395680638",
+  "title": "Electromagnetic Field Exposure-Aware AI Framework for Integrated Sensing and Communications-Enabled Ambient Backscatter Wireless Networks",
+  "abstract": "An exponential increase in the volume of connected user proximity wireless devices (UPWDs) is spearheading a hyper-connected ecosystem, which may enable smart cities, industries, and connected healthcare. However, this increase in the number of connected UPWDs results in significant amplification in electromagnetic field (EMF) exposure among users and consequently may result in potential physiological effects. Integrated sensing and communication (ISAC)-enabled ambient backscatter communication (ABC) is a promising technology that can power low-energy sensors and facilitate communication between data sources and sinks by reusing the available resources. The power-domain non-orthogonal multiple access (PD-NOMA) has the potential to provide channel resources to an increasing number of users simultaneously while adhering to the quality of service (QoS) requirements. However, empowering PD-NOMA with machine learning (ML) can mitigate challenges in massive channel access. This work uses a k-medoid and Silhouette analysis for sub-carrier allocation and optimizes power allocation to the users with optimization techniques using PD-NOMA in an ABC-enabled cellular network. The proposed system demonstrates a significant capability to reduce the aggregated uplink EMF exposure using robust and low-complexity ML techniques. The simulations show a superior performance compared to the state-of-the-art methods."
+ },
+ "S0349": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4411725545",
+  "title": "Explainable AI for Spectral Analysis of Electromagnetic Fields",
+  "abstract": "This study explores the application of Explainable Artificial Intelligence (XAI) techniques to the spectral analysis of electromagnetic field (EMF) measurements conducted across various frequency bands in Cyprus. Using an extensive data set obtained from mobile telephony, radio broadcasting, and terrestrial digital television sources, this work aims to capture real-world EMF exposure levels spanning frequencies from 30 MHz to 6 GHz. The frequency bands analyzed include FM radio (87.5–108 MHz), VHF, UHF television, and various mobile telephony zones (700 MHz, 800 MHz, 900 MHz, 1800 MHz, 2100 MHz, 2600 MHz, and 3600 MHz), representing both traditional and emerging wireless technologies. A comparative evaluation of six machine learning algorithms was conducted: XGBoost, LightGBM, Random Forests, k-Nearest Neighbors, Neural Networks and Decision Trees to assess prediction performance across each frequency band. Furthermore, SHAP (SHapley Additive exPlanations) was employed to elucidate the contribution of spatial and demographic characteristics to the intensity of the EMF. The results show that ensemble tree-based methods, particularly Random Forests and LightGBM, consistently outperformed simpler models in accuracy and interpretability. The integration of SHAP enabled transparent feature attribution, revealing distinctive exposure patterns linked to urban topology, population density, and built environment metrics. This approach enables data-driven EMF exposure mapping, aiding urban infrastructure planning, compliance monitoring, and public health risk evaluation."
+ },
+ "S0353": {
+  "access_status": "ABSTRACT_ONLY",
+  "openalex_id": "W4409882979",
+  "title": "Explainable Machine Learning for Radio Environment Mapping: An Intelligent System for Electric Field Strength Monitoring",
+  "abstract": "The accurate characterization of signal propagation is critical for optimizing wireless network performance and supporting applications such as electromagnetic field (EMF) exposure assessment and the development of Radio Environmental Maps (REMs). This study proposes a novel, explainable machine learning system to predict electric field strength across diverse urban, semi-urban, and rural environments in Cyprus. The system is trained on a rich dataset comprising 6,543 EMF measurements collected in 2023 at mobile phone and digital TV stations, following CEPT/ECC/REC/(02)04 recommendations. The dataset includes geospatial and environmental features such as antenna distance, population density, urbanization level, and detailed built environment characteristics (e.g., volume, surface, and height). We evaluate multiple machine learning models—kNN, neural networks, decision trees, random forests, XGBoost, and LightGBM—using a two-semester split for training and assessment. Best performance was achieved with the Random Forest model, which yielded the lowest RMSE among all models. Gradient boosting models (XGBoost and LightGBM) also performed well, with RMSE values slightly higher than RF while offering flexible and scalable configurations. In contrast, k-NN and neural networks showed higher RMSE values, indicating they were less effective for this specific task. Across all models, confidence intervals were narrow, demonstrating stable and reliable predictions. Explainable AI techniques revealed that antenna distance, building volume, and population density are the most influential predictors of EMF intensity. Our approach outperforms traditional signal models by incorporating urban morphology and demographic context. As part of this system, we also create a Geographic Information System (GIS) that displays electromagnetic field strength maps derived from our explainable machine learning models. This contributes a scalable, interpretable framework for EMF exposure mapping to support regulatory monitoring, urban planning, and smart city initiatives."
+ },
+ "S0361": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "cr:10.21956/openreseurope.21367.r52577",
+  "title": "Review: Determining the relationship between mobile phone network signal strength and radiofrequency electromagnetic field exposure: protocol and pilot study to derive conversion functions (Round2/Review1)",
+  "abstract": ""
+ },
+ "S0363": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "cr:10.1109/comcas52219.2021.9629063",
+  "title": "Misunderstandings about radiofrequency electromagnetic field exposure and 5G misinformation",
+  "abstract": ""
+ },
+ "S0365": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "cr:10.1109/emceurope51680.2022.9901294",
+  "title": "Effectiveness of Radiofrequency Field Exposure Assessment for Vehicle Occupants Based on Empty Vehicle Field Data and Field Reference Levels",
+  "abstract": ""
+ },
+ "S0371": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "cr:10.1109/mipro65660.2025.11131722",
+  "title": "Broadband Measurements of Electromagnetic Field Exposure Levels in Indoor and Outdoor Environments",
+  "abstract": ""
+ },
+ "S0375": {
+  "access_status": "METADATA_ONLY",
+  "openalex_id": "cr:10.1109/piers-spring46901.2019.9017397",
+  "title": "The Model of Equivalent Radiofrequency Electromagnetic Field Exposure for Biological Effect Assessment",
+  "abstract": ""
+ }
+}

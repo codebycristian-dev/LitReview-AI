@@ -1,0 +1,5 @@
+source fetch record for S2-367 (from records.tsv: source=OpenAlex year=2026 identifier=10.1016/j.phycom.2025.102991)
+record title: CSI-Based Location-Independent human activity recognition using spatiotemporal feature alignment
+OpenAlex works/doi:10.1016/j.phycom.2025.102991 -> ok (attempt 1)
+Crossref works/10.1016/j.phycom.2025.102991 -> ok (attempt 1)
+no abstract retrievable from OpenAlex, Crossref or arXiv for this identifier

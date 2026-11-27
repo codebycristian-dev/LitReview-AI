@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-376",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/iscait69154.2026.11477250?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:25Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/iscait69154.2026.11477250",
+  "title": "Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices"
+ },
+ "extracted": {
+  "authors": [
+   "Li, Changwei",
+   "Wu, Zhenhua"
+  ],
+  "title": "Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices",
+  "year": "2026",
+  "venue": "International Symposium on Computer Applications and Information Systems (ISCAIS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1335-1339",
+  "doi": "10.1109/iscait69154.2026.11477250",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7154993596",
+   "doi": "https://doi.org/10.1109/iscait69154.2026.11477250",
+   "title": "Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices",
+   "display_name": "Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1335",
+    "last_page": "1339"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Changwei Li"
+     },
+     "raw_author_name": "Changwei Li"
+    },
+    {
+     "author": {
+      "display_name": "Zhenhua Wu"
+     },
+     "raw_author_name": "Zhenhua Wu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Symposium on Computer Applications and Information Systems (ISCAIS)",
+     "id": "https://openalex.org/S7407089163"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7154993596",
+    "doi": "https://doi.org/10.1109/iscait69154.2026.11477250"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7154993596",
+  "doi": "https://doi.org/10.1109/iscait69154.2026.11477250",
+  "title": "Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices",
+  "display_name": "Device-Free Detection of Moving Humans Through Walls Using Commercial Wi-Fi Devices",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1335",
+   "last_page": "1339"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Changwei Li"
+    },
+    "raw_author_name": "Changwei Li"
+   },
+   {
+    "author": {
+     "display_name": "Zhenhua Wu"
+    },
+    "raw_author_name": "Zhenhua Wu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Symposium on Computer Applications and Information Systems (ISCAIS)",
+    "id": "https://openalex.org/S7407089163"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7154993596",
+   "doi": "https://doi.org/10.1109/iscait69154.2026.11477250"
+  }
+ }
+}

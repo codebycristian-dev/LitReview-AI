@@ -1,0 +1,356 @@
+{
+ "study_id": "S2-095",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=CSI-Based+Passive+Localization+with+Amplitude+and+Phase+Information&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:07Z",
+ "records_tsv": {
+  "year": "",
+  "identifier": "",
+  "title": "CSI-Based Passive Localization with Amplitude and Phase Information"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Qian",
+   "Yao, Qingguo",
+   "Li, Yuli",
+   "Zhang, Yansong",
+   "Xu, Cuicui"
+  ],
+  "title": "PLAP: CSI-Based Passive Localization with Amplitude and Phase Information Using CNN and BGRU",
+  "year": "2023",
+  "venue": "Mobile Information Systems",
+  "volume": "2023",
+  "issue": "",
+  "pages": "1-15",
+  "doi": "10.1155/2023/1684490",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.86",
+  "raw": {
+   "DOI": "10.1155/2023/1684490",
+   "title": [
+    "PLAP: CSI-Based Passive Localization with Amplitude and Phase Information Using CNN and BGRU"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-7577-9974",
+     "authenticated-orcid": true,
+     "given": "Qian",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Qingguo",
+     "family": "Yao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yuli",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yansong",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cuicui",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      5,
+      3
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      5,
+      3
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "Mobile Information Systems"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": null,
+   "page": "1-15",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "CSI-Based Passive Localization with Amplitude and Phase Information",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1155/2023/1684490",
+   "title": [
+    "PLAP: CSI-Based Passive Localization with Amplitude and Phase Information Using CNN and BGRU"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-7577-9974",
+     "authenticated-orcid": true,
+     "given": "Qian",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Qingguo",
+     "family": "Yao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yuli",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yansong",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cuicui",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shandong University of Science and Technology, Qingdao 266590, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      5,
+      3
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      5,
+      3
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "Mobile Information Systems"
+   ],
+   "event": null,
+   "volume": "2023",
+   "issue": null,
+   "page": "1-15",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.861,
+  "candidates": [
+   {
+    "DOI": "10.3390/s19040875",
+    "title": [
+     "A Novel Passive Indoor Localization Method by Fusion CSI Amplitude and Phase Information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       2,
+       20
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1155/2023/1684490",
+    "title": [
+     "PLAP: CSI-Based Passive Localization with Amplitude and Phase Information Using CNN and BGRU"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       3
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/cits58301.2023.10188802",
+    "title": [
+     "A CSI Amplitude-phase Information Based Graph Construction for GNN Localization"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       10
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/icct67417.2025.11374162",
+    "title": [
+     "A Multi-Channel CSI Amplitude and Phase Information Based Indoor Localization Using Deep Learning and Weight Parameter Calculation with Covariance Matrix"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       16
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/icassp.2019.8683316",
+    "title": [
+     "FuseLoc: A CCA Based Information Fusion for Indoor Localization Using CSI Phase and Amplitude of Wifi Signals"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       5
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

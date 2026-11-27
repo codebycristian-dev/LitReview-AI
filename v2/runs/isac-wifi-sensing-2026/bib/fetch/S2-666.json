@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-666",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/etcc65847.2025.11108539?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:51Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/etcc65847.2025.11108539",
+  "title": "ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model"
+ },
+ "extracted": {
+  "authors": [
+   "Waddar, Rohit",
+   "Patil, Anchal Aravind",
+   "Korimath, Gangadharayya",
+   "Kalyani, Rohit",
+   "Shirol, Suhas B.",
+   "Iyer, Nalini C."
+  ],
+  "title": "ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model",
+  "year": "2025",
+  "venue": "International Conference on Emerging Technologies in Computing and Communication (ETCC)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/etcc65847.2025.11108539",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4413181405",
+   "doi": "https://doi.org/10.1109/etcc65847.2025.11108539",
+   "title": "ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model",
+   "display_name": "ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rohit Waddar"
+     },
+     "raw_author_name": "Rohit Waddar"
+    },
+    {
+     "author": {
+      "display_name": "Anchal Aravind Patil"
+     },
+     "raw_author_name": "Anchal Aravind Patil"
+    },
+    {
+     "author": {
+      "display_name": "Gangadharayya Korimath"
+     },
+     "raw_author_name": "Gangadharayya Korimath"
+    },
+    {
+     "author": {
+      "display_name": "Rohit Kalyani"
+     },
+     "raw_author_name": "Rohit Kalyani"
+    },
+    {
+     "author": {
+      "display_name": "Suhas B. Shirol"
+     },
+     "raw_author_name": "Suhas Shirol"
+    },
+    {
+     "author": {
+      "display_name": "Nalini C. Iyer"
+     },
+     "raw_author_name": "Nalini C. Iyer"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Emerging Technologies in Computing and Communication (ETCC)",
+     "id": "https://openalex.org/S7407097104"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4413181405",
+    "doi": "https://doi.org/10.1109/etcc65847.2025.11108539"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4413181405",
+  "doi": "https://doi.org/10.1109/etcc65847.2025.11108539",
+  "title": "ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model",
+  "display_name": "ESP32-Driven Real-Time Indoor Localization Using Wi-Fi RSSI and a Simple Path Loss Model",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Rohit Waddar"
+    },
+    "raw_author_name": "Rohit Waddar"
+   },
+   {
+    "author": {
+     "display_name": "Anchal Aravind Patil"
+    },
+    "raw_author_name": "Anchal Aravind Patil"
+   },
+   {
+    "author": {
+     "display_name": "Gangadharayya Korimath"
+    },
+    "raw_author_name": "Gangadharayya Korimath"
+   },
+   {
+    "author": {
+     "display_name": "Rohit Kalyani"
+    },
+    "raw_author_name": "Rohit Kalyani"
+   },
+   {
+    "author": {
+     "display_name": "Suhas B. Shirol"
+    },
+    "raw_author_name": "Suhas Shirol"
+   },
+   {
+    "author": {
+     "display_name": "Nalini C. Iyer"
+    },
+    "raw_author_name": "Nalini C. Iyer"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Emerging Technologies in Computing and Communication (ETCC)",
+    "id": "https://openalex.org/S7407097104"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413181405",
+   "doi": "https://doi.org/10.1109/etcc65847.2025.11108539"
+  }
+ }
+}

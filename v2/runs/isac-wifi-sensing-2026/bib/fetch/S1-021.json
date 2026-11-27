@@ -1,0 +1,133 @@
+{
+ "study_id": "S1-021",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1371/journal.pone.0337050?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:04Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1371/journal.pone.0337050",
+  "title": "Robust ISAC based framework for location estimation and target detection in 6G networks"
+ },
+ "extracted": {
+  "authors": [
+   "Soni, Lav",
+   "Taneja, Ashu",
+   "Alqahtani, Nayef",
+   "Alqahtani, Jarallah"
+  ],
+  "title": "Robust ISAC based framework for location estimation and target detection in 6G networks",
+  "year": "2026",
+  "venue": "PLoS ONE",
+  "volume": "21",
+  "issue": "2",
+  "pages": "e0337050-e0337050",
+  "doi": "10.1371/journal.pone.0337050",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7128734213",
+   "doi": "https://doi.org/10.1371/journal.pone.0337050",
+   "title": "Robust ISAC based framework for location estimation and target detection in 6G networks",
+   "display_name": "Robust ISAC based framework for location estimation and target detection in 6G networks",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "21",
+    "issue": "2",
+    "first_page": "e0337050",
+    "last_page": "e0337050"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Lav Soni"
+     },
+     "raw_author_name": "Lav Soni"
+    },
+    {
+     "author": {
+      "display_name": "Ashu Taneja"
+     },
+     "raw_author_name": "Ashu Taneja"
+    },
+    {
+     "author": {
+      "display_name": "Nayef Alqahtani"
+     },
+     "raw_author_name": "Nayef Alqahtani"
+    },
+    {
+     "author": {
+      "display_name": "Jarallah Alqahtani"
+     },
+     "raw_author_name": "Jarallah Alqahtani"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "PLoS ONE",
+     "id": "https://openalex.org/S202381698"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7128734213",
+    "doi": "https://doi.org/10.1371/journal.pone.0337050",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/41678569",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12900443"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7128734213",
+  "doi": "https://doi.org/10.1371/journal.pone.0337050",
+  "title": "Robust ISAC based framework for location estimation and target detection in 6G networks",
+  "display_name": "Robust ISAC based framework for location estimation and target detection in 6G networks",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "21",
+   "issue": "2",
+   "first_page": "e0337050",
+   "last_page": "e0337050"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Lav Soni"
+    },
+    "raw_author_name": "Lav Soni"
+   },
+   {
+    "author": {
+     "display_name": "Ashu Taneja"
+    },
+    "raw_author_name": "Ashu Taneja"
+   },
+   {
+    "author": {
+     "display_name": "Nayef Alqahtani"
+    },
+    "raw_author_name": "Nayef Alqahtani"
+   },
+   {
+    "author": {
+     "display_name": "Jarallah Alqahtani"
+    },
+    "raw_author_name": "Jarallah Alqahtani"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "PLoS ONE",
+    "id": "https://openalex.org/S202381698"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7128734213",
+   "doi": "https://doi.org/10.1371/journal.pone.0337050",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/41678569",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12900443"
+  }
+ }
+}

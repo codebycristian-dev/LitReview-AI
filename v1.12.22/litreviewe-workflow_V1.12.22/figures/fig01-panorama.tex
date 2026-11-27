@@ -1,0 +1,82 @@
+\begin{tikzpicture}[>=Latex,font=\scriptsize]
+% fase 0
+\node[fase,text width=10.4cm] (p0) at (7.6,10.35)
+  {\textbf{Fase 0 · Protocolo} (\S3, \lin{59}--\lin{85})\\
+   pregunta y alcance · fuentes por clase\\
+   regla de elegibilidad · perfil · límites\\
+   \textbf{G0 exige aprobación explícita del usuario}};
+\node[gate] (g0) at (7.6,9.20) {G0};
+
+% fase 1
+\node[fase,text width=10.4cm] (b1) at (7.6,8.35)
+  {\textbf{Fase 1a · Búsqueda} (\S4.1--4.2)\\
+   consultas por celda de cobertura};
+\node[gate] (g1) at (13.55,8.35) {G1};
+\draw[fle] (b1.east) -- (g1.west);
+
+\node[font=\tiny,align=center,text width=7.0cm] at (7.6,7.63)
+  {acoplamiento (\S4.2, \lin{155}): rinde lo nuevo que pasa la etapa 1 calibrada};
+\draw[fle,<->] (3.15,7.98) -- (3.15,7.36);
+\draw[fle] (12.05,7.98) -- (12.05,7.36);
+
+\node[fase,text width=10.4cm] (b2) at (7.6,6.95)
+  {\textbf{Fase 1b · Cribado} (\S4.3--4.4)\\
+   dos etapas, con calibración};
+\node[gate] (g2) at (13.55,6.95) {G2};
+\draw[fle] (b2.east) -- (g2.west);
+
+\node[fase,text width=10.4cm] (b3) at (7.6,5.72)
+  {\textbf{Fase 1c · Persecución de citas} (\S4.6)\\
+   solo si el modo aprobado o sus disparadores lo exigen;\\
+   los registros nuevos vuelven al cribado};
+\draw[fle] (b2) -- (b3);
+\draw[fle2] (b3.east) -- (13.05,5.72) -- (13.05,7.30) -- (b2.east);
+
+% fase 2
+\node[fase,text width=10.4cm] (ex) at (7.6,4.55)
+  {\textbf{Fase 2 · Extracción} (\S5.1--\S5.1.1)\\
+   un registro DELTA por paper incluido $+$ apreciación E--T--A};
+\node[gate] (g3) at (7.6,3.75) {G3};
+\node[fase,text width=10.4cm] (sy) at (7.6,2.97)
+  {\textbf{Fase 2 · Síntesis} (\S5.2--\S5.3)\\
+   tendencias, contradicciones, fuerza y brechas, sobre el árbol};
+\node[gate] (g4) at (7.6,2.17) {G4};
+
+% fase 3
+\node[fase,text width=10.4cm] (dr) at (7.6,1.39)
+  {\textbf{Fase 3 · Redacción} (\S6)\\
+   contexto · una sección por rama · transversales · retos · conclusión};
+\node[gate] (g5) at (7.6,0.59) {G5};
+
+% salida
+\node[ok,text width=10.4cm] (out) at (7.6,-0.19)
+  {entregable único: \id{InputGatedEvidence.md} (\S7)\\
+   protocolo · árbol · narrativa · worklist · tabla · BibTeX};
+\node[avis,text width=10.4cm] (est) at (7.6,-1.55)
+  {\id{state_valid} es condición de entrega\\
+   con estado válido: \id{PROTOCOL_MET}, \id{PROTOCOL_MET_BOUNDED} o \id{PROTOCOL_PARTIAL}\\
+   con estado inválido: se repara una vez y, si sigue inválido, se reportan las invariantes violadas};
+
+% flujo
+\draw[fle] (p0) -- (g0);
+\draw[fle] (g0) -- (b1);
+\draw[fle] (b3) -- (ex);
+\draw[fle] (ex) -- (g3);
+\draw[fle] (g3) -- (sy);
+\draw[fle] (sy) -- (g4);
+\draw[fle] (g4) -- (dr);
+\draw[fle] (dr) -- (g5);
+\draw[fle] (g5) -- (out);
+\draw[fle] (out) -- (est);
+
+% retorno de cambio de protocolo
+\draw[fle2] (g1.east) -- (14.75,8.35) -- (14.75,11.15) -- (11.9,11.15);
+\node[nota,text width=4.4cm] at (8.6,11.15)
+   {\S4.5: todo cambio de protocolo vuelve a G0 solo con aprobación};
+
+% nota de estado
+\node[nota,text width=13.4cm] at (7.6,-2.95)
+  {G0--G5 verifican lo registrado en el estado (\S3.1, \lin{101}--\lin{108}), incluidas las decisiones y la
+   persecución de \S4.6 que el modo aprobado exija; la afirmación de éxito del modelo no basta.
+   No se busca antes de G0 (\lin{103}) ni sobre un protocolo sin aprobar.};
+\end{tikzpicture}

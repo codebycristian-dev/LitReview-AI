@@ -1,0 +1,647 @@
+                                            Demonstration of Safe Electromagnetic Radiation
+                                               Emitted by 5G Active Antenna Systems
+                                                   Sumit Kumar, Chandan Kumar Sheemar, Abdelrahman Astro, Jorge Querol, Symeon Chatzinotas
+                                                   Interdisciplinary Centre for Security, Reliability and Trust (SnT), University of Luxembourg, Luxembourg
+                                                              Email:{sumit.kumar, chandankumar.sheemar jorge.querol,symeon.chatzinotas}@uni.lu
+
+
+                                            Abstract—The careful planning and safe deployment of 5G               One of the particular features of 5G-NR is the application of
+                                         technologies will bring enormous benefits to society and economy.     Active Antenna Systems (AASs) which creates and manages
+                                         Higher frequency, beamforming and small-cells are key tech-
+
+
+
+
+arXiv:2406.07910v1 [cs.ET] 12 Jun 2024
+                                                                                                               user-specific beams. This feature helps to overcome the path
+                                         nologies that will provide unmatched throughput and seamless
+                                         connectivity to the 5G users. Superficial knowledge of these          loss for synchronization signals and data channels. AAS is
+                                         technologies has raised concerns among the general public about       the key enabler for the technologies such as massive MIMO,
+                                         the harmful effects of radiation. Several standardization bodies      mmWave, beamforming, beam-steering [3]. In AAS, active
+                                         are active to put limits on the emissions which are based on a        components from the Remote Radio Unit (RRU) are integrated
+                                         defined set of radiation measurement methodologies. However,          with the passive antenna [6]. This allows AAS to both amplify
+                                         due to the peculiarity of 5G such as dynamicity of the beams,
+                                         network densification, Time Division Duplexing mode of opera-         and convert radio frequency waves in addition to signal radi-
+                                         tion, etc, using existing EMF measurement methods may provide         ation and reception. Moreover, an integrated RRU facilitates
+                                         inaccurate results. In this context, we discuss our experimental      focusing the power in a certain direction and creates Field
+                                         studies aimed towards the measurement of radiation caused by          Strength Hotspots in the main lobes of the beams, resulting
+                                         beam-based transmissions from 5G base-station equipped with an        in increased SNR in the intended direction. However, such
+                                         Active Antenna System(AAS). We elaborate on the shortcomings
+                                         of current measurement methodologies and address several              Field Strength Hotspots has created concern among the general
+                                         open questions. Next, we demonstrate that using user-specific         public over increased radiation.
+                                         downlink beamforming, not only better performance is achieved            Some of the concerns from the general public include the
+                                         compared to non-beamformed downlink, but also the radiation           risk of cancer, increased sensitivity to radiation, and oxidative
+                                         in the vicinity of the intended user is significantly decreased.      stress in the cells [7]–[9]. Such doubts and concerns can
+                                         Further, we show that under weak reception conditions, an uplink
+                                         transmission can cause significantly high radiation in the vicinity   delay the deployment of 5G in some countries, leading to
+                                         of the user-equipment. We believe that our work will help in          unfavorable economic impacts [10]. Standardization bodies
+                                         clearing several misleading concepts about the 5G EMF radiation       such as International Commission on Non-Ionizing Radia-
+                                         effects. We conclude the work by providing guidelines to improve      tion Protection (ICNIRP), International Electrotechnical Com-
+                                         the methodology of EMF measurement by considering the spatio-         mission (IEC), and International Telecommunication Union
+                                         temporal dynamicity of the 5G transmission.
+                                                                                                               (ITU), based on various measurement campaigns, studies,
+                                           Index terms— Electromagnetic Radiation, 5G-NR, Active
+                                                                                                               and scientific efforts, define the limits of EMF radiation.
+                                         Antenna Systems (AAS)
+                                                                                                               They impose that the highest possible power and gain values
+                                                                                                               are used when calculating the RF-EMF exposure to ensure
+                                                                I. I NTRODUCTION
+                                                                                                               conservative results. Additionally, countries can follow the
+                                            Fifth-generation (5G) New-Radio (NR) mobile networks               guidelines or even set stricter (more conservative) limits on
+                                         have become the foundation for industrial transformation in           radiation. However, such approaches can have a direct impact
+                                         terms of digitalization and advanced communication systems            on the system capacity, and coverage [11]. A conservative
+                                         [1]. Thanks to the technologies such as Massive MIMO,                 limit imposed by the countries can restrict the buildout of
+                                         Millimeter Wave (mmWave), Beamforming, D2D, and Ultra-                5G network capacity. Besides, the current EMF measurement
+                                         Dense Networks, 5G-NR can support higher data rates (upto             methodologies could be challenging due to the spatial and
+                                         10 Gbps) and significantly lower latency(maximum 10 ms)               temporal dynamics of the beams as the methodologies were
+                                         than the previous generation 4G Long Term Evolution (LTE)             developed for channels and signals consisting of always-on
+                                         [2], [3]. The dense deployment of the 5G base stations is             pilots and non-beamformed signals.
+                                         crucial for achieving the ”everywhere/anytime” connectivity              In a typical operation of 5G, the signals and channels are
+                                         promised by 5G. This deployment will be on top of the existing        beam-formed and the beams could be dynamic in nature, i.e.,
+                                         2G/3G/4G deployments, which are already operational. Thus,            the beamwidth can vary and the beams may move to focus on
+                                         foreseeing such an increased number of active radiating nodes,        the mobile UE, for example. Therefore, it is crucial to analyze
+                                         a large part of the population is concerned about the potential       the limitations of the current EMF assessment methodologies,
+                                         health impacts due to increased electromagnetic field (EMF)           study the peculiarities of 5G-NR, which pose a challenge to the
+                                         exposure [4], [5].                                                    current methods and identify the gaps and propose appropriate
+adaptations.                                                         •  Finally, we discuss the limitation of the exiting EMF
+                                                                        assessment methods and why they cannot be used for the
+A. Previous Works                                                       higher frequency bands. To overcome the drawbacks, we
+   The research for EMF exposure assessment in 5G cellular              discuss a novel research direction which is particularly
+networks is ongoing, and several new methods are proposed               suited for mmWave and beyond.
+[12]–[18]. In [14], the authors conducted a study to investi-         Paper Organization: The rest of this paper is organized as
+gate the maximum transmitted power and maximum Effective           follows. Section-II discusses the features of 5G-NR which
+Isotropic Radiated Power (EIRP) to comply with all major RF-       are creating concerns over EMF radiation. Section-III dis-
+EMF exposure standards. The power density was evaluated,           cusses the measurement challenges of conventional EMF
+and the spatial peak power density was assessed using a mini-      measurement methodologies and identifies the gaps. Section-
+mum spatial sampling density of four samples per wavelength.       IV details the field experiments conducted to validate some
+In [15], the impact of the maximum radiated power from a           of the methods discussed in Section-III for downlink and
+device used near the human body is investigated. Assessments       uplink. Next, in Section-V, we discuss open challenges in
+were made using numerical simulations with the commercial          5G EMF measurement especially due to the spatio-temporal
+electromagnetic solver FEKO. In [16], the transmitted power        dynamicity of 5G transmissions and provide guidelines for
+of the uplink slots and the synchronization signal reference       the development of EMF measurement methodology. Finally,
+signal received power (SS-RSRP) from user equipment (UE)           Section-VI summarizes the paper with concluding remarks on
+were measured in Seoul, Korea, to evaluate the EMF exposure.       future works.
+The power samples were averaged over a 1s duration, and
+                                                                                   II. 5G-NR EMF C ONCERNS
+the measurement results showed that the time-average level,
+when exposed to a beam sweep of the base stations, was less           Although 5G-NR still uses OFDM for uplink and downlink,
+than 5 µW/m2 . In [17], EMF exposure for several 5G base           it has gone through significant changes on Radio Access
+stations was measured in Australia. The base stations used         Network (RAN); especially how the waveforms are transmit-
+the massive MIMO antennas with beamforming to optimize             ted/received from the gNBs. Apart from different frequency
+the signal strength at the user’s device, and the maximum          bands (FR1 and FR2), wider bandwidths (100 MHz for FR1
+time-averaged power per beam direction was found to be well        and 400 MHz for FR2) and Time Division Duplexing (TDD)
+below the theoretical maximum. In [18], a method for power         are some of the peculiarities in 5G which are in contrast to the
+reduction estimation in realistic scenarios with 5G AAS to         RAN of 4G LTE. Discussion on such differences between 4G
+enable a preliminary fast estimation of the EMF exposure in        and 5G is critical from an EMF radiation and assessment point
+5G cells is proposed.                                              of view. In this section, we focus on the specific features of
+                                                                   5G-NR, which are creating concern among the general public.
+B. Main Contributions                                              A. Massive MIMO
+   In this context of EMF measurement and concerns from the           Massive MIMO is one of the most important 5G technolo-
+general public, we discuss the studies and experimentation         gies [19]. It contains a large number of antenna elements on
+conducted with the aim to showcase the benefits of 5G              the base-station side. Through digital and/or analog control
+from a scientific point of view and to expose some of the          of the RF chains, one or many user-centric sharp beams can
+misconceptions related to AAS technology. In particular, our       be created and the beams can be further adapted dynamically
+work focuses on demonstrating that by using beamforming in         based on the user movement and requirements. A controller
+an AAS, the SNR at the intended user is improved and at            is required for such operation. The controller can be either
+the same time EMF level in the vicinity of the intended user       collocated with the antenna units or connected via Common
+reduces significantly. Our main contributions to this work are     Public Radio Interface (CPRI). The former constitutes an Ac-
+summarized as follows:                                             tive Antenna System (AAS) which has become the dominant
+  • We have studied the peculiarities of 5G AAS, on both           configuration in the ongoing deployment of 5G base stations.
+    the Radio Access Network and Network layer, which                 Superficially, one can correspond a large number of antenna
+    makes the conventional EMF measurement methods less            elements to an increased amount of radiated power which in
+    efficient. We have identified the issues with conventional     turn can strengthen the myth about higher radiation from a
+    EMF measurement methodology while measuring EMF                5G base station. In fact, the maximum transmitted power by
+    from a 5G AAS.                                                 a 5G BS can reach up to 200Watts which is almost double
+  • Further, we conducted field experiments to validate the        the corresponding value for a 4G BS [12]. This increase in
+    fact that a 5G AAS is capable of not only improving the        power triggers the population’s concern about potential health
+    SNR at the intended user but can also reducing the EMF         risks. However, scientifically this is not the fact. A Massive
+    radiation in the vicinity of the intended user. Moreover,      MIMO system aims to project focused power towards user
+    we also studied the uplink traffic, which has gained lesser    locations and in this process, compared to a sectoral antenna,
+    attention compared to downlink traffic, however, from an       less power per antenna element is required in order to achieve
+    EMF radiation point of view, it is more critical to analyze.   the same SNR a sectoral-antenna would have provided [19].
+This is possible because the antenna array can concentrate          potential health impacts. However, in reality, and unlikely the
+the input energy in the desired direction and minimizes the         common perception, network densification can significantly
+radiation in the undesired direction, thus less input energy is     reduce the average EMF exposure for a given required rate
+required per antenna element.                                       [20], [21]. In fact, in a small cell, the cell coverage area is
+                                                                    smaller for networks with higher BS density, requiring lower
+B. Beamformed Channels and Signals                                  transmitted power. In fact, 3G and 4G with distant base-
+   5G inherently uses beamforming using AAS as discussed            stations, radiate more power in order to cover a large chunk
+in section-II-A. Not only the user-centric data(payload and         of area. This also leads to higher exposure of radiation at the
+control) is beamformed, but the synchronization signals, which      cell egde. In contrast, in a small-cell there is a homogeneous
+are used to set up the time-frequency alignment, are also           distribution of power over the coverage area leading to uniform
+transmitted as beams. The former is called User-Specific            distribution of EMF. Densifying the network with small-cells
+Beamforming and is done for PDSCH and PDCCH while the               in fact reduces the average EMF exposure over the coverage
+latter is called Synchronization Signal Blocks (SSBs) Beam-         area compared to the sparsely deployed legacy networks as
+Sweeping which is done for PSS, SSS, and PBCH. User-                reported in [20], [22].
+specific beams could be narrower than the beams used for
+SSBs. Besides, the beams can be parsed in both azimuth and          E. High Uplink Traffic
+elevation with the application of an AAS.                             Traffic patterns are changing. Applications such as online
+   Such beam-based operations are also one of the causes of         gaming, cloud storage, personal broadcasting are dominated
+public concerns regarding radiation from the 5G base station.       by uplink traffic. TDD based operations are more flexible
+A crude perception of the beam, among the general public is         compared to FDD in terms of spectrum usage. That is why
+seen as a focussed beam of energy towards them, and hence           TDD has become the dominant deployment mode in 5G. TDD
+beams are visualized as a cause of concern. However, the            uses the same frequency, though different time slots for uplink
+reality is different. For a desired SNR at the intended user,       and downlink traffic. These time slots are configurable due to
+the transmit power from a sectoral antenna is higher compared       which the bandwidth demand of uplink or downlink can be
+to an antenna array with high gain and directivity. Besides,        catered dynamically.
+the radiation from the sectoral antenna not only reaches the          A rise in such uplink traffic is a genuine concern from the
+intended user but also gets spread in the vicinity unnecessarily.   EMF point of view, especially when the RSSI at the UE is
+In contrast, the antenna array elements inside the AAS, require     poor [23].
+less input power per antenna element for a given target SNR
+at the intended user and at the same time minimize the spill             III. 5G-NR EMF M EASUREMENT C HALLENGES
+of radiation in the vicinity of the intended user.                     5G is definitely more challenging when it comes to measur-
+                                                                    ing the EMF radiation. For classic base station antennas with
+C. mmWave and network densification                                 static antenna radiation patterns, the RF EMF evaluations are
+   Millimeter-wave (mmWave) frequency bands contain large           relatively straightforward. This is completely in contrast to
+signal bandwidth and are very promising for 5G to reach             how 5G is designed and operated. Besides, the measurement
+a data rate as high as 10Gb/s. Mm-Wave provides a much              methodologies and the maximum level set for EMF radiation
+larger bandwidth, higher throughput, faster data rate, and          vary from country to country. Regulations typically require
+capacity compared with, 3G, and 4G. Hence, 5G networks              that the highest possible power and gain values are used
+are also planned to be deployed in FR2 (for higher bandwidth        when calculating the RF-EMF exposure to ensure conservative
+use-cases) apart from FR1 ( more favorable for coverage).           results. In this section, we will discuss the peculiar features
+However, the benefits of mmWave come at the cost of reduced         of 5G which can make the measurement of EMF difficult
+coverage. mmWave cannot travel as far as the frequencies            in comparison to 2G/3G/4G. Such features not only include
+used in 2G/3G/4G can travel. To cope-up with this, either           the significantly different frame structure, Massive MIMO,
+beamforming is done on the mmWave carrier (discussed                and beam-based operations in 5G-NR but also the way in
+in section-II-A) and/or the base stations have to be placed         which 5G is operated on a network level. A majority of the
+densely. The latter is called network densification and this        challenges come because some of the transmitter parameters
+has raised concern among the general public where network           are not known apriori.
+densification is being perceived as radiation densification.
+                                                                    A. No Always-On Signal
+D. small-cells                                                         The basic principle of assessing the EMF is to measure the
+   Among one of the promises of 5G is a reliable and ultra-low      power received from a constant radio frequency source, which
+latency connection. For this purpose it is planned to densify       is typically a pilot signal coming from the base station and to
+the deployment of 5G base-stations which is in contrast to 3G       apply a proper extrapolation factor. This kind of approach is
+and 4G where the distance between the towers was in order of        standardized for 2G, 3G, and 4G where always-on reference
+KMs. As the distance between the users and the nearest cell         signals were used as reference signals for precise channel
+shrinks this has increased the general public’s perception of       estimation and cell-specific synchronization. However, this
+is not straightforward for 5G, because there is not always-             SSB will work correctly, EMF value derived from SS-
+on signal in 5G. Besides, 5G NR is a completely new                     RSRP will correctly represent the real power.
+approach regarding cell-specific signals [23]. Unlike LTE, the      (b) Cell is partially loaded or traffic channel power ¡ SSB
+reference signals in 5G (DMRS, PTRS, SRS, and CSI-RS)                   power : A linear spectral extrapolation from SSB will
+are transmitted only when necessary and not spread over                 result in an EMF that is higher than the real value.
+the entire spectrum. In 5G NR only a minimum amount of              (c) Cell is fully loaded and/or traffic channel power ¿ SSB
+cell-specific signals are broadcasted that can be measured by           power : A linear spectral extrapolation from SSB will
+a calibrated measurement receiver. Rest of the signals are              result in lower than the real value.
+specific to UE and their appearance in the frequency and
+time domain depends on the data traffic. The only always-
+on signal is the synchronization signal block (SSB) which is
+sparse in both time and frequency. Thus it becomes difficult
+to extrapolate the power measured from SSB to the traffic
+region of the resource gird. Further, the power gain offset         Fig. 2: (a) A fully loaded cell where traffic channel power
+between SSS and PDSCH is required for extrapolation which           is the same as SSB power; (b) A partially loaded cell where
+can only be obtained with an active connection between the          traffic channel power is less than SSB power (c) A fully loaded
+gNB and the scanner [24], [25]. Besides, since the SSB beams        cell where traffic channel power is more than SSB power
+are narrower, several such beams (with a unique directional
+index) are transmitted periodically to cover the entire sector.
+It is difficult to get enough dwell time to measure, especially     C. Apriori Knowledge of Antenna Beam Pattern
+in the case of mmWave where the number of such beams could             Once the process of beam sweeping is completed and traffic
+be very high.                                                       flow is started between the gNB and UE, a UE-specific beam
+                                                                    is created by the gNB towards the UE. The width of this
+                                                                    beam is narrower and the power content of this beam is higher
+                                                                    compared to the SSB beam. To measure the EMF content in
+                                                                    this traffic beam, it is important to have apriori information
+                                                                    about the antenna pattern and maximum transmit power. Such
+                                                                    information helps for the proper placement of the isotropic
+                                                                    EMF measurement antenna during EMF measurement from
+                                                                    the user-specific beam. Ideally, the isotropic should be placed
+                                                                    at the center of the beam. Such information could be dif-
+                                                                    ficult to obtain in practice. A pictorial description of the
+                                                                    same is shown in Figure-3. Another challenge that can be
+
+
+
+
+Fig. 1: 5G-NR Synchronization Signal Block (PSS¡ SSS and
+PBCH) and PDSCH. SSB is restricted only to 240 subcar-
+riersin frequency domain and only 4 OFDM symbols in the
+time domain.
+
+
+B. Traffic load distribution
+   Since SSB is used for EMF measurement, it is important to        Fig. 3: Beam sweeping of SSBs in a gNB and user-specific
+be aware of the traffic load distribution in the resource grid.     beamforming. It is important to have apriori information about
+It is not straightforward to access the traffic load distribution   the gNB antenna pattern for placing the isotropic antenna
+and hence the power from the traffic channel. The reason being      at an appropriate location in order to minimize the EMF
+5G is packet-switched, thus traffic channel power is only mea-      measurement error. While measuring the EMF caused by
+surable when there is active traffic. Without the knowledge of      traffic channel (user-specific beam) Position-B is desirable to
+such distribution, the linear spectral extrapolation from SSB to    get the accurate EMF.
+total channel bandwidth power does not work correctly. There        encountered in practice is the directional and power mismatch
+could be the following three cases (a pictorial representation      between the beam used for SSB and the beam used for traffic
+is shown in Figure-2):                                              channel(PDSCH and PDCCH). Dynamicity of the UE-specific
+ (a) Cell is fully loaded, i.e., traffic channel power = SSB        beam (when the environment is changing, UE is moving, etc)
+     power : In this case, a linear spectral extrapolation from     makes the measurement further complicated in this situation.
+Three different cases may arise (a pictorial representation is   that either the measurement of electric field strength (E, unit
+shown in Figure-4).                                              V/m2 ) or magnetic field strength (H, unit A/m) is sufficient.
+ (a) Traffic beam has the same power and same direction          Optionally power density (unit W/m2 ) is also used to quantify
+     as SSB beam: In this case the linear extrapolation of       the radiation. We have chosen to work with electric field
+     the EMF measured from SSB provides a realistic EMF          strength due to simplicity in measurement with the instruments
+     value of the traffic beam.                                  we have, nonetheless, power density can also be used. To
+ (b) Traffic beam has less power and direction not aligned       measure the EMF values, we have used Wave control SMP2
+     with the SSB beam: In this case the linear extrapolation    which is a broadband EMF measurement meter. This com-
+     of the EMF measured from SSB will result in a higher        prised an electric field isotropic probe, connected to the main
+     than actual EMF value of traffic beam.                      control unit which records the electric field values for the band
+ (c) Traffic beam has more power and direction not aligned       encompassing DC to 60 GHz.
+     with the SSB beam: In this case the linear extrapolation       In this section, we will discuss the EMF measurement
+     of the EMF measured from SSB will result in a lower         experiments which we performed to validate some of the
+     than actual EMF value of traffic beam.                      discussions which we did in section-II and section-III. We did
+                                                                 several experiments to measure the EMF at various distances
+                                                                 from the UE during both DL and UL transmission. In all the
+                                                                 experiments we perform a 10-second moving average for the
+                                                                 entire duration of the measurement (for ruling out the outliers)
+                                                                 and log the maximum and RMS value of the EMF in V/m2 .
+                                                                 B. Downlink EMF Measurement at UE from beamformed
+Fig. 4: (a)Power and direction of traffic and SSB beam           traffic
+are same – linear extrapolation on the power of SSB beam            1) Experiment Objective: In this experiment our objective
+provides correct result (b),(c) Power and direction of traffic   is to measure and analyze the worst case (a) EMF observed
+beam are different than SSB beam – linear extrapolation on       at the UE and (b) EMF observed in the vicinity of the UE
+the power of SSB beam may provide incorrect result.              caused by DL waveform transmitted from a gNB which is
+                                                                 equipped with an AAS. For both the EMF measurements (a)
+D. Uplink-Downlink Relation Factor                               and (b) we compare two scenarios where in the first one, the
+                                                                 gNB is equipped with an AAS, i.e., capable of beamforming,
+   TDD mode of operation is dominant in the current 5G
+                                                                 while in the second case, the gNB will not use an AAS.
+deployment. The configuration of Downlink (DL) and Uplink
+                                                                 In both scenarios, the UE is not capable of performing any
+(UL) slots could be different depending on which configuration
+                                                                 beamforming. Next, we detail the experimental setup.
+has been agreed on by the operators. While measuring the
+EMF from the transmission coming from gNB, it is important          2) Experiment Set-up: For these experiments, we have used
+to know the periodicity of DL and UL slots. Without such         emulated gNB and emulated UE. This is a unidirectional
+knowledge, the probe may log the cumulative EMF of both          connection where only the gNB makes a transmission beam
+the DL and UL transmissions. A gated measurement could be        towards the UE while the UE simply decodes the transmission
+required which triggers to measure of the power only when        from UE. To emulate the gNB we have used a commercial 5G
+there is DL transmission. A pictorial depiction is shown in      vector signal generator from Rhode & Schwartz (SMBV100B)
+Figure-5. This is different from FDD where the probe can be      which is capable of generating standard-compliant 5G-NR
+simply tuned to the DL frequency for DL EMF measurement.         TDD waveforms. Our emulated gNB using a commercial
+                                                                 5G signal generator cannot perform beam sweeping, i.e.,
+                                                                 multiple SSB in different directions. Hence, to emulate an
+                                                                 active-antenna gNB system that creates a dedicated beam
+                                                                 towards the UE for traffic and data channels, we used a high
+                                                                 directive horn antenna at the NBA. This is not an accurate
+                                                                 representation, however, it closely emulates the situation of
+                                                                 beam correspondence. Beam-correspondence is the step where
+                                                                 a user-specific traffic beam is created from the gNB and the
+Fig. 5: In the TDD mode of operation, it is important to         actual downlink traffic proceeds. To compare, we also used
+perform a gated measurement to measure DL specific EMF.          a low directive antenna at gNB which emulates conventional
+                                                                 wide-angled transmission from the gNB. Next, to emulate the
+                                                                 UE, we have used a commercial 5G signal analyzer from
+       IV. F IELD E XPERIMENTS AND O BSERVATIONS
+                                                                 Rhode & Schwartz (FSV3000) capable of decoding the test
+A. Field Experiments                                             waveforms from the gNB. On the UE side, we are simply using
+   Concerning the radiation caused by gNB, we are interested     an antenna with low directivity which is a valid assumption.
+in the radiated far-field region of the active antenna and for   The transmission frequency for our experiment is 3.775 GHz
+for which we have the license from Institut Luxembourgeois
+de Régulation(ILR) for experimental work. To measure the
+EMF, we have used a broadband-EMF meter and an isotropic
+probe. Our measurement was dedicated to a single transmitter
+(gNB) which was under our control, hence, we decided to
+use broadband measurement. The probe was mounted on a
+wooden tripod at a height of 1.5m and recordings were time-
+averaged for 6 minutes. Although the latest ICNIRP guideline
+has a stated duration of 30 minutes for the measurement of
+EMF [26], in our case (a) the gNB is fully under our control
+(b) there is only one UE that is served by the gNB (c) the
+environment is static and no other 5G transmitters nearby.
+Hence, we decided to use 6 minutes of dwell time for our          Fig. 6: Experiment set-up for downlink EMF measurement as
+measurements. A pictorial representation of the emulated gNB      discussed in section-IV-B2
+and UE is shown in 6 and Table-I. Next, we will discuss the
+experimental methodology.                                           4) Observations: The measurements are listed in Table-II
+   3) Experiment Methodology:                                     and from that we observe the following:
+   • Step-1: We connect the gNB with a low-directive antenna       1) For a given transmit power TxP:
+      and connect the UE with a similar low-directive antenna         a) For the low-directive antenna, the EMF is almost the
+   • Step-2: A known waveform is transmitted with a fixed                 same for the three locations a, b and c. This is observed
+      power TxP from the gNB towards UE and the PDSCH                     for all the transmission modes.
+      Error Vector Magnitude(EVM) is recorded for that TxP.           b) For the high-directive horn antenna, the EMF decreases
+      We start with a transmission bandwidth of 5 MHz.                    as the probe is moved from a→b→c. This is also
+   • Step-3: For the known TxP and EVM, the EMF is                        observed for all the transmission modes.
+      measured (Maximum and RMS value) at three different          2) The behavior above is consistent with respect to the in-
+      locations:                                                       crease of the transmission bandwidth. As the transmission
+    (a) 10cm near to the UE: This represents the EMF ob-               bandwidth is increased from 5→10→20→50 MHz, the
+         served by a user which is very near to the human body         EMF increases, however, it decreases as the probe is
+         (for example head).                                           moved away from the UE.
+    (b) 150cm away from UE: This represents the EMF ob-            3) Using high-directive horn antenna at the gNB, lower
+         served by a user who is in the vicinity of the human          EVM (compared to the low-directive antenna at the gNB)
+         body (for example a person talking on speakerphone).          is achieved at the UE even with a lower transmit power
+    (c) 400cm away from the UE: This represents the EMF                TxP. For example: In R1.1, 1.2, and 1.3 the EVM is 3.75
+         observed by a UE which is far away from the human             at a TxP of 14.7 dBm, while for its counterparts in R5.1,
+         body (for example a person using a smartphone as a            5.2, and 5.3 the EVM is 0.42 at TxP of 9.8 dBm.
+         wifi hotspot).                                            4) From 1(a) and 1(b), it can be said that when a gNB makes
+   • Step-4: We connect the high-directive horn antenna to             a UE-specific beam, the EMF in the vicinity of the UE
+      the gNB and keep the rest of the set-up intact.                  is reduced.
+   • Step-5: Now we perform the again steps-2 and step-3 and       5) Further, from 2, it can be said that the SNR of the signal
+      log the EMF values at different locations as mentioned           can be improved with UE-specific beamforming and at
+      in step-4.                                                       the same time, the EMF in the vicinity of the UE is
+   • Step-6: We repeat step-2, 3, 4 and 5 for 10, 20 and 50            decreased.
+      MHz of transmission bandwidth.                              C. Uplink EMF
+TABLE I: Details of equipment and experiment set-up as               1) Experiment Objective: In the section-II-E, we discussed
+discussed in section-IV-B3                                        how the traffic pattern has changed, and now the uplink
+      Parameters       Values                                     traffic is comparable to downlink traffic. The objective of this
+          gNB          R&S SMBV100b                               experiment is to verify the fact that UE may experience very
+         nrUE          R&S FSV3000                                high EMF during audio and video calls when the RSRP is
+       Frequency       3775 MHz
+      Bandwidth        5, 10, 20, 50 MHz                          poor. We do not focus on a particular operator, hence, we use
+     gNB Antenna       WR-229, 3.3-4.9 GHz, 20dBi, Horizontal     the broadband meter for the uplink measurement.
+                       HPBW 16.7◦ , Vertical HPBW 17.1◦              2) Experiment Set-up: For this experiment, we have used a
+     nrUE Antenna      W36-CP-9, 3.4-3.8 GHz, 10dBi, Horizontal   COTS smartphone as our UE which is connected to a 5G base
+                       HPBW 50◦ , Vertical HPBW 50◦
+     Duplex Mode       TDD                                        station. During the uplink traffic between COTS UE and the
+ Broadband EMF meter   Wavecontrol SMP2 DC-60GHz, WPF-40 Field    gNB, the isotropic probe is placed at a height of 1.5 meters
+                       Probe 1MHz - 40GHz                         from the ground on a tripod. A pictorial representation is
+                          TABLE II: Downlink EMF measurement for experiments in section-IV-B
+              Transmission Mode                 gNB Antenna Type        TxP       Distance of   PDSCH     Max-       RMS-
+                                                                        (dBm)     probe from    EVM       EMF        EMF
+                                                                                  UE (cm)       (%)       (V/m)      (V/m)
+       R1.1                                     Low-directive           14.7      10            3.75      1.64       1.214
+       R1.2   Bandwidth 5MHz, SCS 15KHz, TDD    Low-directive           14.7      150           3.75      1.69       1.256
+       R1.3                                     Low-directive           14.7      400           3.75      1.62       1.272
+       R2.1                                     Low-directive           14.7      10            3.75      1.64       1.322
+       R2.2   Bandwidth 10MHz, SCS 15KHz, TDD   Low-directive           14.7      150           3.75      2.16       1.366
+       R2.3                                     Low-directive           14.7      400           3.75      2.17       1.31
+       R3.1                                     Low-directive           14.7      10            4.5       2.28       1.803
+       R3.2   Bandwidth 20MHz, SCS 15KHz, TDD   Low-directive           14.7      150           4.5       2.31       1.798
+       R3.3                                     Low-directive           14.7      400           4.5       2.27       1.795
+       R4.1                                     Low-directive           14.7      10            6.3       2.45       2.11
+       R4.2   Bandwidth 50MHz, SCS 15KHz, TDD   Low-directive           14.7      150           6.3       2.39       2.05
+       R4.3                                     Low-directive           14.7      400           6.3       2.41       2.01
+       R5.1                                     High-directive Horn     9.8       10            0.42      1.58       1.114
+       R5.2   Bandwidth 5MHz, SCS 15KHz, TDD    High-directive Horn     9.8       150           0.42      1.01       0.93
+       R5.3                                     High-directive Horn     9.8       400           0.42      0.81       0.73
+       R6.1                                     High-directive Horn     9.8       10            0.5       2.1        1.21
+       R6.2   Bandwidth 10MHz, SCS 15KHz, TDD   High-directive Horn     9.8       150           0.5       1.27       0.95
+       R6.3                                     High-directive Horn     9.8       400           0.5       1.16       0.76
+       R7.1                                     High-directive Horn     9.8       10            0.63      2.15       1.6
+       R7.2   Bandwidth 20MHz, SCS 15KHz, TDD   High-directive Horn     9.8       150           0.63      1.33       1.31
+       R7.3                                     High-directive Horn     9.8       400           0.63      1.1        1.05
+       R8.1                                     High-directive Horn     9.9       10            1.26      2.33       1.85
+       R8.2   Bandwidth 50MHz, SCS 15KHz, TDD   High-directive Horn     9.9       150           1.26      1.42       1.4
+       R8.3                                     High-directive Horn     9.9       400           1.26      1.17       1.1
+
+
+
+                                                                      phone is equipped with an Automatic Power Control system
+                                                                      that adjusts the output power level to the minimum required
+                                                                      value necessary to establish a connection with a base station.
+                                                                      Besides, the UE goes thru DRX and TDD (duty cycle), hence,
+                                                                      time averaging was necessary.
+
+
+
+
+Fig. 7: Uplink EMF measurement very near to the UE and its
+vicinity
+
+shown in Figure-7. For measuring the RSRP in the COTS
+UE, we have used Qualipoc [27].
+   3) Experiment Methodology: The experiment was con-
+ducted in the following steps:
+   • Step-1: The UE was connected to a gNB under low RSRP
+     conditions. For our in-lab measurement, the UE showed
+     an RSRP fluctuating between -111 dBm to -100 dBm as              Fig. 8: Screenshot of uplink EMF measurement from
+     shown by Qualipoc.                                               Wavecontrol-SMP2 during the audio call. The X-axis rep-
+   • Step-2: The isotropic probe was placed at a distance of          resents time while Y-axis represents EMF(V/m). Spikes in
+     10 cm from the UE.                                               the EMF measurement can be seen as the user speaks while
+   • Step-3: Traffic was initiated between UE and gNB                 keeping the UE near to the head.
+     through audio and video calls. The EMF meter was turned
+     on to measure 6 mins.                                             4) Observations: The EMF measurement from the experi-
+   • Step-4: Step-2 was repeated with the probe placed at a           ments is listed in Table-III. We observe the following:
+     distance of 150 cm from the UE.                                   1) When the RSRP is weak at the UE (due to a large distance
+   • Step-5: The set-up was relocated to an area with better              from the gNB or the user is inside a building or a car),
+     RSRP and steps-1,2,3,4 were repeated.                                the UE transmits at a higher power which leads to a high
+In all the experiments above, time averaging was performed                EMF experience by the user. This behavior is consistent
+to eliminate the floating traffic error in 5G, i.e., assuming             in all three cases. Even during no activity, there is an
+that the cell is loaded with traffic. Further, each mobile                exchange of messages between the UE and gNB, which
+                           TABLE III: Uplink EMF measurement for experiments in section-IV-C
+                                    RSRP (dBm)                                -111                          -96
+                           Distance of probe from UE (cm)              10             150            10            150
+                Case-1   Max / RMS EMF at no activity (V/m)       11.57 / 5.547    3.32/1.692   5.62 / 2.447    1.75/0.991
+                Case-2   Max / RMS EMF at audio traffic (V/m)     19.44 / 5.899    3.06/1.676   6.99 / 2.518    1.88/1.011
+                Case-3   Max / RMS EMF at video traffic (V/m)     21.22 / 11.33    3.98/1.881   7.12 / 3.162    2.01/1.011
+
+
+
+                                                                            EMF level elevates as shown in a green rectangle
+                                                                            in Figure-9. These can be explained by the fact that
+                                                                            when the user on the UE side makes activity near the
+                                                                            smartphone camera, new video frames are generated
+                                                                            for uplink traffic and sent, and vice versa for the gNB
+                                                                            side. It is also observed that EMF does not exceed
+                                                                            when there is no video activity on both sides, i.e., a
+                                                                            video call in progress but none of the users are facing
+                                                                            the camera. This is shown in a blue rectangle in Figure-
+                                                                            9. This behavior is observed only when the UE is
+                                                                            placed near the probe. At a distance far from the probe,
+                                                                            such elevated levels of EMF are not observed.
+Fig. 9: Screenshot of uplink EMF measurement from
+Wavecontrol-SMP2 during a video call. The X-axis represents            V. EMF M EASUREMENTS UNDER SPATIO - TEMPORAL
+time while Y-axis represents EMF(V/m). Spikes in the EMF                                         VARIATIONS
+measurement can be seen as the user makes movement neat
+the UE camera while keeping the UE near to head. The area             Spatio-temporal characteristics are important factors to be
+enclosed in the black rectangle represents an elevated EMF         considered while measuring 5G EMF which exclusively uses
+level when the user makes activity near the UE camera, the         AAS and dynamic-TDD. Such characteristics must be con-
+area enclosed in the green rectangle represents an elevated        sidered while performing the measurement of EMF and post-
+EMF level when a user at makes activity near the gNB camera,       processing. This aspect can be motivated by the following two
+and the area enclosed in blue rectangle represents EMF level       aspects:
+when none of the users make any activity near their respective         • Application of higher frequency bands such as mmWave
+cameras.                                                                 and terahertz (THz) require beamforming techniques to
+                                                                         cope with the higher path losses (Section-II). Besides,
+                                                                         beam-tracking and beam-steering are also needed for
+    leads to excessive EMF measurement during case-1, i.e.,              mobile users and this is achieved using AAS at the gNB.
+    No Activity. Maximum and RMS EMF in such cases                       mmWave channel is mainly dominated by a limited num-
+    exceed the defined limit of 3V/m [28].                               ber of paths from different angle of arrivals (AoAs) [29],
+ 2) Probe when placed near to UE (10 cm) experiences                     [30], as shown in Figure 10. Thus, different directions
+    higher EMF when placed far (150 cm) from the UE. This                may experience different EMF radiation, i.e., directional
+    behavior is also consistent in all three cases. Thus it can          dependency of the EMF. Moreover, as the user moves, the
+    be said that using the smartphone away from the body is              directional dependency also varies. However, the existing
+    relatively safe.                                                     EMF assessment techniques (Frequency selective, Code
+ 3) Furthermore, two interesting phenomena were observed                 Selective, and Broadband [31]), do not account for the
+    while placing audio and video calls:                                 directional dependency. This motivates the development
+    • When the user at the UE speaks during an audio call,               of direction/AoAs dependent EMF exposure assessment
+       there are sudden jumps in the EMF which is shown                  techniques (and devices) in which the spatial characteris-
+       in Figure-8. This can be explained by the fact that               tics of the EMF are also taken into account such as EMF
+       when the user speaks, uplink traffic is generated. It             probes with multi-antenna.
+       is also observed that EMF does not exceed when there            • Another critical aspect is Dynamic TDD (varying duty
+       is no voice activity from the UE side. This behavior is           cycles for uplink and downlink) which is provisioned in
+       observed only when the UE is placed near the probe.               5G to deal with the highly variable data demands. This
+       At a distance far from the probe, such spikes are not             may lead to dynamic variations in the EMF exposure
+       observed.                                                         over time. To capture such dynamicity of EMF over time,
+    • When the user at the UE makes an activity during a                 long-duration EMF measurement is required which could
+       video call, there are sudden jumps in the EMF which               be time-consuming and expensive. Thus, extrapolation
+       is shown in a black rectangle in Figure-9. Similarly,             techniques, which also take into account the temporal
+       when the person at the gNB side makes activity, the               dynamicity of the duty cycle of 5G-NR transmissions, are
+                                                                      1) UAV-based antenna pattern measurement of AAS: An
+                                                                         apriori knowledge about the antenna pattern is critical
+                                                                         for proper placement of the measurement probes.
+                                               Reflection             2) EMF measurement with cell-barring at the gNB: Through
+                                                                         cell barring, a dedicated UE-specific beam can be formed
+                                                                         for a duration suitable enough to assess the worst-case
+                                      Direct Path                        EMF exposure.
+
+         gNB
+                                                                                                  R EFERENCES
+                                           Reflection
+                                                                     [1] Q. Wu, G. Y. Li, W. Chen, D. W. K. Ng, and R. Schober, “An overview of
+                                                                         sustainable green 5g networks,” IEEE wireless communications, vol. 24,
+                                                                         no. 4, pp. 72–80, 2017.
+                                                                     [2] N. Al-Falahy and O. Y. Alani, “Technologies for 5g networks: Chal-
+Fig. 10: Propagation from gNB to the receiver with direct and            lenges and opportunities,” It Professional, vol. 19, no. 1, pp. 12–20,
+                                                                         2017.
+reflected paths in mmWave.                                           [3] C. Fager, T. Eriksson, F. Barradas, K. Hausmair, T. Cunha, and J. C.
+                                                                         Pedro, “Linearity and efficiency in 5g transmitters: New techniques for
+                                                                         analyzing efficiency, linearity, and linearization in a 5g active antenna
+     required to obtain long-term data from the measurements             transmitter context,” IEEE Microwave Magazine, vol. 20, no. 5, pp. 35–
+                                                                         49, 2019.
+     done over a short period.                                       [4] J. W. Frank, “Electromagnetic fields, 5g and health: what about the
+                                                                         precautionary principle?” J Epidemiol Community Health, vol. 75, no. 6,
+         VI. C ONCLUSIONS AND O NGOING W ORK                             pp. 562–566, 2021.
+                                                                     [5] L. Chiaraviglio, A. S. Cacciapuoti, G. Di Martino, M. Fiore, M. Mon-
+                                                                         tesano, D. Trucchi, and N. B. Melazzi, “Planning 5G networks under
+   Careful planning and safe deployment of 5G technolo-                  EMF constraints: State of the art and vision,” IEEE Access, vol. 6, pp.
+gies will bring enormous benefits to both society and the                51 021–51 037, 2018.
+economy. Active Antenna Systems are the key enabler for              [6] E. Lagunas, C. G. Tsinos, S. K. Sharma, and S. Chatzinotas, “5g cellular
+                                                                         and fixed satellite service spectrum coexistence in c-band,” IEEE Access,
+5G technologies such as Massive MIMO, mmWave, and                        vol. 8, pp. 72 078–72 094, 2020.
+Dynamic Beamforming. Unfortunately, superficial knowledge            [7] R. Pecoraro, S. C. Pavone, E. M. Scalisi, C. Sica, S. Ignoto, M. Contino,
+about these technologies has created concerns among the                  A. Salvaggio, D. Marmara, G. Sorbello, L. Di Donato et al., “Biological
+                                                                         effects of non-ionizing electromagnetic fields at 27 ghz on sperm
+general public over EMF radiation. Several standardization               quality of mytilus galloprovincialis,” Journal of Marine Science and
+bodies are studying the effects of EMF radiation on the human            Engineering, vol. 10, no. 4, p. 521, 2022.
+body and set limits on the transmission by the 5G base stations.     [8] A. Di Ciaula, “Towards 5g communication systems: Are there health im-
+                                                                         plications?” International journal of hygiene and environmental health,
+However, over-conservative limits may hamper the 5G rollout              vol. 221, no. 3, pp. 367–375, 2018.
+and the capacity it can achieve. Using the conventional EMF          [9] R. N. Kostoff, P. Heroux, M. Aschner, and A. Tsatsakis, “Adverse health
+measurement methods may lead to misleading conclusions                   effects of 5g mobile networking technology under real-life conditions,”
+                                                                         Toxicology Letters, vol. 323, pp. 35–40, 2020.
+that 5G frames are more dynamic and user-specific. Hence,           [10] S. Jones, “Switzerland halts rollout of 5g over health concerns,” Finan-
+it is imperative to study and find the gaps in conventional              cial Times. Available from: https://www. ft. com/content/848c5b44-4d7a-
+EMF measurement methodology and come up with adapta-                     11ea-95a0-43d18ec715f5.[Last accessed 15 February 2020], 2020.
+                                                                    [11] K. Zhao, Z. Ying, and S. He, “Emf exposure study concerning mmwave
+tions/improvements.                                                      phased array in mobile devices for 5g communication,” IEEE Antennas
+   In this work, we have focused on the measurement of EMF               and Wireless Propagation Letters, vol. 15, pp. 1132–1135, 2015.
+caused by using an AAS at the gNB. We observed that an              [12] A. Elzanaty, L. Chiaraviglio, and M.-S. Alouini, “5g and emf exposure:
+                                                                         Misinformation, open questions, and potential solutions,” Frontiers in
+AAS, through UE-specific beamforming can achieve same                    Communications and Networks, vol. 2, p. 635716, 2021.
+performance as a sectoral-antenna (low directive), however,         [13] L. Chiaraviglio, A. S. Cacciapuoti, G. Di Martino, M. Fiore, M. Mon-
+reducing the EMF radiation in the vicinity of the UE. Further,           tesano, D. Trucchi, and N. B. Melazzi, “Planning 5G networks under
+                                                                         EMF constraints: State of the art and vision,” IEEE Access, vol. 6, pp.
+only the transmission from base stations towards the users, i.e.,        51 021–51 037, 2018.
+downlink, are being perceived as harmful. Through field ex-         [14] B. Thors, D. Colombi, Z. Ying, T. Bolin, and C. Törnevik, “Exposure
+periments, we observed that uplink EMF radiation can exceed              to rf emf from array antennas in 5g mobile communication equipment,”
+                                                                         IEEE Access, vol. 4, pp. 7469–7478, 2016.
+the limits by many orders especially when the RSRP at the UE        [15] D. Colombi, B. Thors, and C. Törnevik, “Implications of emf exposure
+is poor. Finally, we provide guidelines to develop novel EMF             limits on output power levels for 5g devices above 6 ghz,” IEEE
+measurement methodology which also takes spatio-temporal                 Antennas and Wireless Propagation Letters, vol. 14, pp. 1247–1249,
+                                                                         2015.
+characteristics of the 5G transmissions into account. This will     [16] A.-K. Lee, S.-B. Jeon, and H.-D. Choi, “Emf levels in 5g new radio
+be helpful for mmWave and dynamic TDD based operations.                  environment in seoul, korea,” IEEE Access, vol. 9, pp. 19 716–19 722,
+propose                                                                  2021.
+                                                                    [17] D. Colombi, P. Joshi, B. Xu, F. Ghasemifard, V. Narasaraju, and
+   We believe that the study and field experiments conducted             C. Törnevik, “Analysis of the actual power and emf exposure from base
+in this work will help in providing clarity over the EMF                 stations in a commercial 5g network,” Applied Sciences, vol. 10, no. 15,
+concerns raised by the general public. Nonetheless, the work             p. 5280, 2020.
+                                                                    [18] M. D. Migliore and F. Schettino, “Power reduction estimation of 5g
+is in progress and we have several planned activities some of            active antenna systems for human exposure assessment in realistic
+which are:                                                               scenarios,” IEEE Access, vol. 8, pp. 220 095–220 107, 2020.
+[19] R. Chataut and R. Akl, “Massive mimo systems for 5g and beyond                                           Chandan Kumar Sheemar received his Bachelor
+     networks—overview, recent trends, challenges, and future research di-                                    in Information Engineering and Master in Telecom-
+     rection,” Sensors, vol. 20, no. 10, p. 2753, 2020.                                                       munications Engineering degrees in 2016 and 2018
+[20] L. Chiaraviglio, G. Bianchi, N. Blefari-Melazzi, and M. Fiore, “Will                                     from the University of Padua, Italy. He received his
+     the proliferation of 5g base stations increase the radio-frequency “pollu-                               PhD in signal processing for wireless communica-
+     tion”?” in 2020 IEEE 91st Vehicular Technology Conference (VTC2020-                                      tions from EURECOM, France, in 2022, under the
+     Spring). IEEE, 2020, pp. 1–7.                                                                            supervision of Prof. Dirk Slock. The topic of his
+[21] M. F. Luca Chiaraviglio and E. Rossi, “5g technology:                                                    PhD thesis was massive MIMO full duplex com-
+     Which risks from the health perspective?” Available online:                                              munications, for which he developed several novel
+     https://www.studiotarantelli.it/articoli/5G-health.pdf, 2020.                                            hybrid beamforming designs to deal with the self-
+[22] L. Chiaraviglio, S. Turco, G. Bianchi, and N. B. Melazzi, “” 5g                                          interference in the millimeter wave. He is currently a
+     densification increases human exposure to radio-frequency pollution”:         research associate at the University of Luxembourg in the Signal Processing &
+     True or false?” arXiv preprint arXiv:2010.00933, 2020.                        Satellite Communications research group, SIGCOM, headed by Prof. Symeon
+[23] A. Zaidi, F. Athley, J. Medbo, U. Gustavsson, G. Durisi, and X. Chen,         Chatzinotas. His research interests include Statistical Signal Processing,
+     5G Physical Layer: principles, models and technology components.              Optimization Theory, Beamforming, Intelligent Reflecting Surfaces and Non-
+     Academic Press, 2018.                                                         Terrestrial Networks.
+[24] D. Franci, S. Coltellacci, E. Grillo, S. Pavoncello, T. Aureli, R. Cintoli,
+     and M. D. Migliore, “Experimental procedure for fifth generation
+     (5g) electromagnetic field (emf) measurement and maximum power
+     extrapolation for human exposure assessment,” Environments, vol. 7,
+     no. 3, p. 22, 2020.
+[25] S. Adda, T. Aureli, S. D’elia, D. Franci, E. Grillo, M. D. Migliore,
+     S. Pavoncello, F. Schettino, and R. Suman, “A theoretical and exper-
+     imental investigation on the measurement of the electromagnetic field                                   ABDELRAHMAN ASTRO received the B.Sc. de-
+     level radiated by 5g base stations,” IEEE Access, vol. 8, pp. 101 448–                                  gree in electrical engineering from the Canadian
+     101 463, 2020.                                                                                          International College, Egypt, in 2017. He is currently
+[26] I. C. on Non-Ionizing Radiation Protection et al., “Guidelines for                                      an RnD Specialist at the Interdisciplinary Centre for
+     limiting exposure to electromagnetic fields (100 khz to 300 ghz),” Health                               Security, Reliability and Trust, University of Lux-
+     physics, vol. 118, no. 5, pp. 483–524, 2020.                                                            embourg. His research interests include software-
+[27] Rhode&Schwartz, “Qualipoc,” Available Online: https://www.rohde-                                        defined radios (SDR), wireless communication sys-
+     schwarz.com/us/products/test-and-measurement/network-data-                                              tems, real-time systems, and systems architecture.
+     collection/qualipoc-android 63493-55430.html, 2022.
+[28] “Charte champs electromagnetiques: Relative aux antennes de telecom-
+     munication interactive emettant sur le territoire de la ville de luxem-
+     bourg.”
+[29] M. K. Samimi and T. S. Rappaport, “3-d millimeter-wave statistical
+     channel model for 5g wireless system design,” IEEE Transactions on
+     Microwave Theory and Techniques, vol. 64, no. 7, pp. 2207–2225, 2016.
+[30] C. K. Sheemar and D. Slock, “Hybrid beamforming and combining
+     for millimeter wave full duplex massive mimo interference channel,” in
+     2021 IEEE Global Communications Conference (GLOBECOM). IEEE,                                              JORGE QUEROL (S’13–M’18) was born in For-
+     2021, pp. 1–6.                                                                                            call, Castelló, Spain, in 1987. He received the B.Sc.
+[31] M. Mielke, “EMF MEASUREMENTS IN 5G NR,” Available On-                                                     (+5) degree in telecommunication engineering, the
+     line: https://uk5g.org/media/uploads/resource files/EMF-measurements-                                     M.Sc. degree in electronics engineering, the M.Sc.
+     in-5G-Networks.pdf, 2021.                                                                                 degree in photonics, and the Ph.D. degree (Cum
+                                                                                                               Laude) in signal processing and communications
+                                                                                                               from the Universitat Politècnica de Catalunya -
+                                                                                                               BarcelonaTech (UPC), Barcelona, Spain, in 2011,
+                                                                                                               2012, 2013 and 2018 respectively. His research in-
+                                                                                                               terests include Software Defined Radios (SDR), real-
+                                                                                                               time signal processing, satellite communications, 5G
+                                                                                   nonterrestrial networks, satellite navigation, and remote sensing. His Ph.D.
+                                                                                   thesis was devoted to the development of novel antijamming and counter-
+                                                                                   interference systems for Global Navigation Satellite Systems (GNSS), GNSS-
+                                                                                   Reflectometry, and microwave radiometry. One of his outstanding achieve-
+                                                                                   ments was the development of a real-time standalone pre-correlation miti-
+                        Sumit Kumar (S’14-M’19) received the B.Tech and
+                                                                                   gation system for GNSS, named FENIX, in a customized Software Defined
+                        M.S. in Electronics & Communication Engineering
+                                                                                   Radio (SDR) platform. FENIX was patented, licensed and commercialized by
+                        from Gurukula Kangri University, Haridwar, India
+                                                                                   MITIC Solutions, a UPC spin-off company. Since 2018, he is Research Scien-
+                        (2008) and the International Institute of Information
+                                                                                   tist at the SIGCOM research group of the Interdisciplinary Centre for Security,
+                        Technology, Hyderabad, India (2014), respectively,
+                                                                                   Reliability, and Trust (SnT) of the University of Luxembourg, Luxembourg.
+                        and the Ph.D. from Eurecom (France) in 2019.
+                                                                                   He is involved in several ESA and Luxembourgish national research projects
+                        Currently, he is working as a Research Associate at
+                                                                                   dealing with signal processing and satellite communications. He received the
+                        the Interdisciplinary Centre for Security, Reliability,
+                                                                                   best academic record award of the year in Electronics Engineering at UPC in
+                        and Trust (SnT), University of Luxembourg. His
+                                                                                   2012, the first prize of the European Satellite Navigation Competition (ESNC)
+                        research interests are in wireless communication,
+                                                                                   Barcelona Challenge from the European GNSS Agency (GSA) in 2015, the
+                        interference management, Integration of 5G with
+                                                                                   best innovative project of the Market Assessment Program (MAP) of EADA
+Non-Terrestrial-Networks and Software Defined Radio prototyping.
+                                                                                   business school in 2016, the award Isabel P. Trabal from Fundació Caixa
+                                                                                   d’Enginyers for its quality research during his Ph.D. in 2017, and the best
+                                                                                   Ph.D. thesis award in remote sensing in Spain from the IEEE Geoscience and
+                                                                                   Remote Sensing (GRSS) Spanish Chapter in 2019.
+                          SYMEON CHATZINOTAS (Senior Member,
+                          IEEE) is currently a Full Professor/Chief Scientist
+                          I and the Head of the SIGCOM Research Group,
+                          SnT, University of Luxembourg. He is coordinating
+                          the research activities on communications and net-
+                          working, acting as a PI for more than 20 projects
+                          and main representative for 3GPP, ETSI, and DVB.
+                          In the past, he has been a Visiting Professor with the
+                          University of Parma, Italy, lecturing on 5G wireless
+                          networks. He was involved in numerous research
+                          and development projects for NCSR Demokritos,
+CERTH Hellas and CCSR, and the University of Surrey. He has coauthored
+more than 450 technical papers in refereed international journals, conferences,
+and scientfic books. He was a co-recipient of the 2014 IEEE Distinguished
+Contributions to Satellite Communications Award and the Best Paper Awards
+at EURASIP JWCN, CROWNCOM, and ICSSC. He is on the Editorial Board
+of the IEEE TRANSACTIONS ON COMMUNICATIONS, IEEE OPEN
+JOURNAL OF VEHICULAR TECHNOLOGY, and the International Journal
+of Satellite Communications and Networking.
+

@@ -1,0 +1,12 @@
+resolution attempt record for S1-079 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=MDPI year=2024 identifier=none on record
+record title: A Roadmap for NF-ISAC in 6G: Overview and Tutorial
+route 1: Crossref bibliographic title search -> failed (best title match 0.86 below 0.90 (A Roadmap for NF-ISAC in 6G: A Comprehensive Overview and Tutorial))
+route 2: Crossref bibliographic search record for 10.3390/e26090773 -> abstract present
+title-search identification accepted: 10.3390/e26090773
+resolved metadata: year=2024 venue=Entropy doi=10.3390/e26090773 type=not reported
+abstract (retrieved):
+Near-field (NF) integrated sensing and communication (ISAC) has the potential to revolutionize future wireless networks. It enables simultaneous communication and sensing operations on the same radio frequency (RF) resources using a shared hardware platform, maximizing resource utilization. NF-ISAC systems can improve communication and sensing performance compared to traditional far-field (FF) ISAC systems by exploiting the unique propagation characteristics of NF spherical waves with an additional distance dimension. Despite its potential, NF-ISAC research is still in its early stages, and a comprehensive survey of the technology is lacking. This paper systematically explores NF-ISAC technology, providing an in-depth analysis of both NF and FF systems, their applicability in various scenarios, and different channel models. It highlights the advantages and philosophies of ISAC, examining both narrow-band and wide-band NF-ISAC systems. Case studies and simulations offer deeper insights into NF-ISAC design philosophies. Additionally, the paper reviews the existing NF-ISAC literature, methodologies, potentials, and conclusions, and discusses future research areas, challenges, and applications.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

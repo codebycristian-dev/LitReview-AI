@@ -1,0 +1,11 @@
+resolution attempt record for S1-006 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/ojvt.2025.3544148
+record title: ISAC Receiver Design: Joint DoA and Data Estimation in the Presence of Incomplete Signal Observations
+route 1: Crossref works/10.1109/ojvt.2025.3544148 -> ok
+route 2: OpenAlex works/doi:10.1109/ojvt.2025.3544148 -> abstract present
+resolved metadata: year=2025 venue=IEEE Open Journal of Vehicular Technology doi=10.1109/ojvt.2025.3544148 type=journal-article
+abstract (retrieved):
+Integrated sensing and communication (ISAC) receiver design involves the challenge of jointly estimating the communication signal together with the direction of arrivals (DOAs) of the transmitters. This letter proposes an off-the-grid estimator for the ISAC receiver that jointly estimates the DOAs of$K$transmitters together with the communication data. We focus on the challenging case of incomplete observation, i.e., where only a subset of the received signals in space and time are available. We propose a convex optimization based on the dual of atomic norm minimization (ANM). Though the problem is non-deterministic polynomial time (NP)-hard, we leverage the Schur complement technique to develop semidefinite relaxations (SDRs) to implement it. Moreover, we study a fast algorithm based on the alternating direction method of multipliers (ADMM) technique. Finally, our numerical results explore the feasibility of the joint estimation with incomplete observations, while outperforming classical DOA estimators.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-424",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2025.3583742?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:30Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/jiot.2025.3583742",
+  "title": "A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Yingying",
+   "Cheng, Hu",
+   "Meng, Max Q.‐H."
+  ],
+  "title": "A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI",
+  "year": "2025",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "12",
+  "issue": "17",
+  "pages": "36765-36777",
+  "doi": "10.1109/jiot.2025.3583742",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4411866831",
+   "doi": "https://doi.org/10.1109/jiot.2025.3583742",
+   "title": "A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI",
+   "display_name": "A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": "17",
+    "first_page": "36765",
+    "last_page": "36777"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yingying Wang"
+     },
+     "raw_author_name": "Yingying Wang"
+    },
+    {
+     "author": {
+      "display_name": "Hu Cheng"
+     },
+     "raw_author_name": "Hu Cheng"
+    },
+    {
+     "author": {
+      "display_name": "Max Q.‐H. Meng"
+     },
+     "raw_author_name": "Max Q.-H. Meng"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4411866831",
+    "doi": "https://doi.org/10.1109/jiot.2025.3583742"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4411866831",
+  "doi": "https://doi.org/10.1109/jiot.2025.3583742",
+  "title": "A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI",
+  "display_name": "A Learning-Based Sequence-to-Sequence WiFi Fingerprinting Framework for Accurate Pedestrian Indoor Localization Using Unconstrained RSSI",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": "17",
+   "first_page": "36765",
+   "last_page": "36777"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yingying Wang"
+    },
+    "raw_author_name": "Yingying Wang"
+   },
+   {
+    "author": {
+     "display_name": "Hu Cheng"
+    },
+    "raw_author_name": "Hu Cheng"
+   },
+   {
+    "author": {
+     "display_name": "Max Q.‐H. Meng"
+    },
+    "raw_author_name": "Max Q.-H. Meng"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411866831",
+   "doi": "https://doi.org/10.1109/jiot.2025.3583742"
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "study_id": "S1-084",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=DOA+Estimation+in+B5G%2F6G%3A+Trends+and+Challenges&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:24:00Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "",
+  "title": "DOA Estimation in B5G/6G: Trends and Challenges"
+ },
+ "extracted": {
+  "authors": [
+   "Ruan, Ningjun",
+   "Wang, Han",
+   "Wen, Fangqing",
+   "Shi, Junpeng"
+  ],
+  "title": "DOA Estimation in B5G/6G: Trends and Challenges",
+  "year": "2022",
+  "venue": "Sensors",
+  "volume": "22",
+  "issue": "14",
+  "pages": "5125",
+  "doi": "10.3390/s22145125",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.3390/s22145125",
+   "title": [
+    "DOA Estimation in B5G/6G: Trends and Challenges"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Ningjun",
+     "family": "Ruan",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information, Yangtze University, Jingzhou 434023, China"
+      },
+      {
+       "name": "College of Computer and Information Technology, China Three Gorges University, Yichang 443002, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Han",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Physical Science and Engineering, Yichun University, Yichun 336000, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Fangqing",
+     "family": "Wen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer and Information Technology, China Three Gorges University, Yichang 443002, China"
+      },
+      {
+       "name": "Hubei Key Laboratory of Intelligent Vision Based Monitoring for Hydroelectric Engineering, China Three Gorges University, Yichang 443002, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Junpeng",
+     "family": "Shi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Electronic Countermeasure, National University of Defense Technology, Hefei 230037, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      8
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "22",
+   "issue": "14",
+   "page": "5125",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "DOA Estimation in B5G/6G: Trends and Challenges",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/s22145125",
+   "title": [
+    "DOA Estimation in B5G/6G: Trends and Challenges"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Ningjun",
+     "family": "Ruan",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information, Yangtze University, Jingzhou 434023, China"
+      },
+      {
+       "name": "College of Computer and Information Technology, China Three Gorges University, Yichang 443002, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Han",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Physical Science and Engineering, Yichun University, Yichun 336000, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Fangqing",
+     "family": "Wen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer and Information Technology, China Three Gorges University, Yichang 443002, China"
+      },
+      {
+       "name": "Hubei Key Laboratory of Intelligent Vision Based Monitoring for Hydroelectric Engineering, China Three Gorges University, Yichang 443002, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Junpeng",
+     "family": "Shi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Electronic Countermeasure, National University of Defense Technology, Hefei 230037, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      8
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "22",
+   "issue": "14",
+   "page": "5125",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.3390/s22145125",
+    "title": [
+     "DOA Estimation in B5G/6G: Trends and Challenges"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       7,
+       8
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.23919/jcc.2020.12.011",
+    "title": [
+     "System integration of terrestrial mobile communication and satellite communication —the trends, challenges and key technologies in B5G and 6G"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       12
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.5772/intechopen.1005483",
+    "title": [
+     "Advancements in Antenna Systems for B5G and 6G Applications"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       26
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.4018/979-8-3693-7788-8.ch006",
+    "title": [
+     "Addressing B5G and 6G Network Connectivity Issues and Challenges in Rural Regions of India"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       3
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.1109/6gsummit49458.2020.9083831",
+    "title": [
+     "A framework for capability provisioning in B5G"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       3
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

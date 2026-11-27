@@ -1,0 +1,10 @@
+resolution attempt record for S2-003 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2024 identifier=10.1016/j.comcom.2024.06.011
+record title: Wireless sensing applications with Wi-Fi Channel State Information, preprocessing techniques, and detection algorithms: A survey
+route 1: Crossref works/10.1016/j.comcom.2024.06.011 -> ok
+route 2: OpenAlex works/doi:10.1016/j.comcom.2024.06.011 -> no abstract (none returned)
+resolved metadata: year=2024 venue=Computer Communications doi=10.1016/j.comcom.2024.06.011 type=journal-article
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: survey of Wi-Fi CSI sensing applications identified by DOI; neither Crossref nor OpenAlex carries an abstract
+unresolved_impact: potentially_consequential

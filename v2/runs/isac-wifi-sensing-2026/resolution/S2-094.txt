@@ -1,0 +1,9 @@
+resolution attempt record for S2-094 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Wiley/IET year=not reported identifier=none on record
+record title: A Framework for Human Activity Recognition Based on WiFi CSI
+route 1: Crossref bibliographic title search -> failed (best title match 0.57 below 0.90 (TriGFormer: Source-only domain generalization for human activity recognition with low-powe))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: Wi-Fi CSI human-activity framework; no identifier and no accepted title match
+unresolved_impact: potentially_consequential

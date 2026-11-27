@@ -1,0 +1,42 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2005	Wireless Communications	10.1017/cbo9780511841224	yes	stage1_excluded	window	backward
+2006	Transmit beamforming for physical-layer multicasting	10.1109/tsp.2006.872578	yes	stage1_excluded	window	backward
+2005	Fundamentals of Wireless Communication	10.1017/cbo9780511807213	yes	stage1_excluded	window	backward
+2013	MIMO Radar Waveform Design With Constant Modulus and Similarity Constraints	10.1109/tsp.2013.2288086	yes	stage1_excluded	window	backward
+2006	Environmental Monitoring by Wireless Communication Networks	10.1126/science.1120034	yes	stage1_excluded	window	backward
+2012	An Intelligent V2I-Based Traffic Management System	10.1109/tits.2011.2178839	yes	stage1_excluded	window	backward
+2014	TeraNets: ultra-broadband communication networks in the terahertz band	10.1109/mwc.2014.6882305	yes	stage1_excluded	window	backward
+2007	On Probing Signal Design For MIMO Radar	10.1109/tsp.2007.894398	yes	stage1_excluded	window	backward
+2007	An Overview of Near Field UHF RFID	10.1109/rfid.2007.346165	yes	stage1_excluded	window	backward
+2015	Reliable and efficient autonomous driving: the need for heterogeneous vehicular networks	10.1109/mcom.2015.7355569	yes	stage1_excluded	window	backward
+2017	Cell-Free Massive MIMO Versus Small Cells	10.1109/twc.2017.2655515	yes	stage1_excluded	window	backward
+2004	Convex Optimization	10.1017/cbo9780511804441	yes	stage1_excluded	window	backward
+2016	Near-field power transfer and backscattering communication to miniature RFID tag in 65 nm CMOS technology	10.1109/mwsym.2016.7540221	yes	stage1_excluded	window	backward
+2017	On the Total Energy Efficiency of Cell-Free Massive MIMO	10.1109/tgcn.2017.2770215	yes	stage1_excluded	window	backward
+2017	Precoding and Power Optimization in Cell-Free Massive MIMO Systems	10.1109/twc.2017.2698449	yes	stage1_excluded	window	backward
+2017	Fraunhofer and Fresnel Distances: Unified derivation for aperture antennas	10.1109/map.2017.2706648	yes	stage1_excluded	window	backward
+2017	Opportunities and Challenges for Near-Field Wireless Power Transfer: A Review	10.3390/en10071022	yes	stage1_excluded	window	backward
+2017	Survey of Cellular Mobile Radio Localization Methods: From 1G to 5G	10.1109/comst.2017.2785181	yes	stage1_excluded	window	backward
+2018	Fractional Programming for Communication Systems—Part II: Uplink Scheduling via Matching	10.1109/tsp.2018.2812748	yes	stage1_excluded	window	backward
+2018	Tag Size Matters: Miniaturized RFID Tags to Connect Smart Objects to the Internet	10.1109/mmm.2018.2844029	yes	stage1_excluded	window	backward
+2024	A Riemannian Manifold Approach to Constrained Resource Allocation in ISAC	10.1109/tcomm.2024.3487801	yes	stage1_excluded	not_question	forward
+2025	Transmit Power-Efficient Beamforming Design for Integrated Sensing and Backscatter Communication	10.1109/ojcoms.2025.3527860	yes	stage1_excluded	not_question	forward
+2025	Optimization of Rate-Splitting Multiple Access With Integrated Sensing and Backscatter Communication	10.1109/tvt.2025.3536330	yes	stage1_excluded	not_question	forward
+2025	Downlink Beamforming for Cell-Free ISAC: A Fast Complex Oblique Manifold Approach	10.1109/twc.2025.3553438	yes	stage1_excluded	not_question	forward
+2025	Convergence of Integrated Sensing and Communication (ISAC) and Digital-Twin Technologies in Healthcare Systems: A Comprehensive Review	10.3390/signals6040051	yes	stage1_excluded	not_question	forward
+2025	Cell-Free Integrated Sensing and Communication: Principles, Advances, and Future Directions	10.1109/jproc.2026.3686148	yes	stage1_excluded	not_question	forward
+2025	Cell-Free Full-Duplex Communication—An Overview	10.1109/tcomm.2025.3583637	yes	stage1_excluded	not_question	forward
+2025	Cell-free Integrated Sensing and Communication	10.1561/1300000079	yes	stage1_excluded	not_question	forward
+2025	Low-Complexity Multi-Target Detection in ELAA ISAC	10.1109/lcomm.2025.3537457	yes	stage1_excluded	not_question	forward
+2025	Energy-Efficient Near-Field Integrated Sensing and Communication: A Comprehensive Review	10.3390/en18143682	yes	stage1_excluded	not_question	forward
+2025	Wideband Cognitive Radio for Joint Communication and Sensing: Optimization of Subcarrier Allocation and Beamforming	10.1109/tccn.2025.3605330	yes	stage1_excluded	not_question	forward
+2025	Mixed Near- and Far-Field Integrated Sensing and Communications With Multiple Targets and Users	10.1109/tvt.2025.3620098	yes	stage1_excluded	not_question	forward
+2026	Rate-Splitting Multiple Access for Secure Near-Field Integrated Sensing and Communication	10.1109/twc.2026.3669615	yes	stage1_excluded	not_question	forward
+2026	Holographic Surface Enabled Integrated Sensing and Communications	10.1109/tcomm.2026.3717011	no	duplicate_hit	dup_of=S1-151	forward
+2025	Low-Complexity Beamforming for NF Secure ISAC	10.1109/lwc.2025.3623872	yes	stage1_excluded	not_question	forward
+2026	Beamforming Design for Beyond Diagonal STAR-RIS-Assisted Near-Field ISAC Systems: A Power Minimization Approach	10.1109/tccn.2026.3676023	yes	stage1_excluded	not_question	forward
+2025	Low-Complexity CRB Minimization for ISAC With a Generalized Target Response Matrix	10.1109/lwc.2025.3567563	yes	stage1_excluded	not_question	forward
+2025	Emerging Topics in Joint Radio-Based Positioning, Sensing, and Communications	10.3390/s25030948	yes	stage1_excluded	publication_type:editorial	forward
+2025	Advances in New Physical Layer Technologies for Next-Generation Wireless Communications	10.3390/e27060616	yes	stage1_excluded	publication_type:editorial	forward
+2025	MASC: Integrated Sensing and Communications for the Martian Internet of Space	10.48550/arxiv.2506.16198	yes	stage1_excluded	not_question	forward
+2025	A novel environment reconstruction method based on distributed NLOS signals	10.1117/12.3061685	yes	stage1_excluded	not_question	forward

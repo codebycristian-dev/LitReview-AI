@@ -1,0 +1,116 @@
+{
+ "study_id": "S1-005",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/iwrfat61200.2024.10594515?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:00Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/iwrfat61200.2024.10594515",
+  "title": "Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar"
+ },
+ "extracted": {
+  "authors": [
+   "Huang, Zhengyu",
+   "Liu, Danpu",
+   "Zhang, Zhilong"
+  ],
+  "title": "Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar",
+  "year": "2024",
+  "venue": "IEEE International Workshop on Radio Frequency and Antenna Technologies (iWRF&AT)",
+  "volume": "",
+  "issue": "",
+  "pages": "410-415",
+  "doi": "10.1109/iwrfat61200.2024.10594515",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4400771841",
+   "doi": "https://doi.org/10.1109/iwrfat61200.2024.10594515",
+   "title": "Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar",
+   "display_name": "Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "410",
+    "last_page": "415"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zhengyu Huang"
+     },
+     "raw_author_name": "Zhengyu Huang"
+    },
+    {
+     "author": {
+      "display_name": "Danpu Liu"
+     },
+     "raw_author_name": "Danpu Liu"
+    },
+    {
+     "author": {
+      "display_name": "Zhilong Zhang"
+     },
+     "raw_author_name": "Zhilong Zhang"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Workshop on Radio Frequency and Antenna Technologies (iWRF&AT)",
+     "id": "https://openalex.org/S7407096199"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4400771841",
+    "doi": "https://doi.org/10.1109/iwrfat61200.2024.10594515"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4400771841",
+  "doi": "https://doi.org/10.1109/iwrfat61200.2024.10594515",
+  "title": "Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar",
+  "display_name": "Two-Stage DoA Estimation for ISAC System Based on a MIMO OFDM Radar",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "410",
+   "last_page": "415"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zhengyu Huang"
+    },
+    "raw_author_name": "Zhengyu Huang"
+   },
+   {
+    "author": {
+     "display_name": "Danpu Liu"
+    },
+    "raw_author_name": "Danpu Liu"
+   },
+   {
+    "author": {
+     "display_name": "Zhilong Zhang"
+    },
+    "raw_author_name": "Zhilong Zhang"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Workshop on Radio Frequency and Antenna Technologies (iWRF&AT)",
+    "id": "https://openalex.org/S7407096199"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4400771841",
+   "doi": "https://doi.org/10.1109/iwrfat61200.2024.10594515"
+  }
+ }
+}

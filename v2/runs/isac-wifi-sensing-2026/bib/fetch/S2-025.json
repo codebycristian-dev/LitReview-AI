@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-025",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2606.07347?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:13Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2606.07347",
+  "title": "CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments"
+ },
+ "extracted": {
+  "authors": [
+   "Suzuki, Toshinori",
+   "Ogura, Shin-ichiro",
+   "Morishima, Yu",
+   "Matsuura, Hiroshi"
+  ],
+  "title": "CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2606.07347",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7163886071",
+   "doi": "https://doi.org/10.48550/arxiv.2606.07347",
+   "title": "CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments",
+   "display_name": "CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Toshinori Suzuki"
+     },
+     "raw_author_name": "Suzuki, Toshinori"
+    },
+    {
+     "author": {
+      "display_name": "Shin-ichiro Ogura"
+     },
+     "raw_author_name": "Ogura, Shin-ichiro"
+    },
+    {
+     "author": {
+      "display_name": "Yu Morishima"
+     },
+     "raw_author_name": "Morishima, Yu"
+    },
+    {
+     "author": {
+      "display_name": "Hiroshi Matsuura"
+     },
+     "raw_author_name": "Matsuura, Hiroshi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7163886071",
+    "doi": "https://doi.org/10.48550/arxiv.2606.07347"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7163886071",
+  "doi": "https://doi.org/10.48550/arxiv.2606.07347",
+  "title": "CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments",
+  "display_name": "CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Toshinori Suzuki"
+    },
+    "raw_author_name": "Suzuki, Toshinori"
+   },
+   {
+    "author": {
+     "display_name": "Shin-ichiro Ogura"
+    },
+    "raw_author_name": "Ogura, Shin-ichiro"
+   },
+   {
+    "author": {
+     "display_name": "Yu Morishima"
+    },
+    "raw_author_name": "Morishima, Yu"
+   },
+   {
+    "author": {
+     "display_name": "Hiroshi Matsuura"
+    },
+    "raw_author_name": "Matsuura, Hiroshi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7163886071",
+   "doi": "https://doi.org/10.48550/arxiv.2606.07347"
+  }
+ }
+}

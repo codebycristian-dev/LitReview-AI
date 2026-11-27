@@ -1,0 +1,9 @@
+resolution attempt record for S2-081 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Springer Nature year=not reported identifier=none on record
+record title: Survey of WiFi and acoustic sensing (PDF record)
+route 1: Crossref bibliographic title search -> failed (best title match 0.38 below 0.90 (Native WiFi Backscatter_supp1-3409081.pdf))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: Springer record described only as a PDF survey of Wi-Fi and acoustic sensing; no identifier and no accepted title match, so even its publication type is unverified
+unresolved_impact: indeterminate

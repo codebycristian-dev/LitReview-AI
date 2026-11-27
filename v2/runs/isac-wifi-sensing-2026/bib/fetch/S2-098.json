@@ -1,0 +1,313 @@
+{
+ "study_id": "S2-098",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Cross-Domain+WiFi+Sensing+with+Channel+State+Information%3A+A+Survey&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:08Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "",
+  "title": "Cross-Domain WiFi Sensing with Channel State Information: A Survey"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Chen",
+   "Zhou, Gang",
+   "Lin, Youfang"
+  ],
+  "title": "Cross-Domain WiFi Sensing with Channel State Information: A Survey",
+  "year": "2023",
+  "venue": "ACM Computing Surveys",
+  "volume": "55",
+  "issue": "11",
+  "pages": "1-37",
+  "doi": "10.1145/3570325",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.1145/3570325",
+   "title": [
+    "Cross-Domain WiFi Sensing with Channel State Information: A Survey"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4341-2481",
+     "authenticated-orcid": false,
+     "given": "Chen",
+     "family": "Chen",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Data Science and Engineering, South China Normal University, Guangzhou, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4425-9837",
+     "authenticated-orcid": false,
+     "given": "Gang",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer Science Department, William &amp; Mary, Williamsburg, VA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1611-4323",
+     "authenticated-orcid": false,
+     "given": "Youfang",
+     "family": "Lin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer and Information Technology, Beijing Jiaotong University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      9
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      11,
+      30
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "ACM Computing Surveys"
+   ],
+   "event": null,
+   "volume": "55",
+   "issue": "11",
+   "page": "1-37",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Cross-Domain WiFi Sensing with Channel State Information: A Survey",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1145/3570325",
+   "title": [
+    "Cross-Domain WiFi Sensing with Channel State Information: A Survey"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4341-2481",
+     "authenticated-orcid": false,
+     "given": "Chen",
+     "family": "Chen",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Data Science and Engineering, South China Normal University, Guangzhou, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4425-9837",
+     "authenticated-orcid": false,
+     "given": "Gang",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer Science Department, William &amp; Mary, Williamsburg, VA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1611-4323",
+     "authenticated-orcid": false,
+     "given": "Youfang",
+     "family": "Lin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer and Information Technology, Beijing Jiaotong University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      9
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      11,
+      30
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "ACM Computing Surveys"
+   ],
+   "event": null,
+   "volume": "55",
+   "issue": "11",
+   "page": "1-37",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.1145/3570325",
+    "title": [
+     "Cross-Domain WiFi Sensing with Channel State Information: A Survey"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       2,
+       9
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.14711/thesis-991012554167503412",
+    "title": [
+     "Promoting WiFi-based motion sensing using channel state information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "dissertation"
+   },
+   {
+    "DOI": "10.1145/3310194",
+    "title": [
+     "WiFi Sensing with Channel State Information"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       6,
+       18
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/icspis63676.2024.10812595",
+    "title": [
+     "Wifi Channel State Information Sensing based on Introspective Metric Learning"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       12
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.3390/electronics12183931",
+    "title": [
+     "High-Resolution Indoor Sensing Using Channel State Information of WiFi Networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       18
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+resolution attempt record for S2-025 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2026 identifier=10.48550/arxiv.2606.07347
+record title: CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments
+route 1: Crossref works/10.48550/arxiv.2606.07347 -> failed (HTTPError: HTTP Error 404: Not Found)
+route 2: OpenAlex works/doi:10.48550/arxiv.2606.07347 -> abstract present
+resolved metadata: year=2026 venue=arXiv (Cornell University) doi=10.48550/arxiv.2606.07347 type=not reported
+abstract (retrieved):
+This paper presents a low-complexity motion detection method for outdoor Wi-Fi sensing based on a model-driven approach. The method exploits the structural characteristics of the phase components in channel state information (CSI) for low-multipath propagation environments, which are generally considered disadvantageous for Wi-Fi sensing, to mitigate the phase offset errors originating from wireless devices. In addition, phase averaging provides a processing gain that reduces the random noise components, including quantization and thermal noise. The theoretical basis of the method is described and its effectiveness is experimentally evaluated using Compressed Beamforming frames obtained from commercial IEEE 802.11ac devices. The experiments primarily focus wild crows flying in an outdoor orchard environment. The experimental results demonstrate that the method can detect birds even when they fly several meters away from the direct line-of-sight path between the transmitter and receiver antennas. Furthermore, the results indicated that fluctuations caused by vegetation movement were negligible when the wind speed was less than 3~m/s. The proposed approach is expected to be applicable not only to orchard monitoring but also to other outdoor Wi-Fi sensing applications in low-multipath environments.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: unchecked (Crossref metadata unavailable: HTTPError: HTTP Error 404: Not Found; Crossref bibliographic title search found no accepted match (best title match 0.47 below 0.90 (GPCS: Geometry-Preserving CSI Phase Calibration for Commodity Wi-Fi Sensing)))

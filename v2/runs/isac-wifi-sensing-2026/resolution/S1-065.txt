@@ -1,0 +1,10 @@
+resolution attempt record for S1-065 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=arXiv year=2025 identifier=2509.23302
+record title: Dual-Function Beam Pattern Design for Multi-Target ISAC Systems: A Decoupled Approach
+route 1: arXiv API id_list=2509.23302 -> ok
+resolved metadata: year=2025 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+We investigate the beampattern design problem for mono-static multi-user (MU) multi-point-target integrated sensing and communication (ISAC) systems, where a dual-function multiple-input multiple-output (DF-MIMO) base station (BS) performs downlink communication and radar sensing simultaneously. In ISAC systems, sensing and communication inherently compete for resources. As communication demand increases, the beam pattern is reshaped, which might degrade the direction of arrival (DoA) sensing accuracy, measured in terms of mean-squared error (MSE) and lower-bounded by the Cramer-Rao lower bound (CRLB). Since conventional joint formulations of the sensing-based problem often overlook this trade-off, our work addresses it by decomposing the sensing-based problem into two subproblems (SPs). This decomposition enables a more effective exploitation of the beam pattern's physical properties, which we refer to as the Sensing-Guided Communication Dual-Function (SGCDF) beam pattern design. We further develop a low-complexity extension using the Riemannian Manifold Optimization (RMO) and convex closed-set projection. Simulation results confirm that the proposed method improves multi-target estimation accuracy, compared to traditional joint optimization strategies, by preserving the beam pattern, while the low-complexity version offers an excellent performance-complexity tradeoff, maintaining high accuracy with significantly reduced computational cost.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: unchecked (no DOI resolvable: best title match 0.61 below 0.90 (Transmit Beamforming Design for Multi-UE Multi-Target ISAC Systems))

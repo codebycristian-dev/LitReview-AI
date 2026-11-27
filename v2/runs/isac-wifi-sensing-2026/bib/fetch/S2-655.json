@@ -1,0 +1,246 @@
+{
+ "study_id": "S2-655",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.23919/fusion67272.2026.11726698?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:49Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.23919/fusion67272.2026.11726698",
+  "title": "Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction"
+ },
+ "extracted": {
+  "authors": [
+   "Cotti, Luca",
+   "Lavazza, Luca",
+   "Cominelli, Marco",
+   "Han, Liying",
+   "Dong, Gaofeng",
+   "Gringoli, Francesco",
+   "Srivastava, Mani B.",
+   "Bihl, Trevor",
+   "Blasch, Erik P.",
+   "Brigham, Daniel O.",
+   "Combs, Kara",
+   "Kaplan, Lance",
+   "Cerutti, Federico"
+  ],
+  "title": "Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction",
+  "year": "2026",
+  "venue": "International Conference on Information Fusion (FUSION)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-8",
+  "doi": "10.23919/fusion67272.2026.11726698",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7156822624",
+   "doi": "https://doi.org/10.23919/fusion67272.2026.11726698",
+   "title": "Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction",
+   "display_name": "Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "8"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Luca Cotti"
+     },
+     "raw_author_name": "Luca Cotti"
+    },
+    {
+     "author": {
+      "display_name": "Luca Lavazza"
+     },
+     "raw_author_name": "Luca Lavazza"
+    },
+    {
+     "author": {
+      "display_name": "Marco Cominelli"
+     },
+     "raw_author_name": "Marco Cominelli"
+    },
+    {
+     "author": {
+      "display_name": "Liying Han"
+     },
+     "raw_author_name": "Liying Han"
+    },
+    {
+     "author": {
+      "display_name": "Gaofeng Dong"
+     },
+     "raw_author_name": "Gaofeng Dong"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Gringoli"
+     },
+     "raw_author_name": "Francesco Gringoli"
+    },
+    {
+     "author": {
+      "display_name": "Mani B. Srivastava"
+     },
+     "raw_author_name": "Mani B. Srivastava"
+    },
+    {
+     "author": {
+      "display_name": "Trevor Bihl"
+     },
+     "raw_author_name": "Trevor Bihl"
+    },
+    {
+     "author": {
+      "display_name": "Erik P. Blasch"
+     },
+     "raw_author_name": "Erik P. Blasch"
+    },
+    {
+     "author": {
+      "display_name": "Daniel O. Brigham"
+     },
+     "raw_author_name": "Daniel O. Brigham"
+    },
+    {
+     "author": {
+      "display_name": "Kara Combs"
+     },
+     "raw_author_name": "Kara Combs"
+    },
+    {
+     "author": {
+      "display_name": "Lance Kaplan"
+     },
+     "raw_author_name": "Lance M. Kaplan"
+    },
+    {
+     "author": {
+      "display_name": "Federico Cerutti"
+     },
+     "raw_author_name": "Federico Cerutti"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Information Fusion (FUSION)",
+     "id": "https://openalex.org/S4363608153"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7156822624",
+    "doi": "https://doi.org/10.23919/fusion67272.2026.11726698"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7156822624",
+  "doi": "https://doi.org/10.23919/fusion67272.2026.11726698",
+  "title": "Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction",
+  "display_name": "Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "8"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Luca Cotti"
+    },
+    "raw_author_name": "Luca Cotti"
+   },
+   {
+    "author": {
+     "display_name": "Luca Lavazza"
+    },
+    "raw_author_name": "Luca Lavazza"
+   },
+   {
+    "author": {
+     "display_name": "Marco Cominelli"
+    },
+    "raw_author_name": "Marco Cominelli"
+   },
+   {
+    "author": {
+     "display_name": "Liying Han"
+    },
+    "raw_author_name": "Liying Han"
+   },
+   {
+    "author": {
+     "display_name": "Gaofeng Dong"
+    },
+    "raw_author_name": "Gaofeng Dong"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Gringoli"
+    },
+    "raw_author_name": "Francesco Gringoli"
+   },
+   {
+    "author": {
+     "display_name": "Mani B. Srivastava"
+    },
+    "raw_author_name": "Mani B. Srivastava"
+   },
+   {
+    "author": {
+     "display_name": "Trevor Bihl"
+    },
+    "raw_author_name": "Trevor Bihl"
+   },
+   {
+    "author": {
+     "display_name": "Erik P. Blasch"
+    },
+    "raw_author_name": "Erik P. Blasch"
+   },
+   {
+    "author": {
+     "display_name": "Daniel O. Brigham"
+    },
+    "raw_author_name": "Daniel O. Brigham"
+   },
+   {
+    "author": {
+     "display_name": "Kara Combs"
+    },
+    "raw_author_name": "Kara Combs"
+   },
+   {
+    "author": {
+     "display_name": "Lance Kaplan"
+    },
+    "raw_author_name": "Lance M. Kaplan"
+   },
+   {
+    "author": {
+     "display_name": "Federico Cerutti"
+    },
+    "raw_author_name": "Federico Cerutti"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Information Fusion (FUSION)",
+    "id": "https://openalex.org/S4363608153"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7156822624",
+   "doi": "https://doi.org/10.23919/fusion67272.2026.11726698"
+  }
+ }
+}

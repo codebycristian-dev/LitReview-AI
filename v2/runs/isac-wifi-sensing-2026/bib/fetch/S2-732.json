@@ -1,0 +1,207 @@
+{
+ "study_id": "S2-732",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.7717/peerj-cs.3375?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:58Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.7717/peerj-cs.3375",
+  "title": "Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review"
+ },
+ "extracted": {
+  "authors": [
+   "Al-Rajab, Murad M.",
+   "Qassem, Kamel",
+   "Seyam, Sara M.",
+   "Hamadi, Youssef Al",
+   "Al-Dubaisi, Ahmed Hadi",
+   "Mallat, Jihad",
+   "Lu, Joan",
+   "Ellahham, Samer H.",
+   "Sawsaa, Ahlam F.",
+   "Zraiqat, Shadi Al"
+  ],
+  "title": "Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review",
+  "year": "2026",
+  "venue": "PeerJ Computer Science",
+  "volume": "12",
+  "issue": "",
+  "pages": "e3375-e3375",
+  "doi": "10.7717/peerj-cs.3375",
+  "arxiv_id": "",
+  "record_type": "review",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7126177955",
+   "doi": "https://doi.org/10.7717/peerj-cs.3375",
+   "title": "Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review",
+   "display_name": "Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review",
+   "publication_year": 2026,
+   "type": "review",
+   "biblio": {
+    "volume": "12",
+    "issue": null,
+    "first_page": "e3375",
+    "last_page": "e3375"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Murad M. Al-Rajab"
+     },
+     "raw_author_name": "Murad Al-Rajab"
+    },
+    {
+     "author": {
+      "display_name": "Kamel Qassem"
+     },
+     "raw_author_name": "Kamel Qassem"
+    },
+    {
+     "author": {
+      "display_name": "Sara M. Seyam"
+     },
+     "raw_author_name": "Sara Seyam"
+    },
+    {
+     "author": {
+      "display_name": "Youssef Al Hamadi"
+     },
+     "raw_author_name": "Youssef Al Hamadi"
+    },
+    {
+     "author": {
+      "display_name": "Ahmed Hadi Al-Dubaisi"
+     },
+     "raw_author_name": "Ahmed Hadi Al-Dubaisi"
+    },
+    {
+     "author": {
+      "display_name": "Jihad Mallat"
+     },
+     "raw_author_name": "Jihad Mallat"
+    },
+    {
+     "author": {
+      "display_name": "Joan Lu"
+     },
+     "raw_author_name": "Joan Lu"
+    },
+    {
+     "author": {
+      "display_name": "Samer H. Ellahham"
+     },
+     "raw_author_name": "Samer H. Ellahham"
+    },
+    {
+     "author": {
+      "display_name": "Ahlam F. Sawsaa"
+     },
+     "raw_author_name": "Ahlam Sawsaa"
+    },
+    {
+     "author": {
+      "display_name": "Shadi Al Zraiqat"
+     },
+     "raw_author_name": "Shadi Alzraiqat"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "PeerJ Computer Science",
+     "id": "https://openalex.org/S4210178049"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7126177955",
+    "doi": "https://doi.org/10.7717/peerj-cs.3375"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7126177955",
+  "doi": "https://doi.org/10.7717/peerj-cs.3375",
+  "title": "Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review",
+  "display_name": "Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review",
+  "publication_year": 2026,
+  "type": "review",
+  "biblio": {
+   "volume": "12",
+   "issue": null,
+   "first_page": "e3375",
+   "last_page": "e3375"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Murad M. Al-Rajab"
+    },
+    "raw_author_name": "Murad Al-Rajab"
+   },
+   {
+    "author": {
+     "display_name": "Kamel Qassem"
+    },
+    "raw_author_name": "Kamel Qassem"
+   },
+   {
+    "author": {
+     "display_name": "Sara M. Seyam"
+    },
+    "raw_author_name": "Sara Seyam"
+   },
+   {
+    "author": {
+     "display_name": "Youssef Al Hamadi"
+    },
+    "raw_author_name": "Youssef Al Hamadi"
+   },
+   {
+    "author": {
+     "display_name": "Ahmed Hadi Al-Dubaisi"
+    },
+    "raw_author_name": "Ahmed Hadi Al-Dubaisi"
+   },
+   {
+    "author": {
+     "display_name": "Jihad Mallat"
+    },
+    "raw_author_name": "Jihad Mallat"
+   },
+   {
+    "author": {
+     "display_name": "Joan Lu"
+    },
+    "raw_author_name": "Joan Lu"
+   },
+   {
+    "author": {
+     "display_name": "Samer H. Ellahham"
+    },
+    "raw_author_name": "Samer H. Ellahham"
+   },
+   {
+    "author": {
+     "display_name": "Ahlam F. Sawsaa"
+    },
+    "raw_author_name": "Ahlam Sawsaa"
+   },
+   {
+    "author": {
+     "display_name": "Shadi Al Zraiqat"
+    },
+    "raw_author_name": "Shadi Alzraiqat"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "PeerJ Computer Science",
+    "id": "https://openalex.org/S4210178049"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7126177955",
+   "doi": "https://doi.org/10.7717/peerj-cs.3375"
+  }
+ }
+}

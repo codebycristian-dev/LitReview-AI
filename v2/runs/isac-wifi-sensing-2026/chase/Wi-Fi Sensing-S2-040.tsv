@@ -1,0 +1,51 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2000	The information bottleneck method	10.48550/arxiv.physics/0004057	yes	stage1_excluded	window	backward
+2005	Fundamentals of Wireless Communication	10.1017/cbo9780511807213	no	duplicate_hit	dup_of=S1-225	backward
+2014	Dyadic Green's Function of a Nonspherical Model of the Human Torso	10.1109/tmtt.2014.2318021	yes	stage1_excluded	window	backward
+1996	The dielectric properties of biological tissues: I. Literature survey	10.1088/0031-9155/41/11/001	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2009	A theory of learning from different domains	10.1007/s10994-009-5152-4	yes	stage1_excluded	window	backward
+2008	An Introduction To Compressive Sampling	10.1109/msp.2007.914731	yes	stage1_excluded	window	backward
+2010	Cross-domain activity recognition via transfer learning	10.1016/j.pmcj.2010.11.005	yes	stage1_excluded	window	backward
+1987	A Statistical Model for Indoor Multipath Propagation	10.1109/jsac.1987.1146527	yes	stage1_excluded	window	backward
+2005	Elements of Information Theory	10.1002/047174882x	yes	stage1_excluded	window	backward
+2018	FallDeFi: Ubiquitous Fall Detection using Commodity Wi-Fi Devices	10.1145/3161183	no	duplicate_hit	dup_of=S2-160	backward
+2018	SignFi: Sign Language Recognition Using WiFi	10.1145/3191755	no	duplicate_hit	dup_of=S2-163	backward
+2018	CrossSense: Towards Cross-Site and Large-Scale WiFi Sensing	10.1145/3241539.3241570	yes	stage1_excluded	window	backward
+2018	WiFi CSI Based Passive Human Activity Recognition Using Attention Based BLSTM	10.1109/tmc.2018.2878233	yes	stage1_excluded	window	backward
+2018	Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations	10.1016/j.jcp.2018.10.045	yes	stage1_excluded	window	backward
+2018	Looking Back on Inverse Scattering Theory	10.1137/17m1144763	yes	stage1_excluded	window	backward
+2019	Wiar: A Public Dataset for Wifi-Based Activity Recognition	10.1109/access.2019.2947024	yes	stage1_excluded	window	backward
+2020	Physics-informed neural networks for inverse problems in nano-optics and metamaterials	10.1364/oe.384875	yes	stage1_excluded	window	backward
+2016	Domain-adversarial training of neural networks	10.5555/2946645.2946704	yes	stage1_excluded	window	backward
+2020	Deep transfer learning for gesture recognition with WiFi signals	10.1007/s00779-019-01360-8	yes	stage1_excluded	window	backward
+2020	Distributed Deep Convolutional Compression for Massive MIMO CSI Feedback	10.1109/twc.2020.3043502	yes	stage1_excluded	window	backward
+2023	CentiTrack: Toward Centimeter-Level Passive Gesture Tracking With Commodity WiFi	10.1109/jiot.2023.3256520	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2020	Robust and Practical WiFi Human Sensing Using On-device Learning with a Domain Adaptive Model	10.1145/3408308.3427983	yes	stage1_excluded	window	backward
+2021	DPM: A Novel Training Method for Physics-Informed Neural Networks in Extrapolation	10.1609/aaai.v35i9.16992	yes	stage1_excluded	window	backward
+2021	The PRISMA 2020 statement: an updated guideline for reporting systematic reviews	10.1136/bmj.n71	yes	stage1_excluded	window	backward
+2021	Understanding WiFi Signal Frequency Features for Position-Independent Gesture Sensing	10.1109/tmc.2021.3063135	yes	stage1_excluded	window	backward
+2021	Context-Aware Wireless-Based Cross-Domain Gesture Recognition	10.1109/jiot.2021.3064890	yes	stage1_excluded	window	backward
+2021	IEEE 802.11bf: Toward Ubiquitous Wi-Fi Sensing	10.48550/arxiv.2103.14918	yes	stage1_excluded	window	backward
+2021	Applications of information channels to physics-informed neural networks for WiFi signal propagation simulation at the edge of the industrial internet of things	10.1016/j.neucom.2021.04.021	yes	stage1_excluded	window	backward
+2022	Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond	10.1109/jsac.2022.3156632	yes	stage1_excluded	not_question	backward
+2021	Widar3.0: Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi	10.1109/tpami.2021.3105387	yes	stage1_excluded	window	backward
+2021	WiFi-Based Cross-Domain Gesture Recognition via Modified Prototypical Networks	10.1109/jiot.2021.3114309	yes	stage1_excluded	window	backward
+2021	WiWave: WiFi-based Human Activity Recognition Using the Wavelet Integrated CNN	10.1109/icccworkshops52231.2021.9538931	yes	stage1_excluded	window	backward
+2022	Gradient-enhanced physics-informed neural networks for forward and inverse PDE problems	10.1016/j.cma.2022.114823	yes	stage1_excluded	not_question	backward
+2021	WiHGR: A Robust WiFi-Based Human Gesture Recognition System via Sparse Recovery and Modified Attention-Based BGRU	10.1109/jiot.2021.3122435	yes	stage1_excluded	window	backward
+2021	Learning Task-Oriented Communication for Edge Inference: An Information Bottleneck Approach	10.1109/jsac.2021.3126087	yes	stage1_excluded	window	backward
+2022	EfficientFi: Toward Large-Scale Lightweight WiFi Sensing via CSI Compression	10.1109/jiot.2021.3139958	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2021	WiFederated: Scalable WiFi Sensing Using Edge-Based Federated Learning	10.1109/jiot.2021.3137793	yes	stage1_excluded	window	backward
+2022	CAUTION: A Robust WiFi-Based Human Authentication System via Few-Shot Open-Set Recognition	10.1109/jiot.2022.3156099	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing	10.1109/jcs54387.2022.9743514	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	LiteHAR: Lightweight Human Activity Recognition from WIFI Signals with Random Convolution Kernels	10.1109/icassp43922.2022.9746803	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	WiGRUNT: WiFi-Enabled Gesture Recognition Using Dual-Attention Network	10.1109/thms.2022.3163189	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2006	Compressed sensing	10.1109/tit.2006.871582	yes	stage1_excluded	window	backward
+2022	SHARP: Environment and Person Independent Activity Recognition With Commodity IEEE 802.11 Access Points	10.1109/tmc.2022.3185681	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	Learning in Sinusoidal Spaces With Physics-Informed Neural Networks	10.1109/tai.2022.3192362	yes	stage1_excluded	not_question	backward
+2022	ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning	10.1109/wowmom54355.2022.00027	no	duplicate_hit	dup_of=S2-014	backward
+2022	WiFi Sensing on the Edge: Signal Processing Techniques and Challenges for Real-World Systems	10.1109/comst.2022.3209144	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	Cross-Domain WiFi Sensing with Channel State Information: A Survey	10.1145/3570325	no	duplicate_hit	dup_of=S2-098	backward
+2022	Dual-Stream Contrastive Learning for Channel State Information Based Human Activity Recognition	10.1109/jbhi.2022.3219640	yes	included	all clauses pass (Wi-Fi sensing subject)	backward
+2022	FewSense, Towards a Scalable and Cross-Domain Wi-Fi Sensing System Using Few-Shot Learning	10.1109/tmc.2022.3221902	no	duplicate_hit	dup_of=S2-053	backward

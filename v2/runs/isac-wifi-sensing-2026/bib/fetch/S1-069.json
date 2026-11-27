@@ -1,0 +1,34 @@
+{
+ "study_id": "S1-069",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2503.13870",
+ "fetched_at": "2026-11-18T16:23:54Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "2503.13870",
+  "title": "Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective"
+ },
+ "extracted": {
+  "authors": [
+   "Liu, Rang",
+   "Li, Ming",
+   "Swindlehurst, A. Lee"
+  ],
+  "title": "Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective",
+  "year": "2025",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "",
+  "arxiv_id": "2503.13870",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2503.13870v1</id>\n    <title>Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective</title>\n    <updated>2025-03-18T03:40:17Z</updated>\n    <link href=\"https://arxiv.org/abs/2503.13870v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2503.13870v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Integrated sensing and communication (ISAC) has emerged as a promising paradigm for next-generation (6G) wireless networks, unifying radar sensing and communication on a shared hardware platform. This paper proposes a dynamic array partitioning framework for monostatic ISAC systems to fully exploit available spatial degrees of freedom (DoFs) and reconfigurable antenna topologies, enhancing sensing performance in complex scenarios. We first establish a theoretical foundation for our work by deriving Bayesian Cramér-Rao bounds (BCRBs) under prior distribution constraints for heterogeneous target models, encompassing both point-like and extended targets. Building on this, we formulate a joint optimization framework for transmit beamforming and dynamic array partitioning to minimize the derived BCRBs for direction-of-arrival (DOA) estimation. The optimization problem incorporates practical constraints, including multi-user communication signal-to-interference-plus-noise ratio (SINR) requirements, transmit power budgets, and array partitioning feasibility conditions. To address the non-convexity of the problem, we develop an efficient alternating optimization algorithm combining the alternating direction method of multipliers (ADMM) with semi-definite relaxation (SDR). We also design novel maximum a posteriori (MAP) DOA estimation algorithms specifically adapted to the statistical characteristics of each target model. Extensive simulations illustrate the superiority of the proposed dynamic partitioning strategy over conventional fixed-array architectures across diverse system configurations.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-03-18T03:40:17Z</published>\n    <arxiv:comment>13 pages, 10 figures, submitted to IEEE journal</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Rang Liu</name>\n    </author>\n    <author>\n      <name>Ming Li</name>\n    </author>\n    <author>\n      <name>A. Lee Swindlehurst</name>\n    </author>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2503.13870v1</id>\n    <title>Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective</title>\n    <updated>2025-03-18T03:40:17Z</updated>\n    <link href=\"https://arxiv.org/abs/2503.13870v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2503.13870v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Integrated sensing and communication (ISAC) has emerged as a promising paradigm for next-generation (6G) wireless networks, unifying radar sensing and communication on a shared hardware platform. This paper proposes a dynamic array partitioning framework for monostatic ISAC systems to fully exploit available spatial degrees of freedom (DoFs) and reconfigurable antenna topologies, enhancing sensing performance in complex scenarios. We first establish a theoretical foundation for our work by deriving Bayesian Cramér-Rao bounds (BCRBs) under prior distribution constraints for heterogeneous target models, encompassing both point-like and extended targets. Building on this, we formulate a joint optimization framework for transmit beamforming and dynamic array partitioning to minimize the derived BCRBs for direction-of-arrival (DOA) estimation. The optimization problem incorporates practical constraints, including multi-user communication signal-to-interference-plus-noise ratio (SINR) requirements, transmit power budgets, and array partitioning feasibility conditions. To address the non-convexity of the problem, we develop an efficient alternating optimization algorithm combining the alternating direction method of multipliers (ADMM) with semi-definite relaxation (SDR). We also design novel maximum a posteriori (MAP) DOA estimation algorithms specifically adapted to the statistical characteristics of each target model. Extensive simulations illustrate the superiority of the proposed dynamic partitioning strategy over conventional fixed-array architectures across diverse system configurations.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2025-03-18T03:40:17Z</published>\n    <arxiv:comment>13 pages, 10 figures, submitted to IEEE journal</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <author>\n      <name>Rang Liu</name>\n    </author>\n    <author>\n      <name>Ming Li</name>\n    </author>\n    <author>\n      <name>A. Lee Swindlehurst</name>\n    </author>\n  </entry>"
+ }
+}

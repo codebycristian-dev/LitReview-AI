@@ -1,0 +1,551 @@
+                                                                                                                         TYPE Original Research
+                                                                                                                         PUBLISHED 13 January 2026
+                                                                                                                         DOI 10.3389/fanpr.2025.1738329
+
+
+
+
+                                                     Non-redundant spherical
+OPEN ACCESS                                          near-field sampling for efficient
+EDITED BY
+Micol Colella,
+Sapienza University of Rome, Italy
+                                                     incident power density
+REVIEWED BY
+Tongning Wu,
+                                                     assessment for Electromagnetic
+China Academy of Information and
+Communications Technology, China
+Marta Bonato,
+                                                     Safety
+National Research Council (CNR), Italy
+
+*CORRESPONDENCE                                      Jiawen Zheng, Qi Guo and Yinliang Diao*
+Yinliang Diao,
+  diaoyinliang@ieee.org                              College of Electronic Engineering, South China Agricultural University, Guangzhou, China
+
+RECEIVED 03 November 2025
+REVISED 25 December 2025
+ACCEPTED 29 December 2025
+PUBLISHED 13 January 2026                            Introduction: Assessment of incident power density (IPD) for radiating antennas
+CITATION                                             using conventional equal-angle spherical sampling leads to redundant
+Zheng J, Guo Q and Diao Y (2026) Non-                measurement points and reduced efficiency.
+redundant spherical near-field sampling for
+efficient incident power density assessment for
+                                                     Methods: This study introduces a non-redundant uniform spherical sampling
+Electromagnetic Safety.                              method for assessing IPD in radiating antennas, implemented using spiral-based
+Front. Antennas Propag. 3:1738329.                   and particle-based sampling schemes. The proposed approach is validated using
+doi: 10.3389/fanpr.2025.1738329
+                                                     a K-band rectangular horn antenna operating at 18 GHz. Its performance is
+COPYRIGHT                                            compared with conventional equal-angle sampling in terms of far-field patterns,
+© 2026 Zheng, Guo and Diao. This is an open-
+access article distributed under the terms of the
+                                                     peak IPD components, and 4-cm2 averaged IPD over source-observation
+Creative Commons Attribution License (CC BY).        distances ranging from 300 to 1,000 mm.
+The use, distribution or reproduction in other       Results: The proposed non-redundant sampling method produces far-field
+forums is permitted, provided the original
+author(s) and the copyright owner(s) are
+                                                     patterns that are nearly identical to those obtained using equal-angle
+credited and that the original publication in this   sampling. The discrepancies in peak IPD components and their 4-cm2
+journal is cited, in accordance with accepted        averaged values are less than 0.17 dB across all evaluated distances. The
+academic practice. No use, distribution or
+reproduction is permitted which does not
+                                                     number of measurement points is reduced by approximately 40%.
+comply with these terms.                             Discussion: The results demonstrate that the proposed method significantly
+                                                     improves measurement efficiency while preserving high accuracy in IPD
+                                                     assessment and antenna far-field characterization, providing a practical and
+                                                     reliable solution for antenna measurements and electromagnetic field safety
+                                                     assessments.
+
+                                                     KEYWORDS
+
+                                                     dosimetry, exposure assessment, human safety, near field, specific absorption rate
+
+
+                                                     1 Introduction
+                                                         The widespread use of electrical and electronic devices has led to an increase in human
+                                                     exposure to electromagnetic fields (EMFs). As wireless communication technologies
+                                                     advance, such as 5G and future 6G networks, exposure to higher frequency EMF,
+                                                     including millimeter-wave (mmWave) bands, has become a growing concern (Hirata
+                                                     et al., 2021b; Diao et al., 2025). One of the most well-established adverse effects of
+                                                     radiofrequency (RF) exposure (for frequencies >100 kHz) is the heating effect, which
+                                                     occurs when the human body absorbs electromagnetic energy, causing tissue
+                                                     temperature to rise. In response to this concern, international safety guidelines,
+                                                     including those from the International Commission on Non-Ionizing Radiation
+                                                     Protection (ICNIRP) and the IEEE International Committee on Electromagnetic Safety
+                                                     (ICES), have published guidelines and standards specifying exposure limits to protect human
+
+
+
+Frontiers in Antennas and Propagation                                     01                                                              frontiersin.org
+Zheng et al.                                                                                                              10.3389/fanpr.2025.1738329
+
+
+
+
+health (ICNIRP, 2020; IEEE C95.1-2019, 2019). These guidelines and              and Hirata, 2021b). However, these methods suffer from a drawback
+standard establish two tiers of limits: the basic restriction (also             because of the large number of redundant samples around the two
+referred to as dosimetric exposure limits in IEEE C95.1-                        poles of the measurement sphere. These redundant measurements
+2019 standard), which is the internal dosimetric quantities such as             increase computational load and reduce the overall efficiency of the
+specific absorption rate (SAR) for frequencies <6 GHz and absorbed              assessment process.
+power density (APD) for frequencies above; and the reference level                  To overcome these challenges, we proposed a novel non-
+(or dosimetric reference level in IEEE C95.1-2019 standard), which is           redundant uniform spherical sampling method, which optimizes
+the EMF levels in free space in the absence of the human body. The              the measurement process by uniformly selecting the set of near-field
+reference level is more practical for assessing exposure to EMFs. For           samples. The approach combines spherical near-field measurements
+instance, the ICNIRP-2020 guidelines define the reference level for             with advanced near-field to far-field transformation techniques,
+frequencies above 6 GHz as the peak spatially averaged incident                 enabling accurate reconstruction of far-field radiation patterns
+power density (IPD) (ICNIRP, 2020).                                             from a minimal set of measurements (Zheng and Diao, 2025). In
+    Dosimetry studies evaluated the EMF absorption and                          this study, we extended this method for the application of the
+temperature rise in a body model exposed to mmWave band for                     assessment of the IPD of an antenna, using a horn antenna as an
+plane incident waves (Foster et al., 2018; Ziskin et al., 2018; Samaras         example. By minimizing redundancy while retaining the accuracy of
+and Kuster, 2019; Li et al., 2019) and near-field sources (Colombi              the IPD estimation, this method improves both the efficiency and
+et al., 2018; He et al., 2018; Colella et al., 2023; Kapetanović et al.,        precision of IPD assessments. This non-redundant sampling
+2023; Diao et al., 2024; Diao and Hirata, 2023; Sacco and Zhadobov,             strategy is particularly beneficial for high-throughput applications
+2024; Morimoto et al., 2025; Kodera et al., 2025; Shikhantsov et al.,           such as the evaluation of electromagnetic exposure from 5G
+2023; Zhekov and Xu, 2025; Ziane et al., 2024; 2025; Bonato et al.,             antennas and other emerging wireless communication technologies.
+2022; Gallucci et al., 2023). Currently, standards for the numerical
+assessment of the IPD of human exposure to EMF above 6 GHz for
+antenna-body distances up to 200 mm are under development in                    2 Materials and methods
+(IEEE/IEC P63195-2, 2019).
+    Accurate assessment of the IPD, especially for real-world                       Spherical near-field antenna measurement is a widely used
+antenna systems, requires precise measurement and                               method for antenna characterization. This technique involves
+computational techniques (Hirata et al., 2021b; Hirata et al.,                  collecting EMF data on the surface of a measurement sphere that
+021a; Diao et al., 2025). Numerical studies have been conducted                 encloses the antenna, specifically within its near-field region. The
+to evaluate the IPD due to the mobile phone antennas above 6 GHz.               collected near-field data are then transformed to far-field regions
+For instance (Kapetanović and Poljak, 2022), evaluated the area-                using spherical wave expansion (Hansen, 1988). Compared to direct
+averaged IPD on curved surface for a dipole antenna from 3.5 to                 far-field measurement, near-field measurement offers advantages,
+100 GHz (He et al., 2020); computed the IPD by patch arrays and                 such as higher measurement precision and lower susceptibility to
+discussed its implications for maximum permissible transmitted                  external EMF interference.
+power (Xu et al., 2017). carried out measurements of IPD from a
+15 GHz user equipment antenna. In addition, for multiple-input
+multiple-output (MIMO) devices, exposure assessment is                          2.1 Equal-angle spherical sampling
+challenging because all possible combinations of the array
+elements’ excitations should be considered. In (Li and Wu, 2023),                   In the spherical near-field measurement process, EMF data
+a vectorized superposition method with stochastic population                    are commonly collected using an equal-angle-interval sampling
+optimizers was proposed for efficient charactering the maximum                  scheme, where the measurements are taken at regular angular
+IPD form a MIMO device. Furthermore, a joint optimization                       intervals in both θ and ϕ directions. The equal-angle sampling
+algorithm was proposed by (Wu et al., 2024) for efficient and                   method for θ and ϕ simplifies the mathematical processing in
+accurate estimation of the peak spatial-average APD.                            near-field to far-field transformation, facilitating the direct
+    Despite these advances, most existing works relied on                       application of spherical coordinate system data. However, a
+computational antenna models or focused on fixed source-body                    limitation of this method arises from the excessive number of
+separations. As the hotspot of IPD can occur at different distances             samples that are required as θ approaches 0° or 180°, as
+from the source (Diao et al., 2021), extensive measurement efforts              illustrated in Figure 1. This leads to a redundancy in the
+are required for accurate assessment. To reduce this complexity                 measurements, where numerous data points are collected in
+(Sasaki et al., 2019), proposed a method using planar measured data             regions of the near-field that may not significantly contribute to
+and planar wave expansion to reconstruct the IPD at arbitrary                   the far-field pattern reconstruction.
+distances from the measurement plane. This approach, however,                       The classical spherical near-field to far-field transformation
+is primarily applicable to high-gain antennas or antenna arrays. To             (Hansen, 1988) can be utilized to convert near-field data into
+address this gap, our previous work introduced a methodology                    antenna far-field radiation parameters. The signal received by the
+based on equal-angle-interval spherical near-field measurements                 probe can be expressed in the form of a spherical wave expansion, as
+to assess IPD (Diao and Hirata, 2021a). This approach shows                     shown in Equation 1:
+good accuracy for the assessment in terms of the reference level,                                       2 N     n
+and later we have extended this method for the assessment of APD                  w A, χ, θ, ϕ􏼁 � v 􏽘 􏽘􏽘 􏽘 Tsmn · eimϕ dnμm (θ)eiμχ Psμn (kA)     (1)
+                                                                                                   μ�±1 s�1 n�1m�−n
+combining spherical transformation and numerical dosimetry (Diao
+
+
+
+Frontiers in Antennas and Propagation                                      02                                                          frontiersin.org
+Zheng et al.                                                                                                                10.3389/fanpr.2025.1738329
+
+
+
+
+   FIGURE 1
+   Illustrations of the redundant measurement points at two poles of the measurement sphere for the equal angle sampling scheme.
+
+
+
+
+where A (in meters) represents the radius of the measurement                     order N of the spherical wave modes, where k is the wave
+sphere, ] (in volts) denotes the transmitted signal from the                     number, λ is the wavelength, and rt is the radius of the smallest
+antenna under test (AUT), χ denotes the rotation angle of the                    sphere enclosing the AUT. To ensure computational accuracy, the
+probe, and eimϕ dnμm (θ)eiμχ is the rotation coefficient of the spherical        number of sampling points should be close to or greater than N1 as
+basis function. In spherical near-field sampling, the rotation angle χ           stated in Equation 3.
+of the probe is commonly chosen to be χ � 0° and χ � 90°,                                                N � [krt ] + 10                        (2)
+corresponding to two scans of the entire measurement sphere.                                               N1 � 2N(N + 2)                            (3)
+    For equal-angle sampling, the number of required sampling
+points is determined by the angular coverage of the measurement                       In this study, we utilized both spiral-based and particle-based
+sphere. Specifically, the θ angle coverage, ranging from 0° to 180°,             sampling methods to generate the locations of the non-redundant
+necessitates at least N + 1 samples. Meanwhile, the ϕ angle coverage,            spherical sampling points, although other uniform spherical
+ranging from 0° to 360°, requires at least 2N + 1 samples. Thus, the             sampling methods could also be applied.
+total number of samples is given by 2(2N + 1)(N + 1) sampling                         The particle-based uniform sampling on a sphere is a method for
+points. This is approximately twice the number of samples that are               generating a set of points that are evenly distributed over the surface
+actually required for the transformation algorithm, which is                     of a sphere. It models the sample points as charged particles confined
+estimated to be 2N(N + 2) (Hansen, 1988).                                        to the sphere surface. Each particle repels the others according to
+                                                                                 Coulomb’s law, and the system evolves until it reaches a state of
+                                                                                 minimum potential energy. The resulting equilibrium yields a quasi-
+2.2 Non-redundant uniform                                                        uniform distribution of points that approximate equal-area
+spherical sampling                                                               coverage, although an exact uniform distribution is impossible
+                                                                                 for arbitrary numbers of points. This technique is closely related
+    The goal of non-redundant uniform spherical sampling is to                   to the classical Thomson problem (Thomson, 2009), which seeks the
+optimize the measurement process by minimizing unnecessary data                  lowest-energy configuration of identical charges on a spherical
+points while maintaining the accuracy of the far-field                           surface. The spiral-based method determines the points locations
+reconstruction. The first step is to determine the number of                     following a continuous spiral trajectory from the north pole to the
+sampling points. The minimum number of sampling points is                        south pole of the sphere. Instead of relying on equal-angle sampling
+calculated based on the operating frequency and the                              or energy minimization, this method constructs smooth curves that
+measurement sphere radius. Equation 2 determines the highest                     winds around the sphere while maintaining nearly constant spacing
+
+
+
+Frontiers in Antennas and Propagation                                       03                                                            frontiersin.org
+Zheng et al.                                                                                                                       10.3389/fanpr.2025.1738329
+
+
+
+
+between neighboring points. Points are then placed at equal intervals
+along this spiral path. A common implementation is the Fibonacci
+spiral or golden spiral method, inspired by phyllotaxis patterns
+found in nature (e.g., sunflower seeds) (González, 2010). The two
+algorithms used for the generation of the N1 spherical sampling
+points were implemented by (Semechko, 2021).
+    Once the sampling locations are determined, measurements are
+conducted at these positions using a probe. The probe measures the
+received signals w(A, 0°, θ, ϕ) and w(A, 90°, θ, ϕ), which correspond
+to the wθ and wϕ components of the radiation field from the AUT,
+respectively. Due to the significantly greater distance decay of the Er
+component compared to Eθ and Eϕ , it is common practice to neglect
+the Er component. Using the vector transformation matrix T, the
+                                                                                      FIGURE 2
+measurement signals corresponding to the Ex , Ey and Ez                               3D representation of the antenna simulation model used in
+components at the N1 sampling points are obtained, as shown in                        this study.
+Equation 4.
+                     wx A, θ, ϕ􏼁              w A, 0°, θ, ϕ􏼁
+               ⎡⎢⎢⎢⎣ w A, θ, ϕ􏼁 ⎤⎥⎥⎥⎦ � T · ⎡
+                                            ⎢                    ⎥
+                                            ⎣ w A, 90°, θ, ϕ􏼁 ⎤⎥⎥⎦
+                                            ⎢
+                                            ⎢                        (4)
+                      y                                                         TABLE 1 Geometric parameters of the standard gain horn antenna.
+                     wz A, θ, ϕ􏼁               wr A, θ, ϕ􏼁
+                                                                                 Parameter                             Dimension (mm)
+   Based on the spherical harmonic function expansion, the field
+                                                                                 W                                     104.6
+Cartesian components can be expressed as a series of spherical
+harmonics, as shown in Equation 5:                                               H                                     79.2
+
+                                   ∞    l                                        L1                                    190.0
+                     f θ, ϕ􏼁 � 􏽘 􏽘 flm Ylm θ, ϕ􏼁                     (5)
+                                  l�0 m�−l
+
+
+where flm represents the coefficients of the expansion, and Ylm (θ, ϕ)
+are the spherical harmonic functions. We next interpolate the                   where R(3)
+                                                                                       sn (kA) is defined by Equation 10
+wx (A, θ, ϕ), wy (A, θ, ϕ) and wz (A, θ, ϕ) on to the corresponding                                                          1   d
+equal angle interval sampling grids, denoted as w′x (A, θ, ϕ),                               R(sn3) (kA) � h(n1) (kA) + i            kAh(n1) (kA),        (10)
+                                                                                                                            kA d(dA)
+w′y (A, θ, ϕ) and w′z (A, θ, ϕ), and these data are then transformed
+to yield w′θ and w′ϕ at equal angular intervals. Utilizing the spherical        with h(1)n (kA) represents the spherical Hankel function of
+near-field to far-field transformation algorithm, the known w′θ and             the first kind.
+w′ϕ components at equal-angle grids are applied in the classical                    Similarly, the magnetic field components Hθ and Hϕ are related
+spherical near-field to far-field transformation, as used in previous           to the magnetic probe received signal. Details regarding this
+works (Hansen, 1988; Diao and Hirata, 2021a).                                   technique can be found in (Hansen, 1988; Diao and Hirata,
+                                                                                2021a). Finally, the free-space normal component of the IPD,
+                                                                                defined as Equation 11:
+2.3 Assessment of the incident                                                                                  1
+power density                                                                                             IPDn � Re[E × H*] · n                           (11)
+                                                                                                                2
+
+    With the w′θ and w′ϕ components at equal-angle grids, the                   where n is the unit norm vector of the evaluation plane, and norm of
+coefficients Tsmn can be determined by solving (1). If an                       the IPD, defined as Equation 12:
+infinitesimal electric dipole with a probe response constants, as                                                 1
+expressed in Equations 6, 7, are used, the transverse electric field                                      IPDtot � ‖Re[E × H*]‖                           (12)
+                                                                                                                  2
+components Eθ and Eϕ are related to the received signal w′θ and w′ϕ
+of the electric probe by Equations 8, 9:                                        can be computed on an evaluation plane at a distance d from the
+                                                                                antenna aperture.
+                              √�
+                                6 −s √����� (3)
+                Ps1n (kA) �       i 2n + 1Rsn (kA)                   (6)
+                               8
+                                 √�                                             2.4 Antenna simulation models
+                                   6 s √����� (3)
+               Ps,−1,n (kA) � −     i 2n + 1Rsn (kA)                 (7)
+                                  8
+                                    2k                                               In this study, a K-band rectangular standard gain horn antenna,
+                   Eθ A, θ, ϕ􏼁 � 􏽰��� w′θ A, θ, ϕ􏼁                   (8)        as shown in Figure 2, was simulated. The operating frequency was
+                                     6πη
+                                                                                set to 18 GHz, and the geometric parameters of the antenna are listed
+                                  2k                                            in Table 1. While the method was validated using this specific
+                   Eϕ A, θ, ϕ􏼁 � 􏽰��� w′ϕ A, θ, ϕ􏼁                   (9)
+                                  6πη                                           antenna at 18 GHz, it is important to note that the approach is not
+
+
+
+
+Frontiers in Antennas and Propagation                                      04                                                                   frontiersin.org
+Zheng et al.                                                                                                                    10.3389/fanpr.2025.1738329
+
+
+
+
+   FIGURE 3
+   Illustrations of the sampling positions for different schemes: (a) equal-angle sampling, (b) spiral-based uniform sampling, and (c) particle-based
+   uniform sampling.
+
+
+
+
+inherently frequency-dependent and can be extended to other                       transformation algorithm to calculate the antenna’s far-field
+communication frequencies. The choice of 18 GHz in this study                     parameters. The difference in directivity between the three
+was motivated by practical considerations related to experimental                 computed strategies is less than approximately 0.2 dB. Figure 5
+validation, as it allows a balance between measurement equipment                  compares the antenna patterns. Figure 5a shows the pattern
+availability, and positioning accuracy.                                           obtained with equal-angle interval sampling, while Figures 5b,c
+    The measurement surface was selected as a sphere with a radius of             show the patterns obtained using the spiral-based and particle-
+300 mm, enclosing the entire antenna. The results of using equal-angle            based uniform sampling methods, respectively. As seen, the antenna
+sampling and non-redundant uniform sampling were compared. For                    patterns highly resemble the patterns of the equal-angle sampling
+equal-angle sampling, the maximum number of modes required,                       results, except for difference where the value is lower than −50 dB.
+calculated using (2), is 53. This leads to 54 sampling points in the θ
+direction, resulting in a total of 11,556 sampling points on the
+measurement sphere. The sampling point locations are shown in                     3.2 Comparison of the free-space
+Figure 3a. As observed, near the upper and lower poles of the                     IPD results
+measurement sphere, the sampling points are dense, introducing
+significant redundancy. Using the spiral- and particle-based                           Figures 6a,b compare the computed peak IPDn and IPDtot values
+spherical sampling methods, a total of 6,804 uniformly distributed                over distances ranging from 300 to 1,000 mm. As the main beam
+sampling point positions were obtained, as depicted in Figure 3b for              points in the +z direction, the peak values of IPDn and IPDtot are
+spiral-based sampling and Figure 3c for particle-based sampling.                  nearly identical for all sampling schemes. The largest difference in
+    The IPD was compared at distances d ranging from 300 mm to                    IPDn and IPDtot between the equal-angle sampling approach and
+1,000 mm with a 100 mm interval, between the uniform and non-                     full-wave simulation is 0.13 dB, observed at d = 300 mm. For the
+uniform sampling methods. The IPDn and IPDtot , as well as the peak               spiral-based sampling approach, the largest difference is 0.15 dB at
+4 cm2 spatially averaged values IPDn,4cm2 and IPDtot,4cm2 , as specified          d = 800 mm, and for the particle-based sampling approach, the
+in the guidelines and standards, were evaluated and reported.                     largest difference is 0.17 dB, occurring at d = 300 mm.
+                                                                                       Figures 7a,b compare the computed peak 4-cm2 averaged
+                                                                                  IPDn,4cm2 and IPDtot,4cm2 . The largest difference between the equal-
+3 Results and discussion                                                          angle sampling approach and the full-wave simulation is 0.12 dB,
+                                                                                  observed at d = 300 mm. For the spiral-based sampling approach, the
+3.1 Comparison of antenna far                                                     largest difference is 0.14 dB at d = 400 mm, and for the particle-based
+field parameter                                                                   sampling approach, the largest difference is 0.16 dB at d = 300 mm.
+                                                                                       These results validate the proposed approach, achieving a more
+    Figure 4a shows the amplitude and phase distributions of the Eθ               than 40% reduction in the number of measurement points while
+and Eϕ using the equal-angle sampling scheme. Figures 4b,c present                maintaining accuracy in the assessment of the IPD values.
+the reconstructed distributions using non-redundant uniform
+sampling generated by the spiral-based and particle-based
+methods and further interpolated onto the same θ and ϕ grids as                   3.3 Effect of the noise on the accuracy of
+described in Section 2.2. As seen, the reconstructed distributions                assessment of IPD
+closely match the results obtained using equal-angle sampling.
+    Subsequently, the Eθ and Eϕ components, treated as                               To evaluate the stability of the proposed methods, we
+measurement data, are input into the near-field to far-field                      applied the Gaussian white noises to both the magnitude
+
+
+
+Frontiers in Antennas and Propagation                                        05                                                                frontiersin.org
+Zheng et al.                                                                                                                      10.3389/fanpr.2025.1738329
+
+
+
+
+   FIGURE 4
+   Interpolated amplitude and phase distributions on the sphere with (a) equal angle sampling, (b) spiral-based uniform sampling and (c) particle-based
+   uniform sampling methods.
+
+
+
+
+and phase of the near-field samples. The standard deviation                        magnitude noise was varied from 0% to 10% in 2%
+of the phase noise was changed from 0 ° to 10 ° in 2 °                             increments. For each noise combination, 50 independent
+increments, while the relative standard deviation of the                           trials were conducted, then the highest resultant relative
+
+
+
+
+Frontiers in Antennas and Propagation                                         06                                                                 frontiersin.org
+Zheng et al.                                                                                                                      10.3389/fanpr.2025.1738329
+
+
+
+
+   FIGURE 5
+   Comparison of far-field patterns calculated using the spherical near-field to far-field transformation based on input data obtained using (a) equal-
+   angle sampling, (b) spiral-based uniform sampling, and (c) particle-based uniform sampling methods.
+
+
+
+
+   FIGURE 6
+   Comparison of (a) peak IPDn and (b) peak IPDtot using equal-angle sampling, spiral-based uniform sampling, and particle-based uniform sampling
+   approaches.
+
+
+
+
+errors in the IPDtot and IPDtot,4cm2 were reported, as shown in                    relative error was only 8.2%, demonstrating the robustness
+Figure 8. As expected, the relative errors increased with higher                   and numerical stability of the proposed method against
+noise levels in both magnitude and phase. The maximum                              measurement noise.
+
+
+
+Frontiers in Antennas and Propagation                                         07                                                                 frontiersin.org
+Zheng et al.                                                                                                                              10.3389/fanpr.2025.1738329
+
+
+
+
+   FIGURE 7
+   Comparison of (a) peak IPDn,4cm2 and (b) peak and IPDtot,4cm2 using equal-angle sampling, spiral-based uniform sampling, and particle-based
+   uniform sampling approaches.
+
+
+
+
+   FIGURE 8
+   Maximum relative errors in IPD due to difference levels of Gaussian white noises added in magnitudes and phases of the near-field samples: (a)
+   relative errors in peak IPDtot for spiral-based sampling, (b) relative errors in peak IPDtot,4cm2 for spiral-based sampling, (c) relative errors in peak IPDtot for
+   particle-based sampling, (d) relative errors in peak IPDtot,4cm2 for particle-based sampling.
+
+
+
+
+Frontiers in Antennas and Propagation                                              08                                                                     frontiersin.org
+Zheng et al.                                                                                                                                                  10.3389/fanpr.2025.1738329
+
+
+
+
+4 Conclusion                                                                                           Funding
+     In this study, we proposed a non-redundant uniform spherical                                          The author(s) declared that financial support was received for
+sampling method for assessing the IPD of a radiating antenna. This                                     this work and/or its publication. This work was supported in part by
+method, implemented using spiral-based and particle-based                                              the Guangdong Basic and Applied Basic Research Foundation under
+schemes, significantly reduces the number of measurement points                                        Grant 2023A1515011413 and the Natural Science Foundation of
+while maintaining high accuracy. The comparison between the                                            Beijing Municipality under Grant L233017.
+proposed method and traditional equal-angle sampling was
+carried out using a K-band rectangular horn antenna at 18 GHz.
+The results showed that both methods provided nearly identical far-                                    Conflict of interest
+field patterns. The comparison of peak IPDn and IPDtot as well as
+their 4-cm2 averaged values also revealed minimal discrepancies                                            The author(s) declared that this work was conducted in the
+(less than 0.17 dB) over all considered distances of the measurement                                   absence of any commercial or financial relationships that could be
+plane, yet the non-redundant sampling method reduced the number                                        construed as a potential conflict of interest.
+of measurement points by approximately 40%. Numerical tests
+further confirmed the robustness of the method against
+measurement noise. This improvement greatly enhances                                                   Generative AI statement
+measurement efficiency without compromising precision and
+directly benefits single-probe measurement systems by reducing                                             The author(s) declared that generative AI was not used in the
+the total acquisition time. Further work includes extending the                                        creation of this manuscript.
+validation to additional frequencies, and antenna types.                                                   Any alternative text (alt text) provided alongside figures in this
+                                                                                                       article has been generated by Frontiers with the support of artificial
+                                                                                                       intelligence and reasonable efforts have been made to ensure
+Data availability statement
+                                                                                                       accuracy, including review by the authors wherever possible. If
+                                                                                                       you identify any issues, please contact us.
+    The original contributions presented in the study are included in
+the article/supplementary material, further inquiries can be directed
+to the corresponding author.
+                                                                                                       Publisher’s note
+Author contributions                                                                                       All claims expressed in this article are solely those of the authors
+                                                                                                       and do not necessarily represent those of their affiliated
+   JZ: Formal Analysis, Writing – original draft, Data curation,                                       organizations, or those of the publisher, the editors and the
+Visualization. QG: Writing – review and editing, Validation, Formal                                    reviewers. Any product that may be evaluated in this article, or
+Analysis.     YD:    Methodology,       Project     administration,                                    claim that may be made by its manufacturer, is not guaranteed or
+Conceptualization, Supervision, Writing – review and editing.                                          endorsed by the publisher.
+
+
+References
+  Bonato, M., Dossi, L., Gallucci, S., Benini, M., Tognola, G., and Parazzini, M. (2022).                Diao, Y., Kodera, S., Li, K., and Hirata, A. (2024). Assessment of whole-body-average
+Assessment of human exposure levels due to Mobile phone antennas in 5G networks.                       SAR for exposure to electromagnetic fields up to 30 GHz using body model with scaled
+Int. J. Environ. Res. Public Health 19, 1546. doi:10.3390/ijerph19031546                               dielectric parameters. IEEE Trans. Electromagn. Compat. 66, 1351–1360. doi:10.1109/
+                                                                                                       temc.2024.3421521
+  Colella, M., Meo, S. D., Liberti, M., Pasian, M., and Apollonio, F. (2023). Advantages
+and disadvantages of computational dosimetry strategies in the low mmW range:                            Diao, Y., Joseph, W., Poljak, D., Giaccone, L., Kodera, S., Laakso, I., et al. (2025).
+Comparison between multilayer slab and anthropomorphic models. IEEE Trans.                             Recent advances and future perspective in computational bioelectromagnetics for
+Microw. Theory Tech. 71, 4533–4545. Available online at: https://ieeexplore.ieee.org/                  exposure assessments. Bioelectromagnetics 46, e70002. doi:10.1002/bem.70002
+document/10113699/.
+                                                                                                         Foster, K. R., Ziskin, M. C., Balzano, Q., and Bit-Babik, G. (2018). Modeling tissue
+  Colombi, D., Thors, B., TöRnevik, C., and Balzano, Q. (2018). RF energy absorption                   heating from exposure to radiofrequency energy and relevance of tissue heating to
+by biological tissues in close proximity to millimeter-wave 5G wireless equipment. IEEE                exposure limits: heating factor. Health Phys. 115, 295–307. doi:10.1097/HP.
+Access 6, 4974–4981. doi:10.1109/access.2018.2790038                                                   0000000000000854
+  Diao, Y., and Hirata, A. (2021a). Assessment of mmWave exposure from antenna                           Gallucci, S., Bonato, M., Benini, M., Chiaramello, E., Fiocchi, S., Tognola, G., et al.
+based on transformation of spherical wave expansion to plane wave expansion. IEEE                      (2023). Assessment of EMF human exposure levels due to wearable antennas at 5G
+Access 9 (15), 111608–111615. doi:10.1109/access.2021.3103813                                          frequency band. Sensors 23 104. doi:10.3390/s23010104
+  Diao, Y., and Hirata, A. (2021b). Exposure assessment of array antennas at 28 GHz                       González, Á. (2010). Measurement of areas on a sphere using fibonacci and
+using hybrid spherical near-field transformation and FDTD method. IEEE Trans.                          latitude–longitude lattices. Math. Geosci. 42, 49–64. doi:10.1007/s11004-009-9257-x
+Electromagn. Compat. 63, 1690–1698. doi:10.1109/temc.2021.3074658
+                                                                                                         Hansen, J. E. (1988). Spherical near-field antenna measurements. London, UK: Peter
+  Diao, Y., and Hirata, A. (2023). FDTD assessment of exposures to far-field mmWave                    Peregrinus Ltd.
+beams in anatomical head model. IEEE Trans. Electromagn. Compat. 65, 1282–1291.
+                                                                                                         He, W., Xu, B., Gustafsson, M., Ying, Z., and He, S. (2018). RF compliance study of
+doi:10.1109/temc.2023.3289450
+                                                                                                       temperature elevation in human head model around 28 GHz for 5G user equipment
+  Diao, Y., Li, K., Kensuke, S., Sachiko, K., Ilkka, L., Walid, E. H., et al. (2021). Effect of        application: simulation analysis. IEEE Access 6, 830–838. doi:10.1109/access.2017.2776145
+incidence angle on the spatial-average of incident power density definition to correlate
+                                                                                                         He, W., Xu, B., Yao, Y., Colombi, D., Ying, Z., and He, S. (2020). Implications of
+skin temperature rise for millimeter wave exposures. IEEE Trans. Electromagn. Compat.
+                                                                                                       incident power density limits on power and EIRP levels of 5G millimeter-wave user
+63, 1709. doi:10.1109/TEMC.2021.3098594
+                                                                                                       equipment. IEEE Access 8, 148214–148225. doi:10.1109/access.2020.3015231
+
+
+
+
+Frontiers in Antennas and Propagation                                                             09                                                                           frontiersin.org
+Zheng et al.                                                                                                                                                10.3389/fanpr.2025.1738329
+
+
+
+
+  Hirata, A., Diao, Y., Onishi, T., Sasaki, K., Ahn, S., Colombi, D., et al. (2021a).               its relevance for standardization. Bioelectromagnetics 40, 136–139. doi:10.1002/bem.
+Assessment of human exposure to electromagnetic fields: review and future directions.               22170
+IEEE Trans. Electromagn. Compat. 63, 1619–1630. doi:10.1109/temc.2021.3109249
+                                                                                                      Sasaki, K., Li, K., Chakarothai, J., Iyama, T., Onishi, T., and Watanabe, S. (2019). Error
+  Hirata, A., Kodera, S., Sasaki, K., Gomez-Tames, J., Laakso, I., Wood, A., et al. (2021b).        analysis of a near-field reconstruction technique based on plane wave spectrum
+Human exposure to radiofrequency energy above 6 GHz: review of computational                        expansion for power density assessment above 6 GHz. IEEE Access 7 (11591–8),
+dosimetry studies. Phys. Med. Biol. 66 (1-20), 08TR01. doi:10.1088/1361-6560/abf1b7                 11591–11598. doi:10.1109/access.2019.2891939
+  ICNIRP (2020). Guidelines for limiting Exposure to electromagnetic fields (100 kHz                  Semechko, A. (2021). Suite of functions to perform uniform sampling of a sphere
+to 300 GHz). Health Phys. 118, 483–524. doi:10.1097/HP.0000000000001210                             online. Available online at: https://www.mathworks.com/matlabcentral/fileexchange/
+                                                                                                    37004-suite-of-functions-to-perform-uniform-sampling-of-a-sphere.
+  IEEE C95.1-2019 (2019). IEEE standard for safety levels with respect to human
+exposure to electric, magnetic and electromagnetic fields, 0 Hz to 300 GHz (NY, USA).                 Shikhantsov, S., Thielens, A., Vermeeren, G., Demeester, P., Martens, L., and Joseph,
+doi:10.1109/IEEESTD.2019.8859679                                                                    W. (2023). Numerical assessment of human EMF exposure to collocated and distributed
+                                                                                                    massive MIMO deployments in an industrial indoor environment. IEEE Trans.
+  IEEE/IEC P63195-2 (2019). IEC/IEEE international draft standard - assessment of
+                                                                                                    Electromagn. Compat. 65, 960–971. doi:10.1109/temc.2023.3273475
+power density of human exposure to radio frequency fields from wireless devices in close
+proximity to the head and body - part 2: computational procedure (frequency range of                   Thomson, J. J. (2009). On the structure of the atom: an investigation of the stability
+6 GHz to 300 GHz).                                                                                  and periods of oscillation of a number of corpuscles arranged at equal intervals around
+                                                                                                    the circumference of a circle; with application of the results to the theory of atomic
+  Kapetanović, A. L., and Poljak, D. (2022). Assessment of incident power density on
+                                                                                                    structure. Dublin Philos. Mag. J. Sci. 7, 237–265. doi:10.1080/14786440409463107
+spherical head model up to 100 GHz. IEEE Trans. Electromagn. Compat. 64, 1296–1303.
+doi:10.1109/temc.2022.3183071                                                                         Wu, T., Chen, Y., and Li, C. (2024). Efficient evaluation of epithelial/absorbed power
+                                                                                                    density by multiantenna user equipment with SAM head model. IEEE Antennas Wirel.
+  Kapetanović, A. L., Sacco, G., Poljak, D., and Zhadobov, M. (2023). Area-averaged
+                                                                                                    Propag. Lett. 23, 4059–4063. doi:10.1109/lawp.2024.3421367
+transmitted and absorbed power density on a realistic ear model. IEEE J. Electromagn.
+RF Microwaves Med. Biol. 7, 39–45. doi:10.1109/jerm.2022.3225380                                      Xu, B., Zhao, K., Thors, B., Colombi, D., Lundberg, O., Ying, Z., et al. (2017). Power
+                                                                                                    density measurements at 15 GHz for RF EMF compliance assessments of 5G user
+  Kodera, S., Yoshida, R., Rashed, E. A., Diao, Y., Takizawa, H., and Hirata, A. (2025).
+                                                                                                    equipment. IEEE Trans. Antennas Propag. 65, 6584–6595. doi:10.1109/tap.2017.2712792
+Power absorption and temperature rise in deep learning based head models for local
+radiofrequency exposures. Phys. Med. Biol. 70, 065013. doi:10.1088/1361-6560/adb935                   Zhekov, S. S., and Xu, B. (2025). Evaluation of EMF exposure from distributed MIMO
+                                                                                                    antennas for 6G in an industrial indoor environment. IEEE Trans. Electromagn. Compat.
+  Li, C., and Wu, T. (2023). Efficient evaluation of incident power density by millimeter-
+                                                                                                    67, 403–417. doi:10.1109/temc.2024.3474038
+wave MIMO user equipment using vectorized field superposition and stochastic
+population optimizers. IEEE Trans. Electromagn. Compat. 65, 1090–1097. doi:10.                        Zheng, J., and Diao, Y. (2025). “Non-redundant uniform spherical sampling for
+1109/temc.2023.3268313                                                                              spherical near-field antenna measurement,” in 2025 International Conference on
+                                                                                                    Microwave and Millimeter Wave Technology (ICMMT), 1–3. doi:10.1109/
+  Li, K., Sasaki, K., Watanabe, S., and Shirai, H. (2019). Relationship between power
+                                                                                                    icmmt65948.2025.11187567
+density and surface temperature elevation for human skin exposure to electromagnetic
+waves with oblique incidence angle from 6 GHz to 1 THz. Phys. Med. Biol. 64, 065016.                  Ziane, M., Boriskin, A., Leconte, C., Coq, L. L., and Zhadobov, M. (2024). Novel
+doi:10.1088/1361-6560/ab057a                                                                        technique for In-Body absorbed power density assessment based on free-space E-Field
+                                                                                                    measurement. IEEE Trans. Microw. Theory Tech. 72, 4127–4138. doi:10.1109/tmtt.2023.
+   Morimoto, R., Kodera, S., Kobayashi, Y., Miwa, K., and Hirata, A. (2025). Conformity
+                                                                                                    3336798
+assessment of human exposed to radiation from millimeter-wave vehicles radars. IEEE
+J. Microwaves 5, 793–803. doi:10.1109/jmw.2025.3580722                                                Ziane, M., Boriskin, A., and Zhadobov, M. (2025). Fast In-Phantom absorbed power
+                                                                                                    density evaluation at mmWaves based on infrared measurements. IEEE J. Microwaves 5,
+  Sacco, G., and Zhadobov, M. (2024). Physical interactions between millimeter waves
+                                                                                                    269–280. doi:10.1109/jmw.2025.3539871
+and human body: from Macro-to micro-scale. IEEE J. Microwaves 4, 318–328. doi:10.
+1109/jmw.2024.3407712                                                                                 Ziskin, M. C., Alekseev, S. I., Foster, K. R., and Balzano, Q. (2018). Tissue models for
+                                                                                                    RF exposure evaluation at frequencies above 6 GHz. Bioelectromagnetics 39, 173–189.
+  Samaras, T., and Kuster, N. (2019). Theoretical evaluation of the power transmitted to
+                                                                                                    doi:10.1002/bem.22110
+the body as a function of angle of incidence and polarization at frequencies >6 GHz and
+
+
+
+
+Frontiers in Antennas and Propagation                                                          10                                                                             frontiersin.org
+

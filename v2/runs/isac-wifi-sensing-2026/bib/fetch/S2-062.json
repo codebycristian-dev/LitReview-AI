@@ -1,0 +1,404 @@
+{
+ "study_id": "S2-062",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Machine+Learning+Techniques+for+Wi-Fi+CSI-based+Recognition+and+Sensing%3A+A+Review&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:02Z",
+ "records_tsv": {
+  "year": "",
+  "identifier": "",
+  "title": "Machine Learning Techniques for Wi-Fi CSI-based Recognition and Sensing: A Review"
+ },
+ "extracted": {
+  "authors": [
+   "Sai, Siva",
+   "Sharma, Devansh",
+   "Shall Peelam, Mritunjay",
+   "Chamola, Vinay",
+   "Guizani, Mohsen",
+   "Niyato, Dusit"
+  ],
+  "title": "Machine Learning Techniques for Wi-Fi CSI-Based Recognition and Sensing: A Comprehensive Review",
+  "year": "2026",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "13",
+  "issue": "10",
+  "pages": "20190-20214",
+  "doi": "10.1109/jiot.2026.3657341",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.91",
+  "raw": {
+   "DOI": "10.1109/jiot.2026.3657341",
+   "title": [
+    "Machine Learning Techniques for Wi-Fi CSI-Based Recognition and Sensing: A Comprehensive Review"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-0927-9370",
+     "authenticated-orcid": false,
+     "given": "Siva",
+     "family": "Sai",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Electronics Engineering, Birla Institute of Technology and Science, Pilani, Pilani, Rajasthan, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Devansh",
+     "family": "Sharma",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Electronics Engineering, Birla Institute of Technology and Science, Pilani, Pilani, Rajasthan, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8022-3815",
+     "authenticated-orcid": false,
+     "given": "Mritunjay",
+     "family": "Shall Peelam",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science, University of Petroleum and Energy Studies (UPES), Dehradun, Uttarakhand, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6730-3060",
+     "authenticated-orcid": false,
+     "given": "Vinay",
+     "family": "Chamola",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Electronics Engineering, Birla Institute of Technology and Science, Pilani, Pilani, Rajasthan, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8972-8094",
+     "authenticated-orcid": false,
+     "given": "Mohsen",
+     "family": "Guizani",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Machine Learning Department, Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, United Arab Emirates"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7442-7416",
+     "authenticated-orcid": false,
+     "given": "Dusit",
+     "family": "Niyato",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      15
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      15
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Internet of Things Journal"
+   ],
+   "event": null,
+   "volume": "13",
+   "issue": "10",
+   "page": "20190-20214",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Machine Learning Techniques for Wi-Fi CSI-based Recognition and Sensing: A Review",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/jiot.2026.3657341",
+   "title": [
+    "Machine Learning Techniques for Wi-Fi CSI-Based Recognition and Sensing: A Comprehensive Review"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-0927-9370",
+     "authenticated-orcid": false,
+     "given": "Siva",
+     "family": "Sai",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Electronics Engineering, Birla Institute of Technology and Science, Pilani, Pilani, Rajasthan, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Devansh",
+     "family": "Sharma",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Electronics Engineering, Birla Institute of Technology and Science, Pilani, Pilani, Rajasthan, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8022-3815",
+     "authenticated-orcid": false,
+     "given": "Mritunjay",
+     "family": "Shall Peelam",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science, University of Petroleum and Energy Studies (UPES), Dehradun, Uttarakhand, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6730-3060",
+     "authenticated-orcid": false,
+     "given": "Vinay",
+     "family": "Chamola",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Electronics Engineering, Birla Institute of Technology and Science, Pilani, Pilani, Rajasthan, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8972-8094",
+     "authenticated-orcid": false,
+     "given": "Mohsen",
+     "family": "Guizani",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Machine Learning Department, Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, United Arab Emirates"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7442-7416",
+     "authenticated-orcid": false,
+     "given": "Dusit",
+     "family": "Niyato",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      15
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      15
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Internet of Things Journal"
+   ],
+   "event": null,
+   "volume": "13",
+   "issue": "10",
+   "page": "20190-20214",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.913,
+  "candidates": [
+   {
+    "DOI": "10.64558/bllp/198089vqcvah",
+    "title": [
+     "WI-FI-BASED HUMAN ACTIVITY RECOGNITION USING CSI AND MACHINE LEARNING TECHNIQUES"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1109/jiot.2026.3657341",
+    "title": [
+     "Machine Learning Techniques for Wi-Fi CSI-Based Recognition and Sensing: A Comprehensive Review"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       15
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.21203/rs.3.rs-7578520/v1",
+    "title": [
+     "An Unsupervised Machine Learning Scheme for Index-Based CSI Feedback in Wi-Fi"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       7
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.21203/rs.3.rs-2056118/v1",
+    "title": [
+     "CSI-based Human Behavior Segmentation and Recognition Using Commodity Wi-Fi"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       11,
+       17
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.4108/eettti.9442",
+    "title": [
+     "Efficient Machine Learning for Wi-Fi CSI-based Human Activity Recognition Using Fast Monte Carlo based Feature Extraction"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       16
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-701",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/tmc.2024.3465564?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:54Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/tmc.2024.3465564",
+  "title": "Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Siyu",
+   "Jiang, Hongbo",
+   "Hu, Jingyang",
+   "Zheng, Tianyue",
+   "Wang, Mengyuan",
+   "Xiao, Zhu Qiang",
+   "Liu, Daibo",
+   "Luo, Jun"
+  ],
+  "title": "Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback",
+  "year": "2024",
+  "venue": "IEEE Transactions on Mobile Computing",
+  "volume": "24",
+  "issue": "2",
+  "pages": "662-676",
+  "doi": "10.1109/tmc.2024.3465564",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4402742424",
+   "doi": "https://doi.org/10.1109/tmc.2024.3465564",
+   "title": "Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback",
+   "display_name": "Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback",
+   "publication_year": 2024,
+   "type": "article",
+   "biblio": {
+    "volume": "24",
+    "issue": "2",
+    "first_page": "662",
+    "last_page": "676"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Siyu Chen"
+     },
+     "raw_author_name": "Siyu Chen"
+    },
+    {
+     "author": {
+      "display_name": "Hongbo Jiang"
+     },
+     "raw_author_name": "Hongbo Jiang"
+    },
+    {
+     "author": {
+      "display_name": "Jingyang Hu"
+     },
+     "raw_author_name": "Jingyang Hu"
+    },
+    {
+     "author": {
+      "display_name": "Tianyue Zheng"
+     },
+     "raw_author_name": "Tianyue Zheng"
+    },
+    {
+     "author": {
+      "display_name": "Mengyuan Wang"
+     },
+     "raw_author_name": "Mengyuan Wang"
+    },
+    {
+     "author": {
+      "display_name": "Zhu Qiang Xiao"
+     },
+     "raw_author_name": "Zhu Xiao"
+    },
+    {
+     "author": {
+      "display_name": "Daibo Liu"
+     },
+     "raw_author_name": "Daibo Liu"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Transactions on Mobile Computing",
+     "id": "https://openalex.org/S69141925"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4402742424",
+    "doi": "https://doi.org/10.1109/tmc.2024.3465564"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4402742424",
+  "doi": "https://doi.org/10.1109/tmc.2024.3465564",
+  "title": "Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback",
+  "display_name": "Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback",
+  "publication_year": 2024,
+  "type": "article",
+  "biblio": {
+   "volume": "24",
+   "issue": "2",
+   "first_page": "662",
+   "last_page": "676"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Siyu Chen"
+    },
+    "raw_author_name": "Siyu Chen"
+   },
+   {
+    "author": {
+     "display_name": "Hongbo Jiang"
+    },
+    "raw_author_name": "Hongbo Jiang"
+   },
+   {
+    "author": {
+     "display_name": "Jingyang Hu"
+    },
+    "raw_author_name": "Jingyang Hu"
+   },
+   {
+    "author": {
+     "display_name": "Tianyue Zheng"
+    },
+    "raw_author_name": "Tianyue Zheng"
+   },
+   {
+    "author": {
+     "display_name": "Mengyuan Wang"
+    },
+    "raw_author_name": "Mengyuan Wang"
+   },
+   {
+    "author": {
+     "display_name": "Zhu Qiang Xiao"
+    },
+    "raw_author_name": "Zhu Xiao"
+   },
+   {
+    "author": {
+     "display_name": "Daibo Liu"
+    },
+    "raw_author_name": "Daibo Liu"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Transactions on Mobile Computing",
+    "id": "https://openalex.org/S69141925"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4402742424",
+   "doi": "https://doi.org/10.1109/tmc.2024.3465564"
+  }
+ }
+}

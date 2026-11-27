@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-476",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/ricai64321.2024.10911416?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:36Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/ricai64321.2024.10911416",
+  "title": "Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Lu, Jianfei",
+   "Miao, Fucheng",
+   "Wan, Hong",
+   "Lu, Zhiyi",
+   "Huang, Youxiang",
+   "Gui, Guan"
+  ],
+  "title": "Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing",
+  "year": "2024",
+  "venue": "International Conference on Robotics, Intelligent Control and Artificial Intelligence (RICAI)",
+  "volume": "",
+  "issue": "",
+  "pages": "1314-1318",
+  "doi": "10.1109/ricai64321.2024.10911416",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4408401331",
+   "doi": "https://doi.org/10.1109/ricai64321.2024.10911416",
+   "title": "Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing",
+   "display_name": "Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1314",
+    "last_page": "1318"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jianfei Lu"
+     },
+     "raw_author_name": "Jianfei Lu"
+    },
+    {
+     "author": {
+      "display_name": "Fucheng Miao"
+     },
+     "raw_author_name": "Fucheng Miao"
+    },
+    {
+     "author": {
+      "display_name": "Hong Wan"
+     },
+     "raw_author_name": "Hong Wan"
+    },
+    {
+     "author": {
+      "display_name": "Zhiyi Lu"
+     },
+     "raw_author_name": "Zhiyi Lu"
+    },
+    {
+     "author": {
+      "display_name": "Youxiang Huang"
+     },
+     "raw_author_name": "Youxiang Huang"
+    },
+    {
+     "author": {
+      "display_name": "Guan Gui"
+     },
+     "raw_author_name": "Guan Gui"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Robotics, Intelligent Control and Artificial Intelligence (RICAI)",
+     "id": "https://openalex.org/S4306523677"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4408401331",
+    "doi": "https://doi.org/10.1109/ricai64321.2024.10911416"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4408401331",
+  "doi": "https://doi.org/10.1109/ricai64321.2024.10911416",
+  "title": "Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing",
+  "display_name": "Lightweight Two-Stream Convolution-Augmented Transformer for Multi-Task Human Activity Recognition Using Wi-Fi Sensing",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1314",
+   "last_page": "1318"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jianfei Lu"
+    },
+    "raw_author_name": "Jianfei Lu"
+   },
+   {
+    "author": {
+     "display_name": "Fucheng Miao"
+    },
+    "raw_author_name": "Fucheng Miao"
+   },
+   {
+    "author": {
+     "display_name": "Hong Wan"
+    },
+    "raw_author_name": "Hong Wan"
+   },
+   {
+    "author": {
+     "display_name": "Zhiyi Lu"
+    },
+    "raw_author_name": "Zhiyi Lu"
+   },
+   {
+    "author": {
+     "display_name": "Youxiang Huang"
+    },
+    "raw_author_name": "Youxiang Huang"
+   },
+   {
+    "author": {
+     "display_name": "Guan Gui"
+    },
+    "raw_author_name": "Guan Gui"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Robotics, Intelligent Control and Artificial Intelligence (RICAI)",
+    "id": "https://openalex.org/S4306523677"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408401331",
+   "doi": "https://doi.org/10.1109/ricai64321.2024.10911416"
+  }
+ }
+}

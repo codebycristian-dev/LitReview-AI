@@ -1,0 +1,11 @@
+resolution attempt record for S2-022 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2025 identifier=10.48550/arxiv.2502.12421
+record title: Wi-Chat: Large Language Model Powered Wi-Fi Sensing
+route 1: Crossref works/10.48550/arxiv.2502.12421 -> failed (HTTPError: HTTP Error 404: Not Found)
+route 2: OpenAlex works/doi:10.48550/arxiv.2502.12421 -> abstract present
+resolved metadata: year=2025 venue=arXiv (Cornell University) doi=10.48550/arxiv.2502.12421 type=not reported
+abstract (retrieved):
+Recent advancements in Large Language Models (LLMs) have demonstrated remarkable capabilities across diverse tasks. However, their potential to integrate physical model knowledge for real-world signal interpretation remains largely unexplored. In this work, we introduce Wi-Chat, the first LLM-powered Wi-Fi-based human activity recognition system. We demonstrate that LLMs can process raw Wi-Fi signals and infer human activities by incorporating Wi-Fi sensing principles into prompts. Our approach leverages physical model insights to guide LLMs in interpreting Channel State Information (CSI) data without traditional signal processing techniques. Through experiments on real-world Wi-Fi datasets, we show that LLMs exhibit strong reasoning capabilities, achieving zero-shot activity recognition. These findings highlight a new paradigm for Wi-Fi sensing, expanding LLM applications beyond conventional language tasks and enhancing the accessibility of wireless sensing for real-world deployments.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: unchecked (Crossref metadata unavailable: HTTPError: HTTP Error 404: Not Found; Crossref bibliographic title search found no accepted match (best title match 0.74 below 0.90 (Wi-Chat: Large Language Model-powered Wi-Fi-based Human Activity Recognition)))

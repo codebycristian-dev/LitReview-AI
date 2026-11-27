@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-572",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icpads67057.2025.11322991?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:42Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/icpads67057.2025.11322991",
+  "title": "LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Bingnan",
+   "Yan, Dawei",
+   "Zhu, Xiaoshan",
+   "Yan, Yubo",
+   "Yu, Lei"
+  ],
+  "title": "LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi",
+  "year": "2025",
+  "venue": "IEEE International Conference on Parallel and Distributed Systems (ICPADS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-8",
+  "doi": "10.1109/icpads67057.2025.11322991",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7124177172",
+   "doi": "https://doi.org/10.1109/icpads67057.2025.11322991",
+   "title": "LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi",
+   "display_name": "LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "8"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Bingnan Wang"
+     },
+     "raw_author_name": "Bo Wang"
+    },
+    {
+     "author": {
+      "display_name": "Dawei Yan"
+     },
+     "raw_author_name": "Dawei Yan"
+    },
+    {
+     "author": {
+      "display_name": "Xiaoshan Zhu"
+     },
+     "raw_author_name": "Xiaoshan Zhu"
+    },
+    {
+     "author": {
+      "display_name": "Yubo Yan"
+     },
+     "raw_author_name": "Yubo Yan"
+    },
+    {
+     "author": {
+      "display_name": "Lei Yu"
+     },
+     "raw_author_name": "Lei Yu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Parallel and Distributed Systems (ICPADS)",
+     "id": "https://openalex.org/S7407087481"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7124177172",
+    "doi": "https://doi.org/10.1109/icpads67057.2025.11322991"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7124177172",
+  "doi": "https://doi.org/10.1109/icpads67057.2025.11322991",
+  "title": "LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi",
+  "display_name": "LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "8"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Bingnan Wang"
+    },
+    "raw_author_name": "Bo Wang"
+   },
+   {
+    "author": {
+     "display_name": "Dawei Yan"
+    },
+    "raw_author_name": "Dawei Yan"
+   },
+   {
+    "author": {
+     "display_name": "Xiaoshan Zhu"
+    },
+    "raw_author_name": "Xiaoshan Zhu"
+   },
+   {
+    "author": {
+     "display_name": "Yubo Yan"
+    },
+    "raw_author_name": "Yubo Yan"
+   },
+   {
+    "author": {
+     "display_name": "Lei Yu"
+    },
+    "raw_author_name": "Lei Yu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Conference on Parallel and Distributed Systems (ICPADS)",
+    "id": "https://openalex.org/S7407087481"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7124177172",
+   "doi": "https://doi.org/10.1109/icpads67057.2025.11322991"
+  }
+ }
+}

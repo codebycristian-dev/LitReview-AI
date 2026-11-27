@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-169",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1177/18761364261470009?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:11Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1177/18761364261470009",
+  "title": "Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition"
+ },
+ "extracted": {
+  "authors": [
+   "Elkelany, Amany",
+   "Ross, Robert",
+   "McKeever, Susan"
+  ],
+  "title": "Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition",
+  "year": "2026",
+  "venue": "Journal of Ambient Intelligence and Smart Environments",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1177/18761364261470009",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4412078614",
+   "doi": "https://doi.org/10.1177/18761364261470009",
+   "title": "Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition",
+   "display_name": "Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Amany Elkelany"
+     },
+     "raw_author_name": "Amany Elkelany"
+    },
+    {
+     "author": {
+      "display_name": "Robert Ross"
+     },
+     "raw_author_name": "Robert Ross"
+    },
+    {
+     "author": {
+      "display_name": "Susan McKeever"
+     },
+     "raw_author_name": "Susan McKeever"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Ambient Intelligence and Smart Environments",
+     "id": "https://openalex.org/S2492266406"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4412078614",
+    "doi": "https://doi.org/10.1177/18761364261470009"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4412078614",
+  "doi": "https://doi.org/10.1177/18761364261470009",
+  "title": "Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition",
+  "display_name": "Unsupervised discriminative feature alignment for domain adaptation in WiFi-based human activity recognition",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Amany Elkelany"
+    },
+    "raw_author_name": "Amany Elkelany"
+   },
+   {
+    "author": {
+     "display_name": "Robert Ross"
+    },
+    "raw_author_name": "Robert Ross"
+   },
+   {
+    "author": {
+     "display_name": "Susan McKeever"
+    },
+    "raw_author_name": "Susan McKeever"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Journal of Ambient Intelligence and Smart Environments",
+    "id": "https://openalex.org/S2492266406"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4412078614",
+   "doi": "https://doi.org/10.1177/18761364261470009"
+  }
+ }
+}

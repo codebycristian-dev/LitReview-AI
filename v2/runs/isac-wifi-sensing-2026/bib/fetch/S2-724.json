@@ -1,0 +1,207 @@
+{
+ "study_id": "S2-724",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3795866.3796697?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:57Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1145/3795866.3796697",
+  "title": "Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation"
+ },
+ "extracted": {
+  "authors": [
+   "Jia, Songming",
+   "Lu, Yan",
+   "Liu, Bin",
+   "Zhang, Xiang",
+   "Zhao, Peng",
+   "Tang, Xinmeng",
+   "Wei, Yelin",
+   "Huang, Jinyang",
+   "Yan, Huan",
+   "Liu, Zhi"
+  ],
+  "title": "Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation",
+  "year": "2026",
+  "venue": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "volume": "",
+  "issue": "",
+  "pages": "407-424",
+  "doi": "10.1145/3795866.3796697",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7125212305",
+   "doi": "https://doi.org/10.1145/3795866.3796697",
+   "title": "Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation",
+   "display_name": "Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "407",
+    "last_page": "424"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Songming Jia"
+     },
+     "raw_author_name": "Songming Jia"
+    },
+    {
+     "author": {
+      "display_name": "Yan Lu"
+     },
+     "raw_author_name": "Yan Lu"
+    },
+    {
+     "author": {
+      "display_name": "Bin Liu"
+     },
+     "raw_author_name": "Bin Liu"
+    },
+    {
+     "author": {
+      "display_name": "Xiang Zhang"
+     },
+     "raw_author_name": "Xiang Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Peng Zhao"
+     },
+     "raw_author_name": "Peng Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Xinmeng Tang"
+     },
+     "raw_author_name": "Xinmeng Tang"
+    },
+    {
+     "author": {
+      "display_name": "Yelin Wei"
+     },
+     "raw_author_name": "Yelin Wei"
+    },
+    {
+     "author": {
+      "display_name": "Jinyang Huang"
+     },
+     "raw_author_name": "Jinyang Huang"
+    },
+    {
+     "author": {
+      "display_name": "Huan Yan"
+     },
+     "raw_author_name": "Huan Yan"
+    },
+    {
+     "author": {
+      "display_name": "Zhi Liu"
+     },
+     "raw_author_name": "Zhi Liu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+     "id": "https://openalex.org/S4363608994"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7125212305",
+    "doi": "https://doi.org/10.1145/3795866.3796697"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7125212305",
+  "doi": "https://doi.org/10.1145/3795866.3796697",
+  "title": "Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation",
+  "display_name": "Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "407",
+   "last_page": "424"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Songming Jia"
+    },
+    "raw_author_name": "Songming Jia"
+   },
+   {
+    "author": {
+     "display_name": "Yan Lu"
+    },
+    "raw_author_name": "Yan Lu"
+   },
+   {
+    "author": {
+     "display_name": "Bin Liu"
+    },
+    "raw_author_name": "Bin Liu"
+   },
+   {
+    "author": {
+     "display_name": "Xiang Zhang"
+    },
+    "raw_author_name": "Xiang Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Peng Zhao"
+    },
+    "raw_author_name": "Peng Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Xinmeng Tang"
+    },
+    "raw_author_name": "Xinmeng Tang"
+   },
+   {
+    "author": {
+     "display_name": "Yelin Wei"
+    },
+    "raw_author_name": "Yelin Wei"
+   },
+   {
+    "author": {
+     "display_name": "Jinyang Huang"
+    },
+    "raw_author_name": "Jinyang Huang"
+   },
+   {
+    "author": {
+     "display_name": "Huan Yan"
+    },
+    "raw_author_name": "Huan Yan"
+   },
+   {
+    "author": {
+     "display_name": "Zhi Liu"
+    },
+    "raw_author_name": "Zhi Liu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+    "id": "https://openalex.org/S4363608994"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7125212305",
+   "doi": "https://doi.org/10.1145/3795866.3796697"
+  }
+ }
+}

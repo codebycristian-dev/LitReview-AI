@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-247",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/camsap66162.2025.11423973?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:16Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/camsap66162.2025.11423973",
+  "title": "Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI"
+ },
+ "extracted": {
+  "authors": [
+   "Hasanzadeh, Navid",
+   "Valaee, Shahrokh"
+  ],
+  "title": "Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI",
+  "year": "2025",
+  "venue": "IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing",
+  "volume": "",
+  "issue": "",
+  "pages": "156-160",
+  "doi": "10.1109/camsap66162.2025.11423973",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7135091496",
+   "doi": "https://doi.org/10.1109/camsap66162.2025.11423973",
+   "title": "Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI",
+   "display_name": "Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "156",
+    "last_page": "160"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Navid Hasanzadeh"
+     },
+     "raw_author_name": "Navid Hasanzadeh"
+    },
+    {
+     "author": {
+      "display_name": "Shahrokh Valaee"
+     },
+     "raw_author_name": "Shahrokh Valaee"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing",
+     "id": "https://openalex.org/S4306418773"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7135091496",
+    "doi": "https://doi.org/10.1109/camsap66162.2025.11423973"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7135091496",
+  "doi": "https://doi.org/10.1109/camsap66162.2025.11423973",
+  "title": "Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI",
+  "display_name": "Dorf: Doppler Radiance Fields for Robust Human Activity Recognition Using WI-FI",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "156",
+   "last_page": "160"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Navid Hasanzadeh"
+    },
+    "raw_author_name": "Navid Hasanzadeh"
+   },
+   {
+    "author": {
+     "display_name": "Shahrokh Valaee"
+    },
+    "raw_author_name": "Shahrokh Valaee"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing",
+    "id": "https://openalex.org/S4306418773"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7135091496",
+   "doi": "https://doi.org/10.1109/camsap66162.2025.11423973"
+  }
+ }
+}

@@ -1,0 +1,645 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XR6jRFPDI0lVTZPipP7GagwICKc</id>
+  <title>arXiv Query: search_query=all:"Wi-Fi sensing" AND all:"channel state information"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T04:06:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Wi-Fi+sensing%22+AND+all:%22channel+state+information%22&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>45</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.16957v1</id>
+    <title>Wi-Fi Sensing Tool Release: Gathering 802.11ax Channel State Information from a Commercial Wi-Fi Access Point</title>
+    <updated>2025-06-20T12:44:31Z</updated>
+    <link href="https://arxiv.org/abs/2506.16957v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.16957v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi sensing has emerged as a powerful technology, leveraging channel state information (CSI) extracted from wireless data packets to enable diverse applications, ranging from human presence detection to gesture recognition and health monitoring. However, CSI extraction from commercial Wi-Fi access point lacks and out of date. This paper introduces ZTECSITool,a toolkit designed to capture high-resolution CSI measurements from commercial Wi-Fi 6 (802.11ax) access points, supporting bandwidths up to 160 MHz and 512 subcarriers. ZTECSITool bridges a critical gap in Wi-Fi sensing research, facilitating the development of next-generation sensing systems. The toolkit includes customized firmware and open-source software tools for configuring, collecting, and parsing CSI data, offering researchers a robust platform for advanced sensing applications. We detail the command protocols for CSI extraction, including band selection,STA filtering, and report configuration, and provide insights into the data structure of the reported CSI. Additionally, we present a Python-based graphical interface for real-time CSI visualization and analysis</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-20T12:44:31Z</published>
+    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Zisheng Wang</name>
+    </author>
+    <author>
+      <name>Feng Li</name>
+    </author>
+    <author>
+      <name>Hangbin Zhao</name>
+    </author>
+    <author>
+      <name>Zihuan Mao</name>
+    </author>
+    <author>
+      <name>Yaodong Zhang</name>
+    </author>
+    <author>
+      <name>Qisheng Huang</name>
+    </author>
+    <author>
+      <name>Bo Cao</name>
+    </author>
+    <author>
+      <name>Mingming Cao</name>
+    </author>
+    <author>
+      <name>Baolin He</name>
+    </author>
+    <author>
+      <name>Qilin Hou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.12421v1</id>
+    <title>Wi-Chat: Large Language Model Powered Wi-Fi Sensing</title>
+    <updated>2025-02-18T01:43:31Z</updated>
+    <link href="https://arxiv.org/abs/2502.12421v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12421v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advancements in Large Language Models (LLMs) have demonstrated remarkable capabilities across diverse tasks. However, their potential to integrate physical model knowledge for real-world signal interpretation remains largely unexplored. In this work, we introduce Wi-Chat, the first LLM-powered Wi-Fi-based human activity recognition system. We demonstrate that LLMs can process raw Wi-Fi signals and infer human activities by incorporating Wi-Fi sensing principles into prompts. Our approach leverages physical model insights to guide LLMs in interpreting Channel State Information (CSI) data without traditional signal processing techniques. Through experiments on real-world Wi-Fi datasets, we show that LLMs exhibit strong reasoning capabilities, achieving zero-shot activity recognition. These findings highlight a new paradigm for Wi-Fi sensing, expanding LLM applications beyond conventional language tasks and enhancing the accessibility of wireless sensing for real-world deployments.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-18T01:43:31Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haopeng Zhang</name>
+    </author>
+    <author>
+      <name>Yili Ren</name>
+    </author>
+    <author>
+      <name>Haohan Yuan</name>
+    </author>
+    <author>
+      <name>Jingzhe Zhang</name>
+    </author>
+    <author>
+      <name>Yitong Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.03375v1</id>
+    <title>Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data</title>
+    <updated>2025-05-06T09:51:48Z</updated>
+    <link href="https://arxiv.org/abs/2505.03375v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.03375v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi sensing is an emerging technology that uses channel state information (CSI) from ambient Wi-Fi signals to monitor human activity without the need for dedicated sensors. Wi-Fi sensing does not only represent a pivotal technology in intelligent Internet of Things (IoT) systems, but it can also provide valuable insights in forensic investigations. However, the high dimensionality of CSI data presents major challenges for storage, transmission, and processing in resource-constrained IoT environments. In this paper, we investigate the impact of lossy compression on the accuracy of Wi-Fi sensing, evaluating both traditional techniques and a deep learning-based approach. Our results reveal that simple, interpretable techniques based on principal component analysis can significantly reduce the CSI data volume while preserving classification performance, making them highly suitable for lightweight IoT forensic scenarios. On the other hand, deep learning models exhibit higher potential in complex applications like activity recognition (achieving compression ratios up to 16000:1 with minimal impact on sensing performance) but require careful tuning and greater computational resources. By considering two different sensing applications, this work demonstrates the feasibility of integrating lossy compression schemes into Wi-Fi sensing pipelines to make intelligent IoT systems more efficient and improve the storage requirements in forensic applications.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-06T09:51:48Z</published>
+    <arxiv:comment>Paper accepted for publication at INTERNATIONAL CONFERENCE ON DISTRIBUTED COMPUTING IN SMART SYSTEMS AND THE INTERNET OF THINGS (DCOSS-IoT 2025) - ISIOT Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Paolo Cerutti</name>
+    </author>
+    <author>
+      <name>Fabio Palmese</name>
+    </author>
+    <author>
+      <name>Marco Cominelli</name>
+    </author>
+    <author>
+      <name>Alessandro E. C. Redondi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.12052v1</id>
+    <title>A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing: Trends, Challenges, and Outlook</title>
+    <updated>2025-05-29T13:59:24Z</updated>
+    <link href="https://arxiv.org/abs/2506.12052v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.12052v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi technology has evolved from simple communication routers to sensing devices. Wi-Fi sensing leverages conventional Wi-Fi transmissions to extract and analyze channel state information (CSI) for applications like proximity detection, occupancy detection, activity recognition, and health monitoring. By leveraging existing infrastructure, Wi-Fi sensing offers a privacy-preserving, non-intrusive, and cost-effective solution which, unlike cameras, is not sensitive to lighting conditions. Beginning with a comprehensive review of the Wi-Fi standardization activities, this tutorial-cum-survey first introduces fundamental concepts related to Wi-Fi CSI, outlines the CSI measurement methods, and examines the impact of mobile objects on CSI. The mechanics of a simplified testbed for CSI extraction are also described. Then, we present a qualitative comparison of the existing Wi-Fi sensing datasets, their specifications, and pin-point their shortcomings. Next, a variety of preprocessing techniques are discussed that are beneficial for feature extraction and explainability of machine learning (ML) algorithms. We then provide a qualitative review of recent ML approaches in the domain of Wi-Fi sensing and present the significance of self-supervised learning (SSL) in that context. Specifically, the mechanics of contrastive and non-contrastive learning solutions is elaborated in detail and a quantitative comparative analysis is presented in terms of classification accuracy. Finally, the article concludes by highlighting emerging technologies that can be leveraged to enhance the performance of Wi-Fi sensing and opportunities for further research in this domain</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-29T13:59:24Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Ahmed Y. Radwan</name>
+    </author>
+    <author>
+      <name>Mustafa Yildirim</name>
+    </author>
+    <author>
+      <name>Navid Hasanzadeh</name>
+    </author>
+    <author>
+      <name>Hina Tabassum</name>
+    </author>
+    <author>
+      <name>Shahrokh Valaee</name>
+    </author>
+    <arxiv:doi>10.1109/COMST.2025.3586212</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/COMST.2025.3586212" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.07347v1</id>
+    <title>CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments</title>
+    <updated>2026-06-05T14:56:24Z</updated>
+    <link href="https://arxiv.org/abs/2606.07347v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.07347v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a low-complexity motion detection method for outdoor Wi-Fi sensing based on a model-driven approach. The method exploits the structural characteristics of the phase components in channel state information (CSI) for low-multipath propagation environments, which are generally considered disadvantageous for Wi-Fi sensing, to mitigate the phase offset errors originating from wireless devices. In addition, phase averaging provides a processing gain that reduces the random noise components, including quantization and thermal noise. The theoretical basis of the method is described and its effectiveness is experimentally evaluated using Compressed Beamforming frames obtained from commercial IEEE 802.11ac devices. The experiments primarily focus wild crows flying in an outdoor orchard environment. The experimental results demonstrate that the method can detect birds even when they fly several meters away from the direct line-of-sight path between the transmitter and receiver antennas. Furthermore, the results indicated that fluctuations caused by vegetation movement were negligible when the wind speed was less than 3~m/s. The proposed approach is expected to be applicable not only to orchard monitoring but also to other outdoor Wi-Fi sensing applications in low-multipath environments.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-05T14:56:24Z</published>
+    <arxiv:comment>13 pages, 11 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Toshinori Suzuki</name>
+    </author>
+    <author>
+      <name>Shin-ichiro Ogura</name>
+    </author>
+    <author>
+      <name>Yu Morishima</name>
+    </author>
+    <author>
+      <name>Hiroshi Matsuura</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.14006v2</id>
+    <title>Multi-Band Wi-Fi Sensing with Matched Feature Granularity</title>
+    <updated>2022-02-07T03:33:10Z</updated>
+    <link href="https://arxiv.org/abs/2112.14006v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.14006v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Complementary to the fine-grained channel state information (CSI) from the physical layer and coarse-grained received signal strength indicator (RSSI) measurements, the mid-grained spatial beam attributes (e.g., beam SNR) that are available at millimeter-wave (mmWave) bands during the mandatory beam training phase can be repurposed for Wi-Fi sensing applications. In this paper, we propose a multi-band Wi-Fi fusion method for Wi-Fi sensing that hierarchically fuses the features from both the fine-grained CSI at sub-6 GHz and the mid-grained beam SNR at 60 GHz in a granularity matching framework. The granularity matching is realized by pairing two feature maps from the CSI and beam SNR at different granularity levels and linearly combining all paired feature maps into a fused feature map with learnable weights. To further address the issue of limited labeled training data, we propose an autoencoder-based multi-band Wi-Fi fusion network that can be pre-trained in an unsupervised fashion. Once the autoencoder-based fusion network is pre-trained, we detach the decoders and append multi-task sensing heads to the fused feature map by fine-tuning the fusion block and re-training the multi-task heads from the scratch. The multi-band Wi-Fi fusion framework is thoroughly validated by in-house experimental Wi-Fi sensing datasets spanning three tasks: 1) pose recognition; 2) occupancy sensing; and 3) indoor localization. Comparison to four baseline methods (i.e., CSI-only, beam SNR-only, input fusion, and feature fusion) demonstrates the granularity matching improves the multi-task sensing performance. Quantitative performance is evaluated as a function of the number of labeled training data, latent space dimension, and fine-tuning learning rates.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-28T05:50:58Z</published>
+    <arxiv:comment>12 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Jianyuan Yu</name>
+      <arxiv:affiliation>Perry</arxiv:affiliation>
+    </author>
+    <author>
+      <name> Pu</name>
+      <arxiv:affiliation>Perry</arxiv:affiliation>
+    </author>
+    <author>
+      <name> Wang</name>
+    </author>
+    <author>
+      <name>Toshiaki Koike-Akino</name>
+    </author>
+    <author>
+      <name>Ye Wang</name>
+    </author>
+    <author>
+      <name>Philip V. Orlik</name>
+    </author>
+    <author>
+      <name>R. Michael Buehrer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.00992v1</id>
+    <title>Exposing the CSI: A Systematic Investigation of CSI-based Wi-Fi Sensing Capabilities and Limitations</title>
+    <updated>2023-02-02T10:21:00Z</updated>
+    <link href="https://arxiv.org/abs/2302.00992v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.00992v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Thanks to the ubiquitous deployment of Wi-Fi hotspots, channel state information (CSI)-based Wi-Fi sensing can unleash game-changing applications in many fields, such as healthcare, security, and entertainment. However, despite one decade of active research on Wi-Fi sensing, most existing work only considers legacy IEEE 802.11n devices, often in particular and strictly-controlled environments. Worse yet, there is a fundamental lack of understanding of the impact on CSI-based sensing of modern Wi-Fi features, such as 160-MHz bandwidth, multiple-input multiple-output (MIMO) transmissions, and increased spectral resolution in IEEE 802.11ax (Wi-Fi 6). This work aims to shed light on the impact of Wi-Fi 6 features on the sensing performance and to create a benchmark for future research on Wi-Fi sensing. To this end, we perform an extensive CSI data collection campaign involving 3 individuals, 3 environments, and 12 activities, using Wi-Fi 6 signals. An anonymized ground truth obtained through video recording accompanies our 80-GB dataset, which contains almost two hours of CSI data from three collectors. We leverage our dataset to dissect the performance of a state-of-the-art sensing framework across different environments and individuals. Our key findings suggest that (i) MIMO transmissions and higher spectral resolution might be more beneficial than larger bandwidth for sensing applications; (ii) there is a pressing need to standardize research on Wi-Fi sensing because the path towards a truly environment-independent framework is still uncertain. To ease the experiments' replicability and address the current lack of Wi-Fi 6 CSI datasets, we release our 80-GB dataset to the community.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-02T10:21:00Z</published>
+    <arxiv:comment>10 pages, 13 figures, accepted for publication in Proceedings of IEEE PerCom 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Marco Cominelli</name>
+    </author>
+    <author>
+      <name>Francesco Gringoli</name>
+    </author>
+    <author>
+      <name>Francesco Restuccia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.06328v7</id>
+    <title>ARC-Fi: Exploiting Antenna Spatial Diversity for Label-Efficient Domain Generalization in Wi-Fi Sensing</title>
+    <updated>2026-06-16T12:39:25Z</updated>
+    <link href="https://arxiv.org/abs/2310.06328v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.06328v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi sensing systems are severely hindered by domain shifts when deployed in unseen real-world environments. While existing methods attempt to tackle this through Unsupervised Domain Adaptation (UDA) or Domain Generalization (DG), they critically rely on either inaccessible target data or prohibitively expensive, massive labeled source datasets. In practice, collecting abundant unlabeled Channel State Information (CSI) is feasible, whereas manual labeling is severely constrained. This realistic dilemma necessitates Semi-Supervised Domain Generalization (SSDG). To this end, we propose ARC-Fi, the first dedicated SSDG framework for Wi-Fi sensing. Directly applying conventional contrastive learning to CSI data inevitably triggers paradigm-specific "shortcut learning," causing models to memorize environmental backgrounds rather than gesture dynamics. To overcome this, ARC-Fi introduces a physics-informed data augmentation strategy: the Antenna Response Consistency (ARC) module. ARC exploits the intrinsic spatial diversity of multi-antenna systems, treating signals from co-located antennas as naturally semantics-preserving augmented views to explicitly block environmental shortcuts. Furthermore, we introduce a unified Semi-Supervised Contrastive Objective that leverages scarce labels and reliable pseudo-labels to align cross-domain features, effectively preventing the blind repulsion of same-class instances. Extensive experiments on the Widar and CSIDA datasets demonstrate that ARC-Fi establishes a new state-of-the-art, significantly outperforming existing UDA, DG, and SSDG methods. Ultimately, this work provides a physics-grounded, label-efficient solution, advancing the scalable deployment of robust real-world Wi-Fi sensing systems. Code is available at: https://github.com/KaoruMiyazono/UniCrossFi.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-10T05:54:00Z</published>
+    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ke Xu</name>
+    </author>
+    <author>
+      <name>Zhiyong Zheng</name>
+    </author>
+    <author>
+      <name>Hongyuan Zhu</name>
+    </author>
+    <author>
+      <name>Lei Wang</name>
+    </author>
+    <author>
+      <name>Jiangtao Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.12537v1</id>
+    <title>Collaborative Fall Detection and Response using Wi-Fi Sensing and Mobile Companion Robot</title>
+    <updated>2024-07-17T13:18:47Z</updated>
+    <link href="https://arxiv.org/abs/2407.12537v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.12537v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a collaborative fall detection and response system integrating Wi-Fi sensing with robotic assistance. The proposed system leverages channel state information (CSI) disruptions caused by movements to detect falls in non-line-of-sight (NLOS) scenarios, offering non-intrusive monitoring. Besides, a companion robot is utilized to provide assistance capabilities to navigate and respond to incidents autonomously, improving efficiency in providing assistance in various environments. The experimental results demonstrate the effectiveness of the proposed system in detecting falls and responding effectively.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-17T13:18:47Z</published>
+    <arxiv:comment>Draft for the submission of Robio 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yunwang Chen</name>
+    </author>
+    <author>
+      <name>Yaozhong Kang</name>
+    </author>
+    <author>
+      <name>Ziqi Zhao</name>
+    </author>
+    <author>
+      <name>Yue Hong</name>
+    </author>
+    <author>
+      <name>Lingxiao Meng</name>
+    </author>
+    <author>
+      <name>Max Q. -H. Meng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.14171v2</id>
+    <title>CSI-JEPA: Towards Foundation Representations for Ubiquitous Wi-Fi Sensing with Minimal Supervision</title>
+    <updated>2026-11-04T19:39:39Z</updated>
+    <link href="https://arxiv.org/abs/2605.14171v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.14171v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Channel state information (CSI) provides a widely available sensing modality for human and environment perception, but existing CSI sensing models usually rely on task-specific supervised training and require substantial labeled data for each task, device, user, or environment. This limits their scalability in practical deployments where unlabeled CSI is abundant but labeled data is costly to collect. In this paper, we present CSI-JEPA, a self-supervised predictive representation learning framework for label-efficient and transferable Wi-Fi sensing. CSI-JEPA learns reusable temporal-spectral representations from unlabeled CSI samples by predicting latent features of masked channel regions from visible context. To better match the physical structure of CSI, it jointly tokenizes CSI along the time and subcarrier dimensions and introduces a channel variation-aware masking strategy that prioritizes regions with stronger local channel dynamics. After pretraining, the encoder is frozen and adapted to downstream sensing tasks using lightweight task-specific adapters. We evaluate CSI-JEPA on seven real-world Wi-Fi sensing tasks spanning diverse objectives and deployment settings. The results show that CSI-JEPA improves downstream sensing performance over competitive baselines, achieving up to 10.64 percentage points (pp) mean accuracy gain over the supervised Transformer and matched-budget label savings of up to 95.0%. Across unseen tasks, environments, hardware platforms, and CSI organizations, frozen CSI-JEPA improves downstream adaptation by up to 22.92 pp over non-pretrained baselines, demonstrating strong representation transferability.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-13T22:50:31Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xuanhao Luo</name>
+    </author>
+    <author>
+      <name>Zhizhen Li</name>
+    </author>
+    <author>
+      <name>Yuchen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.08381v2</id>
+    <title>DoRF++: Spherical Representation Learning over Doppler Radiance Fields for Robust Wi-Fi Sensing</title>
+    <updated>2026-09-19T19:39:37Z</updated>
+    <link href="https://arxiv.org/abs/2608.08381v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.08381v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by the IEEE 802.11bf effort to standardize advanced WLAN sensing, interest in Wi-Fi Channel State Information (CSI) for passive, device-free, and privacy-preserving activity and gesture recognition has grown rapidly. Recent studies have shown that Doppler velocity projections extracted from CSI, which directly reflect human-motion velocity, enable more robust human activity recognition (HAR) and stronger generalization across users and unseen conditions. Nevertheless, reliable generalization under real-world variability remains a major challenge that hinders the adoption of Wi-Fi sensing. To address this challenge, we build on Doppler Radiance Fields (DoRF), adapting the concept of neural radiance fields (NeRF) from computer vision to Wi-Fi sensing. DoRF treats the extracted Doppler velocity projections as sparse virtual-camera views of human motion. From these views it recovers a regularized latent 3-D motion descriptor whose projections along learned effective Doppler directions explain the CSI observations. The recovered motion is then re-projected onto an equiangular grid of directions on the unit sphere, yielding a spherical representation of the underlying activity. Because DoRF produces a signal defined on the sphere, this paper introduces DoRF++, a spherical representation-learning model that applies quadrature-aware spherical Transformers directly to the spherical field for activity classification. Experiments on our collected hand-gesture dataset show that DoRF++ noticeably outperforms state-of-the-art Wi-Fi-based HAR methods in cross-user generalization accuracy, especially for difficult gestures when only a single multi-antenna receiver access point (AP) is available.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-09T00:23:55Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Navid Hasanzadeh</name>
+    </author>
+    <author>
+      <name>Shahrokh Valaee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.05671v1</id>
+    <title>Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection</title>
+    <updated>2024-06-09T07:00:19Z</updated>
+    <link href="https://arxiv.org/abs/2406.05671v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.05671v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi sensing leveraging plain-text beamforming feedback information (BFI) in multiple-input-multiple-output (MIMO) systems attracts increasing attention. However, due to the implicit relationship between BFI and the channel state information (CSI), quantifying the sensing capability of BFI poses a challenge in building efficient BFI-based sensing algorithms. In this letter, we first derive a mathematical model of BFI, characterizing its relationship with CSI explicitly, and then develop a closed-form expression of BFI for 2x2 MIMO systems. To enhance the efficiency of BFI-based sensing by selecting only the most informative features, we quantify the sensing capacity of BFI using the Cramer-Rao bound (CRB) and then propose an efficient CRB-based BFI feature selection algorithm. Simulation results verify that BFI and CSI exhibit comparable sensing capabilities and that the proposed algorithm halves the number of features, reducing 20% more parameters than baseline methods, at the cost of only slightly increasing positioning errors.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-09T07:00:19Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Xin Li</name>
+    </author>
+    <author>
+      <name>Jingzhi Hu</name>
+    </author>
+    <author>
+      <name>Jun Luo</name>
+    </author>
+    <arxiv:doi>10.1109/LWC.2024.3410383</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LWC.2024.3410383" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.00869v2</id>
+    <title>ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning</title>
+    <updated>2022-04-19T18:31:39Z</updated>
+    <link href="https://arxiv.org/abs/2201.00869v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.00869v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Thanks to the ubiquitousness of Wi-Fi access points and devices, Wi-Fi sensing enables transformative applications in remote health care, security, and surveillance. Existing work has explored the usage of machine learning on channel state information (CSI) computed from Wi-Fi packets to classify events of interest. However, most of these algorithms require a significant amount of data collection, as well as extensive computational power for additional CSI feature extraction. Moreover, the majority of these models suffer from poor accuracy when tested in a new/untrained environment. In this paper, we propose ReWiS, a novel framework for robust and environment-independent Wi-Fi sensing. The key innovation of ReWiS is to leverage few-shot learning (FSL) as the inference engine, which (i) reduces the need for extensive data collection and application-specific feature extraction; (ii) can rapidly generalize to new tasks by leveraging only a few new samples. We prototype ReWiS using off-the-shelf Wi-Fi equipment and showcase its performance by considering a compelling use case of human activity recognition. Thus, we perform an extensive data collection campaign in three different propagation environments with two human subjects. We evaluate the impact of each diversity component on the performance and compare ReWiS with a traditional convolutional neural network (CNN) approach. Experimental results show that ReWiS improves the performance by about 40% with respect to existing single-antenna low-resolution approaches. Moreover, when compared to a CNN-based approach, ReWiS shows a 35% more accuracy and less than 10% drop in accuracy when tested in different environments, while the CNN drops by more than 45%.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-03T20:22:39Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Niloofar Bahadori</name>
+    </author>
+    <author>
+      <name>Jonathan Ashdown</name>
+    </author>
+    <author>
+      <name>Francesco Restuccia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.32660v3</id>
+    <title>WiMoT: Replay-Free Continual Wi-Fi Sensing via Moment Transport</title>
+    <updated>2026-11-03T16:39:33Z</updated>
+    <link href="https://arxiv.org/abs/2610.32660v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.32660v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Continual Wi-Fi sensing must learn new rooms or users (plasticity) while keeping earlier ones (stability), yet sensing nodes often cannot retain channel state information (CSI) for privacy and storage reasons. We propose WiMoT (Wi-Fi Moment Transport), which stores the per-class feature mean and covariance of every earlier domain instead of samples. Stored statistics become stale when the representation changes, so WiMoT restricts the change to an affine map on a frozen feature basis and applies the same map to the statistics, which then stay valid without old samples. Supervised contrastive learning learns the new domain, a closed-form loss on the stored statistics keeps earlier classes separable, and a Gaussian discriminant classifier refitted from the transported statistics predicts without domain identity. On 3DO, WiMANS, and Widar3.0, WiMoT reaches average final accuracies of 94.02%, 89.61%, and 95.16% with at most 0.58 percentage points (pp) of forgetting. On 3DO and Widar3.0 it is 3.77 and 13.11 pp ahead of the strongest of 21 baselines, which uses replay; on WiMANS it matches the strongest replay baseline in accuracy while reducing forgetting from 2.78 to 0.00 pp. Rank-32 covariance factors shrink the moment memory to 6.4% at a cost of at most 0.49 pp.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-23T14:05:37Z</published>
+    <arxiv:comment>13 pages, 6 figures, 10 tables; supplementary material: 13 pages. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible. Code: https://github.com/Newsteinwell/WiMoT</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Chunchun Yang</name>
+    </author>
+    <author>
+      <name>Yang Cao</name>
+    </author>
+    <author>
+      <name>Zhitang Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.22143v2</id>
+    <title>FuseFi: Combining Irregularly Sampled CSI from Diverse Communication Packets and Frequency Bands for Wi-Fi Sensing</title>
+    <updated>2026-09-16T06:26:03Z</updated>
+    <link href="https://arxiv.org/abs/2512.22143v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.22143v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing Wi-Fi sensing systems rely on injecting high-rate probing packets to extract channel state information (CSI), leading to communication degradation and limited deployment flexibility. Although Integrated Sensing and Communication (ISAC) is a promising direction, existing solutions still rely on auxiliary packet injection because they exploit only uniform CSI from a single frame type, discarding approximately 70% of naturally available packets. We present FuseFi, a novel Wi-Fi-based ISAC framework that directly exploits irregularly sampled CSI from diverse communication packets across multiple frequency bands, eliminating intrusive packet injection and introducing no sensing-specific communication overhead. FuseFi integrates a CSI sanitization pipeline to harmonize heterogeneous packets and remove burst-induced redundancy, together with a time-aware attention model that learns directly from non-uniform CSI sequences without resampling. We further introduce CommCSI-HAR, a new dataset with irregularly sampled CSI from real-world dual-band communication traffic. Extensive evaluations on this dataset and, separately, on four public sensing tasks across three benchmark datasets show that FuseFi achieves state-of-the-art accuracy with a compact model size, while fully preserving communication throughput.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-14T03:01:31Z</published>
+    <arxiv:comment>Accepted for publication in IEEE Internet of Things Journal. DOI: 10.1109/JIOT.2026.3731514</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Internet of Things Journal, 2026</arxiv:journal_ref>
+    <author>
+      <name>Gaofeng Dong</name>
+    </author>
+    <author>
+      <name>Kang Yang</name>
+    </author>
+    <author>
+      <name>Mani Srivastava</name>
+    </author>
+    <arxiv:doi>10.1109/JIOT.2026.3731514</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/JIOT.2026.3731514" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.22581v1</id>
+    <title>VesperCSI: A High-Performance and Extensible CSI Acquisition Framework for Edge Wi-Fi Sensing</title>
+    <updated>2026-10-15T19:31:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.22581v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.22581v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Channel State Information (CSI) captures fine-grained changes in Wi-Fi channel propagation and provides a foundation for device-free sensing applications such as activity recognition, localization, and occupancy detection. The development of such applications depends on an acquisition system that can handle high-rate CSI streams while remaining extensible to the requirements of individual experiments. VesperCSI is an open-source, GPL-3.0-licensed redesign of FeitCSI for CSI acquisition with Intel AX200 and AX210 Wi-Fi interfaces. It targets high-rate acquisition on amd64 and aarch64 Linux hosts using fixed-capacity preallocated object pools and separate capture and consumer threads. A loadable plugin interface supports experiment-specific monitoring, storage, and processing. We evaluate VesperCSI and FeitCSI on Raspberry Pi CM4 receivers in a burst-traffic software crossover. At a 600-MHz all-core frequency ceiling and a target rate of 2500 frames/s, VesperCSI achieves mean sequence retention of 99.017-99.087% in 10,000-frame bursts, compared with 43.972-46.553% for FeitCSI. This ordering persists after exchanging the userspace programs between two receivers while retaining their respective drivers. The comparison therefore characterizes the tested software-and-driver packages rather than isolating userspace effects. These results support VesperCSI as a reusable acquisition component for edge-hosted Wi-Fi sensing under the evaluated workload and platform conditions.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T19:31:50Z</published>
+    <arxiv:comment>25 pages, 13 figures, 9 tables. Open-source implementation available at https://github.com/technicaluserx/vespercsi</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Kaan Baydemir</name>
+    </author>
+    <author>
+      <name>Sajjad Baghaee</name>
+    </author>
+    <author>
+      <name>Ilkay Ulusoy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.02014v1</id>
+    <title>FewSense, Towards a Scalable and Cross-Domain Wi-Fi Sensing System Using Few-Shot Learning</title>
+    <updated>2022-03-03T20:53:56Z</updated>
+    <link href="https://arxiv.org/abs/2203.02014v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.02014v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi sensing can classify human activities because each activity causes unique changes to the channel state information (CSI). Existing WiFi sensing suffers from limited scalability as the system needs to be retrained whenever new activities are added, which cause overheads of data collection and retraining. Cross-domain sensing may fail because the mapping between activities and CSI variations is destroyed when a different environment or user (domain) is involved. This paper proposed a few-shot learning-based WiFi sensing system, named FewSense, which can recognise novel classes in unseen domains with only few samples. Specifically, a feature extractor was pre-trained offline using the source domain data. When the system was applied in the target domain, few samples were used to fine-tune the feature extractor for domain adaptation. Inference was made by computing the cosine similarity. FewSense can further boost the classification accuracy by collaboratively fusing inference from multiple receivers. We evaluated the performance using three public datasets, i.e., SignFi, Widar, and Wiar. The results show that FewSense with five-shot learning recognised novel classes in unseen domains with an accuracy of 90.3\%, 96.5\% ,82.7\% on SignFi, Widar, and Wiar datasets, respectively. Our collaborative sensing model improved system performance by an average of 30\%.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-03T20:53:56Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Guolin Yin</name>
+    </author>
+    <author>
+      <name>Junqing Zhang</name>
+    </author>
+    <author>
+      <name>Guanxiong Shen</name>
+    </author>
+    <author>
+      <name>Yingying Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.15838v2</id>
+    <title>TinySense+: Entropy-Aware CSI Compression for Scalable and Adaptive Wi-Fi Sensing</title>
+    <updated>2026-11-05T15:31:00Z</updated>
+    <link href="https://arxiv.org/abs/2601.15838v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.15838v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi human pose estimation requires high-rate channel state information (CSI), making communication a bottleneck when sensing is offloaded from resource-constrained devices. Effective compression must therefore preserve pose information while accommodating different communication budgets. We present TinySense+, an efficient compression framework for scalable Wi-Fi-based human sensing with entropy-aware transmission and test-time rate adjustment. The framework uses a vector-quantized generative adversarial network to encode CSI into discrete latent indices shared between an edge device and a server. A causal Transformer predicts conditional index probabilities for arithmetic coding, while a differentiable rate-distortion objective balances expected code length, CSI reconstruction, and pose accuracy. Prefix-conditioned latent completion reuses the entropy model to infer an omitted suffix, allowing the transmitted prefix length to change without retraining the encoder. We evaluate the framework on MM-Fi and WiPose datasets and prototype it on Raspberry Pi and Jetson Nano devices connected to an RTX 8000 server. On MM-Fi, entropy coding reduces the baseline cost from 8.00 to 4.82 bits per index without changing pose accuracy. Rate-aware training further reduces this cost to 3.21 bits per index and improves PCK20 from 41.21% to 44.01%. Results also show that transmitting half of the latent sequence retains a PCK20 of 40.36%. The evaluated operating range reaches a compression ratio of 5840 with PCK20 = 37.92%. These results show that optimizing latent predictability alongside sensing fidelity provides a useful communication-accuracy trade-off for edge-server Wi-Fi sensing.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-22T10:44:40Z</published>
+    <arxiv:comment>This is an extension of our conference paper published in IEEE PerCom 2026: https://arxiv.org/pdf/2601.15838</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Phuc H. Nguyen</name>
+    </author>
+    <author>
+      <name>Toan Gian</name>
+    </author>
+    <author>
+      <name>Cuong D. Do</name>
+    </author>
+    <author>
+      <name>Symeon Chatzinotas</name>
+    </author>
+    <author>
+      <name>Van-Dinh Nguyen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.09924v2</id>
+    <title>Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information</title>
+    <updated>2025-04-24T15:28:39Z</updated>
+    <link href="https://arxiv.org/abs/2504.09924v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.09924v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose passive channel charting, an extension of channel charting to passive target localization. As in conventional channel charting, we follow a dimensionality reduction approach to reconstruct a physically interpretable map of target positions from similarities in high-dimensional channel state information. We show that algorithms and neural network architectures developed in the context of channel charting with active mobile transmitters can be straightforwardly applied to the passive case, where we assume a scenario with static transmitters and receivers and a mobile target. We evaluate our method on a channel state information dataset collected indoors with a distributed setup of ESPARGOS Wi-Fi sensing antenna arrays. This scenario can be interpreted as either a multi-static or passive radar system. We demonstrate that passive channel charting outperforms a baseline based on classical triangulation in terms of localization accuracy. We discuss our results and highlight some unsolved issues related to the proposed concept.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-14T06:33:07Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Florian Euchner</name>
+    </author>
+    <author>
+      <name>David Kellner</name>
+    </author>
+    <author>
+      <name>Phillip Stephan</name>
+    </author>
+    <author>
+      <name>Stephan ten Brink</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.04900v1</id>
+    <title>Wi-Fi Passive Person Re-Identification based on Channel State Information</title>
+    <updated>2019-11-12T14:42:02Z</updated>
+    <link href="https://arxiv.org/abs/1911.04900v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.04900v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing need for wireless data transfer, Wi-Fi networks have rapidly grown in recent years providing high throughput and easy deployment. Nowadays, Access Points (APs) can be found easily wherever we go, therefore Wi-Fi sensing applications have caught a great deal of interest from the research community. Since human presence and movement influence the Wi-Fi signals transmitted by APs, it is possible to exploit those signals for person Re-Identification (Re-ID) task. Traditional techniques for Wi-Fi sensing applications are usually based on the Received Signal Strength Indicator (RSSI) measurement. However, recently, due to the RSSI instability, the researchers in this field propose Channel State Information (CSI) measurement based methods. In this paper we explain how changes in Signal Noise Ratio (SNR), obtained from CSI measurements, combined with Neural Networks can be used for person Re-ID achieving remarkable preliminary results. Due to the lack of available public data in the current state-of-the-art to test such type of task, we acquired a dataset that properly fits the aforementioned task.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-12T14:42:02Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Danilo Avola</name>
+    </author>
+    <author>
+      <name>Marco Cascio</name>
+    </author>
+    <author>
+      <name>Luigi Cinque</name>
+    </author>
+    <author>
+      <name>Daniele Pannone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.26836v1</id>
+    <title>Same Signal, Different Story: Demystifying Receiver Effects in Wi-Fi Channel State Information</title>
+    <updated>2026-05-26T10:53:09Z</updated>
+    <link href="https://arxiv.org/abs/2605.26836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.26836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wi-Fi sensing has emerged as a versatile tool for tasks such as localization, gesture recognition, and vital-sign monitoring, enabling applications from smart environments to personalized healthcare. However, sensing accuracy often significantly degrades when pretrained models are deployed across different commodity receivers. We present the first systematic comparison of Channel State Information (CSI) across diverse Commercial Off-The-Shelf Wi-Fi sensing platforms. Using a unified experimental setup delivering precisely precoded signals simultaneously to multiple receivers, we isolate receiver-specific variability. We find that dominant cross-device differences arise from Automatic Gain Control and consistent subcarrier nonlinearities. We propose a simple gain-alignment preprocessing step, recovering most of the lost accuracy (up to 75%) in cross-device Human Activity Recognition model deployments. Without preprocessing, model accuracy sharply drops-effectively breaking practical deployments. Additional analyses reveal measurable inherent differences in receiver faithfulness, sensitivity and noise. While these receiver-induced differences do not significantly affect robust sensing tasks such as Human Activity Recognition, they become relevant in scenarios demanding high precision (e.g., single-shot time of flight). Our findings demonstrate that cross-device variability in CSI is real but manageable, and we provide tools and guidelines for robust, hardware-agnostic Wi-Fi sensing.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-26T10:53:09Z</published>
+    <arxiv:comment>15 pages, 22 figures, IEEE Internet of Things Journal</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>in IEEE Internet of Things Journal, vol. 13, no. 10, pp. 20963-20977, 15 May, 2026</arxiv:journal_ref>
+    <author>
+      <name>Fabian Portner</name>
+    </author>
+    <author>
+      <name>Francesco Gringoli</name>
+    </author>
+    <author>
+      <name>Matthias Hollick</name>
+    </author>
+    <author>
+      <name>Arash Asadi</name>
+    </author>
+    <arxiv:doi>10.1109/JIOT.2026.3667804</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/JIOT.2026.3667804" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.03005v1</id>
+    <title>Using Wi-Fi Signal as Sensing Medium: Passive Radar, Channel State Information and Followups</title>
+    <updated>2022-01-09T13:18:21Z</updated>
+    <link href="https://arxiv.org/abs/2201.03005v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.03005v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The idea of exploiting the Wi-Fi bursts as the medium for sensing purposes, particularly for the human targets in the indoor environment, was cultivated in both radar and computer science communities and it has became a noticeable research genre with cross-disciplinary impact in security, healthcare, human-machine interaction etc.This article comparatively introduces passive radar based and channel state information (CSI) based approaches. For each means, the primary design principles, signal processing and representative applications scenarios are shown. At last, some opportunities and challenges of Wi-Fi sensing are pointed out for the sake of stepping closer to the practitioners and end-users.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-09T13:18:21Z</published>
+    <arxiv:comment>4 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Bo Tan</name>
+    </author>
+    <author>
+      <name>Bo Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.06154v1</id>
+    <title>Enhancing Robotic Arm Activity Recognition with Vision Transformers and Wavelet-Transformed Channel State Information</title>
+    <updated>2024-07-08T17:28:16Z</updated>
+    <link href="https://arxiv.org/abs/2407.06154v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.06154v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-based methods are commonly used in robotic arm activity recognition. These approaches typically rely on line-of-sight (LoS) and raise privacy concerns, particularly in smart home applications. Passive Wi-Fi sensing represents a new paradigm for recognizing human and robotic arm activities, utilizing channel state information (CSI) measurements to identify activities in indoor environments. In this paper, a novel machine learning approach based on discrete wavelet transform and vision transformers for robotic arm activity recognition from CSI measurements in indoor settings is proposed. This method outperforms convolutional neural network (CNN) and long short-term memory (LSTM) models in robotic arm activity recognition, particularly when LoS is obstructed by barriers, without relying on external or internal sensors or visual aids. Experiments are conducted using four different data collection scenarios and four different robotic arm activities. Performance results demonstrate that wavelet transform can significantly enhance the accuracy of visual transformer networks in robotic arms activity recognition.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-08T17:28:16Z</published>
+    <arxiv:comment>Accepted at 2024 IEEE International Symposium on Personal, Indoor and Mobile Radio Communications</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Rojin Zandi</name>
+    </author>
+    <author>
+      <name>Kian Behzad</name>
+    </author>
+    <author>
+      <name>Elaheh Motamedi</name>
+    </author>
+    <author>
+      <name>Hojjat Salehinejad</name>
+    </author>
+    <author>
+      <name>Milad Siami</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.02799v1</id>
+    <title>Extracting Range-Doppler Information of Moving Targets from Wi-Fi Channel State Information</title>
+    <updated>2025-08-04T18:10:18Z</updated>
+    <link href="https://arxiv.org/abs/2508.02799v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.02799v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents, for the first time, a method to extract both range and Doppler information from commercial Wi-Fi Channel State Information (CSI) using a monostatic (single transceiver) setup. Utilizing the CSI phase in Wi-Fi sensing from a Network Interface Card (NIC) not designed for full-duplex operation is challenging due to (1) Hardware asynchronization, which introduces significant phase errors, and (2) Proximity of transmit (Tx) and receive (Rx) antennas, which creates strong coupling that overwhelms the motion signal of interest. We propose a new signal processing approach that addresses both challenges via three key innovations: Time offset cancellation, Phase alignment correction, and Tx/Rx coupling mitigation. Our method achieves cm-level accuracy in range and Doppler estimation for moving targets, validated using a commercial Intel Wi-Fi AX211 NIC. Our results show successful detection and tracking of moving objects in realistic environments, establishing the feasibility of high-precision sensing using standard Wi-Fi packet communications and off-the-shelf hardware without requiring any modification or specialized full-duplex capabilities.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-04T18:10:18Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Jessica Sanson</name>
+    </author>
+    <author>
+      <name>Rahul C. Shah</name>
+    </author>
+    <author>
+      <name>Maximilian Pinaroc</name>
+    </author>
+    <author>
+      <name>Valerio Frascolla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.24744v1</id>
+    <title>PulseFi: A Low Cost Robust Machine Learning System for Accurate Cardiopulmonary and Apnea Monitoring Using Channel State Information</title>
+    <updated>2025-10-15T22:53:31Z</updated>
+    <link href="https://arxiv.org/abs/2510.24744v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.24744v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-intrusive monitoring of vital signs has become increasingly important in a variety of healthcare settings. In this paper, we present PulseFi, a novel low-cost non-intrusive system that uses Wi-Fi sensing and artificial intelligence to accurately and continuously monitor heart rate and breathing rate, as well as detect apnea events. PulseFi operates using low-cost commodity devices, making it more accessible and cost-effective. It uses a signal processing pipeline to process Wi-Fi telemetry data, specifically Channel State Information (CSI), that is fed into a custom low-compute Long Short-Term Memory (LSTM) neural network model. We evaluate PulseFi using two datasets: one that we collected locally using ESP32 devices and another that contains recordings of 118 participants collected using the Raspberry Pi 4B, making the latter the most comprehensive data set of its kind. Our results show that PulseFi can effectively estimate heart rate and breathing rate in a seemless non-intrusive way with comparable or better accuracy than multiple antenna systems that can be expensive and less accessible.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-15T22:53:31Z</published>
+    <arxiv:comment>12 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT), Lucca, Italy, 2025, pp. 226-230</arxiv:journal_ref>
+    <author>
+      <name>Pranay Kocheta</name>
+    </author>
+    <author>
+      <name>Nayan Sanjay Bhatia</name>
+    </author>
+    <author>
+      <name>Katia Obraczka</name>
+    </author>
+    <arxiv:doi>10.1109/DCOSS-IoT65416.2025.00037</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/DCOSS-IoT65416.2025.00037" title="doi"/>
+  </entry>
+</feed>

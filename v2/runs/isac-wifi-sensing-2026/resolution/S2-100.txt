@@ -1,0 +1,12 @@
+resolution attempt record for S2-100 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=ACM DL year=not reported identifier=none on record
+record title: Optimal Preprocessing of WiFi CSI for Sensing Applications
+route 1: Crossref bibliographic title search -> ok
+route 2: OpenAlex works/doi:10.1109/twc.2024.3376332 -> abstract present
+title-search identification accepted: 10.1109/twc.2024.3376332
+resolved metadata: year=2024 venue=IEEE Transactions on Wireless Communications doi=10.1109/twc.2024.3376332 type=journal-article
+abstract (retrieved):
+Due to its ubiquitous and contact-free nature, the use of WiFi infrastructure for performing sensing tasks has tremendous potential. However, the channel state information (CSI) measured by a WiFi receiver suffers from errors in both its gain and phase, which can significantly hinder sensing tasks. By analyzing these errors from different WiFi receivers, a mathematical model for these gain and phase errors is developed in this work. Based on these models, several theoretically justified preprocessing algorithms for correcting such errors at a receiver and, thus, obtaining clean CSI are presented. Simulation results show that at typical system parameters, the developed algorithms for cleaning CSI can reduce noise by 40% and 200%, respectively, compared to baseline methods for gain correction and phase correction, without significantly impacting computational cost. The superiority of the proposed methods is also validated in a real-world test bed for respiration rate monitoring (an example sensing task), where they improve the estimation signal-to-noise ratio by 20% compared to baseline methods.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,129 @@
+{
+ "study_id": "S2-013",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/dcoss-iot65416.2025.00083?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:10Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/dcoss-iot65416.2025.00083",
+  "title": "Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data"
+ },
+ "extracted": {
+  "authors": [
+   "Cerutti, Paolo",
+   "Palmese, Fabio",
+   "Cominelli, Marco",
+   "Redondi, Alessandro E. C."
+  ],
+  "title": "Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data",
+  "year": "2025",
+  "venue": "International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)",
+  "volume": "",
+  "issue": "",
+  "pages": "01-08",
+  "doi": "10.1109/dcoss-iot65416.2025.00083",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4412987363",
+   "doi": "https://doi.org/10.1109/dcoss-iot65416.2025.00083",
+   "title": "Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data",
+   "display_name": "Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "01",
+    "last_page": "08"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Paolo Cerutti"
+     },
+     "raw_author_name": "Paolo Cerutti"
+    },
+    {
+     "author": {
+      "display_name": "Fabio Palmese"
+     },
+     "raw_author_name": "Fabio Palmese"
+    },
+    {
+     "author": {
+      "display_name": "Marco Cominelli"
+     },
+     "raw_author_name": "Marco Cominelli"
+    },
+    {
+     "author": {
+      "display_name": "Alessandro E. C. Redondi"
+     },
+     "raw_author_name": "Alessandro E. C. Redondi"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)",
+     "id": "https://openalex.org/S7407088273"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4412987363",
+    "doi": "https://doi.org/10.1109/dcoss-iot65416.2025.00083"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4412987363",
+  "doi": "https://doi.org/10.1109/dcoss-iot65416.2025.00083",
+  "title": "Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data",
+  "display_name": "Efficient Wi-Fi Sensing for IoT Forensics with Lossy Compression of CSI Data",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "01",
+   "last_page": "08"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Paolo Cerutti"
+    },
+    "raw_author_name": "Paolo Cerutti"
+   },
+   {
+    "author": {
+     "display_name": "Fabio Palmese"
+    },
+    "raw_author_name": "Fabio Palmese"
+   },
+   {
+    "author": {
+     "display_name": "Marco Cominelli"
+    },
+    "raw_author_name": "Marco Cominelli"
+   },
+   {
+    "author": {
+     "display_name": "Alessandro E. C. Redondi"
+    },
+    "raw_author_name": "Alessandro E. C. Redondi"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)",
+    "id": "https://openalex.org/S7407088273"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4412987363",
+   "doi": "https://doi.org/10.1109/dcoss-iot65416.2025.00083"
+  }
+ }
+}

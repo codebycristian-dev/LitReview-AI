@@ -1,0 +1,76 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2005	Wireless Communications	10.1017/cbo9780511841224	no	duplicate_hit	dup_of=S1-223	backward
+2015	Tracking Vital Signs During Sleep Leveraging Off-the-shelf WiFi	10.1145/2746285.2746303	no	duplicate_hit	dup_of=S2-225	backward
+1982	Antenna theory, analysis, and design	10.1109/map.1982.27654	yes	stage1_excluded	window	backward
+2015	SpotFi: Decimeter Level Localization Using WiFi	10.1145/2785956.2787487	no	duplicate_hit	dup_of=S1-320	backward
+2014	Capacitive near-field communication for ubiquitous interaction and perception	10.1145/2632048.2632053	yes	stage1_excluded	window	backward
+2011	MuZi: Multi-channel ZigBee Networks for Avoiding WiFi Interference	10.1109/ithings/cpscom.2011.43	yes	stage1_excluded	window	backward
+2010	Augmented reality technologies, systems and applications	10.1007/s11042-010-0660-6	yes	stage1_excluded	window	backward
+1948	A Mathematical Theory of Communication	10.7551/mitpress/12274.003.0014	yes	stage1_excluded	window	backward
+2015	Smart Homes that Monitor Breathing and Heart Rate	10.1145/2702123.2702200	yes	stage1_excluded	window	backward
+2015	WiDraw: Enabling Hands-free Drawing in the Air on Commodity WiFi Devices	10.1145/2789168.2790129	yes	stage1_excluded	window	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2013	IEEE 802.11ac: from channelization to multi-user MIMO	10.1109/mcom.2013.6619570	yes	stage1_excluded	window	backward
+2000	Independent component analysis: algorithms and applications	10.1016/s0893-6080(00)00026-5	yes	stage1_excluded	window	backward
+1989	Performance analysis of Root-Music	10.1109/29.45540	yes	stage1_excluded	window	backward
+2001	Streaming video over the Internet: approaches and directions	10.1109/76.911156	yes	stage1_excluded	window	backward
+2009	SurroundSense: mobile phone localization via ambience fingerprinting	10.1145/1614320.1614350	yes	stage1_excluded	window	backward
+2013	FAVOR: frequency allocation for versatile occupancy of spectrum in wireless sensor networks	10.1145/2491288.2491292	yes	stage1_excluded	window	backward
+2014	iLocScan: harnessing multipath for simultaneous indoor source localization and space scanning	10.1145/2668332.2668345	yes	stage1_excluded	window	backward
+2016	ART: Adaptive fRequency-Temporal Co-Existing of ZigBee and WiFi	10.1109/tmc.2016.2573303	yes	stage1_excluded	window	backward
+2016	Practical MU-MIMO user selection on 802.11ac commodity networks	10.1145/2973750.2973758	yes	stage1_excluded	window	backward
+2016	LiFS: low human-effort, device-free localization with fine-grained subcarrier information	10.1145/2973750.2973776	yes	stage1_excluded	window	backward
+2017	TR-BREATH: Time-Reversal Breathing Rate Estimation and Detection	10.1109/tbme.2017.2699422	yes	stage1_excluded	window	backward
+2017	Strata: Fine-Grained Acoustic-based Device-Free Tracking	10.1145/3081333.3081356	yes	stage1_excluded	window	backward
+2017	Position and Orientation Agnostic Gesture Recognition Using WiFi	10.1145/3081333.3081340	no	duplicate_hit	dup_of=S2-156	backward
+2018	Exploiting WiFi Channel State Information for Residential Healthcare Informatics	10.1109/mcom.2018.1700064	yes	stage1_excluded	window	backward
+2023	SenCom: Integrated Sensing and Communication with Practical WiFi	10.1145/3570361.3613274	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2023	Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping	10.1145/3576915.3623088	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	WiShield: Privacy Against Wi-Fi Human Tracking	10.1109/jsac.2024.3414597	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing	10.1145/3643832.3661889	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	MIMOCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption	10.1109/sp54263.2024.00025	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	A Survey on WiFi-based Human Identification: Scenarios, Challenges, and Current Solutions	10.1145/3708323	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Forward-Compatible Integrated Sensing and Communication for WiFi	10.1109/jsac.2024.3413955	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	A Dual-Functional Sensing-Communication Waveform Design Based on OFDM	10.1109/twc.2024.3448456	yes	stage1_excluded	not_question	forward
+2024	RFCanvas: Modeling RF Channel by Fusing Visual Priors and Few-shot RF Measurements	10.1145/3666025.3699351	yes	stage1_excluded	not_question	forward
+2024	Echoes of Fingertip: Unveiling POS Terminal Passwords Through Wi-Fi Beamforming Feedback	10.1109/tmc.2024.3465564	yes	included	all clauses pass (BFI-based password inference)	forward
+2024	Large Model for Small Data: Foundation Model for Cross-Modal RF Human Activity Recognition	10.1145/3666025.3699349	yes	stage1_excluded	not_question	forward
+2024	M 2 -Fi: Multi-person Respiration Monitoring via Handheld WiFi Devices	10.1109/infocom52122.2024.10621199	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	FinerSense: A Fine-Grained Respiration Sensing System Based on Precise Separation of Wi-Fi Signals	10.1109/tmc.2024.3514311	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Lend Me Your Beam: Privacy Implications of Plaintext Beamforming Feedback in WiFi	10.14722/ndss.2025.240005	yes	included	all clauses pass (privacy implications of plaintext BFI)	forward
+2025	Task-Oriented Integrated Sensing and Semantic Communications for Multi-Device Video Analytics	10.1109/tmc.2025.3641899	yes	stage1_excluded	not_question	forward
+2024	Wi-PT-Hand: Wireless Sensing based Low-cost Physical Rehabilitation Tracking for Hand Movements	10.1145/3688855	yes	stage1_excluded	not_question	forward
+2024	Beamforming made Malicious: Manipulating Wi-Fi Traffic via Beamforming Feedback Forgery	10.1145/3636534.3690669	yes	included	all clauses pass (Wi-Fi beamforming-feedback manipulation (sensing side channel))	forward
+2024	Cross-Domain Learning Framework for Tracking Users in RIS-Aided Multi-Band ISAC Systems With Sparse Labeled Data	10.1109/jsac.2024.3414600	yes	stage1_excluded	not_question	forward
+2026	RayLoc: Wireless Indoor Localization via Fully Differentiable Ray-tracing	10.1145/3810203	yes	stage1_excluded	not_question	forward
+2024	Multi-subject human activities: A survey of recognition and evaluation methods based on a formal framework	10.1016/j.eswa.2024.126178	yes	stage1_excluded	not_question	forward
+2024	Efficient Beamforming Feedback Information-Based Wi-Fi Sensing by Feature Selection	10.1109/lwc.2024.3410383	no	duplicate_hit	dup_of=S2-049	forward
+2024	AutoSMC: An Automated Machine Learning Framework for Signal Modulation Classification	10.1109/tifs.2024.3414249	yes	stage1_excluded	not_question	forward
+2024	Target-Oriented WiFi Sensing for Respiratory Healthcare: From Indiscriminate Perception to In-Area Sensing	10.1109/mnet.2024.3518514	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	BeamCount: Indoor Crowd Counting Using Wi-Fi Beamforming Feedback Information	10.1145/3641512.3686361	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Breaking the Resolution Barriers of mmWave Arrays via Null Steering for Sleep Monitoring in Multi-Person Scenarios	10.1145/3749466	yes	stage1_excluded	not_question	forward
+2025	Beam-Fi: Integrated Sensing and Communication via MU-MIMO upon Commodity Wi-Fi	10.1145/3749477	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	VR-Fi: Positioning and Recognizing Hand Gestures via VR-Embedded Wi-Fi Sensing	10.1109/tmc.2025.3557561	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	μCeiver-Fi: Exploiting Spectrum Resources of Multi-Link Receiver for Fine-Granularity Wi-Fi Sensing	10.1145/3680207.3765263	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Slim-Sense: A Resource Efficient WiFi Sensing Framework towards Integrated Sensing and Communication	10.1145/3712271	no	duplicate_hit	dup_of=S2-638	forward
+2025	FM-Fi 2.0: Foundation Model for Cross-Modal Multi-Person Human Activity Recognition	10.1109/tmc.2025.3593406	yes	stage1_excluded	not_question	forward
+2025	CSID: Enhancing Wi-Fi Based Gait Recognition via Adversarial Learning	10.1109/tmc.2025.3583946	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Enabling Ultra-Wideband Wi-Fi Sensing via Sparse Channel Sampling	10.1109/jsac.2025.3584510	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Cross-Domain Continual Learning for Edge Intelligence in Wireless ISAC Networks	10.1109/twc.2025.3588914	no	duplicate_hit	dup_of=S2-431	forward
+2026	Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces	10.1145/3774906.3800469	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	Silent Thief: Password Eavesdropping Leveraging Wi-Fi Beamforming Feedback from POS Terminal	10.1109/infocom52122.2024.10621321	yes	included	all clauses pass (BFI-based password eavesdropping)	forward
+2026	Breaking Coordinate Overfitting: Geometry-Aware WiFi Sensing for Cross-Layout 3D Pose Estimation	10.1145/3795866.3796697	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	MultiScanner: Enabling Simultaneous Detection of Multiple Liquids With mmWave Radar Based on a Composite Reflection Model	10.1109/tmc.2025.3587079	yes	stage1_excluded	not_question	forward
+2025	SpiroSense: Transforming Smartphones into Pulmonary Metrics Monitors with Ultrasonic Technology	10.1145/3749489	yes	stage1_excluded	not_question	forward
+2025	Metasurface-Enabled Multi-Target WiFi Sensing	10.1109/tmc.2025.3620409	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Beamforming-Enabled Integrated Sensing and Communication Over Commodity Multi-User Wi-Fi	10.1109/tmc.2026.3672117	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	SenLoRa: Integrated Sensing and Communication with Ambient LoRa	10.1145/3749522	yes	stage1_excluded	not_question	forward
+2025	Fundamentals and Experiments of Robust Respiration Sensing via Cell-Free Massive MIMO	10.1109/jsac.2025.3617012	yes	stage1_excluded	not_question	forward
+2025	Si-FI: Learning the Beamforming Feedback for Simultaneous Multi-Subject Sensing	10.1016/j.comnet.2025.111907	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Artificial intelligence-enhanced CSI-based Wi-Fi sensing for non-contact vital sign monitoring: a systematic review	10.7717/peerj-cs.3375	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	WiDeFus: A Wi-Fi-Based Lightweight Human Activity Recognition via CSI Component Decomposition and Adaptive Feature Fusion	10.1109/tccn.2026.3660764	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	CIRSense: Rethinking WiFi Sensing With Channel Impulse Response	10.1109/tmc.2026.3678326	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2024	DEWS: A Distributed Measurement Scheme for Efficient Wireless Sensing	10.1145/3699728	no	duplicate_hit	dup_of=S2-642	forward
+2025	ISAC-Oriented Beamforming Feedback Design and Optimization for WiFi Systems	10.1109/jiot.2025.3545946	yes	included	all clauses pass (ISAC-oriented beamforming feedback design for Wi-Fi)	forward
+2025	BEyes: Unseen Eyes Snooping Pattern Lock via BFI	10.1109/icdcs63083.2025.00021	yes	included	all clauses pass (BFI-based pattern-lock snooping)	forward
+2026	WECAR: An End-Edge Collaborative Inference and Training Framework for WiFi-Based Continuous Human Activity Recognition	10.1145/3799718	yes	included	all clauses pass (Wi-Fi sensing subject)	forward

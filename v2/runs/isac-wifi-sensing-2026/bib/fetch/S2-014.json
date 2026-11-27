@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-014",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/wowmom54355.2022.00027?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:10Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.1109/wowmom54355.2022.00027",
+  "title": "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning"
+ },
+ "extracted": {
+  "authors": [
+   "Bahadori, Niloofar",
+   "Ashdown, Jonathan",
+   "Restuccia, Francesco"
+  ],
+  "title": "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning",
+  "year": "2022",
+  "venue": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)",
+  "volume": "",
+  "issue": "",
+  "pages": "50-59",
+  "doi": "10.1109/wowmom54355.2022.00027",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4292072689",
+   "doi": "https://doi.org/10.1109/wowmom54355.2022.00027",
+   "title": "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning",
+   "display_name": "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning",
+   "publication_year": 2022,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "50",
+    "last_page": "59"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Niloofar Bahadori"
+     },
+     "raw_author_name": "Niloofar Bahadori"
+    },
+    {
+     "author": {
+      "display_name": "Jonathan Ashdown"
+     },
+     "raw_author_name": "Jonathan Ashdown"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Restuccia"
+     },
+     "raw_author_name": "Francesco Restuccia"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)",
+     "id": "https://openalex.org/S7407086747"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4292072689",
+    "doi": "https://doi.org/10.1109/wowmom54355.2022.00027"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4292072689",
+  "doi": "https://doi.org/10.1109/wowmom54355.2022.00027",
+  "title": "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning",
+  "display_name": "ReWiS: Reliable Wi-Fi Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learning",
+  "publication_year": 2022,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "50",
+   "last_page": "59"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Niloofar Bahadori"
+    },
+    "raw_author_name": "Niloofar Bahadori"
+   },
+   {
+    "author": {
+     "display_name": "Jonathan Ashdown"
+    },
+    "raw_author_name": "Jonathan Ashdown"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Restuccia"
+    },
+    "raw_author_name": "Francesco Restuccia"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)",
+    "id": "https://openalex.org/S7407086747"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4292072689",
+   "doi": "https://doi.org/10.1109/wowmom54355.2022.00027"
+  }
+ }
+}

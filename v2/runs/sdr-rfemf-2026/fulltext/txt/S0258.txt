@@ -1,0 +1,832 @@
+Annals of Telecommunications (2026) 81:721–734
+https://doi.org/10.1007/s12243-026-01143-2
+
+
+
+
+RF-EMF bystander exposure in the 5G era measured across various
+microenvironments in Greece
+Spyridon Delidimitriou1 · Dimitrios Babas2 · Athanasios Manassas1 · Joe Wiart3 · Theodoros Samaras2
+
+Received: 1 October 2025 / Accepted: 5 January 2026 / Published online: 26 January 2026
+© The Author(s) 2026
+
+
+Abstract
+The rapid growth of mobile communication technologies and the introduction of new cellular networks have led to increased
+public exposure to radiofrequency electromagnetic fields (RF-EMFs), raising concerns regarding potential health effects. This
+study investigates RF-EMF exposure of individuals not using a wireless device themselves, referred to as “bystander exposure,”
+across a wide range of indoor and outdoor locations in Greece. Measurements were conducted between September 2023 and
+September 2025 using the EME Spy Evolution personal exposimeter and covering all cellular uplink and downlink frequency
+bands, the 5G NR band at 3.6 GHz, and Wi-Fi bands of 2.4 GHz and 5 GHz. A total of 16,900 measurement points were
+collected across 76 microenvironments in urban, suburban, and rural locations, under both high- and low-traffic conditions.
+Results show that downlink exposure dominates in urban areas, while uplink exposure is higher in rural environments due
+to lower base station density. Indoor environments exhibit a greater uplink contribution to the total bystander exposure
+than outdoor environments, while outdoor locations are primarily dominated by downlink exposure. The 5G 3.6 GHz band
+contributes minimally to the average exposure but can produce occasional peaks reaching up to 82% of the total received
+power in certain cases. In indoor environments, the Wi-Fi band of 5 GHz contributes more to the total bystander exposure
+than the band of 2.4 GHz, whereas the 2.4 GHz Wi-Fi band contributes almost equally to both indoor and outdoor locations.
+
+Keywords RF-EMF exposure · Bystander exposure · Exposimeter measurement campaign
+
+
+                                                                             1 Introduction
+B Spyridon Delidimitriou
+    sdelidim@physics.auth.gr                                                 The proliferation of wireless communication technologies is
+    Dimitrios Babas                                                          advancing at a rapid pace, facilitating higher mobile inter-
+    babas@auth.gr                                                            net speeds and driving the continued growth of mobile users
+    Athanasios Manassas                                                      worldwide [1]. The number of smartphone subscriptions
+    nmana@physics.auth.gr                                                    worldwide has increased by 88% between 2016 and 2023
+    Joe Wiart                                                                and is forecast to reach approximately 8 billion by 2028
+    joe.wiart@telecom-paris.fr                                               [2]. At the same time, people are spending more time on
+    Theodoros Samaras                                                        their phones, and recent studies show that smartphone screen
+    theosama@auth.gr                                                         time has even surpassed television viewing [3]. Subsequently,
+1
+                                                                             mobile data consumption has increased rapidly, from 18.37
+    CIRI-Center for Interdisciplinary Research and Innovation,
+                                                                             EB (exabytes) in Q2 2018 to 157.16 EB in Q3 2024, with
+    Aristotle University of Thessaloniki, Thermi, Thessaloniki
+    57001, Greece                                                            average monthly cellular data usage reaching 21.6 GB per
+2                                                                            user [4]. Notably, video applications account for the greatest
+    Radiocommunications Lab, Department of Physics, Aristotle
+    University of Thessaloniki, Thessaloniki 54124, Greece                   part of this consumption.
+3                                                                               In Greece, the most recent market review of mobile com-
+    Telecom Paris, Chaire C2M, Institut Polytechnique de Paris,
+    Paris, France                                                            munications was conducted for the year 2023 by the Greek
+
+
+
+
+                                                                                                                                123
+722                                                                                   Annals of Telecommunications (2026) 81:721–734
+
+
+regulator, the Hellenic Telecommunications and Post Com-          settings and across different generations of mobile networks.
+mission. It reported a small annual increase of 8.1% in voice     The review mentions that most studies rely on PEMs to
+call minutes compared to the increase in data use per month.      characterize total personal exposure of the monitored sub-
+A post-paid residential user used on average 11.3 GB per          ject and often distinguish between DL signals from network
+month in 2023 vs 8 GB in 2022 (an increase of 41.3%),             infrastructure and UL signals from mobile devices. However,
+followed by a prepaid user with 8 GB in 2023 vs 5.5 GB            from the body of work analyzed, it emerges that exposure
+in 2022 (an increase of 45.5%), while the total volume of         is generally reported in aggregated form and that bystander
+mobile data traffic nationwide rose sharply by 48% between        exposure—the exposure of individuals not using a wireless
+2022 and 2023, reaching 1,249 million GB [5].                     device themselves—is not introduced as a separate outcome.
+   This substantial increase in mobile network usage was          Thus, neither the three categories of RF-EMF exposure stud-
+accompanied by concerns regarding exposure to radiofre-           ies described above nor the existing PEM-based personal
+quency electromagnetic fields (RF-EMFs) [6–8]. Many               exposure campaigns specifically target the RF-EMF expo-
+studies have been conducted to address these concerns by          sure of non-users as a distinct exposure component.
+measuring and characterizing the exposure of the public.              The present study extends the PEM-based research by
+   A substantial part of this work focuses on downlink (DL)       explicitly targeting bystander exposure as a separate quantity.
+RF-EMF exposure. It includes spot measurements [9] and            It is based on a 2-year (September 2023–September 2025)
+drive-test campaigns that map RF-EMF levels and evaluate          PEM measurement campaign in public locations during the
+radio communication link performance and quality [10, 11].        expansion of 5G deployment in Greece, covering a wide
+Repeated measurement campaigns in specific environments,          range of indoor and outdoor microenvironments (MEs) in
+such as university campuses, have been carried out to track       dense urban, suburban, and rural areas, and distinguishing
+the evolution of typical exposure levels over time [12], while    between low and high populated conditions. The campaign
+long-term national or regional monitoring networks enable         was designed to capture exposure under representative real-
+the continuous recording of RF-EMF levels and their tempo-        world conditions and was not intended to characterize full
+ral trends [13, 14]. Microenvironmental studies in locations      24-h traffic patterns.
+such as public transportation facilities are used to quantify         The organization of this paper is as follows: Sect. 2
+exposure under different deployment and traffic conditions        presents the measurement equipment and protocol; Sect. 3
+[15, 16].                                                         treats the shadowing effect of the PEM operator’s body;
+   Another part of the literature addresses alternative or        Sect. 4 reports and discusses the results; and Sect. 5 concludes
+indirect RF-EMF assessment methods. It includes low-cost          the study.
+5G EMF sensors for monitoring and mapping [17] and
+mobile-application approaches that assess exposure using
+network indicators such as signal strength and network qual-
+ity metrics [18, 19]. It further includes spatial interpolation   2 Materials and methods
+of crowdsourced smartphone measurements [20], as well
+as combined theoretical-measurement approaches [21] and           2.1 Measurement setup and protocol
+machine-learning models [22, 23] that predict exposure from
+mobile network infrastructure parameters (e.g., base station      The PEM used in the measurement campaign is the EME Spy
+characteristics).                                                 Evolution (MVG, Paris, France) [28]. The EME Spy Evolu-
+   Uplink (UL) personal exposure has received attention           tion can measure the electric field strength isotropically in
+as well. Studies use applications that estimate the transmit      selected frequency bands. The number of the selected fre-
+power (TX) of smartphones [24] and perform duty-cycle             quency bands affects the sampling time. In this measurement
+measurements on commercial smartphones [25] to charac-            campaign, all mobile UL and DL bands were used, along with
+terize UL traffic patterns and transmitted power for different    the two Wi-Fi bands, leading to a sampling period of 6 s.
+services and technologies. Dedicated UL personal exposime-        The selected band frequencies and the corresponding tech-
+ters for 5G have been developed, such as DEVIN5G [26],            nology label are presented in Table 1. Each technology label
+which has been validated to reliably capture UL emissions         provides information about mobile technology and direction-
+from smartphones under realistic operating conditions.            ality of data transmission: Time Division Duplexing (TDD) is
+   In parallel, a substantial body of research has investigated   explicitly noted, while Frequency Division Duplexing (FDD)
+personal RF-EMF exposure using portable exposimeters              is indicated by the direction (UL or DL). The EME Spy Evo-
+(PEMs) carried in everyday life. A recent systematic review       lution PEM has an upper measurement limit of 6 V/m, as
+of personal RF-EMF measurement studies [27] reports on            provided by the manufacturer, which is the same across all
+PEM-based campaigns, showing that personal exposure has           frequency bands, while its detection limit varies with fre-
+been quantified in a wide range of populations and everyday       quency between 0.02 and 0.05 V/m [16].
+
+
+123
+Annals of Telecommunications (2026) 81:721–734                                                                                723
+
+
+Table 1 EME SPY Evolution frequency band selection and label
+Frequency bands (MHz)                            Band label
+
+703–748                                          5G/4G 700 UL
+758–803                                          5G/4G 700 DL
+791–821                                          4G 800 DL
+832–862                                          4G 800 UL
+880–915                                          2G 900 UL
+925–960                                          2G 900 DL
+1710–1785                                        4G 1800 UL
+1805–1880                                        4G 1800 DL
+1900–1920                                        4G 1800 TDD
+1920–1980                                        4G/5G 2100 UL
+2110–2200                                        4G/5G 2100 DL
+2400–2483                                        Wi-Fi 2.4
+2500–2570                                        4G 2600 UL
+2570–2620                                        4G 2600 TDD
+2620–2690                                        4G 2600 DL
+3300–3800                                        5G 3600 TDD
+5150–5850                                        Wi-Fi 5
+
+
+
+   The PEM was placed in a bag in front of the operator
+(Fig. 1). The operator also carried a smartphone in flight
+mode to prevent interference with the measurements.
+   In each location, the operator walked around within the
+crowd for at least 10 min. The smartphone was used to map
+the location of the measurements by taking photos and com-
+paring them with the timestamp provided by the PEM. These           Fig. 1 EME Spy Evolution placement
+mapped positions are only used to indicate the measure-
+ment route and sampling area and are not treated as exact
+point locations in the subsequent analysis. An example of           category, the corresponding number of measurement points,
+the mapped measurement positions is presented in Fig. 2.            and whether measurements were repeated.
+   Each location was assigned a traffic description high or
+low determined empirically by the operator, with low corre-
+sponding to approximately three or fewer people per square          3 PEM uncertainty
+meter, and high to more than three.
+                                                                    3.1 Body shadowing uncertainty measurements
+2.2 Measurements
+                                                                    Since the data were acquired using a PEM placed in a back-
+Measurements were conducted in several MEs across three             pack carried by the operator, the measured values might
+macroenvironments: Thessaloniki, Thermi, and Nikiti. The            present greater uncertainty compared to spot measurement
+number of MEs and measurement points for each macroen-              techniques. This additional uncertainty arises because the
+vironment is shown in Table 2.                                      operator’s body can partially shadow the received EMF radi-
+   The MEs included university campus buildings, shopping           ation. Ideally, using a distributed multi-location system with
+malls, supermarkets, buses, and subway stations and rides,          multiple on-body PEMs can substantially reduce this uncer-
+open farmers’ markets, indoor and outdoor concerts, public          tainty [29]. However, in this measurement campaign, only a
+buildings (e.g., train stations, airports, city halls), and other   single PEM was available, so the uncertainty was quantified
+places where people gather.                                         based on controlled measurements.
+   In several MEs, measurements were repeated under both               Specifically, a series of measurements was conducted with
+low and high traffic conditions, enabling comparison of expo-       the operator carrying the PEM inside the backpack while
+sure levels. Table 3 summarizes the number of MEs in each           standing in the far-field region of a BS under line-of-sight
+
+
+                                                                                                                       123
+724                                                                                     Annals of Telecommunications (2026) 81:721–734
+
+Fig. 2 Example of the mapped                                                                                                     3
+measurement positions (colored
+dots) for one ME
+
+                                                                                                                                 2.5
+
+
+
+
+                                                                                                                                       Total Electric Field Strength (V/m)
+                                                                                                                                 2
+
+
+
+
+                                                                                                                                 1.5
+
+
+
+
+                                                                                                                                 1
+
+
+
+
+                                                                                                                                 0.5
+
+
+
+
+                                                                                                                                 0
+
+
+
+
+Table 2 Number of scenarios
+                                   Location               Macroenvironment      Number of MEs          Number of measurement points
+and measurement points for
+each environment                   Thessaloniki           Urban                 45                     9799
+                                   Thermi                 Suburban              21                     5087
+                                   Nikiti                 Rural                 10                     2104
+                                   Total                                        76                     16,990
+
+
+
+
+Table 3 Category type of MEs with corresponding number of MEs and measurement points
+Type of environment     Category                            Number of MEs    Number of measurement points       Measurements repeated
+
+Indoor                  University campus building          11               1514                               Yes
+                        Bus/subway ride                     5                1833                               No
+                        Indoor music concert                2                1177                               No
+                        Shopping mall                       24               4691                               Yes
+                        Office building                     8                1913                               No
+                        Thessaloniki International Fair     3                939                                Yes
+                        Supermarket                         11               2050                               Yes
+                        Public building                     5                996                                Yes
+Outdoor                 Outdoor music concert               1                337                                No
+                        Outdoor gathering                   1                424                                No
+                        Farmers’ market                     5                1116                               No
+
+
+
+
+123
+Annals of Telecommunications (2026) 81:721–734                                                                                 725
+
+Fig. 3 Setup for
+body-shadowing evaluation
+
+
+
+
+(LOS) conditions. During the measurement procedure, the             small overestimation of DL in the lower frequency bands
+operator rotated very slowly in circles with a radius of ≈1 m,      (i.e., 5G/4G 700 DL, 4G 800 DL) due to an overlap of filter
+as illustrated in Fig. 3, ensuring that the 6 s sampling interval   selectivity (Table 1), which has not been evaluated because
+did not correspond to more than 15◦ of angular movement.            it is expected to minimally affect the final measurement.
+   Throughout the procedure, the operator pressed the Mark
+button on the PEM at four points along the circle (0◦ , 90◦ ,       3.2 Results
+180◦ , and 270◦ ). These marks appeared in the exported data
+and were used to map the orientation of the PEM relative            Using the mark operation of the PEM, we mapped the mea-
+to the BS. Simultaneously, the operator captured a photo at         sured electric field strength according to the orientations
+each marked position to further document the exact orien-           shown in Fig. 3. Since multiple measurements were recorded
+tation. To avoid interference, the operator’s smartphone was        at the same angle, the root mean square (RMS) value was cal-
+kept in flight mode during all measurements. In total, seven        culated for each angle. Figure 5 presents the radar charts of
+measurements were performed at three locations in Greece,           the received electric field strength (dBV/m) at each location.
+across six different distinct sites to ensure coverage of all           It is evident that in most cases, the higher electric field
+frequency bands, since some BSs operate only in specific            strength values appeared between 180° and 360°, which is
+bands. The locations were as follows:                               expected since the PEM was not shadowed by the body for
+ • Nikiti (rural environment, 2 measurements)                       these angles. However, some high values also appeared in
+ • Thermi (suburban environment, 1 measurement)                     the shadowed region, most likely due to reflected waves from
+ • Thessaloniki (urban environment, 4 measurements): (a)            nearby buildings, vehicles, trees, and pedestrians (not using
+   Aristotelous Square, (b) 3rd September Avenue, (c)               their mobile devices).
+   YMCA area, and (d) in front of the University Residence              Not all frequency bands were emitted by each BS. For
+   Halls                                                            instance, in Thermi (Fig. 5e), only the 1800 MHz band was
+                                                                    available. Therefore, body-shadowing for each band was cal-
+                                                                    culated only from data obtained from BSs operating in that
+   At all locations, a clear LOS with a BS was maintained
+                                                                    band. The used frequency bands serviced by each BS are
+(Fig. 4).
+                                                                    summarized in Table 4.
+   In Nikiti, two measurements were performed: the first fol-
+                                                                        The first step in evaluating the expanded uncertainty of
+lowing the procedure described above and the second with
+                                                                    the PEM due to body-shadowing is to estimate the relative
+a smartphone connected to the 5G 3600 MHz TDD band. In
+                                                                    directional uncertainty. This requires the calculation of the
+this second case, the smartphone was used to download a
+                                                                    average power flux density at each angle and for each fre-
+large file in order to generate DL traffic and was placed at
+                                                                    quency band. The procedure is as follows:
+180◦ , relative to the setup in Fig. 3, at a distance of 3 m from
+the circle’s center.
+   It should be mentioned that in addition to the underesti-        1. For each angle θi and frequency band f i , the RMS electric
+mation of the field due to body shadowing, there is a very             field strength is obtained by averaging all measurements
+
+
+                                                                                                                        123
+726                                                                                               Annals of Telecommunications (2026) 81:721–734
+
+
+
+
+Fig. 4 Base stations in LOS with the operator: a Aristotelous Square, b YMCA, c 3rd September Avenue, d Student Halls of Residence, e Thermi,
+f Nikiti
+
+
+   from all BSs at that angle. This ensures that the contribu-          3. After the average power flux density is obtained for each
+   tion of every BS transmitting in the given frequency band               angle, the maximum and minimum values across angles
+    f i is included.                                                       are identified. The relative directional uncertainty is then
+2. The corresponding power flux density [30] is then calcu-                calculated as follows:
+   lated as follows:
+
+                                                                                               max(S fi ) − min(S fi )
+                   E θ2i , fi ,RMS                                          u relative, fi =                                                (2)
+      Sθi , fi =                                                (1)                            max(S fi ) + min(S fi )
+                         η
+
+
+      where η ≈ 377  is the intrinsic impedance of free space              where max(S fi ) and min(S fi ) are the maximum and min-
+      and E θi , fi ,RMS is the RMS electric field strength at each         imum average power flux densities in any given frequency
+      angle and frequency band calculated in the previous step.             band f i .
+
+
+
+
+123
+Annals of Telecommunications (2026) 81:721–734                                                                                                                                                                                                                                727
+
+                    Aristotelous Square                                                                                            YMCA                                                                                         3rd September Avenue
+                            0°                                                                                                        0°                                                                                                        0°
+                          0 dBV/m                                                                                                  0 dBV/m
+              30°                                 330°                                                         30°                                          330°                                                         30°                             330°
+                                                                                                                                                                                                                                             0 dBV/m
+
+
+
+                         -10 dBV/m                                                                                                 -10 dBV/m                                                                                                 -10 dBV/m
+
+       60°                                                      300°                             60°                                                                      300°                             60°                                                  300°
+
+                                                                                                                                                                                                                                             -20 dBV/m
+
+                         -20 dBV/m                                                                                                 -20 dBV/m
+
+                                                                                700                                                                                                       700                                                -30 dBV/m                        700
+                                                                                800                                                                                                       800                                                                                 800
+                                                                                900                                                                                                       900                                                                                 900
+90°                                                                    270°     1800      90°                                                                                    270°     1800      90°                                                                270°   1800
+                                                                                2100                                                                                                      2100                                                                                2100
+                                                                                2600                                                                                                      2600                                                                                2600
+                                                                                3600                                                                                                      3600                                                                                3600
+
+
+
+
+      120°                                                      240°                            120°                                                                      240°                            120°                                                  240°
+
+
+
+
+             150°                                 210°                                                        150°                                          210°                                                        150°                             210°
+
+                           180°                                                                                                      180°                                                                                                      180°
+
+
+
+
+                                                                 Student Halls of Residence                                                                                             Thermi
+                                                                                 0°                                                                                                        0°
+                                                                              0 dBV/m
+                                                          30°                                          330°                                                         30°                                          330°
+                                                                                                                                                                                        0 dBV/m
+
+
+                                                                              -10 dBV/m
+                                                                                                                                                                                        -10 dBV/m
+                                            60°                                                                      300°                             60°                                                                      300°
+
+                                                                                                                                                                                        -20 dBV/m
+                                                                              -20 dBV/m
+
+                                                                                                                                      700                                                                                                        700
+                                                                                                                                                                                        -30 dBV/m
+                                                                                                                                      800                                                                                                        800
+                                                                                                                                      900                                                                                                        900
+                                     90°                                                                                    270°      1800     90°                                                                                    270°       1800
+                                                                                                                                      2100                                                                                                       2100
+                                                                                                                                      2600                                                                                                       2600
+                                                                                                                                      3600                                                                                                       3600
+
+
+
+
+                                           120°                                                                      240°                            120°                                                                      240°
+
+
+
+
+                                                         150°                                          210°                                                        150°                                          210°
+
+                                                                                180°                                                                                                      180°
+
+
+
+
+                                                                                                                                                                                  Nikiti - 5G Traffic
+                                                                               Nikiti
+                                                                                                                                                                                           0°
+                                                                                 0°
+                                                                              0 dBV/m                                                                               30°                 0 dBV/m                  330°
+                                                          30°                                          330°
+
+
+                                                                              -10 dBV/m                                                                                                 -10 dBV/m
+
+                                                                                                                                                      60°                                                                      300°
+                                            60°                                                                      300°
+                                                                              -20 dBV/m                                                                                                 -20 dBV/m
+
+
+                                                                                                                                                                                                                                                 700
+                                                                                                                                      700
+                                                                              -30 dBV/m                                                                                                                                                          800
+                                                                                                                                      800                                               -30 dBV/m
+                                                                                                                                                                                                                                                 900
+                                                                                                                                      900
+                                                                                                                                               90°                                                                                    270°       1800
+                                     90°                                                                                    270°      1800
+                                                                                                                                                                                                                                                 2100
+                                                                                                                                      2100
+                                                                                                                                                                                                                                                 2600
+                                                                                                                                      2600
+                                                                                                                                                                                                                                                 3600
+                                                                                                                                      3600
+
+
+
+
+                                                                                                                                                     120°                                                                      240°
+                                           120°                                                                      240°
+
+
+
+
+                                                                                                                                                                   150°                                          210°
+                                                         150°                                          210°
+                                                                                                                                                                                          180°
+                                                                                180°
+
+
+
+
+Fig. 5 Radar charts of captured electric field strength (dBV/m) by PEM in: a Aristotelous Square, b YMCA, c 3rd September Avenue, d Student
+Halls of Residence, e Thermi, f Nikiti, g Nikiti using 5G traffic
+
+
+    The average power flux density at each angle and the rel-                                                                                   the EMF sources are typically unknown and the deployment
+ative uncertainty for each band are presented in Table 5.                                                                                       conditions vary from site to site.
+It is worth noting that the power flux density values are                                                                                          The highest combined relative expanded uncertainty in
+not normalized to a reference distance, as the uncertainty                                                                                      each frequency band is given in Table 6. To obtain these
+is intended to represent body-shadowing effects under real-                                                                                     values, the relative directional uncertainty from Table 5 is
+istic in-situ conditions, where the distance and position of                                                                                    treated as a uniformly distributed quantity, so its contribution
+
+
+
+
+                                                                                                                                                                                                                                                                123
+728                                                                                          Annals of Telecommunications (2026) 81:721–734
+
+
+Table 4 BS band operation
+Location                        700 MHz           800 MHz           900 MHz       1800 MHz     2100 MHz        2600 MHz         3600 MHz
+
+Aristotelous Square             Yes               Yes               Yes           Yes          Yes             Yes              No
+YMCA                            No                No                Yes           Yes          Yes             Yes              No
+3rd September Avenue            Yes               Yes               Yes           Yes          Yes             Yes              No
+Student Halls of Residence      Yes               Yes               Yes           Yes          Yes             Yes              No
+Thermi                          No                No                No            Yes          No              No               No
+Nikiti                          Yes               Yes               Yes           Yes          Yes             Yes              No
+Nikiti 5G traffic               No                No                No            No           No              No               Yes
+
+
+
+
+is divided by the square root of three. The calibration uncer-            each band. This combined value is scaled to correspond to
+tainty of 1.5 dB specified by the manufacturer is converted               a confidence level of about 95% and reported as U (%) in
+from decibels into a relative value in linear units and used as           Table 6. Finally, the same expanded uncertainty is expressed
+a second, independent contribution. These two contributions               in decibels by converting the corresponding relative uncer-
+are then combined to obtain a single relative uncertainty for             tainty into its logarithmic power ratio.
+
+
+Table 5 Average power flux density and relative uncertainty
+Angle (degrees)        Sθi , fi (mW/m2 )
+                       700 MHz           800 MHz            900 MHz           1800 MHz       2100 MHz         2600 MHz          3600 MHz
+
+0                      0.0673            0.3172             0.1815            3.1102         0.2212           0.193             1.1796
+15                     0.0553            0.218              0.1522            2.3768         0.2774           0.1539            0.4307
+30                     0.0408            0.3378             0.1413            1.9337         0.1589           0.1121            0.364
+45                     0.04              0.1611             0.0674            3.5418         0.1175           0.0865            0.4406
+60                     0.0492            0.1626             0.0769            1.2259         0.1517           0.0982            0.4873
+75                     0.0135            0.22               0.0836            1.3497         0.1785           0.1272            0.7011
+90                     0.0802            0.1366             0.0864            1.0874         0.1906           0.1354            0.157
+105                    0.1213            0.3482             0.1466            1.1892         0.2297           0.1467            0.1261
+120                    0.0966            0.6758             0.239             0.8873         0.1995           0.2035            0.1591
+135                    0.2869            1.2739             0.2367            0.9395         0.1976           0.181             0.3247
+150                    0.2398            0.6256             0.3852            0.9485         0.3623           0.1934            1.5932
+165                    0.4649            1.3819             0.3833            1.1446         0.3741           0.2686            1.0423
+180                    0.4695            1.2588             0.3026            1.549          0.3206           0.2074            1.4185
+195                    0.3279            0.5082             0.3778            1.8453         0.5156           0.3952            1.7296
+210                    0.6841            1.0311             0.3314            2.512          0.4486           0.3759            1.2176
+225                    0.383             1.8889             0.3803            2.0501         0.6271           0.3847            1.1004
+240                    0.3946            2.2911             0.4634            3.0463         0.6364           0.4132            2.9645
+255                    0.1921            2.5615             0.4005            2.7388         0.4988           0.3786            1.9345
+270                    0.2675            3.2768             0.4376            2.8506         0.597            0.467             3.0021
+285                    0.3237            2.4895             0.5462            3.4586         0.4248           0.312             1.6126
+300                    0.489             2.0062             0.509             3.3881         0.4292           0.302             1.2168
+315                    0.2986            0.8891             0.3908            3.2137         0.5065           0.2146            1.8879
+330                    0.1788            0.4263             0.2868            3.6164         0.4181           0.2419            0.7759
+345                    0.1862            0.6137             0.2336            2.7895         0.3547           0.2174            1.461
+u relative             0.9612            0.92               0.7803            0.606          0.6883           0.6875            0.9194
+
+
+
+
+123
+Annals of Telecommunications (2026) 81:721–734                                                                                    729
+
+
+Table 6 Uncertainty results
+                                                 700 MHz   800 MHz    900 MHz     1800 MHz      2100 MHz      2600 MHz      3600 MHz
+
+                                    U (%)        174.54    171.75      162.92       153.41        157.68        157.63       171.71
+                                    U (dB)        4.39      4.34        4.20         4.04          4.11          4.11         4.34
+
+
+
+4 Results and discussion                                             authors noted that lower measured exposure levels in coun-
+                                                                     tries with stricter regulatory exposure limits warrant further
+4.1 Comparison of downlink vs uplink                                 investigation to establish underlying causality.
+                                                                         Although bystander exposure is dominated by DL sig-
+In this subsection, we analyze the data obtained from the            nals on average, the highest variability of exposure appears
+measurement campaign across all MEs, separating the UL               for UL signals (Table 7). The highest ratio of maximum to
+and DL bands. Figure 6 presents the bar plot of the RMS              average power density (SMax /SMean ) in DL frequency bands
+electric field strength values along with the corresponding          is 13.05 dB, while it is 18.07 dB in UL frequencies, prob-
+detection limits of each band.                                       ably reflecting the occasional use of a mobile device in the
+   The average value of the total DL electric field is higher        proximity of the PEM operator during the measurement cam-
+than that of the UL, although the contribution of the latter to      paign. In the 5G 3600 MHz TDD frequency band, the ratio is
+bystander exposure remains significant. The ratio of the two         close to the average of the DL and UL ratios, since this band
+electric field values (DL/UL) is about 1.3, i.e., smaller than       includes both DL and UL signals.
+the ratio reported in Zeleke et al. [31], which was about 2.3,           To better understand the behavior of this ratio, we calculate
+but in the latter study, all measurements were performed in a        it across all bands within each ME and, for each ME, identify
+metropolitan environment. A recent study [32] reported the           the maximum ratio along with its corresponding band in the
+mean total exposure measured across ten European countries           UL and DL directions separately. The MEs are then sorted
+and in various MEs when the PEM operators did not use their          according to their highest UL ratio. Table 8 presents the five
+mobile devices. Total exposure varied from 0.33 mW/m 2               MEs with the highest UL ratios and the five with the lowest
+(Switzerland) to 1.72 mW/m 2 (France). In our study, the             UL ratios.
+mean total exposure in the three Greek macroenvironments                 The values in the table confirm that peaks of UL exposure
+was estimated at 0.42 mW/m 2 (0.40 V/m RMS electric field),          exist in rural areas where the BSs are far away from the
+closer to the values reported for Switzerland, Belgium, and          mobile devices (City Hall of Nikiti, Supermarket in Nikiti),
+Italy. It should be noted here that all these four countries         crowded spaces where there is large number of active mobile
+(Greece included) have adopted exposure limits that are more         devices (shopping mall in Thermi, parade event), and places
+conservative than those of the ICNIRP guidelines. This obser-        of bad signal reception (subway ride) where there is a high
+vation might be purely coincidental, although in a recent            density of mobile devices in stand-by mode [34]. On the other
+measurement campaign with spot measurements [33], the                hand, low density of mobile devices results in low traffic and,
+
+
+Fig. 6 RMS electric field
+strength of UL and DL across all
+measurements
+
+
+
+
+                                                                                                                           123
+730                                                                                     Annals of Telecommunications (2026) 81:721–734
+
+
+Table 7 Average max over mean power flux density ratio across all   whereas in previous studies, these MEs were scarce in the
+MEs                                                                 rural areas of most countries.
+Frequency band           SMax /SMean DL           SMax /SMean UL
+(MHz)                    (dB)                     (dB)
+
+700                      9.11                     10.52
+800                      11.73                    14.62
+                                                                    4.3 Comparison of indoor vs outdoor environment
+900                      12.35                    14.19
+                                                                    In this subsection, we compare datasets from outdoor and indoor
+1800                     12.91                    16.71
+                                                                    MEs. Since outdoor measurements were conducted only in
+2100                     12.77                    15.00
+                                                                    the urban area of Thessaloniki, we used indoor measurements
+2600                     13.05                    18.07
+                                                                    exclusively from Thessaloniki; therefore, the comparison
+Total                    11.44                    15.73
+                                                                    was performed only for the urban macroenvironment.
+5G 3600 TDD              13.64
+                                                                        For the analysis, we used the band contribution percent-
+                                                                    age. For each data point, we calculated the total power flux
+consequently, a small (SMax /SMean ) value for UL (last five        density across all bands. The contribution percentage of each
+rows of Table 8).                                                   band of interest was computed as the power flux density of
+                                                                    that band divided by the total. The bands considered in this
+                                                                    analysis were the total FDD UL, which is the sum of the
+4.2 Comparison of macroenvironments                                 power flux densities of all FDD UL bands, the total FDD
+                                                                    DL, calculated in the same way, the 5G TDD, and the two
+In this subsection, we analyze bystander exposure according         Wi-Fi bands (2.4 GHz and 5 GHz). The boxplots with the
+to the type of macroenvironment: urban, suburban, and rural.        contribution percentages to bystander exposure are shown in
+Figure 7 shows the RMS electric field values for both the DL        Fig. 8.
+and UL in each macroenvironment.                                        We observe that only the total DL contribution percentage
+    In the DL, the highest values are observed in the dense         has no outliers, with the highest contribution represented by
+urban environment of Thessaloniki, followed by the subur-           the upper whisker. It is worth noting that, due to the minimum
+ban environment of Thermi. In contrast, in the UL, the highest      value set at the detection limit and not at zero, the maximum
+values occur in the rural environment of Nikiti. This differ-       contribution percentage can never reach 100%. The DL con-
+ence could be attributed to the lower BS density in rural areas,    tribution dominates in outdoor environments with a mean
+which forces mobile phones to transmit at higher power to           value of about 72% and is also significant in indoor envi-
+maintain a reliable communication link.                             ronments, with a mean value of about 58%, while the UL
+    The dominance of DL in bystander exposure has already           contribution exhibits the opposite trend (13% outdoors and
+been demonstrated for the outdoor environment in Switzer-           28% indoors).
+land [35]. They reported that at outdoor locations, the major           Interestingly, the 2.4 GHz Wi-Fi band shows a mean con-
+exposure contribution was from mobile phone BSs (>80%               tribution of approximately 10% in outdoor measurements,
+for all outdoor areas in terms of power density). This result       compared to about 6% indoors. On the other hand, in the
+was confirmed in their study for all macroenvironments. Sim-        5 GHz Wi-Fi band, the mean contribution is around 6%
+ilarly, Bhatt et al. [36] reported on measurements conducted        indoors and 2.5% outdoors. This is expected, as the high-
+in Australia and Belgium in various micro- and macroenvi-           est Wi-Fi band has a shorter coverage range and does not
+ronments. They also confirmed the dominance of DL over              effectively propagate through building materials [37]. Con-
+UL exposure in all outdoor macroenvironments, but the two           tributions above 10% for this band are observed only indoors.
+contributions became of the same order of magnitude in sub-             The 5G 3600 MHz TDD band has a mean contribution of
+urban/rural environments. The authors of Veludo et al. [32]         about 2% in both indoor and outdoor environments, with
+confirmed that during the non-user scenario, the main con-          peak contributions reaching up to 82% indoors and 67%
+tributors to the mean exposure levels were the Mobile DL            outdoors. Unfortunately, due to the way this band is used,
+frequency bands across all countries, regardless of the degree      it is impossible to distinguish which outliers, i.e., peaks of
+of urbanization. The difference with the results of our study       exposure indoors or outdoors, correspond to UL or DL, in
+can be explained by the choice of the MEs in rural areas: In        different MEs. However, because higher frequency signals
+our study, we particularly focused on crowded indoor spaces         such as those at 3600 MHz experience significantly reduced
+with many mobile devices in the surroundings of a bystander,        penetration through building materials, it is more likely that
+such as public administration buildings and supermarkets,           the highest indoor peaks originate from nearby user devices
+
+
+
+
+123
+      Table 8 Ranking of 5 highest and lowest MEs based on UL power flux density max over mean ratio
+                                                                                                                                                                                              Annals of Telecommunications (2026) 81:721–734
+
+
+
+
+      ME                                                  Macroenvironment     Type of environment     Frequency band (MHz)   Traffic condition   SMax /SMean UL (dB)   SMax /SMean DL (dB)
+
+      The 5 highest UL ratio values
+      Subway Station Ride                                 Urban                Indoor                  2600                   High                29.06                 23.01
+      Shopping mall in Thermi                             Suburban             Indoor                  2600                   High                27.62                 11.36
+      Parade Event (National Day)                         Urban                Outdoor                 2600                   High                25.36                 20.16
+      City Hall of Nikiti                                 Rural                Indoor                  2100                   High                24.31                 13.17
+      Supermarket in Nikiti                               Rural                Indoor                  2600                   High                22.89                 2.91
+      The 5 lowest UL ratio values
+      Office Building in Thermi (CIRI AUTh A 4th Floor)   Suburban             Indoor                  2600                   Low                 1.57                  13.57
+      Faculty Of Science (AUTh) 2nd Floor                 Urban                Indoor                  800                    Low                 6.11                  15.66
+      Office Building in Thermi (CIRI AUTh A 1st Floor)   Suburban             Indoor                  2600                   Low                 9.66                  16.81
+      Office Building in Thermi (CIRI AUTh A 2nd Floor)   Suburban             Indoor                  1800                   Low                 9.81                  14.04
+      Shopping mall in Thermi                             Suburban             Indoor                  800                    Low                 10.26                 12.29
+
+
+
+
+123
+                                                                                                                                                                                              731
+732                                                                                Annals of Telecommunications (2026) 81:721–734
+
+
+
+
+Fig. 7 DL and UL RMS E field for each environment
+
+
+transmitting in the uplink. On average, this band contributes   UL exposure from mobile devices is more significant in rural
+minimally to the bystander exposure.                            regions with lower BS density.
+                                                                   The maximum-to-mean power flux density ratio in the UL
+                                                                direction is higher in high traffic environments, indicating
+5 Conclusions                                                   that the peak values deviate substantially from the average.
+                                                                In contrast, DL exposure is more stable across environments,
+This study provides a detailed assessment of bystander          showing smaller fluctuations and fewer extreme peaks. The
+RF-EMF exposure across urban, suburban, and rural envi-         5G 3600 MHz TDD band generally contributes minimally to
+ronments in Greece at both indoor and outdoor locations.        average exposure but can produce occasional high peaks of
+The results demonstrate that exposure patterns are strongly     up to 82% of the total bystander exposure in indoor environ-
+dependent on both the type of environment and the location.     ments.
+DL exposure from BSs dominates in urban areas, whereas
+
+Fig. 8 Boxplot of band
+contribution percentage for
+indoor and outdoor
+measurements
+
+
+
+
+123
+Annals of Telecommunications (2026) 81:721–734                                                                                                  733
+
+
+   Overall, the study highlights that bystander exposure is                     (2025) Modern health worries and exposure perceptions of indi-
+characterized by low average levels with intermittent high                      viduals reporting varying levels of sensitivity to electromagnetic
+                                                                                fields: results of two successive surveys. Front Public Health 13–
+peaks, and that exposure patterns vary substantially between                    2025:1536167. https://doi.org/10.3389/fpubh.2025.1536167
+microenvironments, frequency bands, and traffic conditions.                  7. Chiaraviglio L, Elzanaty A, Alouini M-S (2021) Health risks
+These findings provide an important reference for under-                        associated with 5G exposure: a view from the communications
+standing real-world exposure scenarios and can inform future                    engineering perspective. IEEE Open Journal of the Communi-
+                                                                                cations Society 2:2131–2179. https://doi.org/10.1109/OJCOMS.
+monitoring strategies, network planning, and risk assessment                    2021.3106052
+of RF-EMF exposure in public spaces.                                         8. Eggeling-Böcker M, Karabetsos E, Christopoulou M, Link SC,
+                                                                                Abacioglu F, Boehmert C (2025) Does personal relevance moder-
+Author contribution S.D. collected measurements, processed the data             ate communication effects? The example of risk communication
+and drafted the manuscript. A.M. collected measurements and partially           about 5G-related electromagnetic fields. Open Research Europe
+processed the data. D.B. processed data to create graphs. D.B., J.W.            5:13. https://doi.org/10.12688/openreseurope.19236.1
+and T.S. conceptualized the study, set the objectives and supervised         9. Nedelcu M, Petrescu T, Niţu V (2021) Evaluation of electromag-
+data processing. All authors reviewed the manuscript.                           netic field exposure in the vicinity of mobile phone base stations.
+                                                                                In: 2021 IEEE International Black Sea Conference on Communi-
+Funding Open access funding provided by HEAL-Link Greece. Fund-                 cations and Networking (BlackSeaCom), pp. 1–5. https://doi.org/
+ing for this research was provided by the European Union’s Hori-                10.1109/BlackSeaCom52164.2021.9527794
+zon Europe Framework Programme under Grant Agreement number                 10. Tukimin R, Sapuan SZ, Yunoh WSW, Zainal NA (2024) Mea-
+101057622 (SEAWave Project).                                                    surement and mapping of radiofrequency electromagnetic field
+                                                                                (RF-EMF) radiation exposure in Malaysia’s environment. In: 2024
+Data availability No datasets were generated or analysed during the             IEEE 15th Control and System Graduate Research Colloquium
+current study.                                                                  (ICSGRC), pp. 23–28. https://doi.org/10.1109/ICSGRC62081.
+                                                                                2024.10690979
+Declarations                                                                11. Ayad M, Alkanhel R, Saoudi K, Benziane M, Medjedoub S,
+                                                                                Ghoneim SSM (2022) Evaluation of radio communication links
+                                                                                of 4G systems. Sensors 22(10):3923. https://doi.org/10.3390/
+Conflict of interest The authors declare no competing interests.
+                                                                                s22103923
+                                                                            12. Kljajic D, Djuric N (2020) Comparative analysis of EMF mon-
+Open Access This article is licensed under a Creative Commons                   itoring campaigns in the campus area of the University of Novi
+Attribution 4.0 International License, which permits use, sharing, adap-        Sad. Environ Sci Pollut Res 27(13):14735–14750. https://doi.org/
+tation, distribution and reproduction in any medium or format, as               10.1007/s11356-020-08008-8
+long as you give appropriate credit to the original author(s) and the       13. Djuric N, Kljajic D, Gavrilov T, Otasevic V, Djuric S (2022) The
+source, provide a link to the Creative Commons licence, and indi-               EMF exposure monitoring in cellular networks by Serbian EMF
+cate if changes were made. The images or other third party material             RATEL system. In: 2022 IEEE International Symposium on Mea-
+in this article are included in the article’s Creative Commons licence,         surements & Networking (M&N), pp. 1–6. https://doi.org/10.1109/
+unless indicated otherwise in a credit line to the material. If material        MN55117.2022.9887716
+is not included in the article’s Creative Commons licence and your          14. Iakovidis S, Manassas A, Apostolidis C, Samaras T (2025) 5G
+intended use is not permitted by statutory regulation or exceeds the            EMF exposure at 3.6 GHz in Greece using data from frequency-
+permitted use, you will need to obtain permission directly from the copy-       selective monitoring sensors. Bioelectromagnetics. 46(4). https://
+right holder. To view a copy of this licence, visit http://creativecomm         doi.org/10.1002/bem.70008
+ons.org/licenses/by/4.0/.                                                   15. Beláčková L, Veludo AF, Aminzadeh R, Van Bladel H, Griffon V,
+                                                                                Cardis E, Dongus S, Eeftens M, Guxens M, Joseph W, de Llobet P,
+                                                                                Mazet P, Van Torre P, Thielens A, Vermeulen R, Wiart J, Röösli M,
+                                                                                Huss A (2025) Temporal change of outdoor RF-EMF levels in four
+References                                                                      European countries: a microenvironmental measurement study.
+                                                                                Environ Res 285. https://doi.org/10.1016/j.envres.2025.122315
+ 1. Odida MO (2024) The evolution of mobile communication: a com-           16. Zhang Y, Wang S, Ben Chikha W, Liu J, Zheng C, Samaras T,
+    prehensive survey on 5G technology. Journal of Sensor Networks              Wiart J (2024) Statistical analysis of RF-EMF exposure induced
+    and Data Communications. 4:1–11. https://doi.org/10.33140/jsndc             by cellular wireless networks in public transportation facilities of
+ 2. Statista (2024) Smartphone mobile network subscriptions world-              the Paris region. IEEE Access 12:79741–79753. https://doi.org/10.
+    wide 2016-2028. https://www.statista.com/statistics/330695/                 1109/ACCESS.2024.3410090
+    number-of-smartphone-users-worldwide/                                   17. Deprez K, Colussi L, Korkmaz E, Aerts S, Land D, Littel S, Ver-
+ 3. Adults in Great Britain now spending more time on mobiles                   loock L, Plets D, Joseph W, Bolte J (2023) Comparison of low-cost
+    than watching TV | Digital media | The Guardian. https://www.               5G electromagnetic field sensors. Sensors 23(6):3312. https://doi.
+    theguardian.com/media/2025/jun/25/adults-great-britain-time-                org/10.3390/s23063312
+    mobiles-watching-tv-screen-ipa-survey?                                  18. Sandoval-Diez N, Belácková L, Veludo AF, Jalilian H, Guida F,
+ 4. Ericsson (2024) “Ericsson Mobility Report, November 2024,”.                 Deltour I, Thielens A, Zahner M., Fröhlich J, Huss A, Röösli
+    https://www.ericsson.com/en/reports-and-papers/mobility-                    M (2025) Determining the relationship between mobile phone
+    report/reports                                                              network signal strength and radiofrequency electromagnetic field
+ 5. Market Review - Hellenic Telecommunications & Post Com-                     exposure: protocol and pilot study to derive conversion func-
+    mission. https://www.eett.gr/en/media-publications/publications/            tions. Open Research Europe 4:206. https://doi.org/10.12688/
+    market-review/                                                              openreseurope.18285.2
+ 6. Ledent M, Vatovez B, Roelandt P, Bordarie J, Dieudonné M, De
+    Waegeneer E, Kremer C, Boucher L, Bouland C, De Clercq EM
+
+
+                                                                                                                                       123
+734                                                                                              Annals of Telecommunications (2026) 81:721–734
+
+
+19. Delidimitriou S, Babas D, Manassas A, Wiart J, Samaras T (2024)        31. Zeleke BM, Brzozek C, Bhatt CR, Abramson MJ, Croft RJ,
+    Emf assessment utilizing low-cost mobile applications. Appl Sci            Freudenstein F, Wiedemann P, Benke G (2018) Personal exposure
+    14(23):10777. https://doi.org/10.3390/app142310777                         to radio frequency electromagnetic fields among australian adults.
+20. Schießl S, Kopacz T, Heberling D (2021) Towards a                          Int J Environ Res Public Health 15(10):2234. https://doi.org/10.
+    crowdsourcing-based emf exposure monitoring: evaluation of                 3390/ijerph15102234
+    smartphone measurements using kriging. In: 2021 15th European          32. Veludo AF, Stroobandt B, Van Bladel H, Sandoval-Diez N, Deprez
+    Conference on Antennas and Propagation (EuCAP), pp. 1–5 .                  K, Aerts S, Chikha WB, Wiart J, Vecsei Z, Necz PP, Thuróczy
+    https://doi.org/10.23919/EuCAP51087.2021.9410984                           G, Benini M, Bonato M, Gallucci S, Tognola G, Parazzini M,
+21. Najera A, Villaescusa-Tebar A, Gonzalez-Rubio J, Garcia-Pardo C            Beláčková L, Vaupotič N, Mamrot P, Marianska M, Politanski P,
+    (2025) Dual evaluation and spatial analysis of rf-emf exposure in          Polanska K, Stamets M, de Llobet P, Castaño-Vinyals G, Guxens
+    5G: theoretical extrapolations and direct measurements. Bioelec-           M, Hulls PM, de Vocht F, Joseph W, Röösli M (2025) Assess-
+    tromagnetics 46(6):70020. https://doi.org/10.1002/bem.70020                ing radiofrequency electromagnetic field exposure in multiple
+22. Al-Jumaily A, Sali A, Riyadh M, Wali SQ, Li L, Osman AF                    microenvironments across ten european countries with a focus on
+    (2023) Machine learning modeling for radiofrequency electromag-            5g. Environ Int 200:109540. https://doi.org/10.1016/j.envint.2025.
+    netic fields (RF-EMF) signals from mmwave 5G signals. IEEE                 109540
+    Access 11:79648–79658. https://doi.org/10.1109/ACCESS.2023.            33. Deprez K, Stroobandt B, Veludo AF, Vecsei Z, Necz PP, Politański
+    3265723                                                                    P, Verloock L, Polanska K, Thuróczy G, Röösli M, Plets D, Joseph
+23. Manassas A, Delidimitriou S, Wiart J, Samaras T (2025) Pre-                W (2025) 5G RF EMF Spectral Exposure assessment in four Euro-
+    dicting electromagnetic field exposure using artificial intelligence       pean countries. Bioelectromagnetics 46(6):e70019. https://doi.org/
+    methods. IEEE Access 13:79832–79844. https://doi.org/10.1109/              10.1002/bem.70019
+    ACCESS.2025.3566641                                                    34. Urbinello D, Röösli M (2012) Impact of one’s own mobile phone
+24. Liu J, Zhang Y, Ben Chikha W, Wang S, Samaras T, Jawad O,                  in stand-by mode on personal radiofrequency electromagnetic field
+    Ourak L, Conil E, Wiart J (2025) Assessment of emf exposure                exposure. Journal of Exposure Science & Environmental Epidemi-
+    induced by wireless cellular phones in various usage scenarios in          ology 23(5):545–548. https://doi.org/10.1038/jes.2012.97
+    France. IEEE Access 13:123743–123755. https://doi.org/10.1109/         35. Sagar S, Struchen B, Finta V, Eeftens M, Röösli M (2016) Use of
+    ACCESS.2024.3424305                                                        portable exposimeters to monitor radiofrequency electromagnetic
+25. Vermeeren G, Verloock L, Aerts S, Martens L, Joseph W (2024)               field exposure in the everyday environment. Environ Res 150:289–
+    In situ assessment of uplink duty cycles for 4G and 5G wireless            298. https://doi.org/10.1016/j.envres.2016.06.020
+    communications. Sensors 24(10):3012. https://doi.org/10.3390/          36. Bhatt CR, Thielens A, Billah B, Redmayne M, Abramson MJ, Sim
+    s24103012                                                                  MR, Vermeulen R, Martens L, Joseph W, Benke G (2016) Assess-
+26. Bories S, Dassonville D, Mazloum T, Ramahefa-Andry PA, Lom-                ment of personal exposure from radiofrequency-electromagnetic
+    bard L, Aloui S (2025) Up-link personnal exposimeter devin5g:              fields in australia and belgium using on-body calibrated exposime-
+    RF performance validation. In: 2025 19th European Conference               ters. Environ Res 151:547–563. https://doi.org/10.1016/j.envres.
+    on Antennas and Propagation (EuCAP), pp. 1–3. https://doi.org/             2016.08.022
+    10.23919/EuCAP63536.2025.10999589                                      37. Micheli D, Delfini A, Santoni F, Volpini F, Marchetti M (2015)
+27. Ramirez-Vazquez R, Escobar I, Vandenbosch GAE, Vargas F,                   Measurement of electromagnetic field attenuation by building walls
+    Caceres-Monllor DA, Arribas E (2023) Measurement studies of                in the mobile phone and satellite navigation frequency bands. IEEE
+    personal exposure to radiofrequency electromagnetic fields: a sys-         Antennas Wirel Propag Lett 14:698–702. https://doi.org/10.1109/
+    tematic review. Environ Res 218. https://doi.org/10.1016/j.envres.         LAWP.2014.2376811
+    2022.114979
+28. MVG (2018) EME Spy Evolution: a highly customizable
+    exposimeter.      https://www.mvg-world.com/en/news/eme-spy-
+                                                                           Publisher’s Note Springer Nature remains neutral with regard to juris-
+    evolution-a-highly-customizable-exposimeter
+                                                                           dictional claims in published maps and institutional affiliations.
+29. Gryz K, Karpowicz J, Zradziński P (2025) Modeling radiofre-
+    quency electromagnetic field wearable distributed (multi-location)
+    measurements system for evaluating electromagnetic hazards in
+    the work environment. Sensors. 25(15). https://doi.org/10.3390/
+    s25154607
+30. Cleveland RF, Sylvar DM, Ulcek JL, Commission USFC (1997)
+    Evaluating Compliance with FCC Guidelines for Human Exposure
+    to Radiofrequency Electromagnetic Fields
+
+
+
+
+123
+

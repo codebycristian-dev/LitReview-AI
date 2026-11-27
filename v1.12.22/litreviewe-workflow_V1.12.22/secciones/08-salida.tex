@@ -1,0 +1,152 @@
+\section{Salida: \texorpdfstring{\id{InputGatedEvidence.md}}{InputGatedEvidence.md}}\label{sec:salida}
+
+El flujo produce \textbf{un solo archivo}, \id{InputGatedEvidence.md}, con seis componentes en este orden
+(\S7, \lin{373}--\lin{378}).
+
+{\small
+\begin{longtable}{@{}P{0.035\linewidth}P{0.175\linewidth}P{0.725\linewidth}@{}}
+\toprule
+\# & Componente & Contenido exigido\\
+\midrule
+\endhead
+\midrule
+1 & \textbf{Protocolo} & Tal como se aprobó en Fase 0 o se revisó bajo \S4.5. Identifica el perfil aprobado y las
+exenciones, y reporta por separado la verificación estructural, la factual sobre fuentes y la de interpretación. Lista las
+fuentes por clase con la ruta usada y toda clase eximida, declara el modo de persecución aprobado, las decisiones de
+disparador por subtópico, si la persecución exigida corrió y sus limitaciones, y da una línea con el número de estudios
+incluidos por familia editorial.\\
+2 & \textbf{Árbol taxonómico} & Según \S5.3. Precede a la narrativa para orientar al lector.\\
+3 & \textbf{Revisión de literatura} & La narrativa de la Fase 3.\\
+4 & \textbf{Worklist de búsqueda siguiente} & Lista breve y prospectiva de como máximo 12 líneas, bajo cuatro epígrafes
+(ver abajo).\\
+5 & \textbf{Tabla de papers} & Una fila por registro DELTA, con 16 columnas: ID, título, autores, año, sede, tipo de
+publicación, estado de revisión por pares, D, E, L, T, hallazgo clave, limitaciones, apreciación E--T--A (tres etiquetas con
+racional conciso y anclado), estado de acceso, identificador.\\
+6 & \textbf{BibTeX} & Toda entrada citada, en un bloque \texttt{bibtex}. Es la única fuente bibliográfica de verdad: las
+claves de cita mapean a las citas en línea y no se mantiene una lista de referencias separada. Cada entrada etiqueta su tier
+con \texttt{keywords = \{evidence|anchor|adjacent|grey\}}.\\
+\bottomrule
+\end{longtable}
+}
+
+\textbf{La worklist} (componente 4) es prospectiva y propone trabajo, sin registrar pasado. Sus cuatro epígrafes son:
+\emph{Open work} (semillas de persecución requeridas aún no leídas, candidatos pendientes de resumen y registros no
+resueltos, cada uno por ID o título corto, tomados de las obligaciones incumplidas); \emph{Gaps} (ramas del árbol o
+subtópicos sin cita \texttt{[E]}, o cuyas únicas citas dibujadas son \texttt{\{sim\}}, o cuyos incluidos son todos no
+dibujados, nombrados como no evaluados y nunca como ausentes); \emph{Terms to try} (hasta 8 términos o frases que aparecen
+en títulos, resúmenes o filas de tabla de papers incluidos y no son términos de alcance ni familias aprobadas); y
+\emph{Where to look} (fuentes o sedes donde se agrupan los incluidos y que no eran fuentes planificadas). Cada ítem es una
+propuesta: nada cambia el protocolo hasta su aprobación bajo \S4.5 y ningún ítem afirma ausencia (I5). La worklist no lista
+consultas, conteos, exclusiones ni decisiones de cribado pasadas; eso pertenece solo al resumen de procedencia del
+Protocolo. Cuando el estado es \id{PROTOCOL_MET} y ninguna rama del árbol queda sin evaluar, se escribe
+\id{None proposed} (\lin{376}).
+
+\subsection{Divulgaciones obligatorias dentro del Protocolo}
+
+{\small
+\begin{longtable}{@{}P{0.20\linewidth}P{0.735\linewidth}@{}}
+\toprule
+Divulgación & Exigencia\\
+\midrule
+\endhead
+\midrule
+Procedencia de consultas y resumen agregado de cribado & Tabla Markdown compacta con \textbf{una fila por consulta distinta
+ejecutada o explícitamente reutilizada}: query ID, cadena exacta, subtópico, fuente, fecha de ejecución, ruta, conteo
+observado de cribados, conteo observable de no cribados o \id{unknown}, y motivo de parada. Rutas y semillas de persecución
+en una tabla corta aparte cuando se ejecutaron. Conteos agregados observados de hits, duplicados, exclusiones de
+título/resumen, exclusiones de etapa 2, no resueltos, elegibles, no seleccionados por tope e incluidos, con \id{unknown}
+donde no sea observable y sin reconciliación inventada. Los juicios por registro y sus motivos quedan en el estado de
+trabajo, no en el informe. Si la tabla no puede producirse desde estado real, se reporta una obligación incumplida de G1 y
+\id{PROTOCOL_PARTIAL}; no se declara reproducibilidad externa, y se advierte que repetir las consultas después puede dar
+resultados distintos (\lin{380}).\\
+Asistencia factual e interpretativa & Si se usó SI-01, se divulga el modo \id{semantic_assessment} y sus límites; la
+evidencia evaluada por modelo nunca es chequeo independiente. Se dan tres campos independientes:
+\id{structural_verification}, \id{source_claim_check} y \id{scientific_interpretation_check}. En los chequeos de
+afirmaciones se distingue accesible/localizado en fuente de rechequeado de forma independiente, especificando los IDs de
+afirmación y localizadores cuando el chequeo realmente ocurrió. \id{PROTOCOL_MET} nunca implica que hubiera verificación
+factual o interpretativa; ni un validador de esquema ni la relectura de fuentes por el mismo modelo son un revisor
+independiente (\lin{382}).\\
+Profundidad de cribado por consulta & Se reporta el valor aprobado de \id{per_query_stop}, el número de consultas (y de
+semillas de persecución requeridas) detenidas con \id{no_yield_limit}, y los totales observados de cribados y no cribados
+donde sean medibles. Se declara cuándo la fuente no expuso más hits y no se estiman. Se reporta toda ampliación aprobada y su
+motivo. Una parada \id{no_yield_limit} es una decisión operativa, nunca una afirmación de adecuación científica,
+completitud ni exclusión de los no cribados (\lin{384}).\\
+Elegibilidad no resuelta & Se declara la fracción aprobada de \id{bounded_limits} y su papel operativo (no probatorio), el
+numerador y denominador observados, la razón o \id{undefined} si no hay estudios únicos cribados, y si se excedió el límite.
+Sin publicar el log por registro, se identifican por ID o título corto los estudios \id{potentially consequential} o
+\id{indeterminate}, se nombran los subtópicos o conclusiones afectados y sus limitaciones, y se resumen a alto nivel los
+intentos de resolución. Las historias completas quedan solo en el estado. Se distingue un no resuelto de un excluido y de un
+incluido, y no se interpreta una proporción cumplida como prueba de evidencia confiable o completa. Todo límite enmendado
+consta como aprobado en el Protocolo (\lin{386}).\\
+Presupuesto de consultas & Se identifica el techo aprobado de consultas distintas por subtópico, si cada subtópico paró por
+el indicador heurístico de saturación o por agotamiento del presupuesto, cualquier cobertura obligatoria no ejecutada y toda
+ampliación propuesta. Una parada por presupuesto nunca sostiene una afirmación de recuperación exhaustiva o científicamente
+adecuada (\lin{388}).\\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{Estado de completitud, obligaciones y límites}
+
+En la parte superior de la sección Protocolo se declara uno de los tres estados, junto con el modo de verificación, el
+medio de estado y la línea de alcance (\S3.1). Debajo se dan dos listas separadas: \textbf{Unmet obligations}, cada una
+marcada como de esfuerzo o como ítem acotado, y vacía solo para \id{PROTOCOL_MET}; y \textbf{Recorded limits}, ítems que no
+cambian el estado, como el nivel de acceso de cada paper, años derivados de identificador, autores o sedes no recuperados, y
+el revisor y el modo de verificación. Para \id{PROTOCOL_PARTIAL} y \id{PROTOCOL_MET_BOUNDED} se evitan afirmaciones
+definitivas de ausencia de evidencia sobre las porciones afectadas, y el estado debe concordar con G0--G5 (\lin{390}).
+
+\subsection{Esquema contable y reconciliación}
+
+El esquema mínimo registra conteos de (\lin{392}): hits recuperados observados, hits duplicados fusionados, estudios únicos
+identificados, estudios únicos sin cribar en etapa 1 (si los hay), estudios únicos cribados en título y resumen, exclusiones
+de etapa 1, estudios que avanzan a etapa 2, exclusiones de texto completo, elegibilidad no resuelta (con numerador,
+denominador de únicos cribados en título y resumen, razón, etiquetas de impacto y registro de intentos), estudios elegibles
+antes de cualquier tope, elegibles no seleccionados por \id{max_papers} y estudios incluidos. Las exclusiones de texto
+completo se resumen por cláusula nombrada y por retracción, y los conteos por motivo suman el total de exclusiones de texto
+completo. Por cada consulta o semilla se conservan hits cribados observados, hits devueltos observablemente sin cribar y
+motivo de parada (\id{no_yield_limit} cuando aplique). Si los hits devueltos observablemente sin cribar no pueden deduplicarse a estudio único, no se incorporan a las ecuaciones de estudio único: se reportan como conteo de hits, con \id{unknown} donde corresponda y sin estimar (\lin{392}). No se estiman conteos ocultos por una API, páginas inaccesibles,
+topes de resultados o paginación no disponible: se describen esas limitaciones.
+
+Sobre el estado de trabajo se verifican cinco ecuaciones (\lin{394}):
+
+\begin{align*}
+\text{retrieved hits} &= \text{duplicate hits merged} + \text{unique studies identified}\\
+\text{unique studies identified} &= \text{unscreened unique studies} + \text{title/abstract screened unique studies}\\
+\text{title/abstract screened} &= \text{title/abstract excluded} + \text{advanced to stage 2}\\
+\text{advanced to stage 2} &= \text{full-text excluded} + \text{unresolved} + \text{eligible before cap}\\
+\text{eligible before cap} &= \text{included} + \text{cap-not-selected}
+\end{align*}
+
+La cuarta ecuación vale solo si todo estudio avanzado recibió disposición final; si no, se añade un conteo
+\id{pending stage-2 assessment} reportado por separado. Se comprueba además que ningún estudio contribuya a dos
+disposiciones terminales. Si la recuperación es solo parcialmente observable, o si los conteos de texto completo usan otras
+definiciones de unidad, se declara la limitación y se reconcilian únicamente unidades observadas y comparables.
+
+\subsection{Prohibiciones de forma}
+
+No se incluye un log de cribado por registro ni un registro de métodos separado, y no se entregan archivos adicionales. La
+tabla compacta de procedencia por consulta y el resumen agregado de cribado van dentro del Protocolo y no son un log por
+registro. La worklist no es ninguna de esas cosas: propone trabajo y no registra consultas, conteos ni exclusiones pasadas.
+El estado de trabajo de \S3.1 no es un entregable (\lin{396}).
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+seis componentes de la salida, en orden & \S7, \lin{373}--\lin{378} & ---\\
+árbol antes de la narrativa & \S7, \lin{374} & Fig.~\ref{fig:arbol}\\
+worklist de hasta 12 líneas con cuatro epígrafes y sin pasado & \S7, \lin{376} & ---\\
+tabla de papers de 16 columnas, con tipo y revisión por pares separados & \S7, \lin{377} & ---\\
+BibTeX como única fuente bibliográfica, con \texttt{keywords} de tier & \S7, \lin{378} & ---\\
+tabla de procedencia por consulta y agregados observados & \S7, \lin{380} & ---\\
+tres campos de verificación y divulgación de SI-01 & \S7, \lin{382} & ---\\
+divulgación de profundidad de cribado por consulta & \S7, \lin{384} & Fig.~\ref{fig:paradas}\\
+divulgación de elegibilidad no resuelta con etiquetas de impacto & \S7, \lin{386} & ---\\
+divulgación del presupuesto de consultas & \S7, \lin{388} & Fig.~\ref{fig:paradas}\\
+estado de completitud con dos listas separadas & \S7, \lin{390} & Fig.~\ref{fig:completitud}\\
+esquema contable y cinco ecuaciones de reconciliación & \S7, \lin{392}--\lin{394} & ---\\
+sin log por registro, sin registro de métodos aparte, sin archivos adicionales & \S7, \lin{396} & ---\\
+\\\bottomrule\end{longtable}}

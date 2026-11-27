@@ -1,0 +1,358 @@
+{
+ "study_id": "S2-071",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Commodity+Wi-Fi-Based+Wireless+Sensing+Advancements+over+the+Past+Five+Years&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:04Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years"
+ },
+ "extracted": {
+  "authors": [
+   "Zhu, Hai",
+   "Dong, Enlai",
+   "Xu, Mengmeng",
+   "Lv, Hongxiang",
+   "Wu, Fei"
+  ],
+  "title": "Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years",
+  "year": "2024",
+  "venue": "Sensors",
+  "volume": "24",
+  "issue": "22",
+  "pages": "7195",
+  "doi": "10.3390/s24227195",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 1.00",
+  "raw": {
+   "DOI": "10.3390/s24227195",
+   "title": [
+    "Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0004-9318-6090",
+     "authenticated-orcid": false,
+     "given": "Hai",
+     "family": "Zhu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Enlai",
+     "family": "Dong",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Mengmeng",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Hongxiang",
+     "family": "Lv",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4452-1687",
+     "authenticated-orcid": false,
+     "given": "Fei",
+     "family": "Wu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      10
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "24",
+   "issue": "22",
+   "page": "7195",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.3390/s24227195",
+   "title": [
+    "Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0004-9318-6090",
+     "authenticated-orcid": false,
+     "given": "Hai",
+     "family": "Zhu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Enlai",
+     "family": "Dong",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Mengmeng",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Hongxiang",
+     "family": "Lv",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4452-1687",
+     "authenticated-orcid": false,
+     "given": "Fei",
+     "family": "Wu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai 201620, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      10
+     ]
+    ]
+   },
+   "published-print": null,
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Sensors"
+   ],
+   "event": null,
+   "volume": "24",
+   "issue": "22",
+   "page": "7195",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 1.0,
+  "candidates": [
+   {
+    "DOI": "10.3390/s24227195",
+    "title": [
+     "Commodity Wi-Fi-Based Wireless Sensing Advancements over the Past Five Years"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       10
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.20944/preprints202408.0789.v1",
+    "title": [
+     "Commodity WiFi-Based Wireless Sensing Advancements over the Past 5 Years"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       12
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1016/b978-075067971-8/50026-x",
+    "title": [
+     "Voice over Wi-Fi and Other Wireless Technologies"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2007
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.21203/rs.3.rs-9581516/v2",
+    "title": [
+     "Commodity Wi-Fi Sensing for Managed Multi-Access-Point WLANs: A Scopus-Based Systematic Evidence Map and Deployment Synthesis"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       5
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.1109/csrswtc71154.2026.11669807",
+    "title": [
+     "GPCS: Geometry-Preserving CSI Phase Calibration for Commodity Wi-Fi Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       7
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-164",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.23939/ictee2026.01.086?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:10Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.23939/ictee2026.01.086",
+  "title": "DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3"
+ },
+ "extracted": {
+  "authors": [
+   "Diadiuk, M.",
+   "Pavlenko, V V"
+  ],
+  "title": "DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3",
+  "year": "2026",
+  "venue": "Information and communication technologies electronic engineering",
+  "volume": "6",
+  "issue": "1",
+  "pages": "86-100",
+  "doi": "10.23939/ictee2026.01.086",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7151009707",
+   "doi": "https://doi.org/10.23939/ictee2026.01.086",
+   "title": "DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3",
+   "display_name": "DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "6",
+    "issue": "1",
+    "first_page": "86",
+    "last_page": "100"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "M. Diadiuk"
+     },
+     "raw_author_name": "M. Diadiuk"
+    },
+    {
+     "author": {
+      "display_name": "V V Pavlenko"
+     },
+     "raw_author_name": "V. Pavlenko"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Information and communication technologies electronic engineering",
+     "id": "https://openalex.org/S4210179547"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7151009707",
+    "doi": "https://doi.org/10.23939/ictee2026.01.086"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7151009707",
+  "doi": "https://doi.org/10.23939/ictee2026.01.086",
+  "title": "DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3",
+  "display_name": "DESIGN AND EXPERIMENTAL EVALUATION OF CSI AND RSSI-BASED INDOOR WI-FI RANGING ON ESP32-S3",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "6",
+   "issue": "1",
+   "first_page": "86",
+   "last_page": "100"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "M. Diadiuk"
+    },
+    "raw_author_name": "M. Diadiuk"
+   },
+   {
+    "author": {
+     "display_name": "V V Pavlenko"
+    },
+    "raw_author_name": "V. Pavlenko"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Information and communication technologies electronic engineering",
+    "id": "https://openalex.org/S4210179547"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7151009707",
+   "doi": "https://doi.org/10.23939/ictee2026.01.086"
+  }
+ }
+}

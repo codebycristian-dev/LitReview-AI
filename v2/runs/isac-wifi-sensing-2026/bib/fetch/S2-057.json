@@ -1,0 +1,35 @@
+{
+ "study_id": "S2-057",
+ "source_route": "arxiv-api",
+ "url": "https://export.arxiv.org/api/query?id_list=2605.26836",
+ "fetched_at": "2026-11-18T16:24:52Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "2605.26836",
+  "title": "Same Signal, Different Story: Demystifying Receiver Effects in Wi-Fi Channel State Information"
+ },
+ "extracted": {
+  "authors": [
+   "Portner, Fabian",
+   "Gringoli, Francesco",
+   "Hollick, Matthias",
+   "Asadi, Arash"
+  ],
+  "title": "Same Signal, Different Story: Demystifying Receiver Effects in Wi-Fi Channel State Information",
+  "year": "2026",
+  "venue": "in IEEE Internet of Things Journal, vol. 13, no. 10, pp. 20963-20977, 15 May, 2026",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1109/JIOT.2026.3667804",
+  "arxiv_id": "2605.26836",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2605.26836v1</id>\n    <title>Same Signal, Different Story: Demystifying Receiver Effects in Wi-Fi Channel State Information</title>\n    <updated>2026-05-26T10:53:09Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.26836v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2605.26836v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi sensing has emerged as a versatile tool for tasks such as localization, gesture recognition, and vital-sign monitoring, enabling applications from smart environments to personalized healthcare. However, sensing accuracy often significantly degrades when pretrained models are deployed across different commodity receivers. We present the first systematic comparison of Channel State Information (CSI) across diverse Commercial Off-The-Shelf Wi-Fi sensing platforms. Using a unified experimental setup delivering precisely precoded signals simultaneously to multiple receivers, we isolate receiver-specific variability. We find that dominant cross-device differences arise from Automatic Gain Control and consistent subcarrier nonlinearities. We propose a simple gain-alignment preprocessing step, recovering most of the lost accuracy (up to 75%) in cross-device Human Activity Recognition model deployments. Without preprocessing, model accuracy sharply drops-effectively breaking practical deployments. Additional analyses reveal measurable inherent differences in receiver faithfulness, sensitivity and noise. While these receiver-induced differences do not significantly affect robust sensing tasks such as Human Activity Recognition, they become relevant in scenarios demanding high precision (e.g., single-shot time of flight). Our findings demonstrate that cross-device variability in CSI is real but manageable, and we provide tools and guidelines for robust, hardware-agnostic Wi-Fi sensing.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-05-26T10:53:09Z</published>\n    <arxiv:comment>15 pages, 22 figures, IEEE Internet of Things Journal</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <arxiv:journal_ref>in IEEE Internet of Things Journal, vol. 13, no. 10, pp. 20963-20977, 15 May, 2026</arxiv:journal_ref>\n    <author>\n      <name>Fabian Portner</name>\n    </author>\n    <author>\n      <name>Francesco Gringoli</name>\n    </author>\n    <author>\n      <name>Matthias Hollick</name>\n    </author>\n    <author>\n      <name>Arash Asadi</name>\n    </author>\n    <arxiv:doi>10.1109/JIOT.2026.3667804</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/JIOT.2026.3667804\" title=\"doi\"/>\n  </entry>"
+  }
+ },
+ "payload": {
+  "entry_xml": "<entry>\n    <id>http://arxiv.org/abs/2605.26836v1</id>\n    <title>Same Signal, Different Story: Demystifying Receiver Effects in Wi-Fi Channel State Information</title>\n    <updated>2026-05-26T10:53:09Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.26836v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2605.26836v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Wi-Fi sensing has emerged as a versatile tool for tasks such as localization, gesture recognition, and vital-sign monitoring, enabling applications from smart environments to personalized healthcare. However, sensing accuracy often significantly degrades when pretrained models are deployed across different commodity receivers. We present the first systematic comparison of Channel State Information (CSI) across diverse Commercial Off-The-Shelf Wi-Fi sensing platforms. Using a unified experimental setup delivering precisely precoded signals simultaneously to multiple receivers, we isolate receiver-specific variability. We find that dominant cross-device differences arise from Automatic Gain Control and consistent subcarrier nonlinearities. We propose a simple gain-alignment preprocessing step, recovering most of the lost accuracy (up to 75%) in cross-device Human Activity Recognition model deployments. Without preprocessing, model accuracy sharply drops-effectively breaking practical deployments. Additional analyses reveal measurable inherent differences in receiver faithfulness, sensitivity and noise. While these receiver-induced differences do not significantly affect robust sensing tasks such as Human Activity Recognition, they become relevant in scenarios demanding high precision (e.g., single-shot time of flight). Our findings demonstrate that cross-device variability in CSI is real but manageable, and we provide tools and guidelines for robust, hardware-agnostic Wi-Fi sensing.</summary>\n    <category term=\"eess.SP\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-05-26T10:53:09Z</published>\n    <arxiv:comment>15 pages, 22 figures, IEEE Internet of Things Journal</arxiv:comment>\n    <arxiv:primary_category term=\"eess.SP\"/>\n    <arxiv:journal_ref>in IEEE Internet of Things Journal, vol. 13, no. 10, pp. 20963-20977, 15 May, 2026</arxiv:journal_ref>\n    <author>\n      <name>Fabian Portner</name>\n    </author>\n    <author>\n      <name>Francesco Gringoli</name>\n    </author>\n    <author>\n      <name>Matthias Hollick</name>\n    </author>\n    <author>\n      <name>Arash Asadi</name>\n    </author>\n    <arxiv:doi>10.1109/JIOT.2026.3667804</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1109/JIOT.2026.3667804\" title=\"doi\"/>\n  </entry>"
+ }
+}

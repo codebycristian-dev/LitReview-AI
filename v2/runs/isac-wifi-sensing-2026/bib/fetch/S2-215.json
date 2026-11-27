@@ -1,0 +1,155 @@
+{
+ "study_id": "S2-215",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jcs54387.2022.9743514?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:14Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.1109/jcs54387.2022.9743514",
+  "title": "Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Storrer, Laurent",
+   "Yildirim, Hasan Can",
+   "Louveaux, Jérôme",
+   "Doncker, Philippe De",
+   "Pollin, Sofie",
+   "Horlin, François"
+  ],
+  "title": "Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing",
+  "year": "2022",
+  "venue": "IEEE International Symposium on Joint Communications & Sensing (JC&S)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/jcs54387.2022.9743514",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4220767876",
+   "doi": "https://doi.org/10.1109/jcs54387.2022.9743514",
+   "title": "Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing",
+   "display_name": "Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing",
+   "publication_year": 2022,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Laurent Storrer"
+     },
+     "raw_author_name": "Laurent Storrer"
+    },
+    {
+     "author": {
+      "display_name": "Hasan Can Yildirim"
+     },
+     "raw_author_name": "Hasan Can Yildirim"
+    },
+    {
+     "author": {
+      "display_name": "Jérôme Louveaux"
+     },
+     "raw_author_name": "Jerome Louveaux"
+    },
+    {
+     "author": {
+      "display_name": "Philippe De Doncker"
+     },
+     "raw_author_name": "Philippe De Doncker"
+    },
+    {
+     "author": {
+      "display_name": "Sofie Pollin"
+     },
+     "raw_author_name": "Sofie Pollin"
+    },
+    {
+     "author": {
+      "display_name": "François Horlin"
+     },
+     "raw_author_name": "Francois Horlin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Symposium on Joint Communications & Sensing (JC&S)",
+     "id": "https://openalex.org/S7407104827"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4220767876",
+    "doi": "https://doi.org/10.1109/jcs54387.2022.9743514"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4220767876",
+  "doi": "https://doi.org/10.1109/jcs54387.2022.9743514",
+  "title": "Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing",
+  "display_name": "Impact of Inter-body Scattering on People Counting with Wi-Fi Sensing",
+  "publication_year": 2022,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Laurent Storrer"
+    },
+    "raw_author_name": "Laurent Storrer"
+   },
+   {
+    "author": {
+     "display_name": "Hasan Can Yildirim"
+    },
+    "raw_author_name": "Hasan Can Yildirim"
+   },
+   {
+    "author": {
+     "display_name": "Jérôme Louveaux"
+    },
+    "raw_author_name": "Jerome Louveaux"
+   },
+   {
+    "author": {
+     "display_name": "Philippe De Doncker"
+    },
+    "raw_author_name": "Philippe De Doncker"
+   },
+   {
+    "author": {
+     "display_name": "Sofie Pollin"
+    },
+    "raw_author_name": "Sofie Pollin"
+   },
+   {
+    "author": {
+     "display_name": "François Horlin"
+    },
+    "raw_author_name": "Francois Horlin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Symposium on Joint Communications & Sensing (JC&S)",
+    "id": "https://openalex.org/S7407104827"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4220767876",
+   "doi": "https://doi.org/10.1109/jcs54387.2022.9743514"
+  }
+ }
+}

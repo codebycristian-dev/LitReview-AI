@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-722",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3774906.3800469?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:57Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1145/3774906.3800469",
+  "title": "Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces"
+ },
+ "extracted": {
+  "authors": [
+   "Fan, Long",
+   "He, Yinghui",
+   "Xie, Lei",
+   "Zhang, Serene",
+   "Luo, Jun"
+  ],
+  "title": "Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces",
+  "year": "2026",
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "pages": "214-228",
+  "doi": "10.1145/3774906.3800469",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7160607124",
+   "doi": "https://doi.org/10.1145/3774906.3800469",
+   "title": "Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces",
+   "display_name": "Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "214",
+    "last_page": "228"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Long Fan"
+     },
+     "raw_author_name": "Long Fan"
+    },
+    {
+     "author": {
+      "display_name": "Yinghui He"
+     },
+     "raw_author_name": "Yinghui He"
+    },
+    {
+     "author": {
+      "display_name": "Lei Xie"
+     },
+     "raw_author_name": "Lei Xie"
+    },
+    {
+     "author": {
+      "display_name": "Serene Zhang"
+     },
+     "raw_author_name": "Serene Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": null,
+     "id": null
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7160607124",
+    "doi": "https://doi.org/10.1145/3774906.3800469"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7160607124",
+  "doi": "https://doi.org/10.1145/3774906.3800469",
+  "title": "Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces",
+  "display_name": "Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "214",
+   "last_page": "228"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Long Fan"
+    },
+    "raw_author_name": "Long Fan"
+   },
+   {
+    "author": {
+     "display_name": "Yinghui He"
+    },
+    "raw_author_name": "Yinghui He"
+   },
+   {
+    "author": {
+     "display_name": "Lei Xie"
+    },
+    "raw_author_name": "Lei Xie"
+   },
+   {
+    "author": {
+     "display_name": "Serene Zhang"
+    },
+    "raw_author_name": "Serene Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": null,
+    "id": null
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7160607124",
+   "doi": "https://doi.org/10.1145/3774906.3800469"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-646",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/globecom52923.2024.10901597?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:47Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1109/globecom52923.2024.10901597",
+  "title": "Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Almeida, Felipe Silveira de",
+   "Trindade, Eduardo Fabrício Gomes",
+   "Pettersson, Mats Ingemar",
+   "Machado, Renato",
+   "Pereira, Lourenço Alves"
+  ],
+  "title": "Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems",
+  "year": "2024",
+  "venue": "Globecom",
+  "volume": "",
+  "issue": "",
+  "pages": "2437-2442",
+  "doi": "10.1109/globecom52923.2024.10901597",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4408325235",
+   "doi": "https://doi.org/10.1109/globecom52923.2024.10901597",
+   "title": "Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems",
+   "display_name": "Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "2437",
+    "last_page": "2442"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Felipe Silveira de Almeida"
+     },
+     "raw_author_name": "Felipe Silveira de Almeida"
+    },
+    {
+     "author": {
+      "display_name": "Eduardo Fabrício Gomes Trindade"
+     },
+     "raw_author_name": "Eduardo Fabrício Gomes Trindade"
+    },
+    {
+     "author": {
+      "display_name": "Mats Ingemar Pettersson"
+     },
+     "raw_author_name": "Mats I. Pettersson"
+    },
+    {
+     "author": {
+      "display_name": "Renato Machado"
+     },
+     "raw_author_name": "Renato Machado"
+    },
+    {
+     "author": {
+      "display_name": "Lourenço Alves Pereira"
+     },
+     "raw_author_name": "Lourenço Alves Pereira Júnior"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Globecom",
+     "id": "https://openalex.org/S4210205019"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4408325235",
+    "doi": "https://doi.org/10.1109/globecom52923.2024.10901597"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4408325235",
+  "doi": "https://doi.org/10.1109/globecom52923.2024.10901597",
+  "title": "Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems",
+  "display_name": "Spider-Sense: Wi-Fi CSI as a Sixth Sense for Early Detection in Network Intrusion Detection Systems",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "2437",
+   "last_page": "2442"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Felipe Silveira de Almeida"
+    },
+    "raw_author_name": "Felipe Silveira de Almeida"
+   },
+   {
+    "author": {
+     "display_name": "Eduardo Fabrício Gomes Trindade"
+    },
+    "raw_author_name": "Eduardo Fabrício Gomes Trindade"
+   },
+   {
+    "author": {
+     "display_name": "Mats Ingemar Pettersson"
+    },
+    "raw_author_name": "Mats I. Pettersson"
+   },
+   {
+    "author": {
+     "display_name": "Renato Machado"
+    },
+    "raw_author_name": "Renato Machado"
+   },
+   {
+    "author": {
+     "display_name": "Lourenço Alves Pereira"
+    },
+    "raw_author_name": "Lourenço Alves Pereira Júnior"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Globecom",
+    "id": "https://openalex.org/S4210205019"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408325235",
+   "doi": "https://doi.org/10.1109/globecom52923.2024.10901597"
+  }
+ }
+}

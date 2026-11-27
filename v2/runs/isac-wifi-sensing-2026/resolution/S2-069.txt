@@ -1,0 +1,9 @@
+resolution attempt record for S2-069 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=IEEE Xplore year=2024 identifier=none on record
+record title: ViT architectures for WiFi CSI-based human activity recognition
+route 1: Crossref bibliographic title search -> failed (best title match 0.71 below 0.90 (SARBNet: A Shuffle Attention Hybrid Network for WiFi CSI-based Human Activity Recognition))
+resolved metadata: year=None venue=not reported doi=none type=not reported
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: ViT architectures for Wi-Fi CSI activity recognition; no identifier and no accepted title match
+unresolved_impact: potentially_consequential

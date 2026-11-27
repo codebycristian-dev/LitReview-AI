@@ -1,0 +1,686 @@
+{
+  "run": {
+    "run_id": "pilot-01",
+    "date": "2026-11-14",
+    "skill_version": "2.0.0",
+    "protocol": {
+      "review_question": "How are stochastic methods used in spectrum sensing?",
+      "scope": {
+        "subtopics": [
+          "Stochastic Resonance",
+          "POMDP-based methods"
+        ],
+        "contexts": [
+          "IoT systems"
+        ],
+        "method_families": [
+          "Stochastic-resonance detectors",
+          "POMDP / belief-state sensing policies"
+        ]
+      },
+      "exclusions": [
+        {
+          "topic": "Deep-learning optimization",
+          "visibility": "context"
+        },
+        {
+          "topic": "Shadowing models",
+          "visibility": "hide"
+        }
+      ],
+      "publication_window": [
+        2022,
+        2026
+      ],
+      "publication_types": [
+        "journal",
+        "conference",
+        "preprint",
+        "survey",
+        "technical_report"
+      ],
+      "language": "English",
+      "execution_profile": "standard",
+      "citation_chasing": "conditional",
+      "taxonomy_mode": "landscape",
+      "anchors_per_leaf": 1,
+      "context_per_branch": 1,
+      "max_papers": 4,
+      "section_char_cap": null,
+      "per_query_stop": 8,
+      "query_budget": {
+        "Stochastic Resonance": 7,
+        "POMDP-based methods": 7
+      },
+      "bounded_limits": {
+        "max_fraction": 0.1
+      },
+      "source_diversity": {
+        "min_publisher_families": 3,
+        "max_family_share": 0.6,
+        "binding": false
+      },
+      "reuse_list": [],
+      "citation_data_source": null,
+      "waived_classes": [
+        {
+          "class": "G",
+          "reason": "no regional, thesis or standards source is planned for this reduced-scope pilot",
+          "approved": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "OpenAlex",
+      "class": "I",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "Stochastic Resonance",
+        "POMDP-based methods"
+      ]
+    },
+    {
+      "name": "arXiv",
+      "class": "P",
+      "route": "direct",
+      "retrieval_observability": "ordered_counts",
+      "waiver": null,
+      "subtopics": [
+        "Stochastic Resonance",
+        "POMDP-based methods"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q-SR-01",
+      "string": "stochastic resonance spectrum sensing",
+      "subtopic": "Stochastic Resonance",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 8,
+      "observable_unscreened_hits": 0,
+      "yield_category": "yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-SR-02",
+      "string": "all:%22stochastic+resonance%22+AND+all:%22spectrum+sensing%22",
+      "subtopic": "Stochastic Resonance",
+      "source": "arXiv",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 0,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-SR-03",
+      "string": "stochastic resonance IoT spectrum sensing",
+      "subtopic": "Stochastic Resonance",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 0,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-PO-01",
+      "string": "POMDP spectrum sensing",
+      "subtopic": "POMDP-based methods",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 8,
+      "observable_unscreened_hits": 0,
+      "yield_category": "yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-PO-02",
+      "string": "all:POMDP+AND+all:%22spectrum+sensing%22",
+      "subtopic": "POMDP-based methods",
+      "source": "arXiv",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 0,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-PO-03",
+      "string": "POMDP IoT spectrum sensing",
+      "subtopic": "POMDP-based methods",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 1,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "coverage"
+    },
+    {
+      "id": "Q-SR-04",
+      "string": "bistable stochastic resonance detector spectrum sensing",
+      "subtopic": "Stochastic Resonance",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 1,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "narrowed"
+    },
+    {
+      "id": "Q-PO-04",
+      "string": "belief state POMDP spectrum sensing",
+      "subtopic": "POMDP-based methods",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 3,
+      "observable_unscreened_hits": 0,
+      "yield_category": "yield",
+      "kind": "narrowed"
+    },
+    {
+      "id": "Q-SR-01P2",
+      "string": "stochastic resonance spectrum sensing [page 2]",
+      "subtopic": "Stochastic Resonance",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 7,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "contingency"
+    },
+    {
+      "id": "Q-PO-01P2",
+      "string": "POMDP spectrum sensing [page 2]",
+      "subtopic": "POMDP-based methods",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 8,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "contingency"
+    },
+    {
+      "id": "Q-PO-05",
+      "string": "partially observable Markov decision process spectrum access [page 1]",
+      "subtopic": "POMDP-based methods",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "source_exhausted",
+      "screened_hits": 8,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "narrowed"
+    },
+    {
+      "id": "Q-PO-06",
+      "string": "POMDP based spectrum sensing policy belief [contingency: spelling variant]",
+      "subtopic": "POMDP-based methods",
+      "source": "OpenAlex",
+      "date": "2026-11-14",
+      "route": "direct",
+      "stop_reason": "no_yield_limit",
+      "screened_hits": 1,
+      "observable_unscreened_hits": 0,
+      "yield_category": "no_yield",
+      "kind": "contingency"
+    }
+  ],
+  "coverage_cells": [
+    {
+      "source": "OpenAlex",
+      "subtopic": "Stochastic Resonance",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-SR-01"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "POMDP-based methods",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-PO-01"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "Stochastic Resonance",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-SR-02"
+    },
+    {
+      "source": "arXiv",
+      "subtopic": "POMDP-based methods",
+      "context": null,
+      "status": "met",
+      "query_id": "Q-PO-02"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "Stochastic Resonance",
+      "context": "IoT systems",
+      "status": "met",
+      "query_id": "Q-SR-03"
+    },
+    {
+      "source": "OpenAlex",
+      "subtopic": "POMDP-based methods",
+      "context": "IoT systems",
+      "status": "met",
+      "query_id": "Q-PO-03"
+    }
+  ],
+  "chase": {
+    "mode": "conditional",
+    "per_subtopic": [
+      {
+        "subtopic": "Stochastic Resonance",
+        "trigger": "low yield",
+        "decision": "not_triggered",
+        "seeds": []
+      },
+      {
+        "subtopic": "POMDP-based methods",
+        "trigger": "low yield",
+        "decision": "not_triggered",
+        "seeds": []
+      }
+    ],
+    "rounds": 0
+  },
+  "counts": {
+    "retrieved_hits": 45,
+    "duplicate_hits_merged": 7,
+    "unique_studies_identified": 38,
+    "unscreened_unique_studies": 0,
+    "stage1_screened": 38,
+    "stage1_excluded": 28,
+    "advanced_to_stage2": 10,
+    "pending_stage2_assessment": 0,
+    "fulltext_excluded": 0,
+    "unresolved": 2,
+    "eligible_before_cap": 8,
+    "cap_not_selected": 4,
+    "included": 4,
+    "fulltext_exclusions_by_clause": {}
+  },
+  "studies": [
+    {
+      "id": "10.1109/icaci60820.2024.10537014",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/tccn.2023.3287236",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/nana60121.2023.00019",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/ucom59132.2023.10257612",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.21203/rs.3.rs-7637977/v1",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/iccc57788.2023.10233303",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/access.2024.3416464",
+      "disposition": "cap_not_selected",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.48550/arxiv.2501.02093",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.33540/2441",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.31857/s2949178923010061",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.13016/bp3r-7ytf",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.5281/zenodo.17556437",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.5281/zenodo.19361713",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.5281/zenodo.19548049",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.5281/zenodo.23752593",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.phycom.2025.102704",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": "potentially_consequential"
+    },
+    {
+      "id": "10.1109/icct56141.2022.10073446",
+      "disposition": "unresolved",
+      "exclusion_clause": null,
+      "retraction": "unchecked",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": "not_shown_consequential"
+    },
+    {
+      "id": "10.1109/lcomm.2024.3384387",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "exclusion: Deep-learning optimization",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/cisds61173.2023.00010",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "exclusion: Deep-learning optimization",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.vehcom.2023.100606",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "exclusion: Deep-learning optimization",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1038/s41598-024-83140-w",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "exclusion: Deep-learning optimization",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/e27080855",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "exclusion: Deep-learning optimization",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.3390/electronics13132442",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/icassp48485.2024.10448312",
+      "disposition": "included",
+      "exclusion_clause": null,
+      "retraction": "clear",
+      "access_status": "ABSTRACT_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1016/j.icte.2024.01.001",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1155/2022/9391939",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/jsac.2026.3659811",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/ccai61966.2024.10602936",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/wcsp68525.2025.1010447",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "no-doi-finnish-ma-rl",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/tnse.2025.3645894",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "no-doi-gat-routing",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/jiot.2022.3168296",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/lnet.2022.3221795",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/ieeeconf67917.2025.11443811",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/icdsbs63635.2025.11032062",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/lcomm.2026.3674942",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    },
+    {
+      "id": "10.1109/vtc2025-spring65109.2025.11174534",
+      "disposition": "stage1_excluded",
+      "exclusion_clause": "scope",
+      "retraction": "unchecked",
+      "access_status": "METADATA_ONLY",
+      "unresolved_impact": null
+    }
+  ],
+  "obligations": [
+    {
+      "id": "OB-1",
+      "kind": "bounded",
+      "rule": "R-3.1-20",
+      "description": "2 of 38 unique stage-1 screened studies remain unresolved (ratio 0.0526 <= 0.10); one, 10.1016/j.phycom.2025.102704, is tagged potentially_consequential",
+      "within_limit": true
+    }
+  ],
+  "gates": {
+    "G0": {
+      "passed": true,
+      "detail": "protocol presented and explicitly approved by the user"
+    },
+    "G1": {
+      "passed": true,
+      "detail": "6 coverage cells met; both subtopics stopped on the heuristic saturation indicator"
+    },
+    "G2": {
+      "passed": true,
+      "detail": "38 unique studies, one terminal disposition each; 2 unresolved with impact tags"
+    },
+    "G3": {
+      "passed": true,
+      "detail": "DELTA + E-T-A recorded for the 4 included studies; access ABSTRACT_ONLY; retraction clear"
+    },
+    "G4": {
+      "passed": true,
+      "detail": "4 included studies placed on a 2-branch provisional tree; tier rules hold"
+    },
+    "G5": {
+      "passed": true,
+      "detail": "InputGatedEvidence.md written with status, scope line and accounting"
+    },
+    "state_valid": true
+  },
+  "verification": {
+    "structural_verification": "machine",
+    "source_claim_check": "not_independently_checked",
+    "scientific_interpretation_check": "not_independently_checked",
+    "semantic_assessment": "not_run",
+    "state_medium": "file",
+    "scope_line": "The validator (enforce_state.py, 1.0.0) checked: C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15, C16, C17, C18. The model recomputed from the state the structure, gates, coverage, counts, IDs, tier constraints and Markdown/BibTeX integrity items that the validator did not report. No check covered retrieval, screening judgment, or the factual accuracy of extracted values and claims; the model made those judgments and no independent reviewer checked them."
+  },
+  "reconciliation_base": "observed",
+  "completion_status": "PROTOCOL_MET_BOUNDED"
+}

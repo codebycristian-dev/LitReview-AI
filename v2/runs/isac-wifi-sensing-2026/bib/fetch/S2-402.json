@@ -1,0 +1,181 @@
+{
+ "study_id": "S2-402",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1007/978-3-031-72946-1_5?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:26Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "10.1007/978-3-031-72946-1_5",
+  "title": "WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Huang, Shuokang",
+   "Li, Kaihan",
+   "You, Di",
+   "Chen, Yichong",
+   "Lin, Arvin",
+   "Liu, Siying",
+   "Li, Xiaohui",
+   "McCann, Julie A."
+  ],
+  "title": "WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing",
+  "year": "2024",
+  "venue": "Lecture notes in computer science",
+  "volume": "",
+  "issue": "",
+  "pages": "72-91",
+  "doi": "10.1007/978-3-031-72946-1_5",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4403021224",
+   "doi": "https://doi.org/10.1007/978-3-031-72946-1_5",
+   "title": "WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing",
+   "display_name": "WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing",
+   "publication_year": 2024,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "72",
+    "last_page": "91"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Shuokang Huang"
+     },
+     "raw_author_name": "Shuokang Huang"
+    },
+    {
+     "author": {
+      "display_name": "Kaihan Li"
+     },
+     "raw_author_name": "Kaihan Li"
+    },
+    {
+     "author": {
+      "display_name": "Di You"
+     },
+     "raw_author_name": "Di You"
+    },
+    {
+     "author": {
+      "display_name": "Yichong Chen"
+     },
+     "raw_author_name": "Yichong Chen"
+    },
+    {
+     "author": {
+      "display_name": "Arvin Lin"
+     },
+     "raw_author_name": "Arvin Lin"
+    },
+    {
+     "author": {
+      "display_name": "Siying Liu"
+     },
+     "raw_author_name": "Siying Liu"
+    },
+    {
+     "author": {
+      "display_name": "Xiaohui Li"
+     },
+     "raw_author_name": "Xiaohui Li"
+    },
+    {
+     "author": {
+      "display_name": "Julie A. McCann"
+     },
+     "raw_author_name": "Julie A. McCann"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Lecture notes in computer science",
+     "id": "https://openalex.org/S106296714"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4403021224",
+    "doi": "https://doi.org/10.1007/978-3-031-72946-1_5"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4403021224",
+  "doi": "https://doi.org/10.1007/978-3-031-72946-1_5",
+  "title": "WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing",
+  "display_name": "WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing",
+  "publication_year": 2024,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "72",
+   "last_page": "91"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Shuokang Huang"
+    },
+    "raw_author_name": "Shuokang Huang"
+   },
+   {
+    "author": {
+     "display_name": "Kaihan Li"
+    },
+    "raw_author_name": "Kaihan Li"
+   },
+   {
+    "author": {
+     "display_name": "Di You"
+    },
+    "raw_author_name": "Di You"
+   },
+   {
+    "author": {
+     "display_name": "Yichong Chen"
+    },
+    "raw_author_name": "Yichong Chen"
+   },
+   {
+    "author": {
+     "display_name": "Arvin Lin"
+    },
+    "raw_author_name": "Arvin Lin"
+   },
+   {
+    "author": {
+     "display_name": "Siying Liu"
+    },
+    "raw_author_name": "Siying Liu"
+   },
+   {
+    "author": {
+     "display_name": "Xiaohui Li"
+    },
+    "raw_author_name": "Xiaohui Li"
+   },
+   {
+    "author": {
+     "display_name": "Julie A. McCann"
+    },
+    "raw_author_name": "Julie A. McCann"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Lecture notes in computer science",
+    "id": "https://openalex.org/S106296714"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4403021224",
+   "doi": "https://doi.org/10.1007/978-3-031-72946-1_5"
+  }
+ }
+}

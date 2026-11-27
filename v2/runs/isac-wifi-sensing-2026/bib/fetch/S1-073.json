@@ -1,0 +1,579 @@
+{
+ "study_id": "S1-073",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Advanced+Learning+Algorithms+for+ISAC+Systems+in+6G+and+Beyond%3A+A+Survey&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:23:58Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "",
+  "title": "Advanced Learning Algorithms for ISAC Systems in 6G and Beyond: A Survey"
+ },
+ "extracted": {
+  "authors": [
+   "Luong, Nguyen Cong",
+   "Huynh-The, Thien",
+   "Vu, Thai-Hoc",
+   "Van Le, Duc",
+   "Nguyen, Huy T.",
+   "Hai, Nguyen Duc",
+   "Nguyen, Gia-Vuong",
+   "Anh, Nguyen Duc Duy",
+   "Niyato, Dusit",
+   "Kim, Dong In",
+   "Pham, Quoc-Viet"
+  ],
+  "title": "Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G and Beyond: A Comprehensive Survey",
+  "year": "2026",
+  "venue": "IEEE Communications Surveys & Tutorials",
+  "volume": "28",
+  "issue": "",
+  "pages": "2572-2611",
+  "doi": "10.1109/comst.2025.3584333",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.72",
+  "raw": {
+   "DOI": "10.1109/comst.2025.3584333",
+   "title": [
+    "Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G and Beyond: A Comprehensive Survey"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4299-3456",
+     "authenticated-orcid": false,
+     "given": "Nguyen Cong",
+     "family": "Luong",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Phenikaa School of Computing, Phenikaa University, Hanoi, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9172-2935",
+     "authenticated-orcid": false,
+     "given": "Thien",
+     "family": "Huynh-The",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer and Communications Engineering, Ho Chi Minh City University of Education and Technology, Ho Chi Minh City, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5559-6695",
+     "authenticated-orcid": false,
+     "given": "Thai-Hoc",
+     "family": "Vu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Institute of Information Technology, Digital Transformation, Thu Dau Mot University, Thu Dau Mot, Binh Duong, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0115-8726",
+     "authenticated-orcid": false,
+     "given": "Duc",
+     "family": "Van Le",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3226-250X",
+     "authenticated-orcid": false,
+     "given": "Huy T.",
+     "family": "Nguyen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart and Autonomous Systems Research Group, Faculty of Information Technology, School of Technology, Van Lang University, Ho Chi Minh City, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-2620-2815",
+     "authenticated-orcid": false,
+     "given": "Nguyen Duc",
+     "family": "Hai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Phenikaa School of Computing, Phenikaa University, Hanoi, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-0965-385X",
+     "authenticated-orcid": false,
+     "given": "Gia-Vuong",
+     "family": "Nguyen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Artificial Intelligence and Robotics, and the Department of Convergence Engineering for Intelligent Drone, Sejong University, Seoul, South Korea"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Nguyen Duc Duy",
+     "family": "Anh",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Phenikaa School of Computing, Phenikaa University, Hanoi, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7442-7416",
+     "authenticated-orcid": false,
+     "given": "Dusit",
+     "family": "Niyato",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7711-8072",
+     "authenticated-orcid": false,
+     "given": "Dong In",
+     "family": "Kim",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, South Korea"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9485-9216",
+     "authenticated-orcid": false,
+     "given": "Quoc-Viet",
+     "family": "Pham",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Statistics, Trinity College Dublin, Dublin 2, Ireland"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Surveys &amp; Tutorials"
+   ],
+   "event": null,
+   "volume": "28",
+   "issue": null,
+   "page": "2572-2611",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Advanced Learning Algorithms for ISAC Systems in 6G and Beyond: A Survey",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/comst.2025.3584333",
+   "title": [
+    "Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G and Beyond: A Comprehensive Survey"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4299-3456",
+     "authenticated-orcid": false,
+     "given": "Nguyen Cong",
+     "family": "Luong",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Phenikaa School of Computing, Phenikaa University, Hanoi, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9172-2935",
+     "authenticated-orcid": false,
+     "given": "Thien",
+     "family": "Huynh-The",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer and Communications Engineering, Ho Chi Minh City University of Education and Technology, Ho Chi Minh City, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5559-6695",
+     "authenticated-orcid": false,
+     "given": "Thai-Hoc",
+     "family": "Vu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Institute of Information Technology, Digital Transformation, Thu Dau Mot University, Thu Dau Mot, Binh Duong, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0115-8726",
+     "authenticated-orcid": false,
+     "given": "Duc",
+     "family": "Van Le",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3226-250X",
+     "authenticated-orcid": false,
+     "given": "Huy T.",
+     "family": "Nguyen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Smart and Autonomous Systems Research Group, Faculty of Information Technology, School of Technology, Van Lang University, Ho Chi Minh City, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-2620-2815",
+     "authenticated-orcid": false,
+     "given": "Nguyen Duc",
+     "family": "Hai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Phenikaa School of Computing, Phenikaa University, Hanoi, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-0965-385X",
+     "authenticated-orcid": false,
+     "given": "Gia-Vuong",
+     "family": "Nguyen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Artificial Intelligence and Robotics, and the Department of Convergence Engineering for Intelligent Drone, Sejong University, Seoul, South Korea"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Nguyen Duc Duy",
+     "family": "Anh",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Phenikaa School of Computing, Phenikaa University, Hanoi, Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7442-7416",
+     "authenticated-orcid": false,
+     "given": "Dusit",
+     "family": "Niyato",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7711-8072",
+     "authenticated-orcid": false,
+     "given": "Dong In",
+     "family": "Kim",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, South Korea"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9485-9216",
+     "authenticated-orcid": false,
+     "given": "Quoc-Viet",
+     "family": "Pham",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Statistics, Trinity College Dublin, Dublin 2, Ireland"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Communications Surveys &amp; Tutorials"
+   ],
+   "event": null,
+   "volume": "28",
+   "issue": null,
+   "page": "2572-2611",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.723,
+  "candidates": [
+   {
+    "DOI": "10.1109/comst.2025.3584333",
+    "title": [
+     "Advanced Learning Algorithms for Integrated Sensing and Communication (ISAC) Systems in 6G and Beyond: A Comprehensive Survey"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.12681/eadd/58719",
+    "title": [
+     "Machine learning algorithms for beamforming applications in 6G communications systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "dissertation"
+   },
+   {
+    "DOI": "10.71443/9789349552395-01",
+    "title": [
+     "Machine Learning-Driven Adaptive Communication Systems and Beyond-6G Network Intelligence"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       28
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.3390/a19010065",
+    "title": [
+     "RIS-UAV Cooperative ISAC Technology for 6G: Architecture, Optimization, and Challenges"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       12
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/global6g69473.2026.11566931",
+    "title": [
+     "Near-Field Computational Sensing for 6G ISAC Systems at 140 GHz"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       21
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

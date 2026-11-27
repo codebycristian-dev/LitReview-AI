@@ -1,0 +1,89 @@
+\section{Verificaciones finales de la fuente}\label{ap:checklist}
+
+Antes de entregar se confirma cada ítem. Un ítem \texttt{[V]} fallido significa \id{state_valid = false} (\S3.1). Un ítem
+\texttt{[C]} fallido que sea obligación de esfuerzo significa \id{PROTOCOL_PARTIAL}; si es un ítem acotado (\S3.1)
+significa \id{PROTOCOL_MET_BOUNDED}, salvo que exceda su límite. Cada uno se declara como obligación incumplida
+(\lin{400}).
+
+La tabla conserva las 26 verificaciones \texttt{[V]} y las 2 verificaciones de completitud \texttt{[C]} en su orden y categoría originales,
+con el mismo contenido en español (\lin{402}--\lin{429}).
+
+{\small
+\begin{longtable}{@{}P{0.027\linewidth}P{0.047\linewidth}P{0.752\linewidth}P{0.058\linewidth}@{}}
+\toprule
+\# & Tipo & Condición verificada & Línea\\
+\midrule
+\endhead
+1 & \texttt{[V]} & El estado de completitud, el modo de verificación, el medio de estado y la línea de alcance coinciden
+con las compuertas, la cobertura y el reporte del validador registrados (una línea \id{machine} lista exactamente los
+chequeos que el validador reportó); los reintentos acotados no cambiaron en silencio las fuentes aprobadas ni el acceso a la
+evidencia. & \lin{402}\\
+2 & \texttt{[V]} & Se cumple cada uno de los invariantes I1--I6. & \lin{403}\\
+3 & \texttt{[V]} & El perfil, los mínimos de fuentes, las exenciones y toda regla vinculante de diversidad editorial
+concuerdan con el protocolo aprobado en G0; ningún cambio de perfil evitó \S4.5. & \lin{404}\\
+4 & \texttt{[V]} & Toda inclusión final tiene todas las cláusulas de elegibilidad establecidas positivamente en su libro de
+cláusulas anclado en la fuente, con independencia del estado de acceso; toda cláusula no resuelta deja el registro
+\id{uncertain}, y la apreciación no puede modificar una disposición. & \lin{405}\\
+5 & \texttt{[C]} & Toda consulta distinta realmente ejecutada o reutilizada aparece con su cadena, fecha, fuente y ruta
+exactas y sus conteos observados en el resumen de procedencia del Protocolo; una procedencia faltante es una obligación de
+esfuerzo. & \lin{406}\\
+6 & \texttt{[V]} & Las declaraciones de aseguramiento estructural, de fuente-afirmación y de interpretación científica
+distinguen el chequeo real del juicio del modelo y nunca equiparan \id{PROTOCOL_MET} con certificación factual. & \lin{407}\\
+7 & \texttt{[V]} & Las fuentes planificadas cubren cada clase de \S4.1 o la registran como eximida; la distribución por
+familia editorial se tabula desde los registros incluidos; todo registro de persecución lleva su seed ID, con las decisiones
+de disparador condicional registradas. & \lin{408}\\
+8 & \texttt{[C]} & Se cumplió todo requisito de cobertura de \S4.2, y cada subtópico o bien cumplió su cobertura y la parada
+por saturación heurística, o bien cumplió su cobertura y agotó su \id{query_budget} operativo aprobado (registrado como ítem
+acotado, nunca como adecuación científica); las celdas obligatorias no cubiertas siguen siendo obligaciones de esfuerzo
+incluso si se alcanzó el techo. & \lin{409}\\
+9 & \texttt{[V]} & La lista de consultas registrada concuerda con las cadenas, fuentes, fechas, rutas y orden reales; cada
+consulta y semilla requerida aplica el contador \id{per_query_stop} aprobado con reinicio por rendimiento, registra conteos
+observados de cribados y no cribados y el motivo real de parada (\id{no_yield_limit} si ocurrió), nunca infiere completitud
+del límite ni excluye hits no cribados, y toda ampliación tiene aprobación \S4.5; toda celda de cobertura incumplida queda
+registrada como incompleta. & \lin{410}\\
+10 & \texttt{[V]} & Toda consulta reutilizada de una corrida anterior lleva su cadena, fuente, fecha y ruta originales en el
+estado persistente, y el Protocolo lista la reutilización. & \lin{411}\\
+11 & \texttt{[V]} & El Protocolo separa Obligaciones incumplidas de Límites registrados, y el estado concuerda con los tipos
+de las obligaciones listadas (\S3.1). & \lin{412}\\
+12 & \texttt{[V]} & Cada estudio no resuelto tiene ID estable, cláusula de elegibilidad pendiente, evidencia faltante o en
+conflicto, intentos de resolución factibles documentados y una etiqueta de impacto potencial fundada; la razón de no
+resueltos sobre estudios únicos se recalcula desde el estado sin redondeo prematuro (\id{undefined} con denominador cero);
+los cambios de \id{bounded_limits} fueron aprobados; el Protocolo divulga los casos \id{potentially consequential} o
+\id{indeterminate} y califica las afirmaciones afectadas; y ningún cumplimiento de umbral se denomina fiabilidad científica. & \lin{413}\\
+13 & \texttt{[V]} & La worklist tiene como máximo 12 líneas, cada término suyo aparece en el título, el resumen o una fila de
+tabla de un paper incluido, no nombra consultas, conteos ni exclusiones pasadas, y cada propuesta queda sujeta a aprobación
+bajo \S4.5. & \lin{414}\\
+14 & \texttt{[V]} & Toda cita resuelve a una entrada BibTeX. & \lin{415}\\
+15 & \texttt{[V]} & Si se usa SI-01, sus aserciones de entrada tienen spans exactos en la fuente, hashes de documento y de
+afirmación vigentes, procedencia del evaluador registrada y racionales no vacíos; las afirmaciones parciales calificadas
+siguen calificadas; las contradichas, obsoletas, insuficientes y no evaluadas no se usan en silencio; las evaluaciones del
+modelo no sobrescriben atestaciones humanas ni implican verificación científica independiente. & \lin{416}\\
+16 & \texttt{[V]} & Todo campo DELTA de todo paper incluido tiene un valor o un \id{Not reported}, \id{Not accessed} o
+\id{Not applicable} explícito; todo paper incluido tiene tres juicios E--T--A no excluyentes y racionales fundados bajo
+\S5.1.1. & \lin{417}\\
+17 & \texttt{[V]} & Todo paper incluido aparece en al menos una hoja del árbol, o en la nota de no dibujados cuando su campo
+E es \id{Not reported}, \id{Not accessed} o \id{Not applicable}, y está etiquetado \texttt{[E]} (precedencia de tiers). & \lin{418}\\
+18 & \texttt{[V]} & Toda categoría y hoja sin cita \texttt{[E]} lleva exactamente un marcador, elegido como en \S5.3. & \lin{419}\\
+19 & \texttt{[V]} & Si \id{max_papers} operó, ningún registro de ubicación ni registro elegible no seleccionado aparece en
+la salida. & \lin{420}\\
+20 & \texttt{[V]} & Toda cita \texttt{[E]} del árbol lleva su anotación de diseño de evidencia, ninguna lleva
+\texttt{\{unknown\}} ni \texttt{\{n/a\}}, y la nota de no dibujados contiene exactamente los papers cuyo campo E es
+\id{Not reported}, \id{Not accessed} o \id{Not applicable}. & \lin{421}\\
+21 & \texttt{[V]} & Toda cita \texttt{[X]} proviene de una fuente permitida, y cada rama respeta \id{context_per_branch}. & \lin{422}\\
+22 & \texttt{[V]} & Todo trabajo en cualquier tier tiene un resultado de retracción registrado, y ningún trabajo registrado
+\id{retracted} aparece en ningún tier. & \lin{423}\\
+23 & \texttt{[V]} & Ningún trabajo cubierto por una exclusión \id{hide} aparece en ninguna parte de la salida. & \lin{424}\\
+24 & \texttt{[V]} & Los nodos de nivel 1 coinciden exactamente con los subtópicos aprobados. & \lin{425}\\
+25 & \texttt{[V]} & El tipo de publicación y el estado de revisión por pares son columnas separadas en la tabla de papers. & \lin{426}\\
+26 & \texttt{[V]} & Los modos de persecución, la evidencia de disparador por subtópico, la factibilidad de semillas y los
+resultados de ejecución requeridos siguen \S4.6; \id{not triggered} y \id{off} no generan obligación de persecución, mientras
+que la persecución requerida incompleta se clasifica bajo \S3.1. & \lin{427}\\
+27 & \texttt{[V]} & Los conteos del estado de trabajo cubren el esquema mínimo de \S7 y satisfacen toda ecuación de
+reconciliación aplicable, salvo que un conteo o ecuación cuyo estado ya no está disponible (\S3.1) es una obligación
+\texttt{[C]} incumplida, no un fallo \texttt{[V]}. & \lin{428}\\
+28 & \texttt{[V]} & El cribado siguió \S4.4: la calibración precedió a toda decisión que cuente para el rendimiento, cada
+exclusión final se funda en una cláusula nombrada, los registros inciertos no se forzaron a exclusión, ninguna apreciación
+E--T--A se usó para excluir o seleccionar, y toda enmienda de reglas fue aprobada bajo \S4.5. & \lin{429}\\
+\bottomrule
+\end{longtable}
+}

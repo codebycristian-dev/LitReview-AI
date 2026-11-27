@@ -1,0 +1,386 @@
+{
+ "study_id": "S2-067",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=CSI+based+Device+Free+Wireless+Sensing+for+IoT+Devices+Employing+TinyML&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:03Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "",
+  "title": "CSI based Device Free Wireless Sensing for IoT Devices Employing TinyML"
+ },
+ "extracted": {
+  "authors": [
+   "Hayajneh, Ali M.",
+   "Aldalahmeh, Sami",
+   "Zaidi, Syed Ali R.",
+   "McLernon, Des",
+   "Obeidollah, Haitham",
+   "Alsakarnah, Rashed"
+  ],
+  "title": "Channel State Information based Device Free Wireless Sensing for IoT Devices Employing TinyML",
+  "year": "2022",
+  "venue": "2022 4th IEEE Middle East and North Africa COMMunications Conference (MENACOMM)",
+  "volume": "",
+  "issue": "",
+  "pages": "215-222",
+  "doi": "10.1109/menacomm57252.2022.9998267",
+  "arxiv_id": "",
+  "record_type": "proceedings-article",
+  "note": "title search accepted, title agreement 0.86",
+  "raw": {
+   "DOI": "10.1109/menacomm57252.2022.9998267",
+   "title": [
+    "Channel State Information based Device Free Wireless Sensing for IoT Devices Employing TinyML"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Ali M.",
+     "family": "Hayajneh",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "The Hashemite University,Faculty of Engineering,Department of Electrical Engineering,Zarqa,Jordan,13133"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Sami",
+     "family": "Aldalahmeh",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Al-Zaytoonah University of Jordan,Department of Communication and Computer Engineering,Amman,Jordan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Syed Ali R.",
+     "family": "Zaidi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Leeds,School of Electronic and Electrical Engineering,Leeds,U.K.,LS2 9JT"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Des",
+     "family": "McLernon",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Leeds,School of Electronic and Electrical Engineering,Leeds,U.K.,LS2 9JT"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Haitham",
+     "family": "Obeidollah",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The Hashemite University,Faculty of Engineering,Department of Electrical Engineering,Zarqa,Jordan,13133"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Rashed",
+     "family": "Alsakarnah",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Al-Zaytoonah University of Jordan,Department of Communication and Computer Engineering,Amman,Jordan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      12,
+      6
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2022,
+      12,
+      6
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "2022 4th IEEE Middle East and North Africa COMMunications Conference (MENACOMM)"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "215-222",
+   "type": "proceedings-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "CSI based Device Free Wireless Sensing for IoT Devices Employing TinyML",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/menacomm57252.2022.9998267",
+   "title": [
+    "Channel State Information based Device Free Wireless Sensing for IoT Devices Employing TinyML"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Ali M.",
+     "family": "Hayajneh",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "The Hashemite University,Faculty of Engineering,Department of Electrical Engineering,Zarqa,Jordan,13133"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Sami",
+     "family": "Aldalahmeh",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Al-Zaytoonah University of Jordan,Department of Communication and Computer Engineering,Amman,Jordan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Syed Ali R.",
+     "family": "Zaidi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Leeds,School of Electronic and Electrical Engineering,Leeds,U.K.,LS2 9JT"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Des",
+     "family": "McLernon",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Leeds,School of Electronic and Electrical Engineering,Leeds,U.K.,LS2 9JT"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Haitham",
+     "family": "Obeidollah",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The Hashemite University,Faculty of Engineering,Department of Electrical Engineering,Zarqa,Jordan,13133"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Rashed",
+     "family": "Alsakarnah",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Al-Zaytoonah University of Jordan,Department of Communication and Computer Engineering,Amman,Jordan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      12,
+      6
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2022,
+      12,
+      6
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "2022 4th IEEE Middle East and North Africa COMMunications Conference (MENACOMM)"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "215-222",
+   "type": "proceedings-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.859,
+  "candidates": [
+   {
+    "DOI": "10.1109/menacomm57252.2022.9998267",
+    "title": [
+     "Channel State Information based Device Free Wireless Sensing for IoT Devices Employing TinyML"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       12,
+       6
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1017/9781108597234.012",
+    "title": [
+     "Device-Free Speed Estimation"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       9,
+       30
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   },
+   {
+    "DOI": "10.1007/s11277-019-06168-6",
+    "title": [
+     "RETRACTED ARTICLE: IoT based Prudent Automatic Falls Detection for Elders by Analyzing Carrier State Information (CSI) Employing Wi-Fi Devices"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       6
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.36227/techrxiv.170779832.29157587/v1",
+    "title": [
+     "Intelligent NOMA-Based Wireless Backhauling for IoT Applications without End-Device CSI"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       13
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.3390/s24113414",
+    "title": [
+     "Device-Free Wireless Sensing for Gesture Recognition Based on Complementary CSI Amplitude and Phase"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       25
+      ]
+     ]
+    },
+    "type": "journal-article"
+   }
+  ]
+ }
+}

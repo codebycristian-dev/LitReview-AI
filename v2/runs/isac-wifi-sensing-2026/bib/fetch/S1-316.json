@@ -1,0 +1,133 @@
+{
+ "study_id": "S1-316",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/s26196221?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:06Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.3390/s26196221",
+  "title": "Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems"
+ },
+ "extracted": {
+  "authors": [
+   "Zhang, Jing",
+   "Zhang, Yongwei",
+   "Meng, Zhaozong",
+   "Kaplan, Orhan"
+  ],
+  "title": "Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems",
+  "year": "2026",
+  "venue": "Sensors",
+  "volume": "26",
+  "issue": "19",
+  "pages": "6221-6221",
+  "doi": "10.3390/s26196221",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7214998873",
+   "doi": "https://doi.org/10.3390/s26196221",
+   "title": "Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems",
+   "display_name": "Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "26",
+    "issue": "19",
+    "first_page": "6221",
+    "last_page": "6221"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jing Zhang"
+     },
+     "raw_author_name": "Jing Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Yongwei Zhang"
+     },
+     "raw_author_name": "Yongwei Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Zhaozong Meng"
+     },
+     "raw_author_name": "Zhaozong Meng"
+    },
+    {
+     "author": {
+      "display_name": "Orhan Kaplan"
+     },
+     "raw_author_name": "Orhan Kaplan"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Sensors",
+     "id": "https://openalex.org/S101949793"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7214998873",
+    "doi": "https://doi.org/10.3390/s26196221",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/42884420",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13667615"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7214998873",
+  "doi": "https://doi.org/10.3390/s26196221",
+  "title": "Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems",
+  "display_name": "Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "26",
+   "issue": "19",
+   "first_page": "6221",
+   "last_page": "6221"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jing Zhang"
+    },
+    "raw_author_name": "Jing Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Yongwei Zhang"
+    },
+    "raw_author_name": "Yongwei Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Zhaozong Meng"
+    },
+    "raw_author_name": "Zhaozong Meng"
+   },
+   {
+    "author": {
+     "display_name": "Orhan Kaplan"
+    },
+    "raw_author_name": "Orhan Kaplan"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Sensors",
+    "id": "https://openalex.org/S101949793"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7214998873",
+   "doi": "https://doi.org/10.3390/s26196221",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/42884420",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13667615"
+  }
+ }
+}

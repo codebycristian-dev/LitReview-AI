@@ -1,0 +1,116 @@
+{
+ "study_id": "S1-007",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/csrswtc71154.2026.11669568?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:01Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1109/csrswtc71154.2026.11669568",
+  "title": "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation"
+ },
+ "extracted": {
+  "authors": [
+   "Wang, Yue",
+   "Li, Jianing",
+   "Ma, Jitong"
+  ],
+  "title": "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation",
+  "year": "2026",
+  "venue": "Cross Strait Radio Science and Wireless Technology Conference (CSRSWTC)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-3",
+  "doi": "10.1109/csrswtc71154.2026.11669568",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7206182960",
+   "doi": "https://doi.org/10.1109/csrswtc71154.2026.11669568",
+   "title": "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation",
+   "display_name": "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation",
+   "publication_year": 2026,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "3"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yue Wang"
+     },
+     "raw_author_name": "Yue Wang"
+    },
+    {
+     "author": {
+      "display_name": "Jianing Li"
+     },
+     "raw_author_name": "Jianing Li"
+    },
+    {
+     "author": {
+      "display_name": "Jitong Ma"
+     },
+     "raw_author_name": "Jitong Ma"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Cross Strait Radio Science and Wireless Technology Conference (CSRSWTC)",
+     "id": "https://openalex.org/S4363608175"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7206182960",
+    "doi": "https://doi.org/10.1109/csrswtc71154.2026.11669568"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7206182960",
+  "doi": "https://doi.org/10.1109/csrswtc71154.2026.11669568",
+  "title": "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation",
+  "display_name": "RIS-Based Beam Nulling for Robust Direction-of-Arrival Estimation",
+  "publication_year": 2026,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "3"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yue Wang"
+    },
+    "raw_author_name": "Yue Wang"
+   },
+   {
+    "author": {
+     "display_name": "Jianing Li"
+    },
+    "raw_author_name": "Jianing Li"
+   },
+   {
+    "author": {
+     "display_name": "Jitong Ma"
+    },
+    "raw_author_name": "Jitong Ma"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Cross Strait Radio Science and Wireless Technology Conference (CSRSWTC)",
+    "id": "https://openalex.org/S4363608175"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7206182960",
+   "doi": "https://doi.org/10.1109/csrswtc71154.2026.11669568"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+resolution attempt record for S2-023 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2024 identifier=10.1109/tencon61640.2024.10903007
+record title: Wi-Con: Wi-Fi Channel State Information for Sensing in Confined Environments
+route 1: Crossref works/10.1109/tencon61640.2024.10903007 -> ok
+route 2: OpenAlex works/doi:10.1109/tencon61640.2024.10903007 -> abstract present
+resolved metadata: year=2024 venue=TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON) doi=10.1109/tencon61640.2024.10903007 type=proceedings-article
+abstract (retrieved):
+Wi-Fi has become a cost-effective sensing mechanism due to its widespread availability. Channel State Information (CSI) from the OFDM-based physical layer of Wi-Fi contains rich information for sensing static and dynamic channel conditions, and hence for sensing activities within the channel. Numerous applications which combine CSI-based sensing with machine learning (ML) available for both indoor and outdoor environments. We extend the use of CSI- based Wi-Fi sensing to a unique setting: a confined environment. An industrial beverage cooler is specifically considered. We address the challenges of sensing device placement in such confined environments, where line-of-sight obstruction and near-field effects play a key role in CSI stability. We compensate for these effects by introducing novel combinations of data preprocessing techniques and input feature definitions. We demonstrate an accuracy of 89% for dynamic conditions such as door movement and item removal in our experiments,
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

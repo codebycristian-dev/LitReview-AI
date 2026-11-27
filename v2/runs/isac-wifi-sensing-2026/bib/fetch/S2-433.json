@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-433",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/icnc64010.2025.10993928?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:31Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/icnc64010.2025.10993928",
+  "title": "Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links"
+ },
+ "extracted": {
+  "authors": [
+   "Fahad, Nafeez",
+   "Touhiduzzaman, Md",
+   "Bulut, Eyuphan"
+  ],
+  "title": "Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links",
+  "year": "2025",
+  "venue": "2012 International Conference on Computing, Networking and Communications (ICNC)",
+  "volume": "",
+  "issue": "",
+  "pages": "606-611",
+  "doi": "10.1109/icnc64010.2025.10993928",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4410341118",
+   "doi": "https://doi.org/10.1109/icnc64010.2025.10993928",
+   "title": "Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links",
+   "display_name": "Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "606",
+    "last_page": "611"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nafeez Fahad"
+     },
+     "raw_author_name": "Nafeez Fahad"
+    },
+    {
+     "author": {
+      "display_name": "Md Touhiduzzaman"
+     },
+     "raw_author_name": "Md Touhiduzzaman"
+    },
+    {
+     "author": {
+      "display_name": "Eyuphan Bulut"
+     },
+     "raw_author_name": "Eyuphan Bulut"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "2012 International Conference on Computing, Networking and Communications (ICNC)",
+     "id": "https://openalex.org/S4306497804"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4410341118",
+    "doi": "https://doi.org/10.1109/icnc64010.2025.10993928"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4410341118",
+  "doi": "https://doi.org/10.1109/icnc64010.2025.10993928",
+  "title": "Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links",
+  "display_name": "Ensemble Learning based WiFi Sensing using Spatially Distributed TX-RX Links",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "606",
+   "last_page": "611"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Nafeez Fahad"
+    },
+    "raw_author_name": "Nafeez Fahad"
+   },
+   {
+    "author": {
+     "display_name": "Md Touhiduzzaman"
+    },
+    "raw_author_name": "Md Touhiduzzaman"
+   },
+   {
+    "author": {
+     "display_name": "Eyuphan Bulut"
+    },
+    "raw_author_name": "Eyuphan Bulut"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "2012 International Conference on Computing, Networking and Communications (ICNC)",
+    "id": "https://openalex.org/S4306497804"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4410341118",
+   "doi": "https://doi.org/10.1109/icnc64010.2025.10993928"
+  }
+ }
+}

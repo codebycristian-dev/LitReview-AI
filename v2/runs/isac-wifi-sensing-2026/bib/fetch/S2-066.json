@@ -1,0 +1,465 @@
+{
+ "study_id": "S2-066",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=ISAC-Fi%3A+Full-Fledged+Monostatic+Sensing+Over+Wi-Fi+Communication&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:25:03Z",
+ "records_tsv": {
+  "year": "2024",
+  "identifier": "",
+  "title": "ISAC-Fi: Full-Fledged Monostatic Sensing Over Wi-Fi Communication"
+ },
+ "extracted": {
+  "authors": [
+   "Chen, Zhe",
+   "Hu, Chao",
+   "Zheng, Tianyue",
+   "Cao, Hangcheng",
+   "Yang, Yanbing",
+   "Chu, Yen",
+   "Jiang, Hongbo",
+   "Luo, Jun"
+  ],
+  "title": "ISAC-Fi: Enabling Full-Fledged Monostatic Sensing Over Wi-Fi Communication",
+  "year": "2024",
+  "venue": "IEEE Journal of Selected Areas in Sensors",
+  "volume": "1",
+  "issue": "",
+  "pages": "139-153",
+  "doi": "10.1109/jsas.2024.3443248",
+  "arxiv_id": "",
+  "record_type": "journal-article",
+  "note": "title search accepted, title agreement 0.93",
+  "raw": {
+   "DOI": "10.1109/jsas.2024.3443248",
+   "title": [
+    "ISAC-Fi: Enabling Full-Fledged Monostatic Sensing Over Wi-Fi Communication"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3215-2696",
+     "authenticated-orcid": false,
+     "given": "Zhe",
+     "family": "Chen",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Institute of Space Internet and School of Computer Science, Fudan University, Shanghai, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4596-1844",
+     "authenticated-orcid": false,
+     "given": "Chao",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science, Sichuan University, Chengdu, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2826-6498",
+     "authenticated-orcid": false,
+     "given": "Tianyue",
+     "family": "Zheng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0957-8576",
+     "authenticated-orcid": false,
+     "given": "Hangcheng",
+     "family": "Cao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science and Electronics Engineering, Hunan University, Changsha, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9266-8600",
+     "authenticated-orcid": false,
+     "given": "Yanbing",
+     "family": "Yang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science, Sichuan University, Chengdu, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yen",
+     "family": "Chu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Electronic Science and Technology of China, Chengdu, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7372-2539",
+     "authenticated-orcid": false,
+     "given": "Hongbo",
+     "family": "Jiang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science and Electronics Engineering, Hunan University, Changsha, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7036-5158",
+     "authenticated-orcid": false,
+     "given": "Jun",
+     "family": "Luo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Journal of Selected Areas in Sensors"
+   ],
+   "event": null,
+   "volume": "1",
+   "issue": null,
+   "page": "139-153",
+   "type": "journal-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "ISAC-Fi: Full-Fledged Monostatic Sensing Over Wi-Fi Communication",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/jsas.2024.3443248",
+   "title": [
+    "ISAC-Fi: Enabling Full-Fledged Monostatic Sensing Over Wi-Fi Communication"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3215-2696",
+     "authenticated-orcid": false,
+     "given": "Zhe",
+     "family": "Chen",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Institute of Space Internet and School of Computer Science, Fudan University, Shanghai, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4596-1844",
+     "authenticated-orcid": false,
+     "given": "Chao",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science, Sichuan University, Chengdu, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2826-6498",
+     "authenticated-orcid": false,
+     "given": "Tianyue",
+     "family": "Zheng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0957-8576",
+     "authenticated-orcid": false,
+     "given": "Hangcheng",
+     "family": "Cao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science and Electronics Engineering, Hunan University, Changsha, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9266-8600",
+     "authenticated-orcid": false,
+     "given": "Yanbing",
+     "family": "Yang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science, Sichuan University, Chengdu, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yen",
+     "family": "Chu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Electronic Science and Technology of China, Chengdu, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7372-2539",
+     "authenticated-orcid": false,
+     "given": "Hongbo",
+     "family": "Jiang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science and Electronics Engineering, Hunan University, Changsha, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7036-5158",
+     "authenticated-orcid": false,
+     "given": "Jun",
+     "family": "Luo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE Journal of Selected Areas in Sensors"
+   ],
+   "event": null,
+   "volume": "1",
+   "issue": null,
+   "page": "139-153",
+   "type": "journal-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.932,
+  "candidates": [
+   {
+    "DOI": "10.1109/jsas.2024.3443248",
+    "title": [
+     "ISAC-Fi: Enabling Full-Fledged Monostatic Sensing Over Wi-Fi Communication"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.21275/v5i4.nov162213",
+    "title": [
+     "Li-Fi: A Full-Fledged Wireless Communication Technology"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       4,
+       5
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.23919/eucap68105.2026.11612705",
+    "title": [
+     "OFDM-Based mmWave Wi-Fi ISAC System Implementation for Monostatic Human Sensing"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.1016/c2016-0-01169-5",
+    "title": [
+     "Compressed Sensing in Li-Fi and Wi-Fi Networks"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "edited-book"
+   },
+   {
+    "DOI": "10.1016/b978-1-78548-200-7.50014-2",
+    "title": [
+     "Dedication"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "type": "book-chapter"
+   }
+  ]
+ }
+}

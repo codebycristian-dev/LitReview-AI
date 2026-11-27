@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-008",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1016/j.comcom.2026.108431?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:09Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.1016/j.comcom.2026.108431",
+  "title": "A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility"
+ },
+ "extracted": {
+  "authors": [
+   "Guarino, Idio",
+   "Carra, Damiano",
+   "Cominelli, Marco",
+   "Gringoli, Francesco",
+   "Cigno, Renato Lo"
+  ],
+  "title": "A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility",
+  "year": "2026",
+  "venue": "Computer Communications",
+  "volume": "249",
+  "issue": "",
+  "pages": "108431-108431",
+  "doi": "10.1016/j.comcom.2026.108431",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7125819197",
+   "doi": "https://doi.org/10.1016/j.comcom.2026.108431",
+   "title": "A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility",
+   "display_name": "A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "249",
+    "issue": null,
+    "first_page": "108431",
+    "last_page": "108431"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Idio Guarino"
+     },
+     "raw_author_name": "Idio Guarino"
+    },
+    {
+     "author": {
+      "display_name": "Damiano Carra"
+     },
+     "raw_author_name": "Damiano Carra"
+    },
+    {
+     "author": {
+      "display_name": "Marco Cominelli"
+     },
+     "raw_author_name": "Marco Cominelli"
+    },
+    {
+     "author": {
+      "display_name": "Francesco Gringoli"
+     },
+     "raw_author_name": "Francesco Gringoli"
+    },
+    {
+     "author": {
+      "display_name": "Renato Lo Cigno"
+     },
+     "raw_author_name": "Renato Lo Cigno"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Computer Communications",
+     "id": "https://openalex.org/S115004586"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7125819197",
+    "doi": "https://doi.org/10.1016/j.comcom.2026.108431"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7125819197",
+  "doi": "https://doi.org/10.1016/j.comcom.2026.108431",
+  "title": "A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility",
+  "display_name": "A survey on CSI-based Wi-Fi sensing datasets and models with a focus on reproducibility",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "249",
+   "issue": null,
+   "first_page": "108431",
+   "last_page": "108431"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Idio Guarino"
+    },
+    "raw_author_name": "Idio Guarino"
+   },
+   {
+    "author": {
+     "display_name": "Damiano Carra"
+    },
+    "raw_author_name": "Damiano Carra"
+   },
+   {
+    "author": {
+     "display_name": "Marco Cominelli"
+    },
+    "raw_author_name": "Marco Cominelli"
+   },
+   {
+    "author": {
+     "display_name": "Francesco Gringoli"
+    },
+    "raw_author_name": "Francesco Gringoli"
+   },
+   {
+    "author": {
+     "display_name": "Renato Lo Cigno"
+    },
+    "raw_author_name": "Renato Lo Cigno"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Computer Communications",
+    "id": "https://openalex.org/S115004586"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7125819197",
+   "doi": "https://doi.org/10.1016/j.comcom.2026.108431"
+  }
+ }
+}

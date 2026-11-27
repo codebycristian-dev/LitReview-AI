@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-369",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.56578/ataiml050301?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:25Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.56578/ataiml050301",
+  "title": "Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification"
+ },
+ "extracted": {
+  "authors": [
+   "Donmez, Turker Berk",
+   "Mansour, Mohammed"
+  ],
+  "title": "Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification",
+  "year": "2026",
+  "venue": "Acadlore Transactions on AI and Machine Learning",
+  "volume": "5",
+  "issue": "3",
+  "pages": "195-215",
+  "doi": "10.56578/ataiml050301",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7170153816",
+   "doi": "https://doi.org/10.56578/ataiml050301",
+   "title": "Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification",
+   "display_name": "Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "5",
+    "issue": "3",
+    "first_page": "195",
+    "last_page": "215"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Turker Berk Donmez"
+     },
+     "raw_author_name": "Turker Berk Donmez"
+    },
+    {
+     "author": {
+      "display_name": "Mohammed Mansour"
+     },
+     "raw_author_name": "Mohammed Mansour"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Acadlore Transactions on AI and Machine Learning",
+     "id": "https://openalex.org/S4387285264"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7170153816",
+    "doi": "https://doi.org/10.56578/ataiml050301"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7170153816",
+  "doi": "https://doi.org/10.56578/ataiml050301",
+  "title": "Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification",
+  "display_name": "Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "5",
+   "issue": "3",
+   "first_page": "195",
+   "last_page": "215"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Turker Berk Donmez"
+    },
+    "raw_author_name": "Turker Berk Donmez"
+   },
+   {
+    "author": {
+     "display_name": "Mohammed Mansour"
+    },
+    "raw_author_name": "Mohammed Mansour"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Acadlore Transactions on AI and Machine Learning",
+    "id": "https://openalex.org/S4387285264"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7170153816",
+   "doi": "https://doi.org/10.56578/ataiml050301"
+  }
+ }
+}

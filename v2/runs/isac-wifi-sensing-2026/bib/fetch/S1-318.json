@@ -1,0 +1,103 @@
+{
+ "study_id": "S1-318",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.2528/pierc26080402?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:07Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.2528/pierc26080402",
+  "title": "Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions"
+ },
+ "extracted": {
+  "authors": [
+   "Byregowda, Anne Gowda Aleri",
+   "Venkateshappa, Babu Nallur"
+  ],
+  "title": "Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions",
+  "year": "2026",
+  "venue": "Progress In Electromagnetics Research C",
+  "volume": "173",
+  "issue": "",
+  "pages": "484-497",
+  "doi": "10.2528/pierc26080402",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7222978973",
+   "doi": "https://doi.org/10.2528/pierc26080402",
+   "title": "Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions",
+   "display_name": "Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "173",
+    "issue": null,
+    "first_page": "484",
+    "last_page": "497"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Anne Gowda Aleri Byregowda"
+     },
+     "raw_author_name": "Anne Gowda Aleri Byregowda"
+    },
+    {
+     "author": {
+      "display_name": "Babu Nallur Venkateshappa"
+     },
+     "raw_author_name": "Babu Nallur Venkateshappa"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Progress In Electromagnetics Research C",
+     "id": "https://openalex.org/S30613837"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7222978973",
+    "doi": "https://doi.org/10.2528/pierc26080402"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7222978973",
+  "doi": "https://doi.org/10.2528/pierc26080402",
+  "title": "Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions",
+  "display_name": "Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "173",
+   "issue": null,
+   "first_page": "484",
+   "last_page": "497"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Anne Gowda Aleri Byregowda"
+    },
+    "raw_author_name": "Anne Gowda Aleri Byregowda"
+   },
+   {
+    "author": {
+     "display_name": "Babu Nallur Venkateshappa"
+    },
+    "raw_author_name": "Babu Nallur Venkateshappa"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Progress In Electromagnetics Research C",
+    "id": "https://openalex.org/S30613837"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7222978973",
+   "doi": "https://doi.org/10.2528/pierc26080402"
+  }
+ }
+}

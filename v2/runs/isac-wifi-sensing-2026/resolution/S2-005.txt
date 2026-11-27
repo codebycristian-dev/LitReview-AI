@@ -1,0 +1,10 @@
+resolution attempt record for S2-005 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=OpenAlex year=2023 identifier=10.26418/elkha.v15i2.70830
+record title: Wi-Fi Sensing for Indoor Localization via Channel State Information: A Survey
+route 1: Crossref works/10.26418/elkha.v15i2.70830 -> ok
+resolved metadata: year=2023 venue=ELKHA doi=10.26418/elkha.v15i2.70830 type=journal-article
+abstract (retrieved):
+Wireless Fidelity (Wi-Fi) sensing utilization has been widespread, especially for human behavior/activity recognition. It provides high flexibility since it does not require the person/object to carry any device known as device-free. This "passive" concept is also helpful for another application of Wi-Fi sensing, i.e., indoor localization. The "sensing" is conducted using particular parameters extracted from communication links of Wi-Fi devices, i.e., channel state information (CSI). This paper explores the recent trends in CSI-based indoor localization with Wi-Fi technology as its core, including their advantages, challenges, and future directions. We found tremendous benefits can be gained by employing Wi-Fi sensing in localization supported by its performance and integrability for other intelligent systems for activity recognition.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

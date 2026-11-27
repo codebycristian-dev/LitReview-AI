@@ -1,0 +1,155 @@
+{
+ "study_id": "S1-004",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2025.3570553?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:00Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/jiot.2025.3570553",
+  "title": "IRS-Based DOA Estimation in C-RAN ISAC System"
+ },
+ "extracted": {
+  "authors": [
+   "Zhang, Yu",
+   "Li, Penghao",
+   "Wan, Hang",
+   "Peng, Hong",
+   "Lu, Weidang",
+   "Nallanathan, Arumugam"
+  ],
+  "title": "IRS-Based DOA Estimation in C-RAN ISAC System",
+  "year": "2025",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "12",
+  "issue": "15",
+  "pages": "30335-30347",
+  "doi": "10.1109/jiot.2025.3570553",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4410393246",
+   "doi": "https://doi.org/10.1109/jiot.2025.3570553",
+   "title": "IRS-Based DOA Estimation in C-RAN ISAC System",
+   "display_name": "IRS-Based DOA Estimation in C-RAN ISAC System",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": "15",
+    "first_page": "30335",
+    "last_page": "30347"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yu Zhang"
+     },
+     "raw_author_name": "Yu Zhang"
+    },
+    {
+     "author": {
+      "display_name": "Penghao Li"
+     },
+     "raw_author_name": "Penghao Li"
+    },
+    {
+     "author": {
+      "display_name": "Hang Wan"
+     },
+     "raw_author_name": "Hang Wan"
+    },
+    {
+     "author": {
+      "display_name": "Hong Peng"
+     },
+     "raw_author_name": "Hong Peng"
+    },
+    {
+     "author": {
+      "display_name": "Weidang Lu"
+     },
+     "raw_author_name": "Weidang Lu"
+    },
+    {
+     "author": {
+      "display_name": "Arumugam Nallanathan"
+     },
+     "raw_author_name": "Arumugam Nallanathan"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4410393246",
+    "doi": "https://doi.org/10.1109/jiot.2025.3570553"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4410393246",
+  "doi": "https://doi.org/10.1109/jiot.2025.3570553",
+  "title": "IRS-Based DOA Estimation in C-RAN ISAC System",
+  "display_name": "IRS-Based DOA Estimation in C-RAN ISAC System",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": "15",
+   "first_page": "30335",
+   "last_page": "30347"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Yu Zhang"
+    },
+    "raw_author_name": "Yu Zhang"
+   },
+   {
+    "author": {
+     "display_name": "Penghao Li"
+    },
+    "raw_author_name": "Penghao Li"
+   },
+   {
+    "author": {
+     "display_name": "Hang Wan"
+    },
+    "raw_author_name": "Hang Wan"
+   },
+   {
+    "author": {
+     "display_name": "Hong Peng"
+    },
+    "raw_author_name": "Hong Peng"
+   },
+   {
+    "author": {
+     "display_name": "Weidang Lu"
+    },
+    "raw_author_name": "Weidang Lu"
+   },
+   {
+    "author": {
+     "display_name": "Arumugam Nallanathan"
+    },
+    "raw_author_name": "Arumugam Nallanathan"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4410393246",
+   "doi": "https://doi.org/10.1109/jiot.2025.3570553"
+  }
+ }
+}

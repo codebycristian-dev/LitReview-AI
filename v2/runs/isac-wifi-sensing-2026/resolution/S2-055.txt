@@ -1,0 +1,10 @@
+resolution attempt record for S2-055 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=arXiv year=2025 identifier=2504.09924
+record title: Passive Channel Charting: Locating Passive Targets using Wi-Fi Channel State Information
+route 1: arXiv API id_list=2504.09924 -> ok
+resolved metadata: year=2025 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+We propose passive channel charting, an extension of channel charting to passive target localization. As in conventional channel charting, we follow a dimensionality reduction approach to reconstruct a physically interpretable map of target positions from similarities in high-dimensional channel state information. We show that algorithms and neural network architectures developed in the context of channel charting with active mobile transmitters can be straightforwardly applied to the passive case, where we assume a scenario with static transmitters and receivers and a mobile target. We evaluate our method on a channel state information dataset collected indoors with a distributed setup of ESPARGOS Wi-Fi sensing antenna arrays. This scenario can be interpreted as either a multi-static or passive radar system. We demonstrate that passive channel charting outperforms a baseline based on classical triangulation in terms of localization accuracy. We discuss our results and highlight some unsolved issues related to the proposed concept.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

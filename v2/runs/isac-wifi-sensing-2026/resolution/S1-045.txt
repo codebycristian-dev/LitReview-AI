@@ -1,0 +1,10 @@
+resolution attempt record for S1-045 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2025 identifier=10.21437/interspeech.2025-647
+record title: Multi-Channel Acoustic Echo Cancellation Based on Direction-of-Arrival Estimation
+route 1: Crossref works/10.21437/interspeech.2025-647 -> ok
+route 2: OpenAlex works/doi:10.21437/interspeech.2025-647 -> abstract present
+resolved metadata: year=2025 venue=Interspeech 2025 doi=10.21437/interspeech.2025-647 type=proceedings-article
+abstract (retrieved):
+Acoustic echo cancellation (AEC) is an important speech signal processing technology that can remove echoes from microphone signals to enable natural-sounding full-duplex speech communication. While single-channel AEC is widely adopted, multi-channel AEC can leverage spatial cues afforded by multiple microphones to achieve better performance. Existing multi-channel AEC approaches typically combine beamforming with deep neural networks (DNN). This work proposes a two-stage algorithm that enhances multi-channel AEC by incorporating sound source directional cues. Specifically, a lightweight DNN is first trained to predict the sound source directions, and then the predicted directional information, multi-channel microphone signals, and single-channel far-end signal are jointly fed into an AEC network to estimate the near-end signal. Evaluation results show that the proposed algorithm outperforms baseline approaches and exhibits robust generalization across diverse acoustic environments.
+decision: disposition=stage1_excluded clause=not_question access_status=ABSTRACT_ONLY
+decision basis: abstract shows no ISAC/communication component (acoustic, speech or generic radar array processing)

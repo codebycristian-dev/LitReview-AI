@@ -1,0 +1,116 @@
+{
+ "study_id": "S2-039",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.23919/eucap53622.2022.9769508?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:24:16Z",
+ "records_tsv": {
+  "year": "2022",
+  "identifier": "10.23919/eucap53622.2022.9769508",
+  "title": "Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing"
+ },
+ "extracted": {
+  "authors": [
+   "Keerativoranan, Nopphon",
+   "Saito, Kentaro",
+   "Takada, Jun‐ichi"
+  ],
+  "title": "Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing",
+  "year": "2022",
+  "venue": "European Conference on Antennas and Propagation",
+  "volume": "",
+  "issue": "",
+  "pages": "1-5",
+  "doi": "10.23919/eucap53622.2022.9769508",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4281568706",
+   "doi": "https://doi.org/10.23919/eucap53622.2022.9769508",
+   "title": "Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing",
+   "display_name": "Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing",
+   "publication_year": 2022,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "5"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nopphon Keerativoranan"
+     },
+     "raw_author_name": "Nopphon Keerativoranan"
+    },
+    {
+     "author": {
+      "display_name": "Kentaro Saito"
+     },
+     "raw_author_name": "Kentaro Saito"
+    },
+    {
+     "author": {
+      "display_name": "Jun‐ichi Takada"
+     },
+     "raw_author_name": "Jun-ichi Takada"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "European Conference on Antennas and Propagation",
+     "id": "https://openalex.org/S4306418306"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4281568706",
+    "doi": "https://doi.org/10.23919/eucap53622.2022.9769508"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4281568706",
+  "doi": "https://doi.org/10.23919/eucap53622.2022.9769508",
+  "title": "Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing",
+  "display_name": "Validation of Propagation Delay on The Development of Wi-Fi CSI Based Channel Sounder for Passive Motion Sensing",
+  "publication_year": 2022,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "5"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Nopphon Keerativoranan"
+    },
+    "raw_author_name": "Nopphon Keerativoranan"
+   },
+   {
+    "author": {
+     "display_name": "Kentaro Saito"
+    },
+    "raw_author_name": "Kentaro Saito"
+   },
+   {
+    "author": {
+     "display_name": "Jun‐ichi Takada"
+    },
+    "raw_author_name": "Jun-ichi Takada"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "European Conference on Antennas and Propagation",
+    "id": "https://openalex.org/S4306418306"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4281568706",
+   "doi": "https://doi.org/10.23919/eucap53622.2022.9769508"
+  }
+ }
+}

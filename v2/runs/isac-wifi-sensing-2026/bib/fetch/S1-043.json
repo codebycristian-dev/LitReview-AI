@@ -1,0 +1,103 @@
+{
+ "study_id": "S1-043",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.3390/info17040313?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:23:06Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.3390/info17040313",
+  "title": "Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed"
+ },
+ "extracted": {
+  "authors": [
+   "Sheremet, Nikita",
+   "Fokin, Grigoriy A."
+  ],
+  "title": "Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed",
+  "year": "2026",
+  "venue": "Information",
+  "volume": "17",
+  "issue": "4",
+  "pages": "313-313",
+  "doi": "10.3390/info17040313",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7140221385",
+   "doi": "https://doi.org/10.3390/info17040313",
+   "title": "Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed",
+   "display_name": "Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "17",
+    "issue": "4",
+    "first_page": "313",
+    "last_page": "313"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nikita Sheremet"
+     },
+     "raw_author_name": "Nikita Sheremet"
+    },
+    {
+     "author": {
+      "display_name": "Grigoriy A. Fokin"
+     },
+     "raw_author_name": "Grigoriy Fokin"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Information",
+     "id": "https://openalex.org/S4210219776"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7140221385",
+    "doi": "https://doi.org/10.3390/info17040313"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7140221385",
+  "doi": "https://doi.org/10.3390/info17040313",
+  "title": "Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed",
+  "display_name": "Experimental Validation of an SDR-Based Direction of Arrival Estimation Testbed",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "17",
+   "issue": "4",
+   "first_page": "313",
+   "last_page": "313"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Nikita Sheremet"
+    },
+    "raw_author_name": "Nikita Sheremet"
+   },
+   {
+    "author": {
+     "display_name": "Grigoriy A. Fokin"
+    },
+    "raw_author_name": "Grigoriy Fokin"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Information",
+    "id": "https://openalex.org/S4210219776"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7140221385",
+   "doi": "https://doi.org/10.3390/info17040313"
+  }
+ }
+}

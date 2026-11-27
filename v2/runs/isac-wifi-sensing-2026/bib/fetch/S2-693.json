@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-693",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1145/3576915.3623088?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:52Z",
+ "records_tsv": {
+  "year": "2023",
+  "identifier": "10.1145/3576915.3623088",
+  "title": "Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping"
+ },
+ "extracted": {
+  "authors": [
+   "Hu, Jingyang",
+   "Wang, H.",
+   "Zheng, Tianyue",
+   "Hu, Jingzhi",
+   "Chen, Zhe",
+   "Jiang, Hongbo",
+   "Luo, Jun"
+  ],
+  "title": "Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping",
+  "year": "2023",
+  "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+  "volume": "",
+  "issue": "",
+  "pages": "239-252",
+  "doi": "10.1145/3576915.3623088",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4386555034",
+   "doi": "https://doi.org/10.1145/3576915.3623088",
+   "title": "Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping",
+   "display_name": "Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping",
+   "publication_year": 2023,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "239",
+    "last_page": "252"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Jingyang Hu"
+     },
+     "raw_author_name": "Jingyang Hu"
+    },
+    {
+     "author": {
+      "display_name": "H. Wang"
+     },
+     "raw_author_name": "Hongbo Wang"
+    },
+    {
+     "author": {
+      "display_name": "Tianyue Zheng"
+     },
+     "raw_author_name": "Tianyue Zheng"
+    },
+    {
+     "author": {
+      "display_name": "Jingzhi Hu"
+     },
+     "raw_author_name": "Jingzhi Hu"
+    },
+    {
+     "author": {
+      "display_name": "Zhe Chen"
+     },
+     "raw_author_name": "Zhe Chen"
+    },
+    {
+     "author": {
+      "display_name": "Hongbo Jiang"
+     },
+     "raw_author_name": "Hongbo Jiang"
+    },
+    {
+     "author": {
+      "display_name": "Jun Luo"
+     },
+     "raw_author_name": "Jun Luo"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+     "id": "https://openalex.org/S4393917527"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4386555034",
+    "doi": "https://doi.org/10.1145/3576915.3623088"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4386555034",
+  "doi": "https://doi.org/10.1145/3576915.3623088",
+  "title": "Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping",
+  "display_name": "Password-Stealing without Hacking: Wi-Fi Enabled Practical Keystroke Eavesdropping",
+  "publication_year": 2023,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "239",
+   "last_page": "252"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Jingyang Hu"
+    },
+    "raw_author_name": "Jingyang Hu"
+   },
+   {
+    "author": {
+     "display_name": "H. Wang"
+    },
+    "raw_author_name": "Hongbo Wang"
+   },
+   {
+    "author": {
+     "display_name": "Tianyue Zheng"
+    },
+    "raw_author_name": "Tianyue Zheng"
+   },
+   {
+    "author": {
+     "display_name": "Jingzhi Hu"
+    },
+    "raw_author_name": "Jingzhi Hu"
+   },
+   {
+    "author": {
+     "display_name": "Zhe Chen"
+    },
+    "raw_author_name": "Zhe Chen"
+   },
+   {
+    "author": {
+     "display_name": "Hongbo Jiang"
+    },
+    "raw_author_name": "Hongbo Jiang"
+   },
+   {
+    "author": {
+     "display_name": "Jun Luo"
+    },
+    "raw_author_name": "Jun Luo"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+    "id": "https://openalex.org/S4393917527"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4386555034",
+   "doi": "https://doi.org/10.1145/3576915.3623088"
+  }
+ }
+}

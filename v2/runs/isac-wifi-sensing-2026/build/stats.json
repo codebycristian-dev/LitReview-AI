@@ -1,0 +1,261 @@
+{
+ "counts": {
+  "retrieved_hits": 1289,
+  "duplicate_hits_merged": 207,
+  "unique_studies_identified": 1082,
+  "unscreened_unique_studies": 7,
+  "stage1_screened": 1075,
+  "stage1_excluded": 706,
+  "advanced_to_stage2": 369,
+  "pending_stage2_assessment": 0,
+  "fulltext_excluded": 4,
+  "unresolved": 19,
+  "eligible_before_cap": 346,
+  "cap_not_selected": 0,
+  "included": 346,
+  "fulltext_exclusions_by_clause": {
+   "not_question": 4
+  }
+ },
+ "n_queries": 37,
+ "n_cov": 17,
+ "n_chase": 20,
+ "cov_screened": 223,
+ "cov_unscreened": 7,
+ "chase_screened": 858,
+ "chase_unscreened": 1859,
+ "cov_stops": {
+  "page_depth_reached": 16,
+  "not_observable_depth_bound": 1
+ },
+ "chase_stops": {
+  "no_yield_limit": 15,
+  "failed_bounded_retry": 1,
+  "page_depth_reached": 2,
+  "source_exhausted": 2
+ },
+ "families": {
+  "IEEE": 180,
+  "arXiv": 47,
+  "MDPI": 35,
+  "Other publisher": 27,
+  "ACM": 18,
+  "Elsevier": 13,
+  "Springer Nature": 9,
+  "Wiley / IET / Hindawi": 8,
+  "Research Square (preprint server)": 6,
+  "Preprints.org (preprint server)": 3
+ },
+ "n_families": 10,
+ "max_family": [
+  [
+   "IEEE",
+   180
+  ]
+ ],
+ "access": {
+  "ABSTRACT_ONLY": 332,
+  "METADATA_ONLY": 14
+ },
+ "retraction": {
+  "clear": 312,
+  "unchecked": 34
+ },
+ "types": {
+  "proceedings-article": 97,
+  "journal-article": 187,
+  "preprint": 62
+ },
+ "notdrawn": {
+  "(not drawn: not applicable)": 26,
+  "(not drawn: not accessed)": 14,
+  "(not drawn: not reported)": 4
+ },
+ "n_drawn": 302,
+ "unresolved": [
+  [
+   "S1-031",
+   "potentially_consequential"
+  ],
+  [
+   "S1-035",
+   "potentially_consequential"
+  ],
+  [
+   "S1-036",
+   "not_shown_consequential"
+  ],
+  [
+   "S1-039",
+   "not_shown_consequential"
+  ],
+  [
+   "S1-044",
+   "potentially_consequential"
+  ],
+  [
+   "S2-003",
+   "potentially_consequential"
+  ],
+  [
+   "S2-026",
+   "potentially_consequential"
+  ],
+  [
+   "S2-038",
+   "potentially_consequential"
+  ],
+  [
+   "S2-063",
+   "potentially_consequential"
+  ],
+  [
+   "S2-068",
+   "potentially_consequential"
+  ],
+  [
+   "S2-069",
+   "potentially_consequential"
+  ],
+  [
+   "S1-087",
+   "potentially_consequential"
+  ],
+  [
+   "S1-095",
+   "potentially_consequential"
+  ],
+  [
+   "S1-096",
+   "potentially_consequential"
+  ],
+  [
+   "S2-081",
+   "indeterminate"
+  ],
+  [
+   "S1-101",
+   "potentially_consequential"
+  ],
+  [
+   "S2-094",
+   "potentially_consequential"
+  ],
+  [
+   "S2-101",
+   "potentially_consequential"
+  ],
+  [
+   "S2-105",
+   "potentially_consequential"
+  ]
+ ],
+ "appraisal": {
+  "Limited": 217,
+  "Not accessed": 383,
+  "Adequate": 424,
+  "Not reported": 13,
+  "Not applicable": 1
+ },
+ "coverage": [
+  [
+   "OpenAlex",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "OpenAlex",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "Crossref",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "Crossref",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "arXiv",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "arXiv",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "IEEE Xplore",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "IEEE Xplore",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "MDPI (Sensors)",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "MDPI (Sensors)",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "Springer Nature",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "Springer Nature",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "Wiley/IET",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "Wiley/IET",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "ACM Digital Library",
+   "Wi-Fi Sensing",
+   "met"
+  ],
+  [
+   "ITU-R (IMT-2030 / M.2160)",
+   "Arrival direction map (DoA)",
+   "met"
+  ],
+  [
+   "IEEE-SA 802.11bf",
+   "Wi-Fi Sensing",
+   "met"
+  ]
+ ],
+ "n_sources": 10,
+ "sources_by_class": {
+  "I": 2,
+  "P": 6,
+  "G": 2
+ },
+ "queries_per_subtopic": {
+  "Arrival direction map (DoA)": 8,
+  "Wi-Fi Sensing": 9
+ },
+ "plan_budget": {
+  "Arrival direction map (DoA)": 13,
+  "Wi-Fi Sensing": 14
+ }
+}

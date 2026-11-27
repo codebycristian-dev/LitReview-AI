@@ -1,0 +1,103 @@
+{
+ "study_id": "S2-173",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.18494/sam6415?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:12Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.18494/sam6415",
+  "title": "Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks"
+ },
+ "extracted": {
+  "authors": [
+   "Lin, Xinying",
+   "Mao, Zhengji"
+  ],
+  "title": "Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks",
+  "year": "2026",
+  "venue": "Sensors and Materials",
+  "volume": "38",
+  "issue": "8",
+  "pages": "4621-4621",
+  "doi": "10.18494/sam6415",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7204477668",
+   "doi": "https://doi.org/10.18494/sam6415",
+   "title": "Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks",
+   "display_name": "Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks",
+   "publication_year": 2026,
+   "type": "article",
+   "biblio": {
+    "volume": "38",
+    "issue": "8",
+    "first_page": "4621",
+    "last_page": "4621"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Xinying Lin"
+     },
+     "raw_author_name": "Xinying Lin"
+    },
+    {
+     "author": {
+      "display_name": "Zhengji Mao"
+     },
+     "raw_author_name": "Zhengji Mao"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Sensors and Materials",
+     "id": "https://openalex.org/S139116023"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7204477668",
+    "doi": "https://doi.org/10.18494/sam6415"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7204477668",
+  "doi": "https://doi.org/10.18494/sam6415",
+  "title": "Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks",
+  "display_name": "Federated Learning Multi-sensor Data Fusion for Privacy-preserving and Wi-Fi Spoofing Detection in Sensor Networks",
+  "publication_year": 2026,
+  "type": "article",
+  "biblio": {
+   "volume": "38",
+   "issue": "8",
+   "first_page": "4621",
+   "last_page": "4621"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Xinying Lin"
+    },
+    "raw_author_name": "Xinying Lin"
+   },
+   {
+    "author": {
+     "display_name": "Zhengji Mao"
+    },
+    "raw_author_name": "Zhengji Mao"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Sensors and Materials",
+    "id": "https://openalex.org/S139116023"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7204477668",
+   "doi": "https://doi.org/10.18494/sam6415"
+  }
+ }
+}

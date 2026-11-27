@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-255",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2603.11858?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:17Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.48550/arxiv.2603.11858",
+  "title": "Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data"
+ },
+ "extracted": {
+  "authors": [
+   "Kayano, Keita",
+   "Nishio, Takayuki",
+   "Yoda, Daiki",
+   "Hirai, Yuta",
+   "Adachi, Tomoko"
+  ],
+  "title": "Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data",
+  "year": "2026",
+  "venue": "arXiv (Cornell University)",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.48550/arxiv.2603.11858",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7135194151",
+   "doi": "https://doi.org/10.48550/arxiv.2603.11858",
+   "title": "Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data",
+   "display_name": "Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Keita Kayano"
+     },
+     "raw_author_name": "Kayano, Keita"
+    },
+    {
+     "author": {
+      "display_name": "Takayuki Nishio"
+     },
+     "raw_author_name": "Nishio, Takayuki"
+    },
+    {
+     "author": {
+      "display_name": "Daiki Yoda"
+     },
+     "raw_author_name": "Yoda, Daiki"
+    },
+    {
+     "author": {
+      "display_name": "Yuta Hirai"
+     },
+     "raw_author_name": "Hirai, Yuta"
+    },
+    {
+     "author": {
+      "display_name": "Tomoko Adachi"
+     },
+     "raw_author_name": "Adachi, Tomoko"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)",
+     "id": "https://openalex.org/S4306400194"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7135194151",
+    "doi": "https://doi.org/10.48550/arxiv.2603.11858"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7135194151",
+  "doi": "https://doi.org/10.48550/arxiv.2603.11858",
+  "title": "Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data",
+  "display_name": "Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Keita Kayano"
+    },
+    "raw_author_name": "Kayano, Keita"
+   },
+   {
+    "author": {
+     "display_name": "Takayuki Nishio"
+    },
+    "raw_author_name": "Nishio, Takayuki"
+   },
+   {
+    "author": {
+     "display_name": "Daiki Yoda"
+    },
+    "raw_author_name": "Yoda, Daiki"
+   },
+   {
+    "author": {
+     "display_name": "Yuta Hirai"
+    },
+    "raw_author_name": "Hirai, Yuta"
+   },
+   {
+    "author": {
+     "display_name": "Tomoko Adachi"
+    },
+    "raw_author_name": "Adachi, Tomoko"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "arXiv (Cornell University)",
+    "id": "https://openalex.org/S4306400194"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7135194151",
+   "doi": "https://doi.org/10.48550/arxiv.2603.11858"
+  }
+ }
+}

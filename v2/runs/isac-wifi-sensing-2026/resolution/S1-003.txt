@@ -1,0 +1,11 @@
+resolution attempt record for S1-003 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2025 identifier=10.1109/tvt.2025.3541834
+record title: Joint DOA and TOA Estimation for Moving MIMO Radar Based on OFDM-ISAC Signals
+route 1: Crossref works/10.1109/tvt.2025.3541834 -> ok
+route 2: OpenAlex works/doi:10.1109/tvt.2025.3541834 -> abstract present
+resolved metadata: year=2025 venue=IEEE Transactions on Vehicular Technology doi=10.1109/tvt.2025.3541834 type=journal-article
+abstract (retrieved):
+Integrated sensing and communication (ISAC) has emerged as a critical enabling technology for future communication networks because of its higher spectrum efficiency and lower hardware cost. Considering arrays will possibly be mounted on moving platforms in mobile ISAC scenarios, in this paper, array motion is introduced into monostatic multiple input multiple output (MIMO) radar based on orthogonal frequency division multiplexing ISAC (OFDM-ISAC) waveforms to improve the array aperture. Specifically, a time-frequency dual expansion (TFDE) framework, which exploits the channel state information (CSI) containing the entirety of the motion samplings and subcarrier information, is designed to construct a synthetic virtual array with an expanded aperture. With this TFDE framework, two array configurations are proposed and then analyzed, which can generate more virtual elements than the stationary MlMO array. Subsequently, taking into account the issues of parameter coupling, a reduced-complexity multiple signal classification with two-step decoupling (TSD-RC MUSIC) algorithm is pertinently designed to estimate the direction of arrival (DOA) and time of arrival (TOA) of targets while ensuring high estimation accuracy and low complexity. Numerical simulation verifies the effectiveness and superiority of the proposed TFDE framework and TSD-RC MUSIC algorithm under the proposed array configurations.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

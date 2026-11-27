@@ -1,0 +1,9 @@
+resolution attempt record for S2-043 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Crossref year=2024 identifier=10.1007/978-981-99-1650-4_3-1
+record title: Wi-Fi Indoor Localization Based on Channel State Information
+route 1: Crossref works/10.1007/978-981-99-1650-4_3-1 -> ok
+route 2: OpenAlex works/doi:10.1007/978-981-99-1650-4_3-1 -> no abstract (none returned)
+resolved metadata: year=2024 venue=Handbook of Wireless Positioning doi=10.1007/978-981-99-1650-4_3-1 type=book-chapter
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=stage1_excluded clause=publication_type access_status=METADATA_ONLY
+decision basis: resolved Crossref type book-chapter (Handbook of Wireless Positioning), not an included publication type

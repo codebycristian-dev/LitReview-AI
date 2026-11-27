@@ -1,0 +1,318 @@
+{
+ "study_id": "S1-070",
+ "source_route": "crossref-title-search",
+ "url": "https://api.crossref.org/works?query.bibliographic=Sparse+Orthogonal+Matching+Pursuit-Based+Parameter+Estimation+for+ISAC&rows=5&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cauthor%2Ctype%2Cvolume%2Cissue%2Cpage%2Cpublished-print%2Cpublished-online",
+ "fetched_at": "2026-11-18T16:23:58Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "",
+  "title": "Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for ISAC"
+ },
+ "extracted": {
+  "authors": [
+   "Duong, Ngoc-Son",
+   "Ngo, Khac-Hoang",
+   "Dinh, Thai-Mai",
+   "Nguyen, Van-Linh"
+  ],
+  "title": "Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for Integrated Sensing and Communications",
+  "year": "2025",
+  "venue": "IEEE INFOCOM 2025 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/infocomwkshps65812.2025.11152749",
+  "arxiv_id": "",
+  "record_type": "proceedings-article",
+  "note": "title search accepted, title agreement 0.81",
+  "raw": {
+   "DOI": "10.1109/infocomwkshps65812.2025.11152749",
+   "title": [
+    "Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for Integrated Sensing and Communications"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Ngoc-Son",
+     "family": "Duong",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "VNU University of Engineering and Technology,Faculty of Electronics and Telecommunications,Hanoi,Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Khac-Hoang",
+     "family": "Ngo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Link&#x00F6;ping University,Department of Electrical Engineering (ISY),Link&#x00F6;ping,Sweden"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Thai-Mai",
+     "family": "Dinh",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "VNU University of Engineering and Technology,Faculty of Electronics and Telecommunications,Hanoi,Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Van-Linh",
+     "family": "Nguyen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Chung Cheng University,Department of Computer Science and Information Engineering,Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      19
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      19
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE INFOCOM 2025 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "1-6",
+   "type": "proceedings-article",
+   "publisher": null
+  }
+ },
+ "payload": {
+  "query": {
+   "query.bibliographic": "Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for ISAC",
+   "rows": 5
+  },
+  "accepted": {
+   "DOI": "10.1109/infocomwkshps65812.2025.11152749",
+   "title": [
+    "Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for Integrated Sensing and Communications"
+   ],
+   "subtitle": null,
+   "author": [
+    {
+     "given": "Ngoc-Son",
+     "family": "Duong",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "VNU University of Engineering and Technology,Faculty of Electronics and Telecommunications,Hanoi,Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Khac-Hoang",
+     "family": "Ngo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Link&#x00F6;ping University,Department of Electrical Engineering (ISY),Link&#x00F6;ping,Sweden"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Thai-Mai",
+     "family": "Dinh",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "VNU University of Engineering and Technology,Faculty of Electronics and Telecommunications,Hanoi,Vietnam"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Van-Linh",
+     "family": "Nguyen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National Chung Cheng University,Department of Computer Science and Information Engineering,Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      19
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      19
+     ]
+    ]
+   },
+   "published-online": null,
+   "container-title": [
+    "IEEE INFOCOM 2025 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)"
+   ],
+   "event": null,
+   "volume": null,
+   "issue": null,
+   "page": "1-6",
+   "type": "proceedings-article",
+   "publisher": null
+  },
+  "accepted_similarity": 0.805,
+  "candidates": [
+   {
+    "DOI": "10.36227/techrxiv.174059918.89257052/v1",
+    "title": [
+     "Sparse Orthogonal Matching Pursuit-based Parameter Estimation for Integrated Sensing and Communications"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       26
+      ]
+     ]
+    },
+    "type": "posted-content"
+   },
+   {
+    "DOI": "10.3724/sp.j.1146.2012.01399",
+    "title": [
+     "Parameter Estimation of Sub-sampling LFM Signal Based on Orthogonal Matching Pursuit"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2014,
+       2,
+       25
+      ]
+     ]
+    },
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/infocomwkshps65812.2025.11152749",
+    "title": [
+     "Sparse Orthogonal Matching Pursuit-Based Parameter Estimation for Integrated Sensing and Communications"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       19
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   },
+   {
+    "DOI": "10.32614/cran.package.matchingpursuit",
+    "title": [
+     "MatchingPursuit: Sparse Time Series Decomposition Using Matching Pursuit and Orthogonal Matching Pursuit"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       9
+      ]
+     ]
+    },
+    "type": "dataset"
+   },
+   {
+    "DOI": "10.1109/vetecf.2004.1404804",
+    "title": [
+     "Sparse channel estimation using orthogonal matching pursuit algorithm"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "proceedings-article"
+   }
+  ]
+ }
+}

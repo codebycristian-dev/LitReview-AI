@@ -1,0 +1,575 @@
+                                                      Physics-Informed Representation Alignment for Sparse
+                                                                   Radio-Map Reconstruction
+                                                   Haozhe Jia∗               Wenshuo Chen∗             Zhihui Huang∗                 Lei Wang                  Hongru Xiao
+                                                 HKUST (GZ);                    HKUST (GZ)           Shandong University        Griffith University           Tongji University
+                                               Guangzhou, China               Guangzhou, China         Qingdao, China                Brisbane                 Shanghai, China
+                                                                                                                                   Queensland
+                                                                                                                                     Australia
+                                                                                                                                 Data61/CSIRO
+                                                                                                                                 Canberra, ACT
+                                                                                                                                     Australia
+
+
+
+
+arXiv:2501.19160v3 [cs.CV] 18 Sep 2025
+                                                  Nanqian Jia                   Keming Wu               Songning Lai               Bowen Tian                   Yutao Yue†
+                                               Peking University            Tsinghua University         HKUST (GZ)                HKUST (GZ)                    HKUST (GZ)
+                                               Shenzhen, China                 Beijing, China         Guangzhou, China          Guangzhou, China             Guangzhou, China
+                                                                                                                                                              Institute of Deep
+                                                                                                                                                                 Perception
+                                                                                                                                                                 Technology
+                                                                                                                                                                Wuxi, China
+                                         Abstract
+                                         Radio map reconstruction is essential for enabling advanced applica-
+                                         tions, yet challenges such as complex signal propagation and sparse
+                                         observational data hinder accurate reconstruction in practical sce-
+                                         narios. Existing methods often fail to align physical constraints with
+                                         data-driven features, particularly under sparse measurement condi-
+                                         tions. To address these issues, we propose Physics-Aligned Radio
+                                         Map Diffusion Model (PhyRMDM), a novel framework that es-
+                                         tablishes cross-domain representation alignment between physical
+                                         principles and neural network features through dual learning path-
+                                         ways. The proposed model integrates Physics-Informed Neural
+                                         Networks (PINNs) with a representation alignment mech-
+                                         anism that explicitly enforces consistency between Helmholtz
+                                         equation constraints and environmental propagation patterns. Ex-         Figure 1: Schematic of the PhyRMDM architecture integrat-
+                                         perimental results demonstrate significant improvements over state-      ing the Helmholtz equation for path loss. The dual UNet
+                                         of-the-art methods, achieving NMSE of 0.0031 under Static Radio          design uses UNet 1 with PINN-based physical constraints
+                                         Map (SRM) conditions, and NMSE of 0.0047 with in Dynamic Ra-             and UNet 2 for diffusion-based refinement. Guided by losses
+                                         dio Map (DRM) scenarios. The proposed representation alignment           (𝐿PDE , 𝐿BC , 𝐿Source ), it ensures accurate and robust radio map
+                                         paradigm provides 37.2% accuracy enhancement in ultra-sparse             predictions.
+                                         cases (1% sampling rate), confirming its effectiveness in bridging
+                                         physics-based modeling and deep learning for radio map recon-
+                                         struction. The code can be found on the website: Code
+                                                                                                                  1    Introduction
+                                         CCS Concepts
+                                                                                                                  With the continuous breakthroughs made by humans in informa-
+                                         • Computing methodologies → Machine learning; Neural net-                tion technology, some new concepts and technologies have begun
+                                         works; Probabilistic models; • Information systems → Wireless            to emerge, such as 5G, 6G communications, terahertz communica-
+                                         networks.                                                                tions, and autonomous driving technology [13, 16, 43]. In order to
+                                                                                                                  fully utilize the advantages of various technologies, It is particularly
+                                         Keywords                                                                 important to plan the base station layout and allocate frequency
+                                         Radio Map Generation, Generative Modeling, 6G Networks, Spatial          resources precisely and efficiently [40].
+                                         Attention, Wireless Communications                                          Planning and allocation are closely linked to radio frequency (RF)
+                                                                                                                  radio maps. These maps are like a spatial snapshot of RF signals.
+                                         ∗ Equal contribution.                                                    They are really important because they show how signal power is
+                                         † Correspondence to Yutao Yue <yutaoyue@hkust-gz.edu.cn>                 spread out in different areas. This distribution, referred to as the
+MM ’25, October 27–31, 2025, Dublin, Ireland                                                                                      Haozhe Jia et al.
+
+
+geographical signal power spectral density (PSD), quantifies the ac-       constraints to enhance performance and improve generalization
+cumulation of RF signal power as a function of spatial location and        ability, surpassing traditional data-driven approaches. Unlike con-
+frequency. It also takes into account how these factors are related        ventional neural networks that rely heavily on extensive datasets to
+and how they might change over time. Geographical characteristics          identify patterns, this way incorporate physical principles, enabling
+influence signal paths [5] based on RF propagation properties, with        the model to utilize prior knowledge and physical constraints. This
+signal strength quantified in dBm and associated with power at-            hybrid approach effectively addresses challenges such as limited
+tenuation. Two principal mapping approaches [25] exist: field mea-         data availability and complex propagation environments. During
+surement, which uses professional RF equipment for precise power           PINN training [26, 27], the optimization process minimizes not only
+capture and attenuation assessment but yields localized, discontin-        the traditional loss of data fit-representing not only the deviation
+uous data [25] and model prediction, such as ray-tracing methods,          between the predicted and observed values but also the residuals
+which employ mathematical and physical principles to analyze               of the embedded physical equations, ensuring that the model is
+propagation environments comprehensively, enabling large-scale             in line with the representation of the physical information while
+data generation without extensive on-site measurements [7]. How-           improving the accuracy and robustness of the prediction.
+ever, manual collection methods have disadvantages such as high               However, directly applying physical constraints to diffusion mod-
+cost and low efficiency.                                                   els is challenging. Real-world radio environments are too complex
+   Most current radiomap estimation approaches fall into two main          to be described by a single, strict equation, and diffusion models
+categories: model-based and model-free methods, such as REM-               predict noise, making direct physical loss application impractical.
+GAN [44] and RadioGAT [22]. Model-based methods rely on pre-               To address this, we designed a dual U-Net architecture. One U-
+defined signal propagation models, like the log-distance path loss         Net (U-Net 1) is constrained by an approximate two-dimensional
+model for Wi-Fi radio map reconstruction or interpolation based on         Helmholtz equation to provide physical representation guidance.
+thin-plate spline kernels [1], but they struggle to capture complex        In parallel, a second U-Net (U-Net 2) [34] refines these features
+environmental effects such as shadowing and obstacles. Model-free          through a diffusion process, generating high-resolution radio maps.
+methods, on the other hand, explore neighborhood information               By leveraging the Helmholtz equation to inform the learning
+without assuming specific models, employing techniques such as             process, we enhance the model’s ability to generate accurate pre-
+Radial Basis Function interpolation and inverse distance weight-           dictions and improve its generalization in scenarios with sparse or
+ing. While more flexible, they depend heavily on the quality of            unevenly distributed data.
+observed samples and often assume uniform data distributions—an               This physical information representation alignment and ma-
+assumption that fails in practical scenarios like MDT, where user          chine learning principles enables PhyRMDM to accurately capture
+measurements are unevenly distributed. Additionally, variations in         complex spatial signal characteristics [30]. In experiments con-
+propagation models and parameters across training datasets fur-            ducted under the Static RM (SRM) setting, our model achieved an
+ther complicate the reconstruction process. As a result, integrating       NMSE of 0.0031 and an RMSE of 0.0125, outperforming state-
+model-based and model-free methods offers a promising avenue               of-the-art (SOTA) approaches. Extensive experimental validation
+for overcoming these challenges effectively [2].                           further highlights the model’s superior performance in reconstruct-
+   Diffusion models [28, 37] have emerged as a robust framework            ing radio maps across various challenging scenarios, establishing a
+in generative modeling [3, 19], achieving state-of-the-art results in      novel paradigm that combines physics-driven methodologies with
+image synthesis [29, 32, 33], inpainting [41] and other tasks [10, 38].    data-driven techniques to address real-world signal propagation
+These models leverage iterative denoising to effectively model com-        challenges [21].
+plex data distributions, enabling the generation of high-quality
+[8, 29], photorealistic images. Their flexibility and mathematical
+rigor have facilitated advancements in diverse applications, includ-
+ing creative content generation and medical imaging [4]. Recently,             • We propose the PhyRMDM, a physics-informed representa-
+diffusion models have been applied to radio map reconstruction,                  tion consistency framework that integrates the Helmholtz
+where capturing the spatial distribution of signal power is critical.            equation and diffusion processes within a dual U-Net ar-
+For instance, RadioDiff [39] demonstrates how these models address               chitecture. This design ensures physical consistency and
+the challenges posed by irregular and sparse signal environments                 significantly enhances the accuracy of radio map reconstruc-
+by simulating the propagation of radio waves [35]. However, the                  tion in sparse and complex propagation scenarios.
+limitation of data volume is a major challenge faced by the entire             • By aligning representation of Physics-Informed Neural Net-
+model field [24]. It severely restricts the model’s ability to learn the         works (PINNs), PhyRMDM embeds physical information
+laws of the complex physical world, and the diffusion model is no                representation alignment into the learning process, enabling
+exception. After in-depth analysis, We decided to solve this prob-               precise modeling of spatial signal characteristics, such as sig-
+lem by embedding physical laws to achieve the representational                   nal strength and path loss, while improving generalization
+alignment of physical information.                                               across diverse environments.
+   Just as humans use physical laws to better predict natural                  • Extensive experimental validation demonstrates that PhyR-
+phenomena, do models benefit in the same way? Even physical                      MDM achieves state-of-the-art performance, including an
+phenomena that have not occurred or been observed can be pre-                    NMSE of 0.0031 and RMSE of 0.0125 under the Static RM
+dicted. To leverage this capability, we combined our model with the              (SRM) setting, highlighting its robustness and scalability for
+Physics-Informed Neural Network (PINN) [20], integrating physical                real-world signal propagation challenges.
+Physics-Informed Representation Alignment for Sparse Radio-Map Reconstruction                                            MM ’25, October 27–31, 2025, Dublin, Ireland
+
+
+2 Related Work                                                                  lightweight physical constraint modules. The framework empha-
+                                                                                sizes representation alignment between multi-scale features and
+2.1 Radio Map Estimation
+                                                                                domain-specific signal characteristics, structured in two stages:
+Radio map estimation is essential for applications such as network
+                                                                                      • Conditional Generation Model (UNet 1):In this stage,
+planning and spectrum management. Traditional methods include
+                                                                                        input features are extracted and a Physics-Informed Neural
+model-based approaches, which utilize established signal propaga-
+                                                                                        Network (PINN) module enforces physical constraints to
+tion models like the log-distance path loss (LDPL) model for Wi-Fi
+                                                                                        achieve physical information representational alignment.
+radio map reconstruction [14]. Interpolation techniques, such as
+                                                                                      • Diffusion Model (UNet 2): In this stage, features are refined
+thin-plate splines [18], have also been employed to achieve spatially
+                                                                                        through a diffusion process to generate the final radio map
+continuous estimations. However, these methods often assume ideal
+                                                                                        estimation.
+conditions and may not accurately capture complex environmental
+factors like shadowing and multipath effects, leading to limitations
+in heterogeneous settings.
+                                                                                3.1     Problem Formulation
+                                                                                Reconstructing the radio map involves modeling the spatial dis-
+                                                                                tribution of wireless signals, which can be formulated using the
+2.2     Diffusion Models                                                        Helmholtz equation [15]. This equation provides a physical foun-
+Diffusion models can capture complex data distributions and have                dation for capturing signal propagation dynamics:
+been applied to radio map estimation. RadioDiff [28] enables sampling-
+free dynamic radio map construction, while RM-Gen [23] uses con-                        ∇2𝑢 (𝑥, 𝑦) + 𝑘 2 (𝑥, 𝑦)𝑢 (𝑥, 𝑦) = −𝑓 (𝑥, 𝑦),            (𝑥, 𝑦) ∈ Ω.         (1)
+ditional denoising diffusion to synthesize maps from minimal data.
+These methods reduce reliance on extensive measurements and                     where 𝑢 (𝑥, 𝑦) is the wireless signal strength, ∇2 is the Laplacian
+costly simulations.                                                             operator, 𝑘 (𝑥, 𝑦) is the wavenumber accounting for signal attenua-
+                                                                                tion and dispersion, 𝑓 (𝑥, 𝑦) is the source term, and Ω is the domain
+                                                                                of interest.
+2.3     Physics-Informed Neural Networks (PINNs)                                   In a discrete computational framework, the Laplacian ∇2𝑢 (𝑥, 𝑦)
+                                                                                is approximated using the central difference method, resulting in
+Physics-Informed Neural Networks (PINNs) [31] incorporate physi-
+                                                                                the discretized form:
+cal laws, typically expressed as partial differential equations (PDEs) [36],
+into neural network training to ensure predictions comply with
+                                                                                                      𝑢 (𝑖 + 1, 𝑗 ) + 𝑢 (𝑖 − 1, 𝑗 ) + 𝑢 (𝑖, 𝑗 + 1) + 𝑢 (𝑖, 𝑗 − 1)
+known physics, improving interpretability and generalization in                       Δℎ𝑢 (𝑖, 𝑗 ) =
+                                                                                                                                   ℎ2
+sparsedata scenarios. For radio map estimation, embedding the                                                                                                       (2)
+                                                                                                         4𝑢 (𝑖, 𝑗 )
+Helmholtz equation—describing wave propagation—into the loss                                          −             ,
+                                                                                                            ℎ2
+function enhances accuracy and robustness under challenging mea-
+                                                                                where ℎ denotes the grid spacing. Substituting this into the Helmholtz
+surement conditions.
+                                                                                equation, we define the residual at grid point (𝑖, 𝑗) as:
+   PINNs have been applied across diverse scientific and engineer-
+ing domains [6, 9], such as solving the Navier–Stokes equations                               𝑟 (𝑖, 𝑗) = Δℎ𝑢 (𝑖, 𝑗) + 𝑘 2 (𝑖, 𝑗)𝑢 (𝑖, 𝑗) − 𝑓 (𝑖, 𝑗),                (3)
+in fluid mechanics, incorporating constitutive laws in materials
+                                                                                where 𝑟 (𝑖, 𝑗) represents the discrepancy between the left and right-
+science, improving climate forecasts via conservation laws, and
+                                                                                hand sides of the discrete equation.
+modeling electromagnetic wave propagation. These applications
+                                                                                   To enforce the physical consistency of the network output, we
+demonstrate that physical constraints reduce overfitting and boost
+                                                                                define a PDE-constrained loss function:
+interpretability, especially with limited or noisy data.
+                                                                                                              1     ∑︁
+   Unlike conventional PINNs that enforce PDE residuals only at the                                 LPDE =               [𝑟 (𝑖, 𝑗)] 2,            (4)
+output, we adopt a Representation Alignment strategy that aligns                                            𝑁 int
+                                                                                                                          (𝑖,𝑗 ) ∈Ωint
+latent features with high-quality priors, ensuring both physical
+                                                                                where 𝑁 int is the number of interior grid points.
+consistency and semantic discriminability.
+                                                                                   Dirichlet boundary conditions, defined as 𝑢 (𝑖, 𝑗) = 𝑢 BC (𝑖, 𝑗), such
+                                                                                as those encountered in applications involving buildings or vehicles,
+3     Method                                                                    are enforced using a boundary loss term:
+The radio map estimation task aims to predict the spatial distribu-                                   1    ∑︁
+                                                                                               LBC =             [𝑢 (𝑖, 𝑗) − 𝑢 BC (𝑖, 𝑗)] 2,           (5)
+tion of wireless signal strength within a given area. Wireless signal                                𝑁 bc
+                                                                                                                  (𝑖,𝑗 ) ∈𝜕Ω
+propagation follows physical laws, such as electromagnetic wave
+                                                                                where 𝜕Ω represents the set of boundary grid points, and 𝑢 BC (𝑖, 𝑗)
+equations and path loss models [12]. Incorporating these physical
+                                                                                denotes the prescribed boundary values.
+constraints into learning-based models can significantly improve
+                                                                                    Additionally, if source data is provided, a source loss is defined
+the accuracy and reliability of predictions. Here is a complementary
+                                                                                as:
+approach we have developed : aligning learned representations with                                       1     ∑︁
+domain-specific priors to improve model efficiency and robustness.                          LSource =                [𝑢 (𝑖, 𝑗) − 𝑢 src (𝑖, 𝑗)] 2,   (6)
+                                                                                                        𝑁 src
+   As illustrated in Figure 2, we propose a diffusion-based proba-                                                 (𝑖,𝑗 ) ∈Ωsrc
+bilistic framework that integrates a dual UNet architecture with                where Ωsrc includes the grid points with known source values.
+MM ’25, October 27–31, 2025, Dublin, Ireland                                                                                                                     Haozhe Jia et al.
+
+
+
+
+          Discretization:� �, � = � � + �, � + � � − �, �
+                         + � �, � + � + � �, � − � −
+                        �� �, �
+
+
+
+
+                                                                PINN                                                                            Input
+                                                                                             RF–SA              (a) PhyRMDM
+                       (b) PINN
+
+
+                              ···                                                                                                                 ···
+                  ��                      ��                                                                                             ��−�               ��
+                                                                               (c) RF-SA
+
+                              �����                                          �����                                              Condition Model
+              ������                                         ������                                                             Diffusion Model
+                       FFT          α                                  FFT       α
+
+                                                  OUTPUT                                     OUTPUT
+                                         IFFT                                        IFFT                        PINN        Physics - Informed Neural Networks
+            ��������                                        ��������                                                             Anchor Condition
+                                                                                                                            Radio Frequency Spatial Condition
+                                                                                                                                 Martrix Product
+
+
+
+Figure 2: An illustration of the PhyRMDM framework. (a) shows the pipeline overview, combining a condition model and a
+diffusion model for radio map reconstruction. Key components include (b) a physics-constrained feature alignment module,
+which integrates physical priors with learned representations, and (c) Radio Frequency Spatial Attention (RF-SA), which aligns
+spatial and frequency features to enhance accuracy. The framework leverages anchor conditions and representation alignment
+to iteratively refine features, ensuring accurate predictions in complex propagation scenarios.
+
+
+   The total loss function combines these terms as:                                                   signal channels (e.g., signal strength, path loss), and a spatial mask
+            LPINN = 𝜆PDE LPDE + 𝜆BC LBC + 𝜆Source LSource,                             (7)            𝑚 ∈ {0, 1}𝐻 ×𝑊 indicating observation locations.
+                                                                                                         The network extracts multi-scale features {𝑧 1, 𝑧 2, . . . , 𝑧𝐿 } and
+where 𝜆PDE , 𝜆BC , and 𝜆Source are weighting factors that balance the                                 incorporates a representation alignment module in the decoder,
+contributions of each term.                                                                           which ensure adherence to physical laws while prioritizing align-
+   This formulation ensures that the network output adheres to                                        ment with pre-trained radio signal representations.
+the physical principles governing the propagation of the wireless                                        The loss function is defined as:
+signal while effectively incorporating the boundary and source
+constraints.                                                                                                     LCond = 𝜆MSE LMSE + 𝜆PINN LPINN + 𝜆Reg LReg,            (8)
+                                                                                                                       1 Í          2
+                                                                                                      where LMSE = 𝑁 𝑖 (𝑦ˆ𝑖 −𝑦𝑖 ) ensures the effectiveness and accuracy
+3.2     Model Architecture                                                                            of feature extraction by aligning the model output with the real data.
+Directly applying physical constraints to diffusion models is chal-                                   LReg represents a regularization term that promotes smoothness or
+lenging, as they predict noise rather than signal strength, and com-                                  penalizes overfitting, depending on the specific design of the model
+plex radio environments are difficult to model with a single equation.                                or the application.
+To address this, our model employs a dual U-Net architecture. One
+                                                                                                      3.2.2 UNet 2: Diffusion Model for Feature Refinement and Map
+U-Net (U-Net 1) is constrained by an approximate two-dimensional
+                                                                                                      Generation. UNet 2 serves as the second and critical stage in the
+Helmholtz equation to provide physical representation guidance.
+                                                                                                      overall framework, focusing on refining the features extracted by
+In parallel, a second U-Net (U-Net 2) refines these features through
+                                                                                                      UNet 1 and generating the final radio map estimation. Its input is the
+a diffusion process to generate the final radio map [17]. To en-
+                                                                                                      output 𝑦ˆ from UNet 1, which incorporates initial physics-informed
+hance feature transfer between the two U-Nets, we propose two
+                                                                                                      features and basic signal characteristics.
+innovative mechanisms: the Anchor Condition and RF-SA.
+                                                                                                         The diffusion process in UNet 2 begins with Gaussian noise,
+3.2.1 UNet 1: Conditional Generation Model with PINN Alignment.                                       𝑥𝑇 ∼ N (0, 𝐼 ). Through an iterative denoising process, the model
+UNet 1 serves as the initial stage for feature extraction and em-                                     progressively refines the input features to approximate the true spa-
+bedding physics-informed constraints. The input consists of ob-                                       tial distribution of radio signals. To enhance the integration of the
+served radio signal data 𝑥 ∈ R𝐶obs ×𝐻 ×𝑊 , where 𝐶 obs represents                                     conditional features from UNet 1, an Anchor Condition mechanism
+Physics-Informed Representation Alignment for Sparse Radio-Map Reconstruction                                    MM ’25, October 27–31, 2025, Dublin, Ireland
+
+
+is introduced. This mechanism is expressed as:                                   Algorithm 1 Physics-Aligned Radio Map Diffusion Model (Phy-
+                                                                                 RMDM)
+                            𝑓𝑡 = 𝜎 (𝑓d, t ) · 𝜙 (𝑓c, t )                   (9)   Input: Radio data 𝑥 ∈ R𝐶 ×𝐻 ×𝑊 , mask 𝑚 ∈ {0, 1}𝐻 ×𝑊 , noise levels
+where 𝑓d, t and 𝑓c, t represent the diffusion-related and condition-                                                 𝑇.
+related features, respectively, while 𝜎 and 𝜙 are implemented using                   Parameter: weights 𝜆MSE, 𝜆Reg, 𝜆PDE, 𝜆BC, 𝜆Source, 𝜆Cond, 𝜆Diff .
+1 × 1 convolutions and activation functions.                                                      Output: Reconstructed radio map ˆ     𝑦.
+   The loss function for UNet 2 is defined as the diffusion loss:                  1: Initialize U-Net1(𝜃 1 ), U-Net2(𝜃 2 )
+                                                                                   2: while not converged do
+                                                      𝑦)∥ 2 ],
+                   LDiff = E𝑥 0 ,𝑡,𝜖 [∥𝜖 − 𝜖𝜃 (𝑥𝑡 , 𝑡, ˆ                 (10)      3:    Stage 1: Physics-Guided Feature Extraction
+                                                                                   4:    Generate initial estimate 𝑦ˆ0 = U-Net𝜃1 (𝑥 ⊙ 𝑚)
+where 𝜖 denotes the noise to be predicted. This loss function plays                5:    Extract multi-scale features {𝑧𝑙 } from U-Net1 encoder
+a critical role in guiding the model to optimize the denoising pro-                6:    Compute physics losses:
+cess during diffusion, enabling it to learn the underlying signal                  7:    LPINN = 𝜆PDE LPDE + 𝜆BC LBC + 𝜆Source LSource
+distribution effectively.                                                          8:    Compute LCond = 𝜆MSE ∥𝑦ˆ0 − 𝑦 ∥ 2 + LPINN + 𝜆Reg LReg
+   By leveraging the pre-processed features from UNet 1 and re-                    9:    Stage 2: Conditional Diffusion Process
+fining them through the diffusion mechanism, UNet 2 achieves                      10:    Sample 𝑡 ∼ U (1,𝑇 ), 𝜖 ∼ N (0, 𝐼 )√
+enhanced accuracy and reliability in the final radio map estima-                                                  √
+                                                                                  11:    Corrupt estimate: 𝑦ˆ𝑡 = 𝛼𝑡 𝑦ˆ0 + 1 − 𝛼𝑡 𝜖
+tion. This architecture ensures the model fully capitalizes on both               12:    Apply RF-SA: 𝑧𝑙′ = RF-SA(𝑧𝑙 , 𝑥 RF ) {Radio Frequency-Spatial
+physics-informed priors and iterative refinement to produce high-                        Alignment}
+quality predictions.                                                              13:    Predict noise: 𝜖𝜃 = U-Net𝜃2 (𝑦ˆ𝑡 , 𝑡, {Anchor(𝑧𝑙′ )})
+                                                                                  14:    Compute LDiff = ∥𝜖 − 𝜖𝜃 ∥ 2
+3.2.3 Overview of Model Architecture. The proposed framework
+                                                                                  15:    Update Parameters
+consists of two main components: UNet 1 for feature extraction
+                                                                                  16:    LTotal = 𝜆Cond LCond + 𝜆Diff LDiff
+and representation alignment and UNet 2 for feature refinement
+                                                                                  17:    Update 𝜃 1, 𝜃 2 via ∇𝜃 LTotal
+and radio map generation. The overall training objective is defined
+                                                                                  18: end while
+by the total loss function:
+                                                                                  19: Generate final 𝑦ˆ via diffusion ancestral sampling conditioned
+                    LTotal = 𝜆Cond LCond + 𝜆Diff LDiff,                  (11)          on 𝑦ˆ0
+
+where 𝜆Cond and 𝜆Diff are weighting factors that balance the contri-
+butions of each stage.
+   In addition to the Anchor Condition mechanism, we introduce                   4.1    Dataset
+RF-SA (Radio Frequency-Spatial Attention) to enhance feature                     The RadioMapSeer dataset [42] contains 700 maps with unique
+transfer between the two U-Net components. RF-SA leverages spec-                 geographic data, including 50–150 buildings and 80 transmitter
+tral attributes by transforming features into the frequency domain               locations per map, plus ground truth. We use 500 maps for training
+using the Fast Fourier Transform (FFT), integrating them with spa-               and 200 for testing with no terrain overlap.
+tial features through an attention mechanism:                                       Maps from OpenStreetMap cover cities such as Ankara, Berlin,
+                                                                                 Glasgow, Ljubljana, London, and Tel Aviv. Transmitter, receiver,
+                     𝐹 attn = 𝛼 (FFT(𝐹 input )) · 𝐹 spatial,             (12)    and building heights are set to 1.5 m, 1.5 m, and 25 m, respectively,
+                                                                                 with transmitter power at 23 dBm and carrier frequency at 5.9 GHz.
+where 𝛼 represents a non-linear activation. This mechanism ad-                   Each map is a 256×256 binary image (1 m/pixel): ‘1’ for building
+dresses challenges in signal propagation and interference, ensuring              interiors, ‘0’ otherwise; transmitter positions are similarly encoded
+effective feature fusion and enhancing radio map reconstruction.                 with the transmitter pixel set to ‘1’.
+                                                                                    The radio maps in this dataset are generated using software such
+4    Experiment                                                                  as WinProp [11]. To ensure accurate ground truth for training, the
+                                                                                 dataset employs Maxwell’s equations to construct radio maps (RMs).
+This study evaluates PhyRMDM, a framework designed to overcome
+                                                                                 Pathloss is calculated by considering the reflection and diffraction
+the inherent challenges of applying physical constraints to diffusion-
+                                                                                 of electromagnetic rays. The dataset includes two types of RMs:
+based generative models for radio map reconstruction. Using the
+                                                                                 Static RM (SRM), which considers the impact of static buildings,
+RadioMapSeer dataset from the Pathloss RM Construction Chal-
+                                                                                 and Dynamic RM (DRM), which includes both static buildings and
+lenge, we validate our approach across three distinct experimental
+                                                                                 randomly generated vehicles along the roads. This comprehensive
+setups, comparing its performance against state-of-the-art models
+                                                                                 data set enables a robust evaluation of the performance of our model
+like RME-GAN, RadioUNet, and RadioDiff. The results demonstrate
+                                                                                 in realistic urban conditions.
+that our model consistently outperforms these methods. We also
+conduct a detailed ablation study to assess the contribution of in-
+dividual components. As shown in Figure 4, we provide a visual                   4.2    Experiment Setup
+comparison with RadioUNet, highlighting the improved quality                     We conducted experiments under the following three settings to
+and precision of our approach.                                                   evaluate the performance of our model:
+MM ’25, October 27–31, 2025, Dublin, Ireland                                                                                       Haozhe Jia et al.
+
+
+         Model                      NMSE ↓     RMSE ↓   SSIM ↑                      Model                  NMSE ↓     RMSE ↓     SSIM ↑
+         RME-GAN                      0.0115   0.0303   0.9323                      RME-GAN                 0.0118     0.0307    0.9219
+         RadioUNet                    0.0074   0.0244   0.9592                      RadioUNet               0.0089     0.0258    0.9410
+         UVM-Net                      0.0085   0.0304   0.9320                      UVM-Net                 0.0088     0.0301    0.9326
+         RadioDiff                    0.0049   0.0190   0.9691                      RadioDiff               0.0057     0.0215    0.9536
+         PhyRMDM (ours)              0.0031    0.0125    0.978                      PhyRMDM (ours)         0.0047     0.0146      0.968
+Table 1: Performance comparison of different models on the                  Table 2: Performance comparison of different models on the
+SRM setup in terms of NMSE, RMSE, and SSIM. PhyRMDM                         DRM setup in terms of NMSE, RMSE, and SSIM. PhyRMDM
+achieves the lowest NMSE/RMSE and highest SSIM, demon-                      shows strong robustness in dynamic environments, achiev-
+strating its ability to generate accurate and structurally con-             ing the lowest NMSE/RMSE and high SSIM, highlighting its
+sistent radio maps. These results confirm its effectiveness in              ability to manage complexity from moving objects and vary-
+combining physical constraints with diffusion-based model-                  ing propagation conditions.
+ing for static propagation environments.
+
+
+
+      • Setup 1 (SRM): The input includes building information              information into the input data alongside building and transmitter
+        and transmitter location data.                                      location information. The results in Table 2 illustrate that PhyR-
+      • Setup 2 (DRM): The input includes building information,             MDM consistently outperforms competing models, achieving an
+        transmitter location data, and vehicle information.                 NMSE of 0.0047, an RMSE of 0.0146, and an SSIM of 0.968.
+      • Setup 3 (Unbalanced Sample Distribution Among Re-                   These metrics demonstrate the robustness of PhyRMDM in model-
+        gions): In this setup, we sample the radio map at a random          ing dynamic urban environments, where additional complexity is
+        ratio between 1% and 10% in each region. The sparse obser-          introduced by moving objects such as vehicles.
+        vations are uniformly distributed across the sampled areas.
+                                                                            4.3.3 Setup 3: Unbalanced Sample Distribution. In the third setup,
+   The training was conducted on an NVIDIA RTX 4090 GPU, with               we tested the model’s ability to handle unbalanced sample dis-
+the model trained for approximately 500,000 steps to ensure con-            tributions, with sampling ratios varying randomly between 1%
+vergence and optimal performance. The hyperparameters for the               and 10%. Table 3 shows that PhyRMDM achieves the best per-
+loss function were carefully tuned to balance different objectives.         formance among all methods, with an NMSE of 0.0022 and an
+Specifically, the weights assigned to the various components were           RMSE of 0.0117. PhyRMDM significantly outperforms traditional
+as follows: 𝜆MSE (1.0), 𝜆Reg (0.1), 𝜆PDE (1.5), 𝜆BC (0.5), 𝜆Source (0.2),   interpolation-based methods, such as Kriging and RBF, as well as
+𝜆Cond (1.0), and 𝜆Diff (1.0). These hyperparameters were meticu-            deep learning approaches like AE, Deep AE, and Unet. These re-
+lously tuned to achieve an optimal trade-off between accuracy,              sults highlight PhyRMDM’s capability to generate high-quality
+generalization, and adherence to the underlying physical princi-            radio maps even in the presence of sparse and unevenly distributed
+ples.                                                                       observations.
+
+4.3     Results and Analysis                                                4.3.4 Overall Performance. Across all setups, PhyRMDM outper-
+To evaluate the performance of our proposed model, we conducted             forms state-of-the-art methods, achieving lower NMSE and RMSE
+experiments under three distinct setups: (1) Static Radio Maps              with higher SSIM. These results highlight its robustness, generaliz-
+(SRM), (2) Dynamic Radio Maps (DRM), and (3) Unbalanced Sample              ability, and efficiency, demonstrating its effectiveness for accurate
+Distribution Among Regions. The results for each setup are detailed         and reliable radio map construction.
+below, demonstrating the efficacy of PhyRMDM in comparison to
+existing state-of-the-art methods.                                          4.4    Ablation Study
+4.3.1 Setup 1: Static Radio Maps (SRM). In this configuration, we           To investigate the contribution of each loss component (LMSE ,
+utilized static building information and transmitter location data          LPINN , LReg ) to the overall performance of the model, we con-
+as inputs to assess the model’s performance. As presented in Ta-            ducted a series of ablation experiments, as summarized in Table
+ble 1, our proposed model, PhyRMDM, outperforms existing mod-               4. The results indicate that the combination of LMSE and LPINN
+els across all metrics. Specifically, PhyRMDM achieves the lowest           achieves relatively low errors, with an NMSE of 0.0041 and an
+NMSE of 0.0031 and RMSE of 0.0125, while attaining the highest              RMSE of 0.0155, suggesting that the physics-informed constraints
+SSIM of 0.978. These results indicate that PhyRMDM surpasses                imposed by LPINN are effective in improving prediction accuracy
+state-of-the-art models such as RadioDiff, RadioUNet, and RME-              and maintaining physical consistency. However, excluding LMSE
+GAN, demonstrating its capability to generate precise and struc-            while retaining LPINN and LReg results in a dramatic increase in
+turally consistent radio maps in static scenarios.                          both NMSE and RMSE, reaching 0.3716 and 0.2413, respectively.
+                                                                            This outcome underscores the essential role of LMSE in minimizing
+4.3.2 Setup 2: Dynamic Radio Maps (DRM). To evaluate the model’s            overall prediction errors and aligning the output with the ground
+performance under dynamic conditions, we incorporated vehicle               truth.
+Physics-Informed Representation Alignment for Sparse Radio-Map Reconstruction                                 MM ’25, October 27–31, 2025, Dublin, Ireland
+
+
+
+
+      PhyRMDM                    PhyRMDM                      Ground            PhyRMDM                PhyRMDM                    Ground
+      with PINN                 without PINN                   Truth            with PINN             without PINN                 Truth
+
+Figure 3: Visual comparison of ablation study on sparse radio map reconstruction. Each triplet shows results from PhyRMDM
+with PINN, without PINN, and ground truth. PINN enhances structural details and accuracy, highlighting its effectiveness in
+physics-guided reconstruction.
+
+
+   In contrast, the model utilizing LMSE and LReg without LPINN                             Model                  NMSE ↓       RMSE ↓
+achieves an NMSE of 0.0046 and an RMSE of 0.0182, demonstrat-
+                                                                                            AE                      0.2885       0.1238
+ing that regularization can partially enhance stability but does not
+                                                                                            Deep AE                 0.3152       0.1295
+fully capture the underlying physical constraints. The complete
+                                                                                            RadioUnet               0.0042       0.0148
+model, which incorporates all three loss components, achieves the
+                                                                                            RME - GAN               0.0036       0.0130
+best performance, with the lowest NMSE of 0.0031 and RMSE of
+0.0125. This significant improvement highlights the synergistic                             PhyRMDM (ours)          0.0022       0.0117
+effect of combining LMSE for error minimization, LPINN for embed-               Table 3: Performance comparison of different models for
+ding physics-based priors, and LReg for ensuring robustness and                 Setup 3 using NMSE and RMSE. PhyRMDM achieves the low-
+generalization.                                                                 est errors, showing its strength in handling unbalanced sam-
+   Figure 3 compares results with and without LPINN. Without it,                ple distributions and generating accurate radio maps under
+models produce blurred boundaries and oversmoothed transitions                  sparse, uneven observations.
+near buildings, failing to capture diffraction and reflection due
+to missing Helmholtz-based guidance. Adding LPINN enhances
+structural fidelity and enables fine-grained, physically consistent
+predictions even with sparse data, highlighting its importance for              constraining diffusion models is difficult due to complex radio en-
+realistic signal modeling.                                                      vironments and noise prediction. PhyRMDM tackles this with a
+   Overall, combining all loss components yields the best accuracy              dual U-Net design: one U-Net enforces physical alignment using an
+and stability, balancing error reduction, physical consistency, and             approximate Helmholtz equation, while the other refines the output
+regularization for reliable radio map reconstruction.                           through a parallel diffusion process. This approach produces accu-
+5    Conclusion                                                                 rate, robust radio maps even with sparse data. Experiments show
+We introduce the Physics-Informed Radio Map Diffusion Model                     PhyRMDM outperforms state-of-the-art methods across static, dy-
+(PhyRMDM), a framework for radio map reconstruction that inte-                  namic, and unbalanced scenarios, with notable improvements in
+grates physics-based constraints with generative models. Directly               NMSE, RMSE, and SSIM. While effective, the dual-U-Net structure
+MM ’25, October 27–31, 2025, Dublin, Ireland                                                                                              Haozhe Jia et al.
+
+
+              LMSE      LPINN      LReg        NMSE ↓   RMSE ↓      References
+                                                                     [1] Abdullah Alonazi, Yi Ma, and Rahim Tafazolli. 2017. Delaunay Triangulation
+                ✓         ✓         ×          0.0041   0.0155           Based Interpolation for Radio Map Construction with Reduced Calibration.
+                ×         ✓         ✓          0.3716   0.2413           In 2017 9th IEEE-GCC Conference and Exhibition (GCCCE). 1–9. doi:10.1109/
+                                                                         IEEEGCC.2017.8448199
+                ✓         ×         ✓          0.0046   0.0182       [2] Julien Audiffren and Jean-Pierre Bresciani. 2022. Model based or model free?
+                ✓         ✓         ✓          0.0031   0.0125           comparing adaptive methods for estimating thresholds in neuroscience. Neural
+                                                                         Computation 34, 2 (2022), 338–359.
+Table 4: Ablation results showing the effects of $L_MSE$,            [3] Wenshuo chen, Hongru Xiao, Erhang Zhang, Lijie Hu, Lei Wang, Mengyuan Liu,
+$L_PINN$, and $L_Reg$ on NMSE and RMSE. $L_MSE$ re-                      and Chen Chen. 2024. SATO: Stable Text-to-Motion Framework. In Proceedings of
+duces prediction errors, $L_PINN$ enforces physical consis-              the 32nd ACM International Conference on Multimedia (MM ’24). ACM, 6989–6997.
+                                                                         doi:10.1145/3664647.3681034
+tency, and $L_Reg$ improves stability and generalization.            [4] Florinel-Alin Croitoru, Vlad Hondru, Radu Tudor Ionescu, and Mubarak Shah.
+Combining all three yields the best performance, demon-                  2023. Diffusion models in vision: A survey. IEEE Transactions on Pattern Analysis
+                                                                         and Machine Intelligence 45, 9 (2023), 10850–10869.
+strating their synergistic effect on accuracy and robustness.        [5] S Di Matteo, Nicholeen M Viall, and L Kepko. 2021. Power spectral density
+                                                                         background estimate and signal detection via the multitaper method. Journal of
+                                                                         Geophysical Research: Space Physics 126, 2 (2021), e2020JA028748.
+                                                                     [6] Adnan Eghtesad, Jingye Tan, Jan Niklas Fuhg, and Nikolaos Bouklas. 2024. NN-
+                                                                         EVP: A physics informed neural network-based elasto-viscoplastic framework for
+                                                                         predictions of grain size-aware flow response. International Journal of Plasticity
+                                                                         181 (2024), 104072.
+                                                                     [7] Patrizia Frei, Evelyn Mohler, Alfred Bürgi, Jürg Fröhlich, Georg Neubauer, Char-
+                                                                         lotte Braun-Fahrländer, Martin Röösli, et al. 2009. A prediction model for personal
+                                                                         radio frequency electromagnetic field exposure. Science of the total environment
+                                                                         408, 1 (2009), 102–108.
+                                                                     [8] Jonathan Ho, Ajay Jain, and Pieter Abbeel. 2020. Denoising Diffusion Probabilistic
+                                                                         Models. arXiv:2006.11239 [cs.LG] https://arxiv.org/abs/2006.11239
+                                                                     [9] Beichao Hu and Dwayne McDaniel. 2023. Applying physics-informed neural
+                                                                         networks to solve Navier–Stokes equations for laminar flow around a particle.
+                                                                         Mathematical and Computational Applications 28, 5 (2023), 102.
+                                                                    [10] Lijie Hu, Songning Lai, Wenshuo Chen, Hongru Xiao, Hongbin Lin, Lu Yu,
+                                                                         Jingfeng Zhang, and Di Wang. 2024. Towards Multi-dimensional Explana-
+                                                                         tion Alignment for Medical Classification. arXiv:2410.21494 [cs.CV] https:
+                                                                         //arxiv.org/abs/2410.21494
+                                                                    [11] Ulrich Jakobus, Andrés G Aguilar, Gerd Woelfle, Johann Van Tonder, Marianne
+                                                                         Bingle, Kitty Longtin, and Martin Vogel. 2018. Recent advances of FEKO and
+                                                                         WinProp. In 2018 IEEE International Symposium on Antennas and Propagation &
+                                                                         USNC/URSI National Radio Science Meeting. IEEE, 409–410.
+                                                                    [12] Fenyu Jiang, Tong Li, Xingzai Lv, Hua Rui, and Depeng Jin. 2024. Physics-
+                                                                         informed neural networks for path loss estimation by solving electromagnetic
+                                                                         integral equations. IEEE Transactions on Wireless Communications (2024).
+                                                                    [13] Josep M. Jornet, Vitaly Petrov, Hua Wang, Zoya Popović, Dipankar Shakya, Jose V.
+                                                                         Siles, and Theodore S. Rappaport. 2024. The Evolution of Applications, Hardware
+                                                                         Design, and Channel Modeling for Terahertz (THz) Band Communications and
+                                                                         Sensing: Ready for 6G? Proc. IEEE (2024), 1–32. doi:10.1109/JPROC.2024.3412828
+                                                                    [14] Sukhoon Jung, Choon-oh Lee, and Dongsoo Han. 2011. Wi-Fi fingerprint-based
+                                                                         approaches following log-distance path loss model for indoor positioning. In
+                                                                         2011 IEEE MTT-S International Microwave Workshop Series on Intelligent Radio for
+Figure 4: Visualization of the results generated by PhyRMDM              Future Personal Terminals. IEEE, 1–2.
+compared to RadioUnet. The proposed PhyRMDM model                   [15] Davron Aslonqulovich Juraev, Praveen Agarwal, Ebrahim Eldesoky Elsayed, and
+                                                                         Nauryz Targyn. 2024. Helmholtz equations and their applications in solving
+demonstrates more fine-grained results and exhibits closer               physical problems. Advanced Engineering Science 4 (2024), 54–64.
+alignment with the ground truth data, highlighting its supe-        [16] Evizal Abdul Kadir, Raed Shubair, Sharul Kamal Abdul Rahim, Mohamed Himdi,
+riority in capturing intricate details.                                  Muhammad Ramlee Kamarudin, and Sri Listia Rosa. 2021. B5G and 6G: Next
+                                                                         Generation Wireless Communications Technologies, Demand and Challenges. In
+                                                                         2021 International Congress of Advanced Technology and Engineering (ICOTEN).
+                                                                         1–6. doi:10.1109/ICOTEN52080.2021.9493470
+is computationally heavy and sensitive to hyperparameters. Fu-      [17] Bahjat Kawar, Michael Elad, Stefano Ermon, and Jiaming Song. 2022. Denoising
+ture work will focus on improving efficiency, adapting to dynamic        diffusion restoration models. Advances in Neural Information Processing Systems
+                                                                         35 (2022), 23593–23606.
+conditions, and enabling real-time, large-scale applications with   [18] Wolfgang Keller and Andrzej Borkowski. 2019. Thin plate spline interpolation.
+multi-source data and better interpretability for 5G/6G network          Journal of Geodesy 93 (2019), 1251–1269.
+optimization and spectrum management.                               [19] Songning Lai, Ninghui Feng, Jiechao Gao, Hao Wang, Haochen Sui, Xin Zou,
+                                                                         Jiayu Yang, Wenshuo Chen, Hang Zhao, Xuming Hu, and Yutao Yue. 2024. FTS:
+                                                                         A Framework to Find a Faithful TimeSieve. arXiv:2405.19647 [cs.LG] https:
+                                                                         //arxiv.org/abs/2405.19647
+                                                                    [20] Zaharaddeen Karami Lawal, Hayati Yassin, Daphne Teck Ching Lai, and Azam
+                                                                         Che Idris. 2022. Physics-informed neural network (PINN) evolution and beyond:
+                                                                         A systematic literature review and bibliometric analysis. Big Data and Cognitive
+                                                                         Computing 6, 4 (2022), 140.
+                                                                    [21] Peng Li, Xiaoping Lu, and Song-Ping Zhu. 2020. Pricing weather derivatives
+                                                                         with the market price of risk extracted from the utility indifference valuation.
+                                                                         Computers & Mathematics with Applications 79, 12 (2020), 3394–3409. doi:10.
+                                                                         1016/j.camwa.2020.02.007
+                                                                    [22] Xiaojie Li, Songyang Zhang, Hang Li, Xiaoyang Li, Lexi Xu, Haigao Xu, Hui Mei,
+                                                                         Guangxu Zhu, Nan Qi, and Ming Xiao. 2024. RadioGAT: A Joint Model-Based
+Physics-Informed Representation Alignment for Sparse Radio-Map Reconstruction                                                    MM ’25, October 27–31, 2025, Dublin, Ireland
+
+
+     and Data-Driven Framework for Multi-Band Radiomap Reconstruction via Graph                 arXiv:2102.12092 [cs.CV] https://arxiv.org/abs/2102.12092
+     Attention Networks. IEEE Transactions on Wireless Communications 23, 11 (Nov.         [33] Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn
+     2024), 17777–17792. doi:10.1109/twc.2024.3457157                                           Ommer. 2022. High-Resolution Image Synthesis with Latent Diffusion Models.
+[23] Xuanhao Luo, L Zhizhen, Zhiyuan Peng, X Dongkuan, and Yuchen Liu. 2024.                    arXiv:2112.10752 [cs.CV] https://arxiv.org/abs/2112.10752
+     Rm-gen: Conditional diffusion model-based radio map generation for wireless           [34] Olaf Ronneberger, Philipp Fischer, and Thomas Brox. 2015. U-net: Convolu-
+     networks. In 2024 IFIP Networking Conference (IFIP Networking). IEEE, 543–548.             tional networks for biomedical image segmentation. In Medical image computing
+[24] Alexandra L’heureux, Katarina Grolinger, Hany F Elyamany, and Miriam AM                    and computer-assisted intervention–MICCAI 2015: 18th international conference,
+     Capretz. 2017. Machine learning with big data: Challenges and approaches. Ieee             Munich, Germany, October 5-9, 2015, proceedings, part III 18. Springer, 234–241.
+     Access 5 (2017), 7776–7797.                                                           [35] Hervé Sizun. 2005. Introduction to the Propagation of Radio Waves. Radio Wave
+[25] Edwin D Mantiply, Kenneth R Pohl, Samuel W Poppell, and Julia A Murphy. 1997.              Propagation for Telecommunication Applications (2005), 1–12.
+     Summary of measured radiofrequency electric and magnetic fields (10 kHz to            [36] D Sloan, S Vandewalle, and E Süli. 2012. Partial differential equations. (2012).
+     30 GHz) in the general and work environment. Bioelectromagnetics: Journal of          [37] Jiaming Song, Chenlin Meng, and Stefano Ermon. 2020. Denoising diffusion
+     the Bioelectromagnetics Society, The Society for Physical Regulation in Biology and        implicit models. arXiv preprint arXiv:2010.02502 (2020).
+     Medicine, The European Bioelectromagnetics Association 18, 8 (1997), 563–577.         [38] Jiaming Song, Chenlin Meng, and Stefano Ermon. 2022. Denoising Diffusion
+[26] Simone Monaco and Daniele Apiletti. 2023. Training physics-informed neural                 Implicit Models. arXiv:2010.02502 [cs.LG] https://arxiv.org/abs/2010.02502
+     networks: One learning to rule them all? Results in Engineering 18 (2023), 101023.    [39] Xiucheng Wang, Keda Tao, Nan Cheng, Zhisheng Yin, Zan Li, Yuan Zhang, and
+[27] Mohammad Amin Nabian, Rini Jasmine Gladstone, and Hadi Meidani. 2021.                      Xuemin Shen. 2024. RadioDiff: An Effective Generative Diffusion Model for
+     Efficient training of physics-informed neural networks via importance sampling.            Sampling-Free Dynamic Radio Map Construction. IEEE Transactions on Cognitive
+     Computer-Aided Civil and Infrastructure Engineering 36, 8 (2021), 962–977.                 Communications and Networking (2024).
+[28] Alexander Quinn Nichol and Prafulla Dhariwal. 2021. Improved denoising diffu-         [40] Douglas W. Webbink. 1977. The Value of the Frequency Spectrum Allocated
+     sion probabilistic models. In International conference on machine learning. PMLR,          to Specific Uses. IEEE Transactions on Electromagnetic Compatibility EMC-19, 3
+     8162–8171.                                                                                 (1977), 343–351. doi:10.1109/TEMC.1977.303607
+[29] Mang Ning, Mingxiao Li, Jianlin Su, Haozhe Jia, Lanmiao Liu, Martin Beneš,            [41] Ling Yang, Zhilong Zhang, Yang Song, Shenda Hong, Runsheng Xu, Yue Zhao,
+     Albert Ali Salah, and Itir Onal Ertugrul. 2024. DCTdiff: Intriguing Properties             Wentao Zhang, Bin Cui, and Ming-Hsuan Yang. 2023. Diffusion models: A
+     of Image Generative Modeling in the DCT Space. arXiv:2412.15032 [cs.CV]                    comprehensive survey of methods and applications. Comput. Surveys 56, 4 (2023),
+     https://arxiv.org/abs/2412.15032                                                           1–39.
+[30] M. Raissi, P. Perdikaris, and G.E. Karniadakis. 2019. Physics-informed neural         [42] Cagkan Yapar, Ron Levie, Gitta Kutyniok, and Giuseppe Caire. 2022. Dataset of
+     networks: A deep learning framework for solving forward and inverse problems               Pathloss and ToA Radio Maps with Localization Application. doi:10.21227/0gtx-
+     involving nonlinear partial differential equations. J. Comput. Phys. 378 (2019),           6v30
+     686–707. doi:10.1016/j.jcp.2018.10.045                                                [43] Ekim Yurtsever, Jacob Lambert, Alexander Carballo, and Kazuya Takeda. 2020. A
+[31] Maziar Raissi, Paris Perdikaris, and George E Karniadakis. 2019. Physics-informed          Survey of Autonomous Driving: Common Practices and Emerging Technologies.
+     neural networks: A deep learning framework for solving forward and inverse                 IEEE Access 8 (2020), 58443–58469. doi:10.1109/ACCESS.2020.2983149
+     problems involving nonlinear partial differential equations. Journal of Computa-      [44] Songyang Zhang, Achintha Wijesinghe, and Zhi Ding. 2023. RME-GAN: A
+     tional physics 378 (2019), 686–707.                                                        Learning Framework for Radio Map Estimation Based on Conditional Generative
+[32] Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec Rad-            Adversarial Network. IEEE Internet of Things Journal 10, 20 (2023), 18016–18027.
+     ford, Mark Chen, and Ilya Sutskever. 2021. Zero-Shot Text-to-Image Generation.             doi:10.1109/JIOT.2023.3278235
+

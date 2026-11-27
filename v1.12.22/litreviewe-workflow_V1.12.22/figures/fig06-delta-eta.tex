@@ -1,0 +1,37 @@
+\begin{tikzpicture}[>=Latex,font=\scriptsize]
+% ---- orden de las etapas ----
+\node[mal,text width=4.4cm] (el) at (2.30,0) {\textbf{elegibilidad} decidida antes de extraer (I3)};
+\node[caja,text width=4.6cm] (ex) at (8.60,0) {\textbf{extracción}: registro DELTA del incluido};
+\draw[fle] (el) -- (ex);
+\node[nota,text width=4.4cm] at (2.30,0.98) {ninguna apreciación cambia esta decisión (\S4.4)};
+
+% ---- campos DELTA ----
+\node[caja,text width=2.5cm] (d) at (1.40,-1.70) {\textbf{D} dominio\\ área, sistema, población o contexto\\ \emph{no es puntaje}};
+\node[caja,text width=2.5cm] (e) at (4.10,-1.70) {\textbf{E} evidencia\\ diseño de validación};
+\node[caja,text width=2.5cm] (l) at (6.80,-1.70) {\textbf{L} lente\\ subtópico y problema\\ \emph{ancla de alcance}};
+\node[caja,text width=2.5cm] (t) at (9.50,-1.70) {\textbf{T} técnica\\ método o familia};
+\node[caja,text width=2.5cm] (a) at (12.20,-1.70) {\textbf{A} valoración\\ resultados, métricas, hallazgo};
+
+% ---- apreciación ----
+\node[avis,text width=12.6cm] (ap) at (6.80,-3.45)
+  {\textbf{apreciación E--T--A}: se deriva solo de E, T y A; obligatoria, descriptiva y no excluyente (\S5.1.1)\\
+   E: adecuación de la evidencia · T: transparencia de la técnica · A: adecuación de la valoración};
+\draw[fle,shorten >=1.6pt] (e.south) -- (e.south |- ap.north);
+\draw[fle,shorten >=1.6pt] (t.south) -- (t.south |- ap.north);
+\draw[fle,shorten >=1.6pt] (a.south) -- (a.south |- ap.north);
+
+% ---- etiquetas ----
+\node[caja,text width=12.6cm] (lab) at (6.80,-4.65)
+  {\id{Adequate} · \id{Limited} · \id{Inadequate} · \id{Not reported} · \id{Not accessed} · \id{Not applicable}\\
+   {\scriptsize la falta de dato nunca se codifica como \id{Inadequate}; sin puntaje agregado ni ranking (\lin{264}--\lin{266})}};
+\draw[fle,shorten >=1.6pt] (ap) -- (lab);
+
+% ---- destino: síntesis calificada ----
+\node[ok,text width=8.2cm] (syn) at (6.80,-5.75)
+  {\textbf{síntesis calificada} (\S5.2): el vector E--T--A\\ califica la fuerza y la incertidumbre de las afirmaciones};
+\draw[fle,shorten >=1.6pt] (lab) -- (syn);
+
+\node[nota,text width=12.6cm] at (6.80,-6.75)
+  {\textbf{$\times$ no hay retorno a la elegibilidad} (I3). Un \id{Adequate} no certifica corrección factual ni bajo
+   riesgo de sesgo (\lin{266}); la apreciación califica la interpretación y nunca excluye, degrada ni selecciona (\lin{254}).};
+\end{tikzpicture}

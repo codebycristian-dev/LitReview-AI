@@ -1,0 +1,247 @@
+\section{Garantías de ejecución}\label{sec:garantias}
+
+\subsection{Estado de trabajo: qué retiene y cómo se lleva}
+
+Se mantiene un \textbf{estado de trabajo} estructurado y compacto, separado del informe de un solo archivo. Debe retener
+lo siguiente, agrupado por función (\S3.1, \lin{89}):
+
+{\small
+\begin{longtable}{@{}P{0.175\linewidth}P{0.755\linewidth}@{}}
+\toprule
+Grupo & Contenido que debe quedar registrado\\
+\midrule
+\endhead
+\midrule
+Protocolo y cobertura & Protocolo aprobado; celdas de cobertura fuente/subtópico/contexto planificadas y ejecutadas; clases
+de fuente; familias editoriales de los estudios incluidos; modo de persecución; evaluaciones de disparador por subtópico
+con sus razones; seed IDs requeridos; ejecución y rutas de persecución; resultados de compuerta.\\
+Consultas & Techo aprobado, consultas distintas consumidas, orden de hits devuelto por la fuente cuando sea observable,
+valor de \id{per_query_stop} por consulta, hits cribados, hits no cribados observables, contador de no rendimiento
+consecutivo, motivo de parada (incluido \id{no_yield_limit}) y cualquier colisión entre cobertura y presupuesto.\\
+Registros & IDs estables de estudio y sus disposiciones; cláusulas de exclusión con su procedencia; resultados de retracción
+(\S4.3); claves BibTeX; ubicaciones en el árbol.\\
+No resueltos & Por estudio: ID estable, cláusula o cláusulas pendientes, evidencia no disponible o en conflicto, rutas de
+resolución intentadas y su resultado, y etiqueta cualitativa de impacto potencial --- \id{potentially consequential},
+\id{not shown consequential} o \id{indeterminate} --- con una razón fundada; además el numerador observado y el denominador
+de únicos cribados usados para \id{bounded_limits}.\\
+Extracción & Entradas DELTA de los incluidos y registros de apreciación E--T--A (tres etiquetas, racionales y
+localizadores).\\
+\bottomrule
+\end{longtable}
+}
+
+Se usan IDs estables y el estado se actualiza después de cada operación completada; no se depende de la memoria narrativa de
+pasos anteriores. Puede usarse una representación JSON ligera con el validador. El estado de trabajo no es un entregable y
+no se publica en el informe (\lin{89}).
+
+\textbf{Medio de estado} (\lin{91}). Siempre que las herramientas puedan escribir un archivo, el estado vive en un archivo
+separado de \id{InputGatedEvidence.md} (por ejemplo \id{state.json} en el directorio de trabajo) y se registra
+\id{state: file}. Si no, se mantiene como un bloque estructurado en la conversación, reemitido completo en cada compuerta, y
+se registra \id{state: context}. Cada compuerta y cada conteo de \S7 se evalúan leyendo el estado, y los conteos se suman a
+partir de las disposiciones por registro, nunca del recuerdo de pasos previos. Si una parte del estado que una compuerta o
+una ecuación necesita ya no está disponible, \textbf{no se reconstruye}: esa obligación se reporta como obligación de
+esfuerzo incumplida y la corrida se etiqueta \id{PROTOCOL_PARTIAL}.
+
+\textbf{Estado persistente y reutilización} (\lin{93}). Se mantiene un archivo de estado por proyecto de revisión a través de
+corridas. Una corrida nueva lo carga, añade una entrada de corrida (run ID, fecha, versión de la habilidad, protocolo) y
+nunca sobrescribe entradas anteriores. Cada consulta se escribe en el estado al terminar --- cadena, fuente, subtópico,
+fecha de ejecución, ruta de acceso, rendimiento, hits cribados, hits no cribados observables y motivo de parada ---, no al
+final de la corrida. Una consulta de una corrida anterior cuenta para la cobertura de la nueva solo si (1) su registro está
+completo en el estado, (2) su redacción de subtópico, fuente y ventana son las mismas que en el protocolo nuevo o están en
+la lista de reutilización aprobada, y (3) el nuevo Protocolo la lista como reutilizada con su fecha original. Los registros
+de corridas anteriores conservan sus disposiciones y se vuelven a cribar con la calibración nueva, registrando el cambio de
+disposición con el run ID. Una consulta sin registro completo no cuenta y su celda se vuelve a consultar. Si no existe
+estado anterior, la corrida empieza vacía y lo dice.
+
+\subsection{Tolerancia de elegibilidad no resuelta}
+
+La fracción por defecto \id{max_fraction = 0.10} es un techo \textbf{operativo} sobre la razón
+\emph{elegibilidad no resuelta} / \emph{estudios únicos cribados en título y resumen}. Se usan estudios únicos
+deduplicados, numerador y denominador derivados del estado, y ningún redondeo antes de la comparación. Cuando el
+denominador es cero la razón es \id{undefined}, no cero; si hay estudios no resueltos pese a cero estudios cribados, el
+estado es inconsistente y debe corregirse desde la evidencia registrada (\lin{95}).
+
+Cada estudio no resuelto conserva ID estable, la cláusula de elegibilidad sin decidir, la evidencia faltante o en
+conflicto, las rutas de acceso aprobadas intentadas, el resultado de cada intento y una siguiente acción de resolución
+cuando sea factible. Tener un estudio no resuelto no autoriza a tratarlo como excluido ni como incluido (I2). Antes de la
+clasificación final se evalúa si cada no resuelto podría alterar plausiblemente una rama de nivel 1, la ubicación de una
+técnica, una contradicción material o una conclusión principal, y se etiqueta \id{potentially consequential},
+\id{not shown consequential} o \id{indeterminate}, con un racional específico y fundado. No se infiere calidad,
+fiabilidad, adecuación científica ni ausencia de incertidumbre consecuente a partir de una razón en o por debajo del
+límite; denominadores pequeños y registros de alto impacto exigen cautela explícita.
+
+Cambiar la tolerancia exige una enmienda de protocolo aprobada (\S4.5); un límite excedido es una obligación de esfuerzo
+incumplida aunque las rutas de resolución se hayan agotado. Un ítem no resuelto dentro del límite, tras intentos factibles
+documentados, es un ítem acotado y no una obligación de esfuerzo por sí mismo. Una etiqueta consecuente o indeterminada
+exige divulgación prominente y afirmaciones calificadas, pero \textbf{no cambia automáticamente la clasificación de
+completitud}: el estado mide ejecución del protocolo, no confianza epistémica.
+
+\subsection{Validez y completitud son resultados independientes}
+
+\id{state_valid = false} significa que al menos una invariante de consistencia aplicable está violada (por ejemplo conteos
+contradictorios, disposiciones inválidas o citas huérfanas). \id{completion_status = PROTOCOL_PARTIAL} significa que una o
+más obligaciones de esfuerzo siguen sin cumplirse (por ejemplo cobertura de búsqueda faltante), o que un ítem acotado excede
+su límite, aunque todos los datos registrados sean consistentes. \id{PROTOCOL_MET_BOUNDED} significa que toda obligación
+de esfuerzo se cumplió y lo único abierto son ítems acotados dentro de sus límites. \id{PROTOCOL_MET} afirma solo que el
+protocolo aprobado se ejecutó, que toda obligación aplicable se cumplió y que no queda ningún ítem acotado: no significa que
+la búsqueda fuera exhaustiva ni que los hallazgos sean correctos (\lin{97}).
+
+Un estado inválido \textbf{nunca se entrega}. Se repara \textbf{una sola vez} desde el estado registrado, solo recomputando
+valores o retirando elementos no sostenidos, nunca añadiendo contenido, y se revalida. Si sigue inválido, no se entrega
+contenido de revisión: se reportan al usuario las invariantes violadas.
+
+\subsection{Tipos de obligación}
+
+Cada obligación incumplida es una \textbf{obligación de esfuerzo} o un \textbf{ítem acotado} (\lin{99}).
+
+{\small
+\begin{longtable}{@{}P{0.145\linewidth}P{0.785\linewidth}@{}}
+\toprule
+Tipo & Definición y ejemplos\\
+\midrule
+\endhead
+\midrule
+Obligación de esfuerzo & Puede cumplirse con más trabajo con las herramientas disponibles: una celda de cobertura nunca
+consultada; un subtópico que paró ni por la regla de saturación ni por su presupuesto; una semilla de persecución requerida
+no ejecutada; una compuerta G0--G4 no pasada; una compuerta de diversidad editorial \textbf{vinculante} fallida; o estado que
+ya no está disponible.\\
+Ítem acotado & (a) un subtópico que alcanzó su \id{query_budget} operativo aprobado con la cobertura obligatoria cumplida
+pero sin satisfacer la condición heurística de saturación (\S4.2); (b) una comprobación de retracción o de verificación de
+registro (año o identificador) que quedó \id{unchecked} o sin resolver porque su ruta era inalcanzable tras el reintento
+acotado, con intentos permitidos documentados, mientras la fracción de no resueltos se mantiene dentro de
+\id{bounded_limits}; (c) una semilla de persecución requerida cuya lista de referencias o de citantes no pudo leerse
+(\S4.6).\\
+\bottomrule
+\end{longtable}
+}
+
+Un ítem acotado que excede su límite es una obligación de esfuerzo. El estado sigue esta lista: cualquier obligación de
+esfuerzo da \id{PROTOCOL_PARTIAL}; solo ítems acotados dan \id{PROTOCOL_MET_BOUNDED}; ninguno da \id{PROTOCOL_MET}.
+Todo ítem acotado permanece visible en la sección Protocolo, y ningún estado significa que la búsqueda fuera exhaustiva.
+
+\subsection{Compuertas observables}
+
+Una compuerta pasa solo cuando lo sostiene el estado registrado y, donde existan, comprobaciones deterministas; la
+afirmación de éxito de un modelo es insuficiente (\lin{101}).
+
+{\small
+\begin{longtable}{@{}P{0.045\linewidth}P{0.885\linewidth}@{}}
+\toprule
+G & Condición de paso\\
+\midrule
+\endhead
+\midrule
+G0 & Protocolo aprobado y sus campos requeridos de alcance, fuentes y elegibilidad fijados. No se busca antes de G0.\\
+G1 & Todas las celdas de cobertura requeridas tienen evidencia de consulta ejecutada y toda clase de fuente aplicable tiene
+una fuente ejecutada o una exención aprobada. Celdas faltantes y clases no eximidas inalcanzables se registran como
+incompletas y hacen fallar G1. El modo de persecución aprobado y sus decisiones de disparador por subtópico están
+registrados, y la persecución requerida (\S4.6) está ejecutada o registrada como incompleta. Se siguen rutas de acceso,
+conteos cribados y no cribados observables por consulta y observaciones explícitas de parada \id{no_yield_limit}. Una
+parada por profundidad no establece adecuación de evidencia, y la cobertura incompleta no se convierte en una afirmación de
+rendimiento cero.\\
+G2 & Cada registro único procesado tiene exactamente una disposición compatible, con una cláusula de exclusión anclada en
+evidencia cuando se excluyó; los contadores reconcilian y los no resueltos siguen sin resolver. Se verifican sus IDs,
+cláusulas faltantes, intentos de resolución, cálculo de la fracción y etiquetas de impacto potencial en lugar de descartar
+en silencio una incertidumbre consecuente.\\
+G3 & Donde se usa SI-01, los hashes de fuente y de afirmación deben estar vigentes, los estados soportado o calificado deben
+ser trazables, y las evaluaciones faltantes o en disputa no se representan como evidencia chequeada. Cada estudio incluido
+tiene sus campos DELTA, su apreciación E--T--A descriptiva, su estado de acceso y su ID estable; un valor ausente o no
+sostenido se marca explícitamente (\id{Not reported}, \id{Not accessed} o \id{Not applicable}, \S5.1) en lugar de fabricarse.\\
+G4 & Donde se usa SI-01, se rechazan las evaluaciones obsoletas o en conflicto provenientes de síntesis automática y se
+califican las contradicciones entre estudios. Los IDs de papers incluidos concuerdan con las ubicaciones \texttt{[E]}, las
+afirmaciones usan evidencia permitida y se respetan las restricciones de tier del árbol. Los chequeos mecánicos de IDs y
+citas no pueden certificar interpretación científica.\\
+G5 & Donde se usa SI-01, se divulgan por separado las afirmaciones evaluadas por modelo y las revisadas de forma
+independiente. Las secciones requeridas, las citas y la bibliografía validan, y las ecuaciones de conteo observado validan
+sobre el estado de trabajo. El informe se etiqueta \id{PROTOCOL_MET} solo si pasan todas las compuertas, la cobertura
+requerida y toda compuerta de diversidad editorial vinculante, y no queda ningún ítem acotado; \id{PROTOCOL_MET_BOUNDED}
+si pasan y lo único abierto son ítems acotados dentro de sus límites. En otro caso se etiqueta \id{PROTOCOL_PARTIAL}, se
+declaran las obligaciones incumplidas y no se afirma que el protocolo se cumplió ni que quedó acotado. Cumplir
+\id{bounded_limits} nunca valida fiabilidad científica; se divulgan todos los casos consecuentes o indeterminados y se
+califican las afirmaciones de árbol y síntesis afectadas.\\
+\bottomrule
+\end{longtable}
+}
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{figures/fig07-completitud}}
+\caption{Ruta de fin de corrida. Las obligaciones de esfuerzo llevan a \id{PROTOCOL_PARTIAL}, que se entrega con sus
+obligaciones declaradas; los ítems acotados llevan a \id{PROTOCOL_MET_BOUNDED}; sin ítems abiertos, a
+\id{PROTOCOL_MET}. La validez del estado es un eje separado.}
+\label{fig:completitud}
+\end{figure}
+
+\subsection{Verificación: tres campos y dos líneas de alcance}
+
+Se reportan por separado \id{structural_verification} (\id{machine} o \id{manual}), \id{source_claim_check}
+(\id{performed} con los IDs de afirmación chequeados y localizadores, \id{partial}, o \id{not_independently_checked}) y
+\id{scientific_interpretation_check} (\id{independent_review} con revisor y método registrados, o
+\id{not_independently_checked}). Los dos últimos son divulgaciones de aseguramiento factual e interpretativo y nunca
+alteran la elegibilidad ni elevan mecánicamente la completitud. \textbf{Nunca se declara chequeo independiente cuando lo
+hizo el mismo modelo} (\lin{110}).
+
+Por compatibilidad, se registra \id{verification: machine} cuando el validador corrió sobre el estado final y reportó los
+chequeos que ejecutó, y \id{verification: manual} en cualquier otro caso (incluidos la ausencia de validador o un validador
+que no puede reportar sus chequeos), junto con el medio de estado. La verificación es independiente de la validez y de la
+completitud: una corrida chequeada a mano puede ser \id{PROTOCOL_MET}. El modo se reporta con su \textbf{línea de alcance},
+reproducida al inicio de la sección Protocolo, porque quien lee la salida no tiene esta especificación. La línea
+\id{manual} es literal; la línea \id{machine} es literal con sus marcadores rellenados desde el reporte del propio
+validador, nunca desde esta especificación. Aquí las líneas se envuelven solo por composición tipográfica; el salto no forma parte de la cadena:
+
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={}]
+machine: "The validator (<name>, <version>) checked: <the checks it reported>. The model recomputed from the state the structure, gates, coverage, counts, IDs, tier constraints and Markdown/BibTeX integrity items that the validator did not report. No check covered retrieval, screening judgment, or the factual accuracy of extracted values and claims; the model made those judgments and no independent reviewer checked them."
+
+manual: "No script ran. The model checked state structure, gates, coverage, counts, IDs, tier constraints and Markdown/BibTeX integrity by recomputation from the state. Retrieval, screening judgment, and the factual accuracy of extracted values and claims were judged by the model alone and were not independently checked."
+\end{Verbatim}
+
+\subsection{Recuperación acotada}
+
+Ante un fallo de fuente, metadatos o extracción, se reintenta \textbf{como máximo una vez} usando otra ruta de acceso
+\emph{ya aprobada} cuando exista. Se conservan el fallo, el estado de acceso y la cobertura incompleta en el estado. Una
+fuente o un alcance materialmente distintos exigen aprobación bajo \S4.5. Una búsqueda fallida nunca se convierte en un
+resultado fabricado. Tras el reintento acotado se registra la limitación y se continúa solo donde la evidencia disponible lo
+permite; los ítems que dependen de una ruta que sigue inalcanzable se convierten en ítems acotados (\S3.1). Una corrida
+interrumpida puede reanudarse solo desde un \id{state: file} que pase el validador o una recomputación manual de sus
+contadores; una corrida con \id{state: context} no puede reanudarse y se reinicia explícitamente (\lin{115}).
+
+\subsection{Validador opcional e interfaz de validación}
+
+El validador opcional comprueba propiedades mecánicas del estado y de la salida (por ejemplo estructura, compuertas,
+cobertura, conteos, IDs, restricciones de tier e integridad básica de Markdown y BibTeX) y reporta cuáles chequeos ejecutó.
+No realiza recuperación, juicio de cribado, verificación factual ni revisión independiente. Un chequeo que esta
+especificación exige y el validador no reporta --- por ejemplo las condiciones de distinción y consulta estrechada de
+\S4.2, que requieren juicio --- se hace por recomputación desde el estado y cae bajo la segunda frase de la línea
+\id{machine}. Si no hay validador ejecutable, se hacen los mismos chequeos observables de forma conservadora y se registra
+\id{verification: manual}; no se declara validación por máquina (\lin{117}).
+
+\subsection{Invariante de procedencia}
+
+Toda consulta ejecutada recibe un query ID estable, cadena exacta, fuente, subtópico, fecha de ejecución, ruta, y conteos
+observados de cribados y no cribados y motivo de parada en el estado; toda consulta reutilizada conserva su corrida y fecha
+originales. Cada estudio incluido final tiene URL o identificador de fuente estable y un localizador accesible para cada
+aserción sustantiva extraída cuando la fuente lo expone (sección, página o párrafo; en otro caso se declara
+\id{locator unavailable}). La tabla de procedencia de \S7 se deriva de este estado; no se fabrican consultas ni conteos. Un
+registro de consulta ejecutada ausente es una obligación de esfuerzo incumplida de G1, no una observación exitosa de
+rendimiento cero (\lin{119}).
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+contenido completo del estado de trabajo, agrupado por función & \S3.1, \lin{89} & ---\\
+medio \id{state: file} o \id{state: context}; evaluación de compuertas leyendo el estado & \S3.1, \lin{91} & Fig.~\ref{fig:panorama}\\
+estado persistente por proyecto, entradas anexadas y condiciones de reutilización & \S3.1, \lin{93} & ---\\
+razón de no resueltos, \id{undefined}, etiquetas de impacto y cambios aprobados & \S3.1, \lin{95} & ---\\
+\id{state_valid} y \id{completion_status} independientes; reparación única; estado inválido no se entrega & \S3.1, \lin{97} & Fig.~\ref{fig:completitud}\\
+obligación de esfuerzo frente a ítem acotado, y regla de estado & \S3.1, \lin{99} & Fig.~\ref{fig:completitud}\\
+G0--G5 como verificaciones sobre estado registrado & \S3.1, \lin{101}--\lin{108} & Fig.~\ref{fig:panorama}\\
+tres campos de verificación y prohibición de declarar independencia al mismo modelo & \S3.1, \lin{110} & ---\\
+líneas de alcance \id{machine} y \id{manual} literales & \S3.1, \lin{112}--\lin{113} & ---\\
+reintento único por ruta ya aprobada; reanudación solo desde \id{state: file} & \S3.1, \lin{115} & ---\\
+validador opcional y sus límites & \S3.1, \lin{117} & ---\\
+invariante de procedencia por consulta y por aserción & \S3.1, \lin{119} & ---\\
+\\\bottomrule\end{longtable}}

@@ -1,0 +1,61 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+1967	On Nonlinear Fractional Programming	10.1287/mnsc.13.7.492	yes	stage1_excluded	window	backward
+2014	In-Band Full-Duplex Wireless: Challenges and Opportunities	10.1109/jsac.2014.2330193	yes	stage1_excluded	window	backward
+2004	Antenna selection in MIMO systems	10.1109/mcom.2004.1341263	yes	stage1_excluded	window	backward
+2014	Energy Efficiency of Large-Scale Multiple Antenna Systems with Transmit Antenna Selection	10.1109/tcomm.2014.011414.130498	yes	stage1_excluded	window	backward
+2001	RF MEMS switches and switch circuits	10.1109/6668.969936	yes	stage1_excluded	window	backward
+2011	Waveform Design and Signal Processing Aspects for Fusion of Wireless Communications and Radar Sensing	10.1109/jproc.2011.2131110	yes	stage1_excluded	window	backward
+2010	Local Convergence of Sequential Convex Programming for Nonconvex Optimization	10.1007/978-3-642-12598-0_9	yes	stage1_excluded	window	backward
+2004	Convex Optimization	10.1017/cbo9780511804441	no	duplicate_hit	dup_of=S1-234	backward
+2016	Majorization-Minimization Algorithms in Signal Processing, Communications, and Machine Learning	10.1109/tsp.2016.2601299	yes	stage1_excluded	window	backward
+2017	Analysis and Design of Optimum Sparse Array Configurations for Adaptive Beamforming	10.1109/tsp.2017.2760279	yes	stage1_excluded	window	backward
+2017	Massive MIMO Antenna Selection: Switching Architectures, Capacity Bounds, and Optimal Antenna Selection Algorithms	10.1109/tsp.2017.2786220	yes	stage1_excluded	window	backward
+2018	A 5G-Enabling Technology: Benefits, Feasibility, and Limitations of In-Band Full-Duplex mMIMO	10.1109/mvt.2018.2792198	yes	stage1_excluded	window	backward
+2018	Dual-Function MIMO Radar Communications System Design Via Sparse Array Optimization	10.1109/taes.2018.2866038	yes	stage1_excluded	window	backward
+2018	MU-MIMO Communications With MIMO Radar: From Co-Existence to Joint Transmission	10.1109/twc.2018.2803045	yes	stage1_excluded	window	backward
+2019	Full-Duplex OFDM Radar With LTE and 5G NR Waveforms: Challenges, Solutions, and Measurements	10.1109/tmtt.2019.2930510	yes	stage1_excluded	window	backward
+2020	Joint Radar and Communication Design: Applications, State-of-the-Art, and the Road Ahead	10.1109/tcomm.2020.2973976	yes	stage1_excluded	window	backward
+2020	Joint Transmit Beamforming for Multiuser MIMO Communications and MIMO Radar	10.1109/tsp.2020.3004739	yes	stage1_excluded	window	backward
+2021	An Overview of Signal Processing Techniques for Joint Communication and Radar Sensing	10.1109/jstsp.2021.3113120	yes	stage1_excluded	window	backward
+2021	Integrated Linear and Nonlinear Digital Cancellation for Full Duplex Communication	10.1109/mwc.001.2000234	yes	stage1_excluded	window	backward
+2021	Adaptive Sparse Array Beamformer Design by Regularized Complementary Antenna Switching	10.1109/tsp.2021.3064183	yes	stage1_excluded	window	backward
+2022	A Survey on Fundamental Limits of Integrated Sensing and Communication	10.1109/comst.2022.3149272	yes	stage1_excluded	not_question	backward
+2025	Integrated Sensing and Communications for Pinching-Antenna Systems (PASS)	10.1109/lcomm.2025.3619778	yes	stage1_excluded	not_question	forward
+2025	REMAA: Reconfigurable Pixel Antenna-Based Electronic Movable-Antenna Arrays for Multiuser Communications	10.1109/tcomm.2025.3592593	yes	stage1_excluded	not_question	forward
+2025	Sensing-Oriented Adaptive Resource Allocation Designs for OFDM-ISAC Systems	10.1109/tsp.2025.3638774	yes	stage1_excluded	not_question	forward
+2026	Tri-Timescale Beamforming Design for Tri-Hybrid Architectures With Reconfigurable Antennas	10.1109/twc.2026.3725064	yes	stage1_excluded	not_question	forward
+2026	Integrated Polarimetric Sensing and Communication With Polarization-Reconfigurable Arrays	10.1109/twc.2026.3653252	yes	stage1_excluded	not_question	forward
+2026	Reconfigurable Integrated Sensing and Communications (RISAC): Sparse MIMO and Hybrid Beamforming in Far and Near Fields	10.1109/jproc.2026.3670886	yes	stage1_excluded	not_question	forward
+2025	Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective	10.1109/jsac.2025.3608773	no	duplicate_hit	dup_of=S1-069	forward
+2025	Joint Design for IRS-Assisted Integrated Radar and Communication Systems: Multi-Target Detection and Multi-User Interference Management	10.1109/twc.2025.3643392	yes	stage1_excluded	not_question	forward
+2026	Multi-Domain Optimization Framework for ISAC: From Electromagnetic Shaping to Network Cooperation	10.1109/mwc.2025.3646980	yes	stage1_excluded	not_question	forward
+2025	Sparse Bayesian Least Squares Regression Model for Direction of Arrival Estimation in Massive MIMO Networks	10.18280/mmep.120714	yes	included	all clauses pass (DOA estimation, massive MIMO)	forward
+2026	DQN-Enabled Joint Pinching Antenna Array Partitioning and Beamforming for Secure ISAC Systems	10.1109/tmc.2026.3682695	yes	stage1_excluded	not_question	forward
+2026	LLM-enabled Antenna Partitioning and Beamforming Optimization for Segmented Pinching Antenna assisted ISAC Systems	10.1109/twc.2026.3749595	yes	stage1_excluded	not_question	forward
+2025	Tri-hybrid Beamforming Design with Reconfigurable Antennas	10.1109/globecom59602.2025.11431844	yes	stage1_excluded	not_question	forward
+2025	Real-Time Wireless Sensing and Positioning Through Reconfigurable Intelligent Surfaces	10.1109/twc.2025.3589272	yes	stage1_excluded	not_question	forward
+2025	Target Detection in OFDM-ISAC Systems: A Multipath Exploitation Approach	10.1109/globecom59602.2025.11432226	yes	stage1_excluded	not_question	forward
+2026	CRB-Optimal Arrays and Waveforms in Active Sensing: Role of Redundancy and Spatial Covariance of Array Geometry	10.1109/tsp.2026.3698941	yes	included	all clauses pass (CRB-optimal arrays, angle estimation, active sensing)	forward
+2025	Accelerating Broadband DOA Estimation: A Real-Valued and Coherent Sparse Bayesian Approach for 5G Sensing	10.3390/electronics14163174	yes	included	all clauses pass (DOA estimation for 5G sensing)	forward
+2026	Covert Transmission for H 2 AD MIMO-Based ISAC Systems With Deep Reinforcement Learning	10.1109/jiot.2026.3654686	yes	stage1_excluded	not_question	forward
+2026	DNN-Based Methods of Jointly Sensing Number and Directions of Targets via a Green Massive H 2 AD MIMO Receiver	10.1109/jiot.2026.3661267	yes	included	all clauses pass (joint sensing of number and directions of targets, MIMO ISAC)	forward
+2026	Efficient Full-Space DOA Estimation for STAR-RIS via ADMM	10.1109/lsp.2026.3678166	yes	included	all clauses pass (DOA estimation, STAR-RIS array)	forward
+2026	Sparse Parameter Estimation for MIMO ISAC Systems in Colored Noise	10.1109/tsp.2026.3684115	yes	included	all clauses pass (joint angle/amplitude sparse estimation, MIMO ISAC)	forward
+2024	CRC-Assisted Channel Codes for Integrated Passive Sensing and Communications	10.48550/arxiv.2411.05531	yes	stage1_excluded	not_question	forward
+2026	Joint Gaussian Beam Pattern and Its Optimization for Positioning-Assisted Systems	10.48550/arxiv.2603.03940	yes	stage1_excluded	not_question	forward
+2026	Graph-Enhanced LLM for SWAN-ISAC	10.48550/arxiv.2604.10256	yes	stage1_excluded	not_question	forward
+2025	RIS-Aided Integrated Radar and Communication Design for Multi-Target Detection and Multi-User Interference Management	10.1109/radarconf2559087.2025.11204990	yes	stage1_excluded	not_question	forward
+2025	Sensing-enabled Secure Rotatable Array System Enhanced by Multi-Layer Transmitting RIS	10.48550/arxiv.2511.13336	yes	stage1_excluded	not_question	forward
+2026	Joint Gaussian Beam Pattern and Its Optimization for Positioning-Assisted Systems	10.36227/techrxiv.177280955.52117226/v1	no	duplicate_hit	dup_of=S1-304	forward
+2026	Absolute calibration in massive MIMO systems: analysis of errors and SNR requirements	10.1016/j.dcan.2026.03.013	yes	stage1_excluded	not_question	forward
+2026	Harnessing the Freedom of Non-Uniformity in Monostatic ISAC with Antenna Flexibility	10.48550/arxiv.2604.27571	yes	stage1_excluded	not_question	forward
+2026	A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots	10.1016/j.sigpro.2026.110736	yes	included	all clauses pass (DoA estimation, large-aperture arrays)	forward
+2026	CI 2 SAC: CRC-Assisted Channel Codes for Iterative Integrated Sensing and Communications	10.1109/tccn.2026.3706061	yes	stage1_excluded	not_question	forward
+2026	CRA-Enabled Secure ISAC Systems with Joint EM-BB Precoding	10.1109/iccworkshops63917.2026.11586475	yes	stage1_excluded	not_question	forward
+2026	Energy-Efficient Target-Aware Hybrid Beamforming for THz Near-Field ISAC With Sparse Connectivity	10.1109/twc.2026.3737917	yes	stage1_excluded	not_question	forward
+2026	Low-Complexity Broadband DOA Estimation for 5G ISAC via Real-Valued Adaptive Sparse Bayesian Learning	10.1109/ecis69634.2026.11604486	yes	included	all clauses pass (DOA estimation for 5G ISAC)	forward
+2026	Fundamental Limits of MIMO ISAC: An Antenna Array Architecture Perspective	10.48550/arxiv.2607.20200	no	duplicate_hit	dup_of=S1-177	forward
+2026	ISAC with Co-Prime Arrays: Virtual-Aperture Sensing and uplink downlink communications	10.48550/arxiv.2609.01979	yes	included	all clauses pass (ISAC with co-prime/virtual-aperture arrays)	forward
+2026	Virtual-Array Implementation for High Performance Multi-Target Angular Sensing in UAV-ISAC Systems	10.3390/s26196221	yes	included	all clauses pass (multi-target angular sensing, UAV-ISAC)	forward
+2026	Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors	10.48550/arxiv.2610.12934	yes	included	all clauses pass (DOA estimation, moving dilated arrays)	forward
+2026	Optimized Joint Sparse Antenna and Beamforming Framework for DOA Estimation: RMSE Performance Analysis under Varying SNR Conditions	10.2528/pierc26080402	yes	included	all clauses pass (DOA estimation, sparse antenna array)	forward

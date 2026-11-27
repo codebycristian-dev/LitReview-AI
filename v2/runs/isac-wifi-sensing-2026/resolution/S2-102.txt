@@ -1,0 +1,12 @@
+resolution attempt record for S2-102 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=ACM DL year=not reported identifier=none on record
+record title: A Review of Recent Advances in CSI Based Multi-User Sensing Using Deep Learning
+route 1: Crossref bibliographic title search -> failed (best title match 0.88 below 0.90 (A Review of Recent Advances in Channel State Information Based Multi-User Sensing Using De))
+route 2: OpenAlex works/doi:10.1145/3797491.3797531 -> abstract present
+title-search identification accepted: 10.1145/3797491.3797531
+resolved metadata: year=2026 venue=International Conference on Computing and Emerging Sciences doi=10.1145/3797491.3797531 type=not reported
+abstract (retrieved):
+Wireless sensing using channel state information is an emerging technology that leverages the information embedded in the wireless channel to extract meaningful information targeting several applications such as healthcare monitoring, security and localization. Multi-user and noisy environments are the main challenges for the real-world applications for wireless sensing using channel state information. With the revolutionary progress in deep learning networks, efficient and highly accurate performance can be achieved for the wireless sensing such activity, identity and location recognition. This paper focuses on the recent advances in multi-user sensing using channel state information providing analysis for the state-of-the-art research and highlighting its advantages and limitations.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a Wi-Fi CSI-based sensing method, dataset, survey or 802.11bf standardisation result
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

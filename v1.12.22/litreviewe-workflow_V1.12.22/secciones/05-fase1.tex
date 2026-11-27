@@ -1,0 +1,335 @@
+\section{Fase 1: búsqueda y cribado}\label{sec:fase1}
+
+\subsection{Fuentes, clases y rutas de acceso}
+
+Una fuente se consulta directamente (API o interfaz nativa) cuando las herramientas la alcanzan y, si no, mediante
+búsqueda web restringida al dominio de la fuente, que es una ruta válida para cualquiera de las fuentes listadas. Si
+tampoco así se alcanza, se usa su sustituto aprobado en Fase 0; si no había ninguno, se propone uno bajo \S4.5 y las
+celdas de cobertura afectadas quedan incompletas hasta la aprobación (\S4.1, \lin{135}).
+
+Las fuentes se planifican desde tres clases y la clase de cada fuente se registra en el estado de trabajo (\lin{137}):
+
+\begin{itemize}
+  \item \textbf{Clase P --- plataformas editoriales y repositorios} (por ejemplo arXiv, IEEE Xplore, ScienceDirect, MDPI,
+        Springer Nature, Wiley/IET, ACM Digital Library, Frontiers, Taylor \& Francis, TechRxiv). Se planifican al menos
+        tres, de al menos dos editoriales en \id{extended}; en \id{standard}, al menos una (\S3.2).
+  \item \textbf{Clase I --- índices académicos} que cubren muchas editoriales (por ejemplo OpenAlex, Crossref, Semantic
+        Scholar, CORE, DOAJ). Se planifica al menos uno.
+  \item \textbf{Clase G --- fuentes regionales, tesis y grises} (por ejemplo SciELO, Redalyc, repositorios
+        institucionales, organismos de normalización, reguladores, series de informes técnicos). En \id{extended} se
+        planifica al menos una que encaje con el alcance; en \id{standard} se propone cuando es relevante o se pide una
+        exención explícita. Se nombran los subtópicos a los que aplica cada fuente G planificada. Sus registros son
+        elegibles solo si son de un tipo de publicación incluido.
+\end{itemize}
+
+Una clase puede quedar vacía solo si el Protocolo explica por qué no aplica al alcance y el usuario lo aprueba, o si el
+usuario la declina en Fase 0; entonces se registra como \textbf{eximida} y no es una obligación incumplida. En cambio, una
+clase cuyas fuentes son todas inalcanzables tras el reintento acotado (\S3.1) tiene \textbf{cobertura obligatoria
+incompleta} y sigue siendo una obligación de esfuerzo: los fallos de acceso a fuentes se registran aparte como
+limitaciones, \emph{no} como cobertura satisfecha (\lin{143}).
+
+\subsection{Descubrimiento con prioridad al índice}
+
+Dentro de cada subtópico, la primera consulta se corre en una fuente de clase I y después las consultas en las fuentes de
+clase P y G. Un hit de índice aporta el identificador (DOI, arXiv o ID del índice) que se usa para deduplicar (\S4.3), y
+su año y datos de retracción pueden usarse como allí se indica. Un hit de índice sin resumen recuperable es
+\id{uncertain} (I2), y el título y el resumen se buscan en la editorial o el repositorio. Una fuente no alcanzable
+directamente que no muestra registros por búsqueda web se registra como incompleta, \emph{no} como resultado de rendimiento
+cero (\lin{145}).
+
+\subsection{Diversidad editorial}
+
+El parámetro \id{source_diversity} es el que fija estas cuotas. Tras el cribado, los estudios incluidos se tabulan por familia editorial (prefijo DOI o, sin DOI, repositorio) en el
+estado de trabajo. Con al menos cinco estudios incluidos, el conjunto está \emph{concentrado} cuando abarca menos familias
+que el mínimo o una familia supera la cuota máxima (\S2). Ese conjunto es una obligación incumplida de G5 solo cuando el
+perfil o el protocolo aprobados hacen la diversidad vinculante --- \id{extended} la aplica con al menos cinco incluidos
+salvo exención expresa, y \id{standard} la divulga como diagnóstico salvo que el protocolo la haga vinculante (\S3.2,
+\lin{126}--\lin{127}). En los demás casos se reporta la distribución. La compuerta mide el conjunto recuperado, no la
+literatura: un conjunto concentrado no es evidencia de que otras editoriales no tengan nada que aportar (\lin{147}).
+
+\subsection{Consultas: cobertura, rendimiento y paradas}
+
+Las consultas se construyen desde el alcance aprobado, cubriendo sinónimos y variantes ortográficas. De cada consulta
+ejecutada se registran cadena exacta, fuente, fecha de ejecución y ruta real de acceso (\id{direct} o \id{web search}),
+además del número de resultados realmente accesibles y cuáles se cribaron y cuáles quedaron sin cribar cuando es
+observable. Añadir consultas es buscar más, no cambiar el alcance (I1) (\lin{151}).
+
+\textbf{Cobertura} (\lin{153}). Cada subtópico se consulta al menos una vez en \emph{cada} fuente planificada que le
+aplique. Si el alcance lista contextos, cada par subtópico $\times$ contexto se consulta además al menos una vez
+\emph{en al menos una fuente}. La Figura~\ref{fig:cobertura} muestra las dos obligaciones separadas: no se exige cada
+contexto en cada fuente, de modo que la exigencia no es un producto cartesiano triple. Una celda se cumple con una
+consulta ejecutada en esta corrida o con una consulta reutilizada del estado persistente (\S3.1).
+
+\textbf{Rendimiento} (\lin{155}). Un resultado rinde cuando pasa el cribado de título y resumen (etapa 1 de \S4.4) o
+permanece incierto en esa etapa, y no se había encontrado ya. Una consulta rinde cuando al menos uno de sus resultados
+rinde. Esto es lo que acopla búsqueda y cribado: sin cribado calibrado no hay rendimiento observable, y un estudio nuevo
+que queda \id{uncertain} cuenta como rendimiento.
+
+\textbf{Consultas distintas} (\lin{157}). Una consulta cuenta para la saturación solo si difiere de toda consulta previa
+del mismo subtópico en al menos un término de contenido: otro término del subtópico, una familia de métodos aprobada, un
+contexto aprobado o una restricción de año dentro de la ventana. Variantes ortográficas, plurales, orden de palabras y
+conectores no hacen distinta a una consulta; si no cuenta, se registra y se marca \id{redundant}.
+
+\textbf{Presupuesto y paradas} (\lin{159}--\lin{162}). El \id{query_budget} es un techo de recursos sobre consultas
+distintas por subtópico en todas las fuentes, \textbf{no} una medida ni garantía de adecuación, representatividad o
+completitud. Se propone inicialmente una consulta distinta por fuente planificada aplicable más dos consultas estrechadas,
+sujeto a aprobación en Fase 0. La cobertura obligatoria de fuentes y de pares subtópico $\times$ contexto se ejecuta con
+independencia del presupuesto: \emph{alcanzar el techo nunca convierte una cobertura obligatoria no ejecutada en una parada
+exitosa}. Si el techo no alcanza para cubrir las celdas exigidas, se registra la cobertura faltante como obligación de
+esfuerzo, se reporta la colisión y se propone un techo revisado o un cambio de protocolo bajo \S4.5; no se excede el techo
+en silencio ni se declara cumplido el protocolo.
+
+Antes de llegar al techo, un subtópico se detiene temprano cuando su cobertura está cumplida y se observa el
+\textbf{indicador heurístico de saturación}: dos consultas distintas consecutivas que no añaden rendimiento, con al menos
+una consulta estrechada que añade al subtópico una familia de métodos aprobada o, si no se aprobó ninguna, un contexto
+aprobado o una restricción de año. Es una regla operativa de parada, no una prueba de que no existan más estudios
+elegibles. Una fuente es \emph{limitada por ventana} cuando su lista de resultados por consulta es más corta que
+\id{per_query_stop} y no se puede paginar; una consulta estrechada puede ir más allá de los resultados generales
+repetidos. Si la cobertura obligatoria está cumplida y se alcanza el techo aprobado sin el indicador de saturación, el
+subtópico se detiene como \id{budget-stopped}: se registra un \textbf{bounded item} y se declara explícitamente que la
+adecuación científica de la búsqueda \textbf{no} quedó establecida. Donde sea factible se propone una ampliación para
+aprobación (\S4.5), sin implicar que la ampliación siempre sea necesaria. Un subtópico que termina sin parada temprana
+cualificada ni parada por techo cualificada está incompleto (obligación de esfuerzo). La búsqueda termina cuando todos los
+subtópicos pararon o las obligaciones pendientes quedan registradas explícitamente.
+
+\textbf{Dentro de una consulta} (\lin{161}). \id{per_query_stop} (20 por defecto) es el máximo de resultados
+\textbf{cribados consecutivos sin rendimiento} tras el cual se detiene el cribado de esa consulta. Los hits se criban en
+el orden devuelto por la fuente. El contador empieza en cero, sube con cada hit cribado que no rinde y vuelve a cero en
+cuanto un estudio recién descubierto pasa la etapa 1 o queda incierto. Al alcanzar el límite se para y se registra el
+motivo \id{no_yield_limit}; en otro caso se registra el motivo real, por ejemplo \id{source_exhausted} o
+\id{source_window_end}. Si se devuelven menos resultados que el umbral y no hay páginas adicionales, se criban todos los
+hits accesibles. Se registran el conteo real de hits cribados y el de hits \textbf{devueltos observablemente pero sin
+cribar}, así como si podrían existir resultados no observados; no se inventan conteos para páginas no disponibles ni para
+límites del lado de la fuente. El contador mide resultados cribados, no elegibilidad de candidatos ni saturación del campo.
+Los resultados no cribados \textbf{no tienen disposición de elegibilidad} y nunca se clasifican como excluidos. La parada
+\id{no_yield_limit} es un \textbf{límite operativo}: no establece ausencia de papers elegibles, ni adecuación de la
+recuperación, ni completitud científica, y por sí sola no satisface la condición de saturación heurística del subtópico.
+Aumentar \id{per_query_stop} exige aprobación previa bajo \S4.5 y conserva en el estado el valor anterior y el revisado.
+El mismo contador y la misma semántica de reporte se aplican por semilla en la persecución de citas (\S4.6).
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{figures/fig03-cobertura}}
+\caption{Las dos obligaciones de cobertura, con el alcance del ejemplo de \S8. Arriba: cada subtópico en cada fuente
+planificada que le aplique (la fuente G solo se planifica para un subtópico). Abajo: cada par subtópico $\times$ contexto
+en al menos una fuente. No hay producto triple.}
+\label{fig:cobertura}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig04-paradas}
+\caption{Dos mecanismos de parada independientes: por subtópico (techo de consultas distintas y saturación heurística) y
+por consulta (contador de hits cribados sin rendimiento con reinicio al rendir). La cobertura obligatoria manda sobre el
+techo.}
+\label{fig:paradas}
+\end{figure}
+
+\subsection{Recuperación, deduplicación, verificación y retracción}
+
+De cada registro se capturan título, autores, fecha y sede; tipo de publicación y estado de revisión por pares; DOI o ID
+de repositorio; resumen y URL (\lin{165}--\lin{170}). La deduplicación usa DOI o ID de repositorio y, cuando ninguno
+existe, título normalizado, autores y año. Las versiones preprint y publicada de un mismo trabajo se enlazan como un solo
+estudio y se cita la versión de registro cuando está disponible (\lin{172}). Para la contabilidad, un \emph{registro} es
+un hit recuperado y un \emph{estudio único} es la unidad deduplicada que pasa al cribado; los hits recuperados se
+deduplican antes de calcular disposiciones por estudio único; los duplicados fusionados se cuentan, no se tratan como
+decisiones de exclusión (\lin{172}).
+
+\textbf{Verificado} significa que el identificador resuelve y que título, autores y año coinciden con el registro de la
+editorial, el repositorio o el índice académico para ese mismo identificador. Una referencia gris sin identificador se
+verifica cuando su URL resuelve y el título y el organismo emisor coinciden con la página de origen (\lin{174}).
+
+\textbf{Retracción} (\lin{176}). Todo trabajo que pueda entrar en la salida se comprueba una vez, mediante metadatos de
+Crossref, otro registro de índice que lleve datos de retracción o la página de la editorial, en el primer punto en que
+puede entrar: un registro al llegar a la etapa 2 de \S4.4, para que un registro retraído se excluya por la cláusula
+\emph{retracción} antes de la selección por tope o de la admisión en un tier; y un trabajo ancla, adyacente o gris cuando
+se verifica para admisión. El estado registra \id{clear}, \id{retracted} o \id{unchecked} para cada uno (\id{unchecked}:
+sin identificador, o fuente inalcanzable tras el reintento acotado de \S3.1). Un trabajo que se descubre retraído después
+de la admisión se retira de la salida y se recalculan disposiciones y conteos. Un trabajo \id{unchecked} \emph{no} se trata
+como retraído; queda registrado como \id{unchecked} en el estado de trabajo.
+
+\subsection{Cribado en dos etapas}
+
+El cribado corre en dos etapas: título y resumen, y luego intento de evaluación con texto completo para los registros que
+pasan la etapa 1 o permanecen inciertos. Un registro de acceso limitado puede incluirse solo si el resumen o los metadatos
+accesibles \textbf{establecen positivamente cada criterio de elegibilidad exigido}; la imposibilidad de comprobar una
+cláusula esencial produce \id{uncertain}, no elegibilidad presunta. El texto completo es una ruta de evidencia intentada,
+no un requisito categórico de inclusión cuando todas las cláusulas ya están establecidas (\lin{180}--\lin{183}).
+
+\textbf{Regla de suficiencia de evidencia} (\lin{185}). Para cada registro candidato único se guarda un libro de
+cláusulas de elegibilidad con uno de \id{established_pass}, \id{established_fail} o \id{unresolved}, el tipo de
+evidencia inspeccionada (\id{FULL_TEXT}, \id{ABSTRACT_ONLY}, \id{METADATA_ONLY}) y un localizador o identificador de
+fuente. Se excluye solo ante un \id{established_fail} de una cláusula nombrada o una retracción confirmada; se incluye
+solo si \emph{todas} las cláusulas están en \id{established_pass} y no hay retracción registrada; en cualquier otro caso
+el registro queda \id{uncertain}. Una ruta de texto completo inaccesible se registra como intento fallido de acceso y no
+se convierte en prueba de elegibilidad ni de exclusión. La apreciación es estrictamente posterior a la elegibilidad. El
+libro es interno; \S7 reporta resúmenes agregados de acceso y de no resueltos.
+
+\textbf{Exclusiones} (\lin{187}). Toda exclusión nombra una cláusula fallida de la regla de elegibilidad, o retracción, y
+se apoya en el título, el resumen o el texto completo inspeccionado; los puntajes bajos de relevancia y las suposiciones
+no sostenidas no son motivos de exclusión. Los duplicados se fusionan (\S4.3), no se excluyen. Los registros excluidos en
+texto completo se conservan con la cláusula que los excluyó como material de trabajo: son la única fuente dentro de la
+ventana para citas \texttt{[X]} (\S5.3).
+
+\textbf{Fiabilidad del cribado} (\lin{189}). El cribado es de \textbf{un solo revisor} por defecto. Antes de que
+cualquier decisión de etapa 1 cuente para el rendimiento, se calibra la interpretación de las cláusulas aprobadas sobre una
+muestra pequeña y diversa tomada de los resultados de las primeras consultas, incluyendo casos claros y limítrofes cuando
+los haya. Los registros juzgados antes de la calibración se vuelven a cribar después. Esto calibra la interpretación de la
+regla; no añade un criterio de elegibilidad. No se usa un umbral numérico arbitrario de acuerdo. Si la calibración revela
+una ambigüedad material en las reglas aprobadas, se obtiene aprobación del usuario para una enmienda de protocolo bajo
+\S4.5 antes de cambiar las reglas; si no, se continúa con las reglas congeladas.
+
+\textbf{Reevaluación} (\lin{191}). Con evidencia insuficiente se marca \id{uncertain} y se busca material adicional
+disponible (I2). Las decisiones limítrofes, las exclusiones con evidencia ambigua y los registros inciertos se reevalúan
+cuando aparece información nueva, releyendo explícitamente la evidencia y la cláusula relevantes en lugar de reafirmar la
+primera etiqueta. Se conserva la decisión original y su disposición corregida en material de trabajo; solo cuenta la
+disposición final. Un estudio recibe una única disposición final y los no resueltos no se excluyen en silencio. De cada
+registro no resuelto se guardan la cláusula faltante, la evidencia disponible, el intento de resolución y su resultado, y se
+evalúan las consecuencias potenciales para el mapa y la síntesis bajo \S3.1. Una fracción dentro de \id{bounded_limits} no
+resuelve una disposición incierta. Una revisión posterior hecha por el mismo revisor es una salvaguarda de consistencia
+interna, no una estimación validada de acuerdo.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig02-ciclo-registro}
+\caption{Ciclo de vida de un registro hasta su disposición final. Los duplicados se fusionan, los inciertos no se
+excluyen, los hits no cribados no reciben disposición y el tope no es una exclusión.}
+\label{fig:ciclo}
+\end{figure}
+
+\subsection{Apreciación no excluyente y tope de papers}
+
+Las decisiones de elegibilidad se finalizan con independencia de la apreciación metodológica (I3). Ningún estudio se
+excluye, se degrada a \id{uncertain} ni se retira del conjunto elegible por una apreciación E--T--A. Cuando
+\id{max_papers} opera, primero se aplica su regla de selección con prioridad a la cobertura, y solo después se extraen y
+aprecian los estudios incluidos seleccionados en la Fase 2 (\S5.1.1); así no se exige un registro DELTA completo a
+estudios no seleccionados. Sin tope, se aprecian todos los incluidos. La apreciación puede calificar afirmaciones de
+síntesis, pero no puede usarse para volver a cribar (\lin{193}).
+
+\textbf{Tope} (\lin{195}--\lin{201}). El tope se comprueba una vez completado el cribado de elegibilidad con texto
+completo. Si el número de elegibles no excede \id{max_papers}, todos se incluyen y este párrafo no aplica. Si lo excede,
+la selección corre en tres pasos, sobre material de trabajo que nunca aparece en la salida:
+
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{Registros de ubicación.} De cada registro elegible se extraen solo los campos \textbf{L} y \textbf{T},
+        tal como se definen en \S5.1. Ningún otro campo se extrae en este paso.
+  \item \textbf{Árbol provisional.} Se construyen los niveles 1--3 del árbol (\S5.3) solo con los registros de ubicación.
+        Eso fija las categorías y hojas del árbol final.
+  \item \textbf{Selección.} Se selecciona con prioridad a la cobertura, tomando registros por turnos entre las hojas
+        provisionales para que cada hoja conserve al menos un registro cuando sea posible. Los empates se resuelven por
+        fecha de publicación más reciente. Nunca se selecciona por conteo de citas, sede, puntaje de relevancia ni acuerdo
+        con una conclusión (I3).
+\end{enumerate}
+
+Solo los registros seleccionados se incluyen. Solo ellos reciben registros DELTA (\S5.1) y el árbol final es el árbol
+provisional poblado con sus citas \texttt{[E]}. Una hoja provisional que termina sin registro seleccionado conserva su
+lugar y lleva el marcador de tope de \S5.3, no el marcador de brecha. Los elegibles no seleccionados no cuentan como
+incluidos y no aparecen en ningún tier, porque no son inelegibles ni excluidos; su número se registra en el estado de
+trabajo y sus registros de ubicación se descartan.
+
+\subsection{Persecución de citas}
+
+La persecución de citas es un \textbf{método secundario opcional} de descubrimiento para encontrar estudios dentro del
+alcance que las consultas por palabras clave no vieron. No es un cambio de alcance (I1), ni una garantía de completitud,
+ni una apreciación de calidad, ni un sustituto de la cobertura de fuentes (\S4.2). El modo aprobado es uno de
+(\lin{209}--\lin{213}):
+
+\begin{itemize}
+  \item \id{off}: sin persecución. Se registra \id{not required (off)}; no surge esfuerzo ni obligación acotada.
+  \item \id{on}: se exige una ronda hacia atrás y hacia adelante por cada subtópico con al menos una semilla incluida
+        elegible, sujeto al acceso a fuentes y a la recuperación acotada. Sin semilla se registra
+        \id{not feasible (no included seed)}, que es una limitación observada y no una afirmación de rendimiento cero, y no
+        crea por sí misma una obligación de persecución.
+  \item \id{conditional} (por defecto): tras la recuperación inicial por palabras clave, la deduplicación y el cribado de
+        elegibilidad, se evalúan los disparadores \textbf{por separado para cada subtópico}. Solo se persigue en los
+        subtópicos disparados con semillas incluidas elegibles. Se registra \id{not triggered},
+        \id{triggered and executed}, \id{triggered but incomplete} o \id{triggered without seed}, según corresponda. Un
+        subtópico no disparado no crea obligación de persecución.
+\end{itemize}
+
+\textbf{Disparadores de \id{conditional}} (\lin{215}--\lin{220}). Basta uno para activar una ronda en ese subtópico:
+(1) \emph{rendimiento bajo}: ningún estudio pasó el cribado de título y resumen tras las consultas planificadas y la
+decisión de parada del subtópico, con el conteo observado documentado; si no existe semilla incluida, la persecución es
+inviable y se registra como tal, no se finge ni se cuenta como ejecutada; (2) \emph{familia de métodos aprobada sin
+cobertura}: una familia explícitamente aprobada para ese subtópico no tiene estudio incluido tras el cribado inicial,
+aunque esté dentro del alcance, registrando la familia y la cobertura observada, sin inventar familias ni ampliar el
+alcance; (3) \emph{fragmentación terminológica}: dos o más términos técnicos distintos, dentro del alcance, que describen
+el mismo fenómeno relevante aparecen en títulos o resúmenes inspeccionados y no están ambos representados en las consultas
+ejecutadas del subtópico, registrando los términos y los IDs de los registros; es un diagnóstico de recuperación, no una
+prueba de que falte trabajo elegible; (4) \emph{linaje histórico exigido}: la pregunta aprobada o el protocolo de Fase 0
+pide explícitamente linaje metodológico o desarrollo fundacional para el subtópico, registrando el texto del protocolo. El
+mero interés en referencias contextuales \texttt{[A]} no obliga a perseguir.
+
+No se admite ningún disparador post hoc ni subjetivo en lugar de estas condiciones. Los disparadores se evalúan \textbf{una
+vez}, después del pase inicial de cribado por palabras clave y \textbf{antes} de cualquier persecución; el cribado de
+registros descubiertos después no activa persecuciones adicionales. Cada disparador se registra como verdadero, falso o
+\id{undetermined} con el soporte observado; un disparador indeterminado por sí solo no activa la persecución y su
+información faltante se anota en los límites registrados. Si una evaluación de disparador exigida no puede hacerse porque
+el estado de cribado inicial relevante no está disponible, se registra una obligación de esfuerzo bajo \S3.1 en lugar de
+tratarla como \id{not triggered} (\lin{222}).
+
+\textbf{Ejecución cuando se exige} (\lin{224}--\lin{232}):
+\begin{itemize}
+  \item \emph{Semillas}: revisiones panorámicas (surveys) y revisiones incluidas, más hasta tres estudios incluidos adicionales en orden de
+        inclusión. No se eligen semillas por conteo de citas, prestigio ni acuerdo con conclusiones (I3). La elegibilidad
+        de candidatos sigue gobernada por el protocolo congelado.
+  \item \emph{Salto}: una sola ronda, con búsqueda hacia atrás (listas de referencias de la semilla, desde el texto
+        completo o índices) y hacia adelante (trabajos que la citan, desde índices o listas de citas, dentro de la ventana),
+        en el orden en que sean accesibles. Sin expansión multi-salto.
+  \item \emph{Registros}: cada candidato se registra con la ruta \id{citation chase} y el seed ID; se deduplica bajo
+        \S4.3 y se aplica el mismo cribado de dos etapas. El contador \id{per_query_stop} de \S4.2 se aplica de forma
+        independiente por semilla: se reinicia con rendimiento nuevo, se detiene en el límite con \id{no_yield_limit} y
+        se registran candidatos cribados y observablemente no cribados sin asignar disposición a los no cribados. Los
+        estudios incluidos por esta vía reciben el registro DELTA y la apreciación E--T--A normales.
+  \item \emph{Fallos}: si una lista de referencias o de citantes exigida no está disponible, se reintenta como máximo una
+        vez por una ruta ya aprobada (\S3.1) y luego se conserva el fallo como bounded item sujeto a los mismos límites.
+        Una lista fallida no es rendimiento cero. La falta de ejecución de semillas accesibles exigidas es una obligación
+        de esfuerzo. Un subtópico disparado sin ninguna semilla incluida se marca \id{triggered without seed} y se lista
+        como límite registrado; no se representa como persecución ejecutada con éxito ni se fabrica una semilla imposible.
+  \item \emph{Interacción con compuertas}: G1 y G5 evalúan solo la persecución que la política \id{on} o la
+        \id{conditional} disparada exige y que es factible con semillas identificadas. \id{off}, \id{not triggered} y
+        \id{no included seed} no degradan la completitud por sí mismos. El modo, los disparadores por subtópico, la
+        factibilidad de semillas, las acciones y los resultados observados se registran en el estado de trabajo; la
+        sección Protocolo de la salida resume decisiones y limitaciones sin publicar el registro por registro.
+\end{itemize}
+
+Los estudios incluidos hallados por persecución se tratan como cualquier otro incluido y su ruta de descubrimiento se
+conserva en el estado de trabajo. La persecución condicional es una respuesta operativa a señales documentadas de
+recuperación, \textbf{no} evidencia de cobertura exhaustiva (\lin{232}).
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig08-chasing}
+\caption{Persecución de citas: los disparadores se evalúan una vez, por subtópico, después del cribado inicial y antes de
+perseguir. La ejecución es una sola ronda: una semilla requerida accesible no ejecutada deja una obligación de esfuerzo;
+una lista inaccesible tras el reintento acotado deja un ítem acotado (\S4.6, \lin{229}).}
+\label{fig:chasing}
+\end{figure}
+
+{\small
+\begin{longtable}{@{}P{0.525\linewidth}P{0.145\linewidth}P{0.185\linewidth}@{}}
+\multicolumn{3}{@{}l}{\bfseries Trazabilidad del cap\'itulo}\\[2pt]
+\toprule Requisito derivado & Ancla & Figura\\
+\midrule
+\endhead
+
+rutas directa y por búsqueda web; sustituto aprobado; celdas incompletas hasta aprobación & \S4.1, \lin{135} & ---\\
+tres clases de fuentes con mínimos por perfil; clase eximida no es obligación & \S4.1, \lin{137}--\lin{143} & ---\\
+una clase inalcanzable tras reintento acotado deja cobertura obligatoria incompleta & \S4.1, \lin{143}; \S3.1, \lin{115} & Fig.~\ref{fig:completitud}\\
+descubrimiento con prioridad al índice y \id{uncertain} cuando falta resumen & \S4.1, \lin{145} & ---\\
+diversidad por familia editorial; vinculante según perfil/protocolo & \S4.1, \lin{147}; \S3.2, \lin{126}--\lin{127} & ---\\
+cobertura: subtópico $\times$ fuente aplicable y subtópico $\times$ contexto en al menos una fuente & \S4.2, \lin{153} & Fig.~\ref{fig:cobertura}\\
+rendimiento definido por el cribado de etapa 1 y por la incertidumbre & \S4.2, \lin{155} & Fig.~\ref{fig:ciclo}\\
+consultas distintas; \id{redundant} & \S4.2, \lin{157} & ---\\
+techo operativo, saturación heurística, \id{budget-stopped} como bounded item, colisión con cobertura & \S4.2, \lin{159} & Fig.~\ref{fig:paradas}\\
+\id{per_query_stop}, reinicio con rendimiento, \id{no_yield_limit}, no cribados sin disposición & \S4.2, \lin{161}--\lin{162} & Fig.~\ref{fig:paradas}\\
+deduplicación, estudio único frente a hit, versiones enlazadas & \S4.3, \lin{165}--\lin{172} & Fig.~\ref{fig:ciclo}\\
+verificación por identificador o por URL para grises & \S4.3, \lin{174} & ---\\
+retracción en el primer punto de entrada; \id{clear}, \id{retracted}, \id{unchecked} & \S4.3, \lin{176} & ---\\
+dos etapas, ledger por cláusula, inclusión solo con todas las cláusulas establecidas & \S4.4, \lin{180}--\lin{185} & Fig.~\ref{fig:ciclo}\\
+exclusiones con cláusula nombrada; excluidos en texto completo como única fuente de \texttt{[X]} & \S4.4, \lin{187} & Fig.~\ref{fig:ciclo}\\
+un solo revisor, calibración antes de contar rendimiento, sin umbral numérico & \S4.4, \lin{189} & ---\\
+reevaluación conservando decisión original; no resueltos no se excluyen & \S4.4, \lin{191} & ---\\
+apreciación posterior y no excluyente; tope con tres pasos y prioridad a la cobertura & \S4.4, \lin{193}--\lin{201} & Fig.~\ref{fig:delta}\\
+persecución opcional, modos, disparadores y ejecución de una ronda & \S4.6, \lin{209}--\lin{232} & Fig.~\ref{fig:chasing}\\
+\\\bottomrule\end{longtable}}

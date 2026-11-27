@@ -1,0 +1,90 @@
+{
+ "study_id": "S2-171",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.21203/rs.3.rs-10243613/v1?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:11Z",
+ "records_tsv": {
+  "year": "2026",
+  "identifier": "10.21203/rs.3.rs-10243613/v1",
+  "title": "Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks"
+ },
+ "extracted": {
+  "authors": [
+   "Pavlenko, V V"
+  ],
+  "title": "Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks",
+  "year": "2026",
+  "venue": "Research Square",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.21203/rs.3.rs-10243613/v1",
+  "arxiv_id": "",
+  "record_type": "preprint",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W7167785716",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10243613/v1",
+   "title": "Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks",
+   "display_name": "Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks",
+   "publication_year": 2026,
+   "type": "preprint",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "V V Pavlenko"
+     },
+     "raw_author_name": "Volodymyr Pavlenko"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "Research Square",
+     "id": "https://openalex.org/S4306525896"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7167785716",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10243613/v1"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W7167785716",
+  "doi": "https://doi.org/10.21203/rs.3.rs-10243613/v1",
+  "title": "Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks",
+  "display_name": "Airtime- and QoS-Penalty-Aware Measurement Coordination in Multi-Router Wi-Fi Sensing Networks",
+  "publication_year": 2026,
+  "type": "preprint",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "V V Pavlenko"
+    },
+    "raw_author_name": "Volodymyr Pavlenko"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "Research Square",
+    "id": "https://openalex.org/S4306525896"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7167785716",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10243613/v1"
+  }
+ }
+}

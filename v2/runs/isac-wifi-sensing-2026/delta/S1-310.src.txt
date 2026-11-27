@@ -1,0 +1,6 @@
+source fetch record for S1-310 (from records.tsv: source=OpenAlex year=2026 identifier=10.1016/j.sigpro.2026.110736)
+record title: A spatio-temporal transposition framework for DOA estimation under large-aperture arrays and limited snapshots
+OpenAlex works/doi:10.1016/j.sigpro.2026.110736 -> ok (attempt 1)
+Crossref works/10.1016/j.sigpro.2026.110736 -> ok (attempt 1)
+abstract (retrieved):
+NOT RETRIEVED (no route returned an abstract)

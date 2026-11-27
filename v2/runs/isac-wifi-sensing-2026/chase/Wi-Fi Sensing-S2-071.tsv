@@ -1,0 +1,57 @@
+candidate_year	title	doi_or_id	screened	disposition	clause	direction
+2015	Precise Power Delay Profiling with Commodity WiFi	10.1145/2789168.2790124	no	duplicate_hit	dup_of=S2-228	backward
+2011	Tool release: gathering 802.11n traces with channel state information	10.1145/1925861.1925870	no	duplicate_hit	dup_of=S2-145	backward
+2013	From RSSI to CSI: Indoor localization via channel response	10.1145/2543581.2543592	no	duplicate_hit	dup_of=S2-104	backward
+2010	Predictable 802.11 packet delivery from wireless channel measurements	10.1145/1851182.1851203	yes	stage1_excluded	window	backward
+2016	Human respiration detection with commodity wifi devices: do user location and body orientation matter?	10.1145/2971648.2971744	no	duplicate_hit	dup_of=S2-401	backward
+2017	Toward Centimeter-Scale Human Activity Sensing with Wi-Fi Signals	10.1109/mc.2017.7	yes	stage1_excluded	window	backward
+2017	Device-Free WiFi Human Sensing: From Pattern-Based to Model-Based Approaches	10.1109/mcom.2017.1700143	no	duplicate_hit	dup_of=S2-157	backward
+2017	A Survey on Behavior Recognition Using WiFi Channel State Information	10.1109/mcom.2017.1700082	no	duplicate_hit	dup_of=S2-061	backward
+2018	WiSpeed: A Statistical Electromagnetic Approach for Device-Free Indoor Speed Estimation	10.1109/jiot.2018.2826227	yes	stage1_excluded	window	backward
+2018	FallDeFi: Ubiquitous Fall Detection using Commodity Wi-Fi Devices	10.1145/3161183	no	duplicate_hit	dup_of=S2-160	backward
+2018	From Fresnel Diffraction Model to Fine-grained Human Respiration Sensing with Commodity Wi-Fi Devices	10.1145/3191785	yes	stage1_excluded	window	backward
+2018	SignFi: Sign Language Recognition Using WiFi	10.1145/3191755	no	duplicate_hit	dup_of=S2-163	backward
+2018	SiFi: Pushing the Limit of Time-Based WiFi Localization Using a Single Commodity Access Point	10.1145/3191742	yes	stage1_excluded	window	backward
+2018	Tap-to-Pair: Associating Wireless Devices with Synchronous Tapping	10.1145/3287079	yes	stage1_excluded	window	backward
+2019	Towards a Diffraction-based Sensing Approach on Human Activity Recognition	10.1145/3314420	yes	stage1_excluded	window	backward
+2019	Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi	10.1145/3307334.3326081	no	duplicate_hit	dup_of=S2-444	backward
+2019	WiFi Sensing with Channel State Information: A Survey	10.1145/3310194	no	duplicate_hit	dup_of=S2-099	backward
+2019	FarSense: Pushing the Range Limit of WiFi-based Respiration Sensing with CSI Ratio of Two Antennas	10.1145/3351279	yes	stage1_excluded	window	backward
+2019	SMARS: Sleep Monitoring via Ambient Radio Signals	10.1109/tmc.2019.2939791	yes	stage1_excluded	window	backward
+2019	WiDetect: Robust Motion Detection with a Statistical Electromagnetic Model	10.1145/3351280	yes	stage1_excluded	window	backward
+2019	XModal-ID: Using WiFi for Through-Wall Person Identification from Candidate Video Footage	10.1145/3300061.3345437	yes	stage1_excluded	window	backward
+2019	Wiar: A Public Dataset for Wifi-Based Activity Recognition	10.1109/access.2019.2947024	no	duplicate_hit	dup_of=S2-192	backward
+2019	Free Your CSI: A Channel State Information Extraction Platform For Modern Wi-Fi Chipsets	10.1145/3349623.3355477	no	duplicate_hit	dup_of=S2-346	backward
+2019	A Survey on Human Behavior Recognition Using Channel State Information	10.1109/access.2019.2949123	yes	stage1_excluded	window	backward
+2020	GaitWay: Monitoring and Recognizing Gait Speed Through the Walls	10.1109/tmc.2020.2975158	yes	stage1_excluded	window	backward
+2020	Respiration Tracking for People Counting and Recognition	10.1109/jiot.2020.2977254	yes	stage1_excluded	window	backward
+2020	Towards 3D human pose construction using wifi	10.1145/3372224.3380900	yes	stage1_excluded	window	backward
+2020	MultiSense: Enabling Multi-person Respiration Sensing with Commodity WiFi	10.1145/3411816	yes	stage1_excluded	window	backward
+2020	Lightweight and Standalone IoT Based WiFi Sensing for Active Repositioning and Mobility	10.1109/wowmom49955.2020.00056	no	duplicate_hit	dup_of=S2-353	backward
+2019	Facilitating Temporal Synchronous Target Selection through User Behavior Modeling	10.1145/3369839	yes	stage1_excluded	window	backward
+2020	Wi-fi see it all: generative adversarial network-augmented versatile wi-fi imaging	10.1145/3384419.3430725	yes	stage1_excluded	window	backward
+2020	Boosting WiFi Sensing Performance via CSI Ratio	10.1109/mprv.2020.3041024	yes	stage1_excluded	window	backward
+2021	WiMonitor: Continuous Long-Term Human Vitality Monitoring Using Commodity Wi-Fi Devices	10.3390/s21030751	yes	stage1_excluded	window	backward
+2025	A Survey of Wireless Sensing Security From a Role-Based View	10.1109/comst.2025.3597716	no	duplicate_hit	dup_of=S2-419	forward
+2026	A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning	10.3390/en19020573	no	duplicate_hit	dup_of=S2-074	forward
+2025	GECO: A Real-Time Computer Vision-Assisted Gesture Controller for Advanced IoT Home System	10.3390/s26010061	yes	stage1_excluded	not_question	forward
+2026	AI-Enabled Human Activity Recognition—Bridging Contact-Based and RF-Based Contactless Sensing Paradigms: A Review	10.1109/jsen.2026.3671464	yes	stage1_excluded	not_question	forward
+2025	KAN-Sense: Keypad Input Recognition via CSI Feature Clustering and KAN-Based Classifier	10.3390/electronics14152965	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Leakage-Aware Benchmark Audit of Augmented Radio Frequency and Wi-Fi Channel State Information Data for Breathing Rate Classification	10.56578/ataiml050301	no	duplicate_hit	dup_of=S2-369	forward
+2026	Leveraging Wi-Fi Signals for Monitoring Seasonal Changes	10.1109/icccn69946.2026.11662657	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	AI-Enabled Joint Sensing and Communications for UAV-Assisted Networks With Intelligent Surfaces: A Survey and Architectural Perspective	10.1109/ojvt.2026.3739002	yes	stage1_excluded	not_question	forward
+2026	Wi-Fi CSI Thermal Tomography with ESP32 Arrays: Contactless 2D Indoor Temperature Field Mapping for Smart Buildings	10.20944/preprints202601.1934.v1	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	LOAR-Fi: Location- and Orientation- Adaptive Respiration Monitoring Using Low-Cost WiFi	10.1109/icpads67057.2025.11322991	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2025	Research on Cross-Domain Gesture Recognition Method Based on Prototype Networks	10.1109/spic68204.2025.11470758	yes	stage1_excluded	not_question	forward
+2026	PINsight: Systematic Threat Assessment of Cross-Domain Wi-Fi-based PIN Inference	10.48550/arxiv.2605.04570	yes	included	all clauses pass (cross-domain Wi-Fi PIN inference)	forward
+2026	Respiratory Rate Estimation for the Elderly Deployed on Low-Power Microcontrollers	10.1109/csnt69054.2026.11502328	yes	stage1_excluded	not_question	forward
+2026	CSI Phase Averaging for High-Sensitivity Wi-Fi Sensing in Low-Multipath Environments	10.48550/arxiv.2606.07347	no	duplicate_hit	dup_of=S2-025	forward
+2026	Beyond Motion: Affordable Human Presence Detection for Smart Homes	W7166265901	yes	stage1_excluded	publication_type:dissertation	forward
+2026	Overhead- and energy-aware integrated sensing and communication for IoT: A dual-mode edge-intelligent framework	10.37868/sei.v8i2.id970	yes	stage1_excluded	not_question	forward
+2026	Internal Response-Guided Test-Time Adaptation for Cross-Location CSI-Based Human Activity Recognition	10.1109/crsit69981.2026.11605362	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	SenseBeyond: Deep Learning for Through Wall Object Detection	10.1007/978-3-032-28304-7_8	yes	stage1_excluded	not_question	forward
+2026	Untangling Dense Crowds with mmWave Radar: From Crowd Semantics to Individual Spatial Behaviors	10.48550/arxiv.2608.19357	yes	stage1_excluded	not_question	forward
+2026	Learning Shared Semantic Representations from WiFi CSI for Unified Multi-Task Human Activity Recognition	10.3390/electronics15173845	yes	included	all clauses pass (Wi-Fi sensing subject)	forward
+2026	Efficient and predictable wireless communication constrained by latency, energy consumption or capacity	W7212459347	yes	stage1_excluded	publication_type:dissertation	forward
+2026	Détection de chutes humaines basée sur MobileNetV2 et l'information sur l'état du canal Wi-Fi	W7214421394	yes	stage1_excluded	language	forward
+2026	Research and Application of Wifi CSI for Diagnosing Emotions in Mental Healthcare	10.1109/aims71270.2026.11712934	yes	included	all clauses pass (Wi-Fi CSI emotion diagnosis)	forward

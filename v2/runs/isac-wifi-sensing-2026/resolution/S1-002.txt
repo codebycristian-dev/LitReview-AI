@@ -1,0 +1,11 @@
+resolution attempt record for S1-002 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=OpenAlex year=2024 identifier=10.1109/twc.2024.3516037
+record title: DOA Estimation-Oriented Joint Array Partitioning and Beamforming Designs for ISAC Systems
+route 1: Crossref works/10.1109/twc.2024.3516037 -> ok
+route 2: OpenAlex works/doi:10.1109/twc.2024.3516037 -> abstract present
+resolved metadata: year=2025 venue=IEEE Transactions on Wireless Communications doi=10.1109/twc.2024.3516037 type=journal-article
+abstract (retrieved):
+Integrated sensing and communication has been identified as an enabling technology for forthcoming wireless networks. In an effort to achieve an improved performance trade-off between multiuser communications and radar sensing, this paper considers a dynamically-partitioned antenna array architecture for monostatic ISAC systems, in which each element of the array at the base station can function as either a transmit or receive antenna. To fully exploit the available spatial degrees of freedom for both communication and sensing functions, we jointly design the partitioning of the array between transmit and receive antennas together with the transmit beamforming in order to minimize the direction-of-arrival (DOA) estimation error, while satisfying constraints on the communication signal-to-interference-plus-noise ratio and the transmit power budget. An alternating algorithm based on Dinkelbach’s transform, the alternative direction method of multipliers, and majorization-minimization is developed to solve the resulting complicated optimization problem. To reduce the computational complexity, we also present a heuristic three-step strategy that optimizes the transmit beamforming after determining the antenna partitioning. Simulation results confirm the effectiveness of the proposed algorithms in significantly reducing the DOA estimation error.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

@@ -1,0 +1,10 @@
+resolution attempt record for S2-026 (subtopic: Wi-Fi Sensing)
+record as retrieved: source=Crossref year=2024 identifier=10.1007/s42979-024-03422-y
+record title: Enhancing Performance in Physical Activity Monitoring: Leveraging Wi-Fi Channel State Information (CSI)
+route 1: Crossref works/10.1007/s42979-024-03422-y -> ok
+route 2: OpenAlex works/doi:10.1007/s42979-024-03422-y -> no abstract (none returned)
+resolved metadata: year=2024 venue=SN Computer Science doi=10.1007/s42979-024-03422-y type=journal-article
+abstract: none retrievable from arXiv API, api.crossref.org or api.openalex.org (one bounded retry per route, three-second pause); no metadata invented.
+decision: disposition=unresolved clause=none access_status=METADATA_ONLY
+decision basis: Wi-Fi CSI physical-activity monitoring identified by DOI; no abstract retrievable
+unresolved_impact: potentially_consequential

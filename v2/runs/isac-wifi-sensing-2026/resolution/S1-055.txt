@@ -1,0 +1,10 @@
+resolution attempt record for S1-055 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=arXiv year=2024 identifier=2410.22532
+record title: Multi-Target Integrated Sensing and Communications in Massive MIMO Systems
+route 1: arXiv API id_list=2410.22532 -> ok
+resolved metadata: year=2024 venue=arXiv doi=none type=not reported
+abstract (retrieved):
+Integrated sensing and communications (ISAC) allows networks to perform sensing alongside data transmission. While most ISAC studies focus on single-target, multi-user scenarios, multi-target sensing is scarcely researched. This letter examines the monostatic sensing performance of a multi-target massive MIMO system, aiming to minimize the sum of Cramér-Rao lower bounds (CRLBs) for target direction-of-arrival estimates while meeting user equipment (UE) rate requirements. We propose several precoding schemes, comparing sensing performance and complexity, and find that sensing-focused precoding with power allocation for communication achieves near-optimal performance with 20 times less complexity than joint precoding. Additionally, time-sharing between communication and sensing outperforms simple time division, highlighting the benefits of resource-sharing for ISAC.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: abstract reports a DoA/AoA/angle-estimation method or angle-accuracy bound inside ISAC
+retraction check: clear (no update-to/retraction notice in Crossref metadata)

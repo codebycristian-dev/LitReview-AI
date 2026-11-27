@@ -1,0 +1,168 @@
+{
+ "study_id": "S2-404",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/jiot.2025.3542850?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:27Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/jiot.2025.3542850",
+  "title": "CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network"
+ },
+ "extracted": {
+  "authors": [
+   "Zhao, Zijian",
+   "Chen, Tingwei",
+   "Cai, Zhijie",
+   "Li, Xiaoyang",
+   "Li, Hang",
+   "Chen, Qimei",
+   "Zhu, Guangxu"
+  ],
+  "title": "CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network",
+  "year": "2025",
+  "venue": "IEEE Internet of Things Journal",
+  "volume": "12",
+  "issue": "12",
+  "pages": "20138-20155",
+  "doi": "10.1109/jiot.2025.3542850",
+  "arxiv_id": "",
+  "record_type": "article",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4407694022",
+   "doi": "https://doi.org/10.1109/jiot.2025.3542850",
+   "title": "CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network",
+   "display_name": "CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network",
+   "publication_year": 2025,
+   "type": "article",
+   "biblio": {
+    "volume": "12",
+    "issue": "12",
+    "first_page": "20138",
+    "last_page": "20155"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Zijian Zhao"
+     },
+     "raw_author_name": "Zijian Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Tingwei Chen"
+     },
+     "raw_author_name": "Tingwei Chen"
+    },
+    {
+     "author": {
+      "display_name": "Zhijie Cai"
+     },
+     "raw_author_name": "Zhijie Cai"
+    },
+    {
+     "author": {
+      "display_name": "Xiaoyang Li"
+     },
+     "raw_author_name": "Xiaoyang Li"
+    },
+    {
+     "author": {
+      "display_name": "Hang Li"
+     },
+     "raw_author_name": "Hang Li"
+    },
+    {
+     "author": {
+      "display_name": "Qimei Chen"
+     },
+     "raw_author_name": "Qimei Chen"
+    },
+    {
+     "author": {
+      "display_name": "Guangxu Zhu"
+     },
+     "raw_author_name": "Guangxu Zhu"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE Internet of Things Journal",
+     "id": "https://openalex.org/S2480266640"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4407694022",
+    "doi": "https://doi.org/10.1109/jiot.2025.3542850"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4407694022",
+  "doi": "https://doi.org/10.1109/jiot.2025.3542850",
+  "title": "CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network",
+  "display_name": "CrossFi: A Cross Domain Wi-Fi Sensing Framework Based on Siamese Network",
+  "publication_year": 2025,
+  "type": "article",
+  "biblio": {
+   "volume": "12",
+   "issue": "12",
+   "first_page": "20138",
+   "last_page": "20155"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Zijian Zhao"
+    },
+    "raw_author_name": "Zijian Zhao"
+   },
+   {
+    "author": {
+     "display_name": "Tingwei Chen"
+    },
+    "raw_author_name": "Tingwei Chen"
+   },
+   {
+    "author": {
+     "display_name": "Zhijie Cai"
+    },
+    "raw_author_name": "Zhijie Cai"
+   },
+   {
+    "author": {
+     "display_name": "Xiaoyang Li"
+    },
+    "raw_author_name": "Xiaoyang Li"
+   },
+   {
+    "author": {
+     "display_name": "Hang Li"
+    },
+    "raw_author_name": "Hang Li"
+   },
+   {
+    "author": {
+     "display_name": "Qimei Chen"
+    },
+    "raw_author_name": "Qimei Chen"
+   },
+   {
+    "author": {
+     "display_name": "Guangxu Zhu"
+    },
+    "raw_author_name": "Guangxu Zhu"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE Internet of Things Journal",
+    "id": "https://openalex.org/S2480266640"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4407694022",
+   "doi": "https://doi.org/10.1109/jiot.2025.3542850"
+  }
+ }
+}

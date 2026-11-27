@@ -1,0 +1,142 @@
+{
+ "study_id": "S2-667",
+ "source_route": "openalex-doi",
+ "url": "https://api.openalex.org/works/doi:10.1109/pimrc62392.2025.11275155?mailto=bibliography@example.org",
+ "fetched_at": "2026-11-18T16:25:52Z",
+ "records_tsv": {
+  "year": "2025",
+  "identifier": "10.1109/pimrc62392.2025.11275155",
+  "title": "Robotic Surveillance with Channel State Information for Object Tracking and Counting"
+ },
+ "extracted": {
+  "authors": [
+   "Zandi, Rojin",
+   "Behzad, Kian",
+   "Mordad, Maral",
+   "Salehinejad, Hojjat",
+   "Siami, Milad"
+  ],
+  "title": "Robotic Surveillance with Channel State Information for Object Tracking and Counting",
+  "year": "2025",
+  "venue": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-6",
+  "doi": "10.1109/pimrc62392.2025.11275155",
+  "arxiv_id": "",
+  "record_type": "conference-paper",
+  "note": "",
+  "raw": {
+   "id": "https://openalex.org/W4417281972",
+   "doi": "https://doi.org/10.1109/pimrc62392.2025.11275155",
+   "title": "Robotic Surveillance with Channel State Information for Object Tracking and Counting",
+   "display_name": "Robotic Surveillance with Channel State Information for Object Tracking and Counting",
+   "publication_year": 2025,
+   "type": "conference-paper",
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "6"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rojin Zandi"
+     },
+     "raw_author_name": "Rojin Zandi"
+    },
+    {
+     "author": {
+      "display_name": "Kian Behzad"
+     },
+     "raw_author_name": "Kian Behzad"
+    },
+    {
+     "author": {
+      "display_name": "Maral Mordad"
+     },
+     "raw_author_name": "Maral Mordad"
+    },
+    {
+     "author": {
+      "display_name": "Hojjat Salehinejad"
+     },
+     "raw_author_name": "Hojjat Salehinejad"
+    },
+    {
+     "author": {
+      "display_name": "Milad Siami"
+     },
+     "raw_author_name": "Milad Siami"
+    }
+   ],
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",
+     "id": "https://openalex.org/S4363605306"
+    }
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4417281972",
+    "doi": "https://doi.org/10.1109/pimrc62392.2025.11275155"
+   }
+  }
+ },
+ "payload": {
+  "id": "https://openalex.org/W4417281972",
+  "doi": "https://doi.org/10.1109/pimrc62392.2025.11275155",
+  "title": "Robotic Surveillance with Channel State Information for Object Tracking and Counting",
+  "display_name": "Robotic Surveillance with Channel State Information for Object Tracking and Counting",
+  "publication_year": 2025,
+  "type": "conference-paper",
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "authorships": [
+   {
+    "author": {
+     "display_name": "Rojin Zandi"
+    },
+    "raw_author_name": "Rojin Zandi"
+   },
+   {
+    "author": {
+     "display_name": "Kian Behzad"
+    },
+    "raw_author_name": "Kian Behzad"
+   },
+   {
+    "author": {
+     "display_name": "Maral Mordad"
+    },
+    "raw_author_name": "Maral Mordad"
+   },
+   {
+    "author": {
+     "display_name": "Hojjat Salehinejad"
+    },
+    "raw_author_name": "Hojjat Salehinejad"
+   },
+   {
+    "author": {
+     "display_name": "Milad Siami"
+    },
+    "raw_author_name": "Milad Siami"
+   }
+  ],
+  "primary_location": {
+   "source": {
+    "display_name": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",
+    "id": "https://openalex.org/S4363605306"
+   }
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4417281972",
+   "doi": "https://doi.org/10.1109/pimrc62392.2025.11275155"
+  }
+ }
+}

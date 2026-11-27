@@ -1,0 +1,11 @@
+resolution attempt record for S1-042 (subtopic: Arrival direction map (DoA))
+record as retrieved: source=Crossref year=2025 identifier=10.1109/icoin63865.2025.10993167
+record title: Direction of Arrival Estimation Through Joint Phase-Time Arrays
+route 1: Crossref works/10.1109/icoin63865.2025.10993167 -> ok
+route 2: OpenAlex works/doi:10.1109/icoin63865.2025.10993167 -> abstract present
+resolved metadata: year=2025 venue=2025 International Conference on Information Networking (ICOIN) doi=10.1109/icoin63865.2025.10993167 type=proceedings-article
+abstract (retrieved):
+In recent years, private 5G, which allows municipalities and companies to build their own 5G networks in specific areas, such as within their premises, has been attracting attention. Multiple base stations (BSs) are expected to be operated in the vicinity as private 5 G spreads more in the future. In such a scenario, it is essential to suppress and avoid mutual interference between neighboring operators. For interference suppression, the accurate estimation of the direction-of-arrival (DoA) of the interfering signal is necessary. This paper proposes a DoA estimation method using the joint phase-time array (JPTA), a type of analog beamforming (ABF). Computer simulation results show that the proposed DoA estimation method can estimate the DoA with the accuracy of 2° at a 90 -percentile value.
+decision: disposition=included clause=none access_status=ABSTRACT_ONLY
+decision basis: stage 1 re-decided on the fetched abstract; DoA/AoA estimation reported for a communication system or ISAC network
+retraction check: clear (no update-to/retraction notice in Crossref metadata)
