@@ -7,6 +7,8 @@ name = "litreview-ai"
 version = "2.1.0"
 description = "Protocol-governed literature-review engine: a normative specification corpus plus a stdlib state enforcer that recomputes completion status and the delivery verdict from a run's own records."
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = []
 keywords = ["literature-review", "evidence-map", "systematic-search", "validation"]
@@ -19,7 +21,7 @@ classifiers = [
 litreview = "litreview.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/codebycristian-dev/LitReview-AI"
+Homepage = "https://github.com/codebycristian-dev/litreview-ai-gcpds"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/litreview"]
@@ -29,5 +31,6 @@ include = [
   "src/litreview",
   "tests",
   "README.md",
+  "LICENSE",
   "pyproject.toml",
 ]
