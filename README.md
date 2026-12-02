@@ -272,6 +272,25 @@ litreview validate v2/runs/pilot-01/state.json
 
 Exit codes are the contract: `0` every applicable check passed, `1` at least one failed, `2` the input or the schema could not be loaded. Add `--json` for the machine-readable report. Section 12 below remains the reference for the corpus and the two inherited suites; it runs from a clone with no installation at all.
 
+### Workflow
+
+Four verbs cover the path from a question to a frozen protocol. None of them judges a run: `validate` does.
+
+```bash
+litreview scaffold --dir .               # install the skill into .agents/skills (+ .claude/.opencode/.github links)
+litreview init "your question" \
+    --subtopics a,b --contexts c --sources OpenAlex:P:direct --sources "Google Scholar:I:web_search"
+litreview status runs/<slug>             # gates, counters, derived status, delivery verdict
+litreview gate G0 --approve --dir runs/<slug> --evidence "what you reviewed"
+litreview validate runs/<slug>/state.json
+```
+
+`init` writes a schema-valid but empty state — no gate passed, every counter at zero, no completion status — plus a
+`protocol.md` projection of the frozen choices. Sources are required and enter with `retrieval_observability: none`,
+because declaring `none` is the only level that asserts nothing; each source's real level belongs to its connectivity
+probe. `gate` records the human approval together with the protocol's SHA-256 and refuses to skip a gate in the chain;
+recording an approval never makes a run valid.
+
 ---
 
 ## 12. Running it
