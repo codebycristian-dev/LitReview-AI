@@ -32,5 +32,6 @@ include = [
   "tests",
   "README.md",
   "LICENSE",
+  "install.sh",
   "pyproject.toml",
 ]
