@@ -19,17 +19,23 @@ working-state contract.
 | ID | Spec | Route | Commit |
 |---|---|---|---|
 | T1 | S1 | inline — feature doc, branch `feat/f1-litreview-cli`, baseline measurement | — |
-| T2 | S1 | worker → inline fallback — RED `tests/test_cli.py`: version, `--list-checks`, exit 0/1/2, `--json` | — |
-| T3 | S1 | worker → inline fallback — `pyproject.toml` (hatchling, `litreview = "litreview.cli:main"`), package skeleton | — |
-| T4 | S1 | worker → inline fallback — move enforcer to `src/litreview/enforce.py`, keep `v2/tools/enforce_state.py` as a zero-install shim | — |
-| T5 | S1 | worker → inline fallback — schema sync guard: package copy vs `v2/state.schema.json` must stay byte-identical | — |
-| T6 | S1 | worker → inline fallback — README `## Install` + three-command quick start above §12 "Running it" | — |
-| T7 | S1 | worker → inline fallback — `.github/workflows/ci.yml`: pytest matrix 3.10/3.12, corpus check, install smoke | — |
-| T8 | S1 | inline verify — both inherited suites, new CLI suite, `uv tool install .` smoke on a clean venv | — |
-| T9 | S1 | blocked on user authorization — work-unit commits, push, tag `v2.1.0` | — |
+| T2 | S1 | worker → inline fallback — RED `tests/test_cli.py`: version, `--list-checks`, exit 0/1/2, `--json` | `d3a4b8a` |
+| T3 | S1 | worker → inline fallback — `pyproject.toml` (hatchling, `litreview = "litreview.cli:main"`), package skeleton | `5d4a605` |
+| T4 | S1 | worker → inline fallback — move enforcer to `src/litreview/enforce.py`, keep `v2/tools/enforce_state.py` as a zero-install shim | `5d4a605` |
+| T5 | S1 | worker → inline fallback — schema sync guard: package copy vs `v2/state.schema.json` must stay byte-identical | `d3a4b8a` |
+| T6 | S1 | worker → inline fallback — README `## Install` + three-command quick start above §12 "Running it" | `e84a4b1` |
+| T7 | S1 | worker → inline fallback — `.github/workflows/ci.yml`: pytest matrix 3.10/3.12, corpus check, install smoke | `a743f32` |
+| T8 | S1 | inline verify — both inherited suites, new CLI suite, `uv tool install .` smoke on a clean venv | `e84a4b1` |
+| T9 | S1 | authorized — work-unit commits, push, annotated tag `v2.1.0` | `e84a4b1` + tag |
 
-Commit column stays empty until T9: nothing is committed without explicit authorization.
 
+Work units landed as four commits on `feat/f1-litreview-cli`, each green on its own, followed by the annotated tag
+`v2.1.0` and one bookkeeping commit recording these identities.
+
+**L7** (release evidence, measured on the remote): CI run `46871925805` on the tagged commit — `CLI contract
+(py3.10)` success, `CLI contract (py3.12)` success, `Corpus and inherited suites` success, `Install smoke test`
+success, 15s. Branch run `46871896583` on the same tree: success, 17s. The tag is on the feature branch tip
+(`e84a4b1`), because `main` does not yet contain F1; moving it after the merge is a separate, explicit decision.
 ## Decisions
 
 **D1** — The enforcer moves, it is not rewritten. `src/litreview/enforce.py` is `v2/tools/enforce_state.py` with one
