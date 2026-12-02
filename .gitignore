@@ -16,5 +16,5 @@ __pycache__/
 # Acquired fulltext PDFs are NOT tracked: they are 97 MB of publisher copies whose
 # provenance is recorded in bib/ and fulltext metadata. Keep them on disk; the run
 # corpus that must travel in git is the metadata, not the PDFs.
-v2/runs/*/fulltext/*.pdf
+v2/runs/*/fulltext/**/*.pdf
 /uv.lock
