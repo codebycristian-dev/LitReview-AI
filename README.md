@@ -236,9 +236,33 @@ v2/
 odd/tasks/                 feature documents: specs, tasks, decisions, verbatim log
 test_spec_v1_12_23.py      the inherited 27-test suite, kept unmodified as the oracle
 research-question/         the driving research question
+src/litreview/             the `litreview` command: cli.py + the enforcer (enforce.py)
+tests/                     CLI contract tests for the installed command
+pyproject.toml             packaging and the `litreview` console script
 ```
 
 Every run directory holds the same shape: `protocol.md` (frozen at G0), `state.json` (the single source of truth), `records.tsv` (id ↔ record identity), `delta/` (one record per included study), `resolution/` (per-record resolution attempts), `tree.md` and `synthesis.md` (derived views), `bib/` (BibTeX), and `InputGatedEvidence.md` (**the only deliverable**).
+
+---
+
+## Install
+
+The engine is a package with no runtime dependencies. Install the command once:
+
+```bash
+uv tool install git+https://github.com/codebycristian-dev/LitReview-AI
+```
+
+Then validate any run from anywhere, without cloning or remembering a path:
+
+```bash
+litreview --version                          # litreview 2.1.0
+litreview --list-checks                      # C01..C18 with their rule IDs
+litreview validate v2/runs/pilot-01/state.json
+#   -> 18 checks, derived status == recorded status, delivery: permitted
+```
+
+Exit codes are the contract: `0` every applicable check passed, `1` at least one failed, `2` the input or the schema could not be loaded. Add `--json` for the machine-readable report. Section 12 below remains the reference for the corpus and the two inherited suites; it runs from a clone with no installation at all.
 
 ---
 
