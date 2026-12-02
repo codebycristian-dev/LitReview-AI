@@ -50,3 +50,20 @@ jobs:
           litreview --list-checks | wc -l
       - name: Validate the smallest complete run
         run: litreview validate v2/runs/pilot-01/state.json
+      - name: Workflow verbs from the installed wheel
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cd "$work"
+          litreview scaffold --dir .
+          test -f .agents/skills/literature-review-engine/SKILL.md
+          test -f .agents/skills/literature-review-engine/spec/07-output-contract.md
+          test -L .claude/skills
+          litreview init "CI smoke question" --subtopics a,b --sources OpenAlex:P:direct
+          run="runs/ci-smoke-question"
+          litreview status "$run" | grep -q "delivery"
+          litreview gate G0 --approve --dir "$run" >/dev/null
+          if litreview validate "$run/state.json" >/dev/null; then
+            echo "a fresh run must not validate as deliverable" >&2
+            exit 1
+          fi
