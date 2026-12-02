@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cli:
+    name: CLI contract (py${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Run the CLI contract suite
+        run: uv run --with pytest --python ${{ matrix.python }} pytest tests/ -q
+
+  corpus:
+    name: Corpus and inherited suites
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reassemble and verify the normative corpus
+        run: python3 v2/tools/build_spec.py --check
+      - name: Corpus integrity suite
+        run: python3 v2/test_spec_v2.py
+      - name: Equation and gate suite (no installation, historical path)
+        run: python3 v2/test_enforce_state.py
+
+  install:
+    name: Install smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Install the command from the working tree
+        run: uv tool install .
+      - name: Version and check inventory
+        run: |
+          litreview --version
+          litreview --list-checks | wc -l
+      - name: Validate the smallest complete run
+        run: litreview validate v2/runs/pilot-01/state.json
