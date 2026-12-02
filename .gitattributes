@@ -1,0 +1,25 @@
+# Line-ending and binary policy.
+#
+# The run corpus is a byte contract: state.json, records.tsv and the DELTA records
+# are read back by the enforcer and by content digests, so git must never
+# normalise their line endings behind our back.
+
+* text=auto eol=lf
+
+# Byte-exact payloads: no EOL conversion, ever.
+*.json -text
+*.tsv -text
+*.jsonl -text
+
+# Binaries.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.pptx binary
+*.exe binary
+
+# Generated deliverables are large but line-oriented; keep them as text.
+v2/runs/*/InputGatedEvidence.md text
