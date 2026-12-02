@@ -1,10 +1,18 @@
-# LitReview-AI
+# LitReview-AI-GCPDS
 
 **A protocol-governed literature-review engine, and the machinery that makes its own completion claims checkable.**
 
 This repository is not a paper and not a chat prompt. It is a specification corpus that defines exactly how an AI agent must run a literature review, plus a state enforcer that recomputes — from the run's own records — whether the agent's declared completion status and delivery verdict are true.
 
 The central claim of the project is narrow and defensible: *a completion status that only the model asserts is not evidence.* Everything here exists to turn that assertion into something a third party can recompute with a Python one-liner.
+
+### Credit and origin
+
+Author: **codebycristian-dev**. The specification corpus, the enforcer and the runs are the author's work. The
+idea — treating a literature review as a protocol that must close its own accounting — comes from the
+**Grupo de Control de Procesamiento Digital de Señales (GCPDS)**, Universidad Nacional de Colombia – Sede
+Manizales, which is why the name carries the suffix. The debt to the group is intellectual and it is named
+here instead of being buried in an acknowledgements line. Licensed under Apache-2.0 (`LICENSE`).
 
 ---
 
@@ -250,7 +258,7 @@ Every run directory holds the same shape: `protocol.md` (frozen at G0), `state.j
 The engine is a package with no runtime dependencies. Install the command once:
 
 ```bash
-uv tool install git+https://github.com/codebycristian-dev/LitReview-AI
+uv tool install git+https://github.com/codebycristian-dev/litreview-ai-gcpds
 ```
 
 Then validate any run from anywhere, without cloning or remembering a path:
