@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "litreview-ai"
+version = "2.1.0"
+description = "Protocol-governed literature-review engine: a normative specification corpus plus a stdlib state enforcer that recomputes completion status and the delivery verdict from a run's own records."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["literature-review", "evidence-map", "systematic-search", "validation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+litreview = "litreview.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/codebycristian-dev/LitReview-AI"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/litreview"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src/litreview",
+  "tests",
+  "README.md",
+  "pyproject.toml",
+]
